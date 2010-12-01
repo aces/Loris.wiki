@@ -27,3 +27,4 @@ The following PHP libraries (from PEAR):
 * XML_Parser               1.3.2    stable
 * XML_Util                 1.2.1    stable
 
+Check out the code from the trunk repository:
