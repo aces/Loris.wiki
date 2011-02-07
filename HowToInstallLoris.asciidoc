@@ -44,6 +44,6 @@ include_path = ".:/usr/share/php:/usr/share/pear:/var/www/neurodb/project/librar
 <quatPassword>PASSWORD</quatPassword-->
 </database>
 
-5 - 5 - You can now access the web application using : http://localhost/neurodb/htdocs/main.php ( you can map neurodb/htdocs to your desire url later)
+5 - You can now access the web application using : http://localhost/neurodb/htdocs/main.php (you can map neurodb/htdocs to your desire url later)
 username and password : admin/admin
 
