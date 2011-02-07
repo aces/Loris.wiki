@@ -3,7 +3,7 @@ First, make sure you have the prerequisites installed:
 * php 5
 * apache2 (with mod-php5)
 
-The following PHP libraries (from PEAR):
+1 - The following PHP libraries (from PEAR):
 
 * Archive_Tar              1.3.7    stable+
 * Benchmark                1.2.7    stable
@@ -27,4 +27,23 @@ The following PHP libraries (from PEAR):
 * XML_Parser               1.3.2    stable
 * XML_Util                 1.2.1    stable
 
-Check out the code from the trunk repository:
+2 - Check out the code from the trunk repository:
+
+3 - Go to your php.ini files and add this line :
+include_path = ".:/usr/share/php:/usr/share/pear:/var/www/neurodb/project/libraries/:/var/www/neurodb/php/libraries"
+
+4 - Your configuration file is locate in /var/www/neurodb/project/config.xml and need to be change to connect to the loris database
+<database>
+<host>localhost</host>
+<username>USERNAME</username>
+<password>PASSWORD</password>
+<database>loris</database>
+<name>Local Development Database</name>
+<!--quatdatabase>loris_quat</quatdatabase->
+<quatUser>USERNAME</quatUser>
+<quatPassword>PASSWORD</quatPassword-->
+</database>
+
+5 - 5 - You can now access the web application using : http://localhost/neurodb/htdocs/main.php ( you can map neurodb/htdocs to your desire url later)
+username and password : admin/admin
+
