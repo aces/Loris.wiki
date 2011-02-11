@@ -4,7 +4,7 @@ You have pull (git terminology for an svn checkout) access to the repository. If
 
 go to https://github.com/(your username)/Loris-Trunk
 
-`git clone git@github.com:stgeorgn/Loris-Trunk.git neurodb`
+`git clone git@github.com:username/Loris-Trunk.git neurodb`
 
 
 #####To commit everything that you added to your branch to your remote repository
