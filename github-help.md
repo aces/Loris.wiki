@@ -7,9 +7,9 @@ go to https://github.com/(your username)/Loris-Trunk
 `git clone git@github.com:stgeorgn/Loris-Trunk.git neurodb`
 
 
-#####To make commit everything that you added to your branch
+#####To commit everything that you added to your branch to your remote repository
 
-git push
+`git push`
 
 
 #####To add you change in the main loris trunk
