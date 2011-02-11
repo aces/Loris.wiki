@@ -48,6 +48,9 @@ Step 3: Merge the changes and update the server
 
 `git push origin master`
 
+#####Ignore files in github
+
+your .gitignore file contains all path to be ignore
 
 #####Plugins
 A netbeans plugin for github can be found at : [[http://code.google.com/p/nbgit/downloads/list]]
