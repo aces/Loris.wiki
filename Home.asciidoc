@@ -1,3 +1,5 @@
 Welcome to the Loris-Trunk wiki!
 
-See page on [[how to install loris]]
+here are some subjects :
+
+[[how to install loris]]
