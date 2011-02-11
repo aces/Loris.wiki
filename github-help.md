@@ -29,5 +29,7 @@ checkout to your local repository on your production/development/sandbox server.
 
 (Or you can use the "Ignore" action instead of "Apply" so that it doesn't show in the fork queue.)
 
+#####Merging changes from someone else
+
 #####Plugins
 A netbeans plugin for github can be found at : [[http://code.google.com/p/nbgit/downloads/list]]
