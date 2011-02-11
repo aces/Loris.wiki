@@ -1,7 +1,6 @@
-### General info
-#### General info
-##### General info
+
 ###### General info
+##### General info
 
 To access github : https://github.com/aces/Loris-Trunk
 
