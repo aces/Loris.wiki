@@ -1,4 +1,3 @@
-
 #####Getting the project for the first time
 
 You have pull (git terminology for an svn checkout) access to the repository. If you click "Fork" at the top of the page, there should be a "Fork to (your username)" option.
@@ -22,7 +21,7 @@ If you have changes in your fork that you think should be made to the main Loris
 you can send a "Pull Request" which will send an email to us requesting that we lookover/merge the code into the aces/Loris-Trunk fork.
 
 
-#####Checking changes on other branches**
+#####Checking changes on other branches
 
 Clicking on "Fork Queue" on github will show you all the changes that have been done on other forks you have access to that haven't been incorporated into your fork.
 
