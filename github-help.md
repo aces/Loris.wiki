@@ -2,11 +2,9 @@
 
 You have pull (git terminology for an svn checkout) access to the repository. If you click "Fork" at the top of the page, there should be a "Fork to (your username)" option.
 
-Click that, and then instead of https://github.com/aces/Loris-Trunk
-
 go to https://github.com/(your username)/Loris-Trunk
 
-git clone git@github.com:stgeorgn/Loris-Trunk.git neurodb
+`git clone git@github.com:stgeorgn/Loris-Trunk.git neurodb`
 
 
 #####To make commit everything that you added to your branch
