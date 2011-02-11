@@ -2,5 +2,7 @@ Welcome to the Loris-Trunk wiki!
 
 here are some subjects :
 
+
 [[how to install loris]]
 
+[[github help]]
