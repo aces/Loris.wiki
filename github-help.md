@@ -33,14 +33,19 @@ checkout to your local repository on your production/development/sandbox server.
 
 Step 1: Check out a new branch to test the changes — run this from
 your project directory
+
 `git checkout -b driusan-master master`
 
 Step 2: Bring in driusan's changes and test
+
 `git pull https://driusan@github.com/driusan/Loris-Trunk.git master`
 
 Step 3: Merge the changes and update the server
+
 `git checkout master`
+
 `git merge driusan-master`
+
 `git push origin master`
 
 
