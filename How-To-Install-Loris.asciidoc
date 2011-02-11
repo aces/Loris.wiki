@@ -28,7 +28,9 @@ First, make sure you have the prerequisites installed:
 * XML_Util                 1.2.1    stable
 
 2 - Check out the code from the git repository:
+
 Put all paths you wish to ignore in : .gitignore
+
 The database dump is in doc/db/create_database.sql
 
 
@@ -36,6 +38,9 @@ The database dump is in doc/db/create_database.sql
 include_path = ".:/usr/share/php:/usr/share/pear:/var/www/neurodb/project/libraries/:/var/www/neurodb/php/libraries"
 
 4 - Your configuration file is locate in /var/www/neurodb/project/config.xml and need to be change to connect to the loris database
+
+This configuration is project specific (so it never gets commit)
+
 <database>
 <host>localhost</host>
 <username>USERNAME</username>
