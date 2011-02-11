@@ -1,7 +1,7 @@
-##### 1- How to install minc tools
+**1- How to install minc tools**
 
-##### 2- DICOM listener
+**2- DICOM listener**
 
-##### 3- Script
+**3- Script**
 
-##### Anonymising the data
+**Anonymising the data**
