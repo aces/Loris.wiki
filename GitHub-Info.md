@@ -2,6 +2,7 @@
 
 To access github : https://github.com/aces/Loris-Trunk
 
+
 **Getting the project for the first time**
 
 You have pull (git terminology for an svn checkout) access to the repository. If you click "Fork" at the top of the page, there should be a "Fork to (your username)" option.
@@ -12,15 +13,18 @@ go to https://github.com/(your username)/Loris-Trunk
 
 git clone git@github.com:stgeorgn/Loris-Trunk.git neurodb
 
+
 **To make commit everything that you added to your branch**
 
 git push
+
 
 **To add you change in the main loris trunk**
 
 If you have changes in your fork that you think should be made to the main Loris-Trunk repository (ie. aren't NeuroDevNet specific, but seem like useful improvements to Loris as a whole),
 
 you can send a "Pull Request" which will send an email to us requesting that we lookover/merge the code into the aces/Loris-Trunk fork.
+
 
 **Checking changes on other branches**
 
