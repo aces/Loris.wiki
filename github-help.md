@@ -1,5 +1,4 @@
 
-
 #####Getting the project for the first time
 
 You have pull (git terminology for an svn checkout) access to the repository. If you click "Fork" at the top of the page, there should be a "Fork to (your username)" option.
@@ -32,3 +31,6 @@ You can view the changes by clicking on the change, then if you want to incorpor
 checkout to your local repository on your production/development/sandbox server.)
 
 (Or you can use the "Ignore" action instead of "Apply" so that it doesn't show in the fork queue.)
+
+#####Plugins
+A netbeans plugin for github can be found at : [[http://code.google.com/p/nbgit/downloads/list]]
