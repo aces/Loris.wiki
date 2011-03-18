@@ -7,7 +7,7 @@
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/3.jpg?raw=true)
 
 ### Table flag
-![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/flag.jpg?raw=true)
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/flag.png?raw=true)
 
 Data entry must be complete
 Administration : None, Partial, All  (we can choose what we want)
