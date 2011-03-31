@@ -31,3 +31,20 @@ Since part A is not done for now use a script to process and place our file into
 
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/b.jpg?raw=true)
 
+A script named “dicomTar.pl” is run (/usr/local/dicomSummary/dicomTar.pl)
+
+`./dicomTar.pl /wherever/your/dicoms/are /data/workstation/library -database -profile profile_name`
+
+`cd /usr/local/dicomSummary/`
+`./dicomTar.pl ~/NA092_T1/ /data/workstation/library -database -profile nicolas`
+
+Also to Note : table tarchive_files and tarchive_series are also populated
+
+Here is an example of the database values found in the inserted row in tarchive :
+
+PatientID = 888, PatientName = TEST^KEVIN, PateintDoB = 1982-12-14, PatientGender = M, md5sumArchive =  5ee62a8...,, SourceLocation= /home/nicolas/NA092_T1, ArchiveLocation : data/workstation/library/DCM_2006-07-04_NA092_T1.tar, ScannerManufacturer : SIEMENS, etc......
+
+**The PatientID and PatientName was not anonymized at this stage**
+
+
+
