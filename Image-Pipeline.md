@@ -29,3 +29,5 @@ Make sure packages libgetopt-tabular-perl and libmath-round-perl are install.
 
 Since part A is not done for now use a script to process and place our file into /data/workstation/library (???)
 
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/b.jpg?raw=true)
+
