@@ -36,6 +36,7 @@ A script named “dicomTar.pl” is run (/usr/local/dicomSummary/dicomTar.pl)
 `./dicomTar.pl /wherever/your/dicoms/are /data/workstation/library -database -profile profile_name`
 
 `cd /usr/local/dicomSummary/`
+
 `./dicomTar.pl ~/NA092_T1/ /data/workstation/library -database -profile nicolas`
 
 Also to Note : table tarchive_files and tarchive_series are also populated
@@ -46,5 +47,22 @@ PatientID = 888, PatientName = TEST^KEVIN, PateintDoB = 1982-12-14, PatientGende
 
 **The PatientID and PatientName was not anonymized at this stage**
 
+### C) Qctool
+
+**Input**
+
+The dicom input file is found using the tarchive table.
+
+The file Config.java is the configuration file, it contain database setting, rules for the patient name and more.
+
+The Qctool was set up using the source code so we can easily enter the code and change it if necessary and recompile.
+
+Using this command
+
+`install_directory/qctool/qctool`
+
+Will call the java code to start the qctool.
+
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/d.jpg?raw=true)
 
 
