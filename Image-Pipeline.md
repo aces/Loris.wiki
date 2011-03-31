@@ -15,3 +15,17 @@ This profile contains :
 2- Tarchiveloader settings
 
 3- Custom settings
+
+### A) Scanner to Loris (not done for now)
+
+   1. A scan is taken and put into : /data/workstation/uploads/
+   2. dcmtk listen on /data/workstation/uploads/ pick up any new files, process them and move them to the /data/workstation/library
+
+??? storescp is the program which is part of the dicom toolkit which listens on a port for data from the scanner. 
+
+### B) Script before Qctool
+
+Make sure packages libgetopt-tabular-perl and libmath-round-perl are install.
+
+Since part A is not done for now use a script to process and place our file into /data/workstation/library (???)
+
