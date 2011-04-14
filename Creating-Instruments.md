@@ -133,7 +133,9 @@ INSERT INTO test_names VALUES ('', INSTRUMENT_NAME, DESCRIPTION, '0', '1', NULL)
 
 INSERT INTO test_names VALUES ('', 'demographic', 'demographic data', '0', '1', NULL);
 
-2 - if you have page inserts, for each page do:
+2 - 
+
+if you have page inserts, for each page do:
 
 INSERT INTO instrument_subtests VALUES('', INSTRUMENT_NAME, PAGE_NAME, 'Page 1', 1);
 
@@ -154,6 +156,7 @@ find ../project/instruments/NDB_BVL_Instrument_<TEST_NAME>.class.inc | php quick
 find ../project/instruments/NDB_BVL_Instrument_demographic.class.inc | php quickform_parser.php
 
 5-
+
 php generate_tables_sql.php
 
 cd tables_sql
