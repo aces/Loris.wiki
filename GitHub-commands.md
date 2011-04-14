@@ -54,6 +54,8 @@ checkout to your local repository on your production/development/sandbox server.
 ### Add new pics to the repository for the wiki
 
 `git add`
+
 `git commit -m 'adding new pics'`
+
 `git push`
 
