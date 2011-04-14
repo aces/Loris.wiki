@@ -28,7 +28,7 @@ added nicolas to group arusers
 
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/SGE6.png?raw=true)
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/SGE7.png?raw=true)
-
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/SGE8.png?raw=true)
 
 
 Tab - Queue Control --  Tab Cluster Queues
@@ -39,6 +39,7 @@ add a queue : I named it myQueue
 
 Add users that can use the queue
 
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/SGE9.png?raw=true)
 
 You can now run your jobs !!!
 
