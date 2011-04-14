@@ -85,5 +85,44 @@ ip_output.txt staging file.  It will be named <TEST_NAME>.sql.
 
 Run (source) this file in mysql (or copy paste it in).
 
+### 6. Assign a candidate the instrument
+
+To test the instrument in the development environment, create the appropriate timepoint for a candidate.
+
+Start the visit stage, ensuring that the visit date falls within the range specified in the test_battery table.
+
+Play with the instrument to test it.
+
+It might be helpful to turn <showDatabaseQueries> on (set to 1) in the config.xml file, for debugging.
+
+### 7. Add a category to Mantis bug tracker for this instrument.
+
+-- Example SQL inserts
+
+-- Monteral Prenatal FULL TEXT Instrument
+
+INSERT INTO test_names VALUES ('', 'montreal_prenatalFULLTEXT', 'Montreal Prenatal FULL TEXT', '0', '1');
+
+INSERT INTO instrument_subtests VALUES('', 'montreal_prenatalFULLTEXT', 'montreal_prenatal_page1', 'Page 1', 1);
+
+INSERT INTO instrument_subtests VALUES('', 'montreal_prenatalFULLTEXT', 'montreal_prenatal_page2', 'Page 2', 2);
+
+INSERT INTO instrument_subtests VALUES('', 'montreal_prenatalFULLTEXT', 'montreal_prenatal_page3', 'Page 3', 3);
+
+INSERT INTO instrument_subtests VALUES('', 'montreal_prenatalFULLTEXT', 'montreal_prenatal_page4', 'Page 4', 4);
+
+INSERT INTO instrument_subtests VALUES('', 'montreal_prenatalFULLTEXT', 'montreal_prenatal_page5', 'Page 5', 5);
+
+INSERT INTO instrument_subtests VALUES('', 'montreal_prenatalFULLTEXT', 'montreal_prenatal_page6', 'Page 6', 6);
+
+INSERT INTO instrument_subtests VALUES('', 'montreal_prenatalFULLTEXT', 'montreal_prenatal_page7', 'Page 7', 7);
+
+INSERT INTO instrument_subtests VALUES('', 'montreal_prenatalFULLTEXT', 'montreal_prenatal_page8', 'Page 8', 8);
+
+INSERT INTO instrument_subtests VALUES('', 'montreal_prenatalFULLTEXT', 'montreal_prenatal_page9', 'Page 9', 9);
+
+INSERT INTO instrument_subtests VALUES('', 'montreal_prenatalFULLTEXT', 'montreal_prenatalFULLTEXT_all', 'Whole questionnaire', 10);
+
+INSERT INTO test_battery VALUES ('', 'montreal_prenatalFULLTEXT', '1050', '1140', 'Y', 'Visit', '3');
 
 
