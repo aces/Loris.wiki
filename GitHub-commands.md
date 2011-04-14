@@ -30,27 +30,28 @@ You can view the changes by clicking on the change, then if you want to incorpor
 checkout to your local repository on your production/development/sandbox server.)
 
 (Or you can use the "Ignore" action instead of "Apply" so that it doesn't show in the fork queue.)
-To create a new branch
+
+### To create a new branch
 
 git branch (branchname)
 
-To list your branch locally
+### To list your branch locally
 
  git branch
 
-To switch branch locally
+### To switch branch locally
 
 git checkout (branchname)
 
-To check your branch remotely (branches on github server)
+### To check your branch remotely (branches on github server)
 
  git remote
 
-To commit a new local branch to a remote server
+### To commit a new local branch to a remote server
 
 git push origin myBranch
 
-Add new pics to the repository for the wiki
+### Add new pics to the repository for the wiki
 
 git add
 git commit -m 'adding new pics'
