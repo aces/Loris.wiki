@@ -1,6 +1,6 @@
 *Welcome to the Loris-Trunk wiki!*
 
-https://github.com/aces/Loris-Trunk/wiki/_pages[Click here] to access Loris Subjects
+https://github.com/aces/Loris-Trunk/wiki/_pages[Click here] to access Loris Pages
 
 
 *LORIS demo recording 20110214:*
