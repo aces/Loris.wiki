@@ -1,3 +1,6 @@
+
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/pearList.png?raw=true)
+
 First, make sure you have the prerequisites installed:
 
 * php 5
