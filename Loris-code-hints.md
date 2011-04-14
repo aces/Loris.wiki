@@ -4,7 +4,7 @@ CandID == DCCID
 
 Looks like a random number that is not already used.
 
-function _generateCandID()
+    function _generateCandID()
     {
         // get a database connection
         $db =& Database::singleton();
