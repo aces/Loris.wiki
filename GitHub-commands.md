@@ -9,11 +9,11 @@ Click that, and then instead of https://github.com/aces/Loris-Trunk
 
 go to https://github.com/(your username)/Loris-Trunk
 
-git clone git@github.com:stgeorgn/Loris-Trunk.git neurodb
+`git clone git@github.com:stgeorgn/Loris-Trunk.git neurodb`
 
 ### To make commit everything that you added to your branch
 
-git push
+`git push`
 
 ### To add you change in the main loris trunk
 
@@ -33,27 +33,27 @@ checkout to your local repository on your production/development/sandbox server.
 
 ### To create a new branch
 
-git branch (branchname)
+`git branch (branchname)`
 
 ### To list your branch locally
 
- git branch
+` git branch`
 
 ### To switch branch locally
 
-git checkout (branchname)
+`git checkout (branchname)`
 
 ### To check your branch remotely (branches on github server)
 
- git remote
+` git remote`
 
 ### To commit a new local branch to a remote server
 
-git push origin myBranch
+`git push origin myBranch`
 
 ### Add new pics to the repository for the wiki
 
-git add
-git commit -m 'adding new pics'
-git push
+`git add`
+`git commit -m 'adding new pics'`
+`git push`
 
