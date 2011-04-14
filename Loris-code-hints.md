@@ -2,7 +2,7 @@
 
 CandID == DCCID
 
-Looks like a random number that is not already used.
+Random number that is not already used.
 
     function _generateCandID()
     {
@@ -24,4 +24,11 @@ Looks like a random number that is not already used.
         return $candID;
     }
 
+### How is the CommentId generated
 
+        $commentID = $candidate->getCandID()
+            . $candidate->getPSCID()
+            . $timepoint->getSessionID()
+            . $timepoint->getSubprojectID()
+            . $testID
+            . time();
