@@ -4,15 +4,17 @@ my desktop computer is named is named : nddesk-01.chibi.ubc.ca
 
 I installed everything in on my local computer. Master Host and Execution Host are on the same computer.
 
-1. Using sypnatic package installed : gridengine-client, gridengine-qmon, gridengine-master, gridengine-exec, gridengine-common
+Using sypnatic package installed : gridengine-client, gridengine-qmon, gridengine-master, gridengine-exec, gridengine-common
 
-2. I choose Configure gridengine-common automatically, SGE cell name: default, SGE master hostname: nddesk-01.chibi.ubc.ca
+I choose Configure gridengine-common automatically, SGE cell name: default, SGE master hostname: nddesk-01.chibi.ubc.ca
 
 
 
-3. then on the command line enter master host :
 
-sudo qmon
+
+then on the command line enter master host :
+
+`sudo qmon`
 
 Tab - Host Configuration -- Tab Submit Host
 
