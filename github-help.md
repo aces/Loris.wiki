@@ -1,25 +1,26 @@
-#####Getting the project for the first time
+General info
+
+To access github : https://github.com/aces/Loris-Trunk
+Getting the project for the first time
 
 You have pull (git terminology for an svn checkout) access to the repository. If you click "Fork" at the top of the page, there should be a "Fork to (your username)" option.
 
+Click that, and then instead of https://github.com/aces/Loris-Trunk
+
 go to https://github.com/(your username)/Loris-Trunk
 
-`git clone git@github.com:username/Loris-Trunk.git neurodb`
+git clone git@github.com:stgeorgn/Loris-Trunk.git neurodb
 
+To make commit everything that you added to your branch
 
-#####To commit everything that you added to your branch to your remote repository
+git push
 
-`git push`
-
-
-#####To add you change in the main loris trunk
+To add you change in the main loris trunk
 
 If you have changes in your fork that you think should be made to the main Loris-Trunk repository (ie. aren't NeuroDevNet specific, but seem like useful improvements to Loris as a whole),
 
 you can send a "Pull Request" which will send an email to us requesting that we lookover/merge the code into the aces/Loris-Trunk fork.
-
-
-#####Checking changes on other branches
+Checking changes on other branches
 
 Clicking on "Fork Queue" on github will show you all the changes that have been done on other forks you have access to that haven't been incorporated into your fork.
 
@@ -28,29 +29,29 @@ You can view the changes by clicking on the change, then if you want to incorpor
 checkout to your local repository on your production/development/sandbox server.)
 
 (Or you can use the "Ignore" action instead of "Apply" so that it doesn't show in the fork queue.)
+To create a new branch
 
-#####Merging changes from someone else
+git branch (branchname)
 
-Step 1: Check out a new branch to test the changes — run this from
-your project directory
+To list your branch locally
 
-`git checkout -b driusan-master master`
+ git branch
 
-Step 2: Bring in driusan's changes and test
+To switch branch locally
 
-`git pull https://driusan@github.com/driusan/Loris-Trunk.git master`
+git checkout (branchname)
 
-Step 3: Merge the changes and update the server
+To check your branch remotely (branches on github server)
 
-`git checkout master`
+ git remote
 
-`git merge driusan-master`
+To commit a new local branch to a remote server
 
-`git push origin master`
+git push origin myBranch
 
-#####Ignore files in github
+Add new pics to the repository for the wiki
 
-your .gitignore file contains all path to be ignore
+git add
+git commit -m 'adding new pics'
+git push
 
-#####Plugins
-A netbeans plugin for github can be found at : [[http://code.google.com/p/nbgit/downloads/list]]
