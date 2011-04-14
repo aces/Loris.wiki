@@ -53,6 +53,8 @@ checkout to your local repository on your production/development/sandbox server.
 
 ### Add new pics to the repository for the wiki
 
+add pics to your neurodb folder
+
 `git add`
 
 `git commit -m 'adding new pics'`
