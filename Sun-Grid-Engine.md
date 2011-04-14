@@ -26,6 +26,9 @@ Tab - User Configuration -- Tab Userset
 
 added nicolas to group arusers
 
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/SGE6.png?raw=true)
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/SGE7.png?raw=true)
+
 
 
 Tab - Queue Control --  Tab Cluster Queues
