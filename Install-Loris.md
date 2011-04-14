@@ -31,3 +31,7 @@ Note that not all libraries are used and that we might be missing some or some v
 `<quatPassword>PASSWORD</quatPassword-->`
 
 `</database>`
+
+5 - You can now access the web application using : http://localhost/neurodb/htdocs/main.php ( you can map neurodb/htdocs to your desired url later)
+
+username and password : admin/admin
