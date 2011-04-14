@@ -1,7 +1,7 @@
-General info
+### General info
 
-To access github : https://github.com/aces/Loris-Trunk
-Getting the project for the first time
+To access github : [https://github.com/aces/Loris-Trunk](https://github.com/aces/Loris-Trunk)
+### Getting the project for the first time
 
 You have pull (git terminology for an svn checkout) access to the repository. If you click "Fork" at the top of the page, there should be a "Fork to (your username)" option.
 
