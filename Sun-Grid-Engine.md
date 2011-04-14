@@ -9,7 +9,7 @@ Using sypnatic package installed : gridengine-client, gridengine-qmon, gridengin
 I choose Configure gridengine-common automatically, SGE cell name: default, SGE master hostname: nddesk-01.chibi.ubc.ca
 
 
-
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/SGE1.jpg?raw=true)
 
 
 then on the command line enter master host :
