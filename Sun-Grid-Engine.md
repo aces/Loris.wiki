@@ -19,6 +19,8 @@ then on the command line enter master host :
 
 Tab - Host Configuration -- Tab Submit Host
 
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/SGE4.png?raw=true)
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/SGE5.png?raw=true)
 
 Tab - User Configuration -- Tab Userset
 
