@@ -1,6 +1,6 @@
 Here is what I did to install SGE on my Ubuntu desktop.
 
-my desktop computer is named is named : nddesk-01.chibi.ubc.ca
+my desktop computer is named is named : **nddesk-01.chibi.ubc.ca**
 
 I installed everything in on my local computer. Master Host and Execution Host are on the same computer.
 
