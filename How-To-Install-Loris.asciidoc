@@ -1,7 +1,12 @@
-
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/pearList.png?raw=true)
 
 First, make sure you have the prerequisites installed:
+
+
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/2.jpg?raw=true)
+
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/pearList.jpg?raw=true)
+
 
 * php 5
 * apache2 (with mod-php5)
