@@ -12,12 +12,5 @@ Streaming recording link: https://pavlab.webex.com/pavlab/ldr.php?AT=pb&SP=MC&rI
 
 Download recording link: https://pavlab.webex.com/pavlab/lsr.php?AT=dw&SP=MC&rID=50722612&rKey=650d33daf3e91ea3
   
-https://github.com/aces/Loris-Trunk/wiki/_pages[Wiki Loris Subjects]
+https://github.com/aces/Loris-Trunk/wiki/_pages[Click here] to access Wiki Loris Subjects
 
-*here are some subjects :*
-
-[[how to install loris]]
-
-[[image pipeline]]
-
-[[github help]]
