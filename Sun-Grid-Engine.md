@@ -12,6 +12,7 @@ I choose Configure gridengine-common automatically, SGE cell name: default, SGE 
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/SGE1.png?raw=true)
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/SGE2.png?raw=true)
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/SGE3.png?raw=true)
+
 then on the command line enter master host :
 
 `sudo qmon`
