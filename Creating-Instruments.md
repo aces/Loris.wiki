@@ -53,4 +53,37 @@ INSERT INTO instrument_subtests(ID, Test_name, Subtest_name, Description, Order_
 
 If not paged, remove the switch in the _setupForm method and add all elements directly in this method.	
 
+### 4. Assign the instrument to a test battery
+
+Insert a record into the table "test_battery" where AgeMinDays is the minimum age, in days, of the subject so as to be assigned this test and AgeMaxDays is the maximum age.  Active = Y, Stage (for MAVAN) = 'Visit', SubprojectID.
+
+Leeway of 45 days on either side of the timepoint is usually allowed as cushioning, but depends on the need of the project.
+
+For example:
+
+INSERT INTO test_battery VALUES ('', 'irle', '-140', '-70', 'Y', 'Visit', '1', NULL);
+
+### 5. Create the instrument database table
+
+from the /lorisdb/tools directory...
+
+run the command:  find ../project/instruments/NDB_BVL_Instrument_<TEST_NAME>.class.inc | php 
+
+quickform_parser.php
+
+For example:
+
+find ../project/instruments/NDB_BVL_Instrument_irle.class.inc | php quickform_parser.php
+
+this will create the temporary file "ip_output.txt"
+
+run the command:   php generate_tables_sql.php
+
+This will create an sql CREATE TABLE file in the tools/tables_sql directory for each instrument in the 
+
+ip_output.txt staging file.  It will be named <TEST_NAME>.sql.
+
+Run (source) this file in mysql (or copy paste it in).
+
+
 
