@@ -12,22 +12,22 @@ Note that not all libraries are used and that we might be missing some or some v
 
 4 - Your configuration file is /var/www/neurodb/project/config.xml and needs to be changed to connect to the loris database
 
-<database>
+`<database>`
 
-<host>localhost</host>
+`<host>localhost</host>`
 
-<username>USERNAME</username>
+`<username>USERNAME</username>`
 
-<password>PASSWORD</password>
+`<password>PASSWORD</password>`
 
-<database>loris</database>
+`<database>loris</database>`
 
-<name>Local Development Database</name>
+`<name>Local Development Database</name>`
 
-<!--quatdatabase>loris_quat</quatdatabase->
+`<!--quatdatabase>loris_quat</quatdatabase->`
 
-<quatUser>USERNAME</quatUser>
+`<quatUser>USERNAME</quatUser>`
 
-<quatPassword>PASSWORD</quatPassword-->
+`<quatPassword>PASSWORD</quatPassword-->`
 
-</database>
+`</database>`
