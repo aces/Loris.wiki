@@ -9,7 +9,6 @@ Likewise, the class name should be NDB_BVL_Instrument_<TEST_NAME>.class.inc and 
 
 ### 2. Add Questions to the Quickform.
 replace all instances of <TEST_NAME> in the template.
-
 replace <INSTRUMENT TITLE> with the full name of the instrument, mixed case, as it is to be displayed on the web form.
   
 
