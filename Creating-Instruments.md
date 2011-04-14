@@ -41,11 +41,15 @@ Insert one record per page into the table "instrument_subtests" where Subtest_na
 
 Format of the instrument_subtests table:
 
-`+----+--------------+--------------------+-------------+--------------+`
-`| ID | Test_name    | Subtest_name       | Description | Order_number |`
-`+----+--------------+--------------------+-------------+--------------+`
-`|  1 | bayley_behav | bayley_behav_page1 | Items 1-30  |            1 |`
-`+----+--------------+--------------------+-------------+--------------+`
++----+--------------+--------------------+-------------+--------------+
+
+| ID | Test_name    | Subtest_name       | Description | Order_number |
+
++----+--------------+--------------------+-------------+--------------+
+
+|  1 | bayley_behav | bayley_behav_page1 | Items 1-30  |            1 |
+
++----+--------------+--------------------+-------------+--------------+
 
 Example SQL statement:
 
