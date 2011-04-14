@@ -36,13 +36,12 @@ You can now run your jobs !!!
 
 to run PERL jobs use :
 
-qsub -S /usr/bin/perl your_perl_script.pl
+`qsub -S /usr/bin/perl your_perl_script.pl`
 
 If the problem is that the job goes in running state and comes back to pending, to solve this problem I needed to reboot my desktop and remake a queue.
 
 If you want to check a status of a job that is not working use
 
-qstat -j <jobid>
+`qstat -j <jobid>`
 
-Labels parameters
-Labels
+
