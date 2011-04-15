@@ -61,6 +61,7 @@ Run dicomTar.pl (/usr/local/dicomSummary/dicomTar.pl)
 
 
 `cd /usr/local/dicomSummary/`
+
 `./dicomTar.pl /data/workstation/library /data/workstation/library -database -profile nicolas`
 
 Note : the tables tarchive_files and tarchive_series are also populated
