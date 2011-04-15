@@ -166,7 +166,9 @@ $file->setFileData('FileType', 'mnc');
 The MRI_PROTOCOL table is used at this steps and needs to be populate to get a result
 
 To make it work the acquisitionProtocol must be set to something that exists in the mri_scan_type table
-Tools
+
+## Tools
+
 Dicom to Minc
 
 dcm2mnc folder1 folder2
