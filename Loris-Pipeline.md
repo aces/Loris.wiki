@@ -166,7 +166,7 @@ This line tells it to take the first 8 letters to find the id using the patient 
 
 **3-** Using the PatientName and PatientID check in the database if that candidate exists.
 
-    If setting enable creation of new candidate and candidate do not exist, create a new candidate.
+If setting enable creation of new candidate and candidate do not exist, create a new candidate.
 
 **4-** Get the visitLabel from the PatientName, if it doesn't exist creat a new one, get the sessionID and put Scan_done = 'Y'
 
