@@ -1,4 +1,4 @@
-### Settings
+## Settings
 
 Let's consider we have a scanner and loris running on a server (no workstation on the hospital network).
 
@@ -16,7 +16,7 @@ This profile contains :
 
 3 - Custom settings
 
-### Recommended directory
+## Recommended directory
 
 set **up/data/**: This is the root directory, that everything will go under:
 
@@ -32,9 +32,9 @@ set **up/data/**: This is the root directory, that everything will go under:
 
 **/data/ndn/data/**: this stores all the converted MINCs and jivs and pics
 
-### Pipeline
+## Pipeline
 
-## A) Scanner to server (not done for now)
+### A) Scanner to server (not done for now)
 
    1. A scan is uploaded to : /data/workstation/uploads/ using storescp
    2. ??? dcmtk listens on /data/workstation/uploads/, picks up new files, process them and move them to the /data/workstation/library
