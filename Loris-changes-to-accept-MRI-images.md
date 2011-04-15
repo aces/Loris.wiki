@@ -32,7 +32,7 @@ This need to be added once per session
 
 `INSERT INTO mri_acquisition_dates (SessionID, AcquisitionDate) VALUES (1, now());`
 
-## 3- Adding the jpg image
+### 3- Adding the jpg image
 
 Change config.xml :
 
