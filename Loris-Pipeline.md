@@ -51,9 +51,9 @@ Since part A is not done for now use a script to process and place our file into
 
 **_Schematic_**
 
- ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline2.jpg?raw=true)
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline2.jpg?raw=true)
 
-**Details**
+_**Details**_
 
 Run dicomTar.pl (/usr/local/dicomSummary/dicomTar.pl)
 
@@ -70,8 +70,9 @@ Here is an example of the values inserted in the tarchive table (extracted from 
 
 PatientID = 888, PatientName = TEST^KEVIN, PateintDoB = 1982-12-14, PatientGender = M, md5sumArchive =  5ee62a8..., ArchiveLocation : data/workstation/library/DCM_2006-07-04_NA092_T1.tar, ScannerManufacturer : SIEMENS, etc......
 
-The PatientID and PatientName was not anonymized at this stage
-C) Qctool
+**The PatientID and PatientName was not anonymized at this stage**
+
+## C) Qctool
 
 The file Config.java is the configuration file, it contains database settings (encrypted), rules for the patient name and more.
 
@@ -79,15 +80,19 @@ The Qctool was set up using the source code so we can easily modify it if necess
 
 To start the Qctool, use this command:
 
- install_directory/qctool/qctool
+`install_directory/qctool/qctool`
 
-Input
+_**Input**_
 
 The dicom input files are found using the tarchive table and listed in the java applet (screenshot below).
 
-Before anonymized process.
+**Before anonymized process.**
 
-After anonymized process.
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline3.jpg?raw=true)
+
+**After anonymized process.**
+
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline4.jpg?raw=true)
 
 Save Changes : update the file headers and database value with the new values.
 
