@@ -42,21 +42,26 @@ set **up/data/**: This is the root directory, that everything will go under:
  ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1.jpg?raw=true)
 
 ### B) Generating the Tarchive
-Pre-requisites
+
+_**Pre-requisites**_
 
 Make sure packages libgetopt-tabular-perl and libmath-round-perl are installed.
 
-Since part A is not done for now use a script to process and place our file into /data/workstation/library
-Schematic
+Since part A is not done for now use a script to process and place our file into **/data/workstation/library**
 
-Details
+**_Schematic_**
+
+ ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline2.jpg?raw=true)
+
+**Details**
 
 Run dicomTar.pl (/usr/local/dicomSummary/dicomTar.pl)
 
-./dicomTar.pl /wherever/your/dicoms/are /data/workstation/library -database -profile profile_name
+`./dicomTar.pl /wherever/your/dicoms/are /data/workstation/library -database -profile profile_name`
 
-cd /usr/local/dicomSummary/
-./dicomTar.pl /data/workstation/library /data/workstation/library -database -profile nicolas
+
+`cd /usr/local/dicomSummary/`
+`./dicomTar.pl /data/workstation/library /data/workstation/library -database -profile nicolas`
 
 Note : the tables tarchive_files and tarchive_series are also populated
 
