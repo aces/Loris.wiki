@@ -88,11 +88,11 @@ The dicom input files are found using the tarchive table and listed in the java 
 
 **Before anonymized process.**
 
-![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline3.jpg?raw=true)
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline3.png?raw=true)
 
 **After anonymized process.**
 
-![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline4.jpg?raw=true)
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline4.png?raw=true)
 
 Save Changes : update the file headers and database value with the new values.
 
