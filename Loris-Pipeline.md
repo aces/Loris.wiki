@@ -98,12 +98,13 @@ Save Changes : update the file headers and database value with the new values.
 
 Send Study : makes the study ready to be send to the rest of the pipeline
 
-How to make patient name and patient id.
+**How to make patient name and patient id.**
 
 Patient Name : PSCID + _ + CandID + _ + Visit_Label
 
 Patient ID = PSCID
-Output
+
+_**Output**_
 
 The tarchive table was updated with the new values input.
 
@@ -113,11 +114,13 @@ The data is now anonymized
 
 logs : /usr/local/qctool/qctool.log
 
-Clicking Send Study will change the status to ready to transfert
+`**Clicking Send Study will change the status to ready to transfert**`
 
-changes PendingTransfer = 1 in tarchive table
-D) Scripts to insert the images into the database
-Input
+`**changes PendingTransfer = 1 in tarchive table**`
+
+## D) Scripts to insert the images into the database
+
+_**Input**_
 
 A cron job will find in the tarchive table which dicom files needs to be process and send them to the last scripts
 
@@ -129,27 +132,32 @@ This engine calls batch_uploads_tarchive which calls copy_and_process_tarchive a
 
 in copy_and_process you have to set the input directory example :
 
-if cp /data/incoming/$tarchive $tempdir/
+`if cp /data/incoming/$tarchive $tempdir/`
 
 tarchiveLoader is the script that interest us since it is where all process on files happen.
 
 These paths need to be imported for it to find all libraries :
 
-export TMPDIR=/tmp
-export PATH=/data/ndn/bin/mri:$PATH
-export PERL5LIB=/data/ndn/bin/mri/uploadNeuroDB:$PERL5LIB
+`export TMPDIR=/tmp`
 
-Output path
+`export PATH=/data/ndn/bin/mri:$PATH`
+
+`export PERL5LIB=/data/ndn/bin/mri/uploadNeuroDB:$PERL5LIB`
+
+_**Output path**_
 
 The result of this script will be put in your output path which is set in your profile.
 This path needs to be connected to the path JIV viewer will look for his files.
 
-$data_dir = 'path_in_loris_to_put_files_info'; # where the data goes
+`$data_dir = 'path_in_loris_to_put_files_info'; # where the data goes`
 
 In your profile there is also a fucntion to get the Subject ID using rules.
 This line tells it to take the first 8 letters to find the id using the patient id
 
-$subjectID{'PSCID'} =~ s/((\d){8})$//
+`$subjectID{'PSCID'} =~ s/((\d){8})$//`
+
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline4.png?raw=true)
+
 
 1- Makes the checksum of the file and compare it with the checksum before the transfer of the file
 
