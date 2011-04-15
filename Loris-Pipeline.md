@@ -1,4 +1,4 @@
-![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/1.jpg?raw=true)
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1.jpg.jpg?raw=true)
 
 Settings
 
