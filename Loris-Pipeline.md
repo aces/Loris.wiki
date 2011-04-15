@@ -186,7 +186,7 @@ If setting enable creation of new candidate and candidate do not exist, create a
 
 **6-** Check acquisition protocol ???
 
- my $acquisitionProtocol = &NeuroDB::MRI::identify_scan_db($center_name, $subjectIDsref->{'subprojectID'}, \$file, \$dbh);
+`my $acquisitionProtocol = &NeuroDB::MRI::identify_scan_db($center_name, $subjectIDsref->{'subprojectID'}, \$file, \$dbh);`
 
 The MRI_PROTOCOL table is used at this steps and needs to be populate to get a result
 
