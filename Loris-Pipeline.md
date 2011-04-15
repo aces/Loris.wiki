@@ -1,4 +1,3 @@
-![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1.jpg?raw=true)
 
 ### Settings
 
@@ -41,8 +40,9 @@ set **up/data/**: This is the root directory, that everything will go under:
    1. A scan is uploaded to : /data/workstation/uploads/ using storescp
    2. ??? dcmtk listens on /data/workstation/uploads/, picks up new files, process them and move them to the /data/workstation/library
 
- 
-B) Generating the Tarchive
+ ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1.jpg?raw=true)
+
+### B) Generating the Tarchive
 Pre-requisites
 
 Make sure packages libgetopt-tabular-perl and libmath-round-perl are installed.
