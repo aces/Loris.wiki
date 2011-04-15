@@ -1,6 +1,6 @@
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1.jpg?raw=true)
 
-Settings
+### Settings
 
 Let's consider we have a scanner and loris running on a server (no workstation on the hospital network).
 
@@ -17,18 +17,26 @@ This profile contains :
 2 - Tarchiveloader settings
 
 3 - Custom settings
-Recommended directory
 
-set up/data/: This is the root directory, that everything will go under:
+### Recommended directory
 
-/data/workstation/: This is a directory that stores everything that would happen on a workstation, so that you have it all in one place.
-/data/workstation/uploads: This stores the files that were uploaded
-/data/workstation/library/: This stores the files after the DICOM listener has processed them from the uploads directory
-/data/incoming: This stores the equivalent of DICOMs copied from the workstation to the server. There'll be some duplication of files, but the advantage is that then you have everything that's passed the qctool in one place.
-/data/ndn/bin/: the stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
-/data/ndn/data/: this stores all the converted MINCs and jivs and pics
-Pipeline
-A) Scanner to server (not done for now)
+set **up/data/**: This is the root directory, that everything will go under:
+
+**/data/workstation/**: This is a directory that stores everything that would happen on a workstation, so that you have it all in one place.
+
+**/data/workstation/uploads/**: This stores the files that were uploaded
+
+**/data/workstation/library/**: This stores the files after the DICOM listener has processed them from the uploads directory
+
+**/data/incoming/**: This stores the equivalent of DICOMs copied from the workstation to the server. There'll be some duplication of files, but the advantage is that then you have everything that's passed the qctool in one place.
+
+**/data/ndn/bin/**: the stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
+
+**/data/ndn/data/**: this stores all the converted MINCs and jivs and pics
+
+### Pipeline
+
+### A) Scanner to server (not done for now)
 
    1. A scan is uploaded to : /data/workstation/uploads/ using storescp
    2. ??? dcmtk listens on /data/workstation/uploads/, picks up new files, process them and move them to the /data/workstation/library
