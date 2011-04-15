@@ -156,7 +156,7 @@ This line tells it to take the first 8 letters to find the id using the patient 
 
 `$subjectID{'PSCID'} =~ s/((\d){8})$//`
 
-![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline5.png?raw=true)
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline5.jpg?raw=true)
 
 
 1- Makes the checksum of the file and compare it with the checksum before the transfer of the file
