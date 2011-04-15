@@ -159,26 +159,31 @@ This line tells it to take the first 8 letters to find the id using the patient 
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline5.jpg?raw=true)
 
 
-1- Makes the checksum of the file and compare it with the checksum before the transfer of the file
+**1-** Makes the checksum of the file and compare it with the checksum before the transfer of the file
 
-2- Find the center name ( ex: QUE) and the centerID ( ex: 1) and verify that the center name is valid
+**2-** Find the center name ( ex: QUE) and the centerID ( ex: 1) and verify that the center name is valid
 
-3- Using the PatientName and PatientID check in the database if that candidate exists.
+**3-** Using the PatientName and PatientID check in the database if that candidate exists.
 
     If setting enable creation of new candidate and candidate do not exist, create a new candidate.
 
-4- Get the visitLabel from the PatientName, if it doesn't exist creat a new one, get the sessionID and put Scan_done = 'Y'
+**4-** Get the visitLabel from the PatientName, if it doesn't exist creat a new one, get the sessionID and put Scan_done = 'Y'
 
-5- Insert info in the database
+**5-** Insert info in the database
 
-$file->setParameter('ScannerID', $scannerID);
-$file->setFileData('SessionID', $sessionID);
-$file->setFileData('PendingStaging', $requiresStaging);
-$file->setFileData('CoordinateSpace', 'native');
-$file->setFileData('OutputType', 'native');
-$file->setFileData('FileType', 'mnc');
+`$file->setParameter('ScannerID', $scannerID);`
 
-6- Check acquisition protocol ???
+`$file->setFileData('SessionID', $sessionID);`
+
+`$file->setFileData('PendingStaging', $requiresStaging);`
+
+`$file->setFileData('CoordinateSpace', 'native');`
+
+`$file->setFileData('OutputType', 'native');`
+
+`$file->setFileData('FileType', 'mnc');`
+
+**6-** Check acquisition protocol ???
 
  my $acquisitionProtocol = &NeuroDB::MRI::identify_scan_db($center_name, $subjectIDsref->{'subprojectID'}, \$file, \$dbh);
 
