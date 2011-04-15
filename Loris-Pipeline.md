@@ -6,7 +6,7 @@ The workstation will be represented in /data/workstation/
 
 The configuration settings are done through a profile.
 
-In our test case at the NeruoInfoCore : profile named nicolas was used, the profile needs to be placed in ~/.neurodb/
+In our test case at the NeuroInfoCore : profile named nicolas was used, the profile needs to be placed in ~/.neurodb/
 
 This profile contains :
 
