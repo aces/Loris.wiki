@@ -193,14 +193,16 @@ To make it work the acquisitionProtocol must be set to something that exists in 
 
 ## Tools
 
-Dicom to Minc
+**Dicom to Minc**
 
-dcm2mnc folder1 folder2
-Minc to Jiv
+`dcm2mnc folder1 folder2`
 
-source ~/tools/CIVET/Feb-2010-a/init.sh
+**Minc to Jiv**
 
-~/minc2jiv.pl filenam
-To view Dicom Headers
+`source ~/tools/CIVET/Feb-2010-a/init.sh`
 
-dcmdump file.dcm
+`~/minc2jiv.pl filename`
+
+**To view Dicom Headers**
+
+`dcmdump file.dcm`
