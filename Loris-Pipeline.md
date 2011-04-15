@@ -1,4 +1,3 @@
-
 ### Settings
 
 Let's consider we have a scanner and loris running on a server (no workstation on the hospital network).
@@ -35,7 +34,7 @@ set **up/data/**: This is the root directory, that everything will go under:
 
 ### Pipeline
 
-### A) Scanner to server (not done for now)
+## A) Scanner to server (not done for now)
 
    1. A scan is uploaded to : /data/workstation/uploads/ using storescp
    2. ??? dcmtk listens on /data/workstation/uploads/, picks up new files, process them and move them to the /data/workstation/library
