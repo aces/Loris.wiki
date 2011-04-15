@@ -34,14 +34,14 @@ set **up/data/**: This is the root directory, that everything will go under:
 
 ## Pipeline
 
-### A) Scanner to server (not done for now)
+## A) Scanner to server (not done for now)
 
    1. A scan is uploaded to : /data/workstation/uploads/ using storescp
    2. ??? dcmtk listens on /data/workstation/uploads/, picks up new files, process them and move them to the /data/workstation/library
 
  ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1.jpg?raw=true)
 
-### B) Generating the Tarchive
+## B) Generating the Tarchive
 
 _**Pre-requisites**_
 
