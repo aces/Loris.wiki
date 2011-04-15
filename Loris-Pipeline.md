@@ -1,3 +1,5 @@
+![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/1.jpg?raw=true)
+
 Settings
 
 Let's consider we have a scanner and loris running on a server (no workstation on the hospital network).
