@@ -114,9 +114,9 @@ The data is now anonymized
 
 logs : /usr/local/qctool/qctool.log
 
-**`Clicking Send Study will change the status to ready to transfert`**
+**Clicking Send Study will change the status to ready to transfert**
 
-**`changes PendingTransfer = 1 in tarchive table`**
+**changes PendingTransfer = 1 in tarchive table**
 
 ## D) Scripts to insert the images into the database
 
