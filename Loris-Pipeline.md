@@ -32,7 +32,7 @@ set **up/data/**: This is the root directory, that everything will go under:
 
 **/data/ndn/data/**: this stores all the converted MINCs and jivs and pics
 
-### Pipeline
+# Pipeline
 
 ## A) Scanner to server (not done for now)
 
