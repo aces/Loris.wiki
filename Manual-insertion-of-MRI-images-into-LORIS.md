@@ -19,15 +19,21 @@ The "file" table is where all the details of a file are kept.
 `INSERT INTO files (SessionID, File, CoordinateSpace, OutputType,AcquisitionProtocolID, FileType, InsertTime) VALUES (1,'/full/path/to/mnc.mnc', 'native', 'native', 44, 'mnc', now());`
 
 SessionID : ID from the session table for the candidate
+
 File : path to your file
+
 CoordinateSpace and OutputType : native
+
 AcquisitionProtocolID : match an id of ( t1, t2, dti ...)
+
 FileType : type of file (MINC->"mnc")
 
 `INSERT INTO parameter_file (FileID, ParameterTypeID, Value) VALUES (1, 2235, 'filename.jpg');`
 
 FileID : file ID from record inserted above
+
 ParameterTypeID : the id given of the 'check_pic_filename' parameter_type
+
 value : name of the jpg
 
 This needs to be added once per session:
