@@ -16,7 +16,7 @@ This profile contains :
 
 3 - Custom settings
 
-## Recommended directory
+## Recommended directory structure
 
 set **up/data/**: This is the root directory, that everything will go under:
 
