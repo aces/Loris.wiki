@@ -1,5 +1,6 @@
 How to create an instrument from scratch.
 
+## A. Detailed instructions
 ### 1. The instrument file
 Use the blank instrument template found at lorisdb/docs/instruments/NDB_BVL_Instrument_TEMPLATE.class.inc
 
@@ -125,15 +126,15 @@ INSERT INTO instrument_subtests VALUES('', 'montreal_prenatalFULLTEXT', 'montrea
 
 INSERT INTO test_battery VALUES ('', 'montreal_prenatalFULLTEXT', '1050', '1140', 'Y', 'Visit', '3');
 
-### Here are the basic steps (summary version)
+## B. Summarized instructions
 
-1 -
+1 - (step 3 above)
 
 INSERT INTO test_names VALUES ('', INSTRUMENT_NAME, DESCRIPTION, '0', '1', NULL);
 
 INSERT INTO test_names VALUES ('', 'demographic', 'demographic data', '0', '1', NULL);
 
-2 - 
+2 - (step 3 above)
 
 if you have page inserts, for each page do:
 
@@ -141,13 +142,13 @@ INSERT INTO instrument_subtests VALUES('', INSTRUMENT_NAME, PAGE_NAME, 'Page 1',
 
 INSERT INTO instrument_subtests VALUES('', 'demographic', 'demographic_page1', 'Page 1', 1);
 
-3 -
+3 - (step 4 above)
 
 INSERT INTO test_battery VALUES ('', INSTRUMENT_NAME, AGEMINDAYS, AGEMAXDAYS, 'Y', 'Visit', '1', NULL);
 
 INSERT INTO test_battery VALUES ('', 'demographic', '0', '0', 'Y', 'Visit', '1', NULL);
 
-4 -
+4 - (step 5 above)
 
 cd /var/www/neurodb/tools/
 
@@ -155,7 +156,7 @@ find ../project/instruments/NDB_BVL_Instrument_<TEST_NAME>.class.inc | php quick
 
 find ../project/instruments/NDB_BVL_Instrument_demographic.class.inc | php quickform_parser.php
 
-5-
+5- (step 5 above)
 
 php generate_tables_sql.php
 
