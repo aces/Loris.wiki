@@ -9,6 +9,7 @@ For t1, t2 and dti images:
 There are 2 things to input in the parameter_type table:
 
 `INSERT INTO parameter_type (Name, Type, Queryable) VALUES ('Selected', 'varchar(10)', 0);`
+
 `INSERT INTO parameter_type (Name, Type, SourceFrom, Queryable) VALUES('check_pic_filename', 'text', 'parameter_file', 0);`
 
 ### 2- Each time you add a new file
