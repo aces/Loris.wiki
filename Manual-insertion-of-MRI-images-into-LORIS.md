@@ -28,6 +28,7 @@ AcquisitionProtocolID : match an id of ( t1, t2, dti ...)
 
 FileType : type of file (MINC->"mnc")
 
+
 `INSERT INTO parameter_file (FileID, ParameterTypeID, Value) VALUES (1, 2235, 'filename.jpg');`
 
 FileID : file ID from record inserted above
@@ -35,6 +36,7 @@ FileID : file ID from record inserted above
 ParameterTypeID : the id given of the 'check_pic_filename' parameter_type
 
 value : name of the jpg
+
 
 This needs to be added once per session:
 
