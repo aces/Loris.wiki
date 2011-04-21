@@ -19,6 +19,7 @@ This profile contains :
 
 ## Required software and libraries
 - DICOM Listener (3rd party software, available here: http://dicom.offis.de/dcmtk.php.en)
+- dicomSummary (set of scripts from MNI to process DICOM files)
 - Qctool (java software from MNI)
 - Perl libraries: libgetopt-tabular-perl, libmath-round-perl
 
