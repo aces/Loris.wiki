@@ -34,7 +34,7 @@ This profile contains :
 
 # Pipeline parts
 
-## A) Scanner to server (not done for now)
+## A) Scanner to Workstation (not done for now)
 
 1. A scan is uploaded to : /data/workstation/uploads/ using storescp
 
@@ -120,23 +120,19 @@ The data is now anonymized.
 
 logs : /usr/local/qctool/qctool.log
 
-## D) Scripts to insert the images into the database
+## C) Workstation to LORIS server
 
 _**Input**_
 
-A cron job will find in the tarchive table which dicom files needs to be process and send them to the last scripts
+A cron job regularly checks the tarchive table for dicom files with PendingTransfer = 1.
 
-Sun Grid Engine (SGE) can be used to queue process so the server is well organize and wont overload.
+_**Output**_
 
-To see information on how to install SGE follow this link.
+The tarchives are copied from /data/workstation/library/ to /data/incoming/.
 
-This engine calls batch_uploads_tarchive which calls copy_and_process_tarchive and tarchiveLoader
+## D) Inserting the images into LORIS
 
-in copy_and_process you have to set the input directory example :
-
-`if cp /data/incoming/$tarchive $tempdir/`
-
-tarchiveLoader is the script that interest us since it is where all process on files happen.
+_**Pre-requisites**_
 
 These paths need to be imported for it to find all libraries :
 
@@ -145,6 +141,20 @@ These paths need to be imported for it to find all libraries :
 `export PATH=/data/ndn/bin/mri:$PATH`
 
 `export PERL5LIB=/data/ndn/bin/mri/uploadNeuroDB:$PERL5LIB`
+
+_**Input**_
+
+Sun Grid Engine (SGE) can be used to listen to new files copied in /data/incoming/ and process so the server is well organized and won't overload. To see information on how to install SGE follow this link (https://github.com/aces/Loris-Trunk/wiki/Sun-Grid-Engine).
+
+This engine calls batch_uploads_tarchive which calls copy_and_process_tarchive and tarchiveLoader.
+
+in copy_and_process_tarchive you have to set the input directory example :
+
+`if cp /data/incoming/$tarchive $tempdir/`
+
+tarchiveLoader is the script that interest us since it is where all process on files happen.
+
+
 
 _**Output path**_
 
