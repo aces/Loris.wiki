@@ -5,9 +5,11 @@ To log into out test server at the Neurodevnet InfoCore use this url : [http://n
 To access this server you will be prompt for a user name and a password.
 
 **Username : neurodevnet**
+
 **Password : medulla**
 
 To access Loris :
 
 **username : neurodevnet**
+
 **password : medulla**
