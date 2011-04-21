@@ -98,7 +98,7 @@ _**Possible error**_
 
 `Exception in thread "main" java.lang.UnsatisfiedLinkError: no swt-gtk-3555 or swt-gtk in swt.library.path, java.library.path or the jar file`
 
-If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. Those 2 files are referenced by jars inside the qctool. They should be placed in /usr/bin/jni or depending on your qctool library path.
+If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. Those 2 files are referenced by jars inside the qctool. They should be placed in /usr/bin/jni.
 
 _**Input**_
 
