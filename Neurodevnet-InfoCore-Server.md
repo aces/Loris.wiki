@@ -1,5 +1,4 @@
-
-To log into out test server at the Neurodevnet InfoCore use this url : [http://nd-vs-05.chibi.ubc.ca/list/loris/htdocs/main.php](http://nd-vs-05.chibi.ubc.ca/list/loris/htdocs/main.php)
+To log into out test server at the Neurodevnet InfoCore use this url : [http://nd-vs-05.chibi.ubc.ca/list/loris](http://nd-vs-05.chibi.ubc.ca/list/loris)
 
 To access this server you will be prompt for a username and a password.
 
