@@ -12,4 +12,4 @@ To access Loris :
 
 username : **neurodevnet**
 
-password : **medulla**
+password : **neuro44**
