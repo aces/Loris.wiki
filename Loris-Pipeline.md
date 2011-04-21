@@ -18,7 +18,7 @@ This profile contains :
 
 ## Recommended directory structure
 
-set **up/data/**: This is the root directory, that everything will go under:
+**/data/**: This is the root directory, that everything will go under:
 
 **/data/workstation/**: This is a directory that stores everything that would happen on a workstation, so that you have it all in one place.
 
