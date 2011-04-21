@@ -28,7 +28,9 @@ This profile contains :
 
 **/data/incoming/**: This stores the equivalent of DICOMs copied from the workstation to the server. There'll be some duplication of files, but the advantage is that then you have everything that's passed the qctool in one place.
 
-**/data/ndn/bin/**: the stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
+**_Question: I don't see the folder above being used in any steps described below._**
+
+**/data/ndn/bin/**: this stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
 
 **/data/ndn/data/**: this stores all the converted MINCs and jivs and pics
 
@@ -39,6 +41,8 @@ This profile contains :
 1. A scan is uploaded to : /data/workstation/uploads/ using storescp
 
 2. ??? dcmtk listens on /data/workstation/uploads/, picks up new files, process them and move them to the /data/workstation/library
+
+**_Question: What does 'process them' exactly mean? What does dcmtk do to the files?_**
 
  ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1.jpg?raw=true)
 
@@ -60,7 +64,6 @@ Run dicomTar.pl (/usr/local/dicomSummary/dicomTar.pl)
 
 `./dicomTar.pl /wherever/your/dicoms/are /data/workstation/library -database -profile profile_name`
 
-
 `cd /usr/local/dicomSummary/`
 
 `./dicomTar.pl /data/workstation/library /data/workstation/library -database -profile nicolas`
@@ -71,7 +74,7 @@ Here is an example of the values inserted in the tarchive table (extracted from 
 
 PatientID = 888, PatientName = TEST^KEVIN, PateintDoB = 1982-12-14, PatientGender = M, md5sumArchive =  5ee62a8..., ArchiveLocation : data/workstation/library/DCM_2006-07-04_NA092_T1.tar, ScannerManufacturer : SIEMENS, etc......
 
-**The PatientID and PatientName was not anonymized at this stage**
+**The PatientID and PatientName are not anonymized at this stage**
 
 ## C) Qctool
 
