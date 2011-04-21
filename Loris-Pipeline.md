@@ -26,9 +26,7 @@ This profile contains :
 
 **/data/workstation/library/**: This stores the files after the DICOM listener has processed them from the uploads directory
 
-**/data/incoming/**: This stores the equivalent of DICOMs copied from the workstation to the server. There'll be some duplication of files, but the advantage is that then you have everything that's passed the qctool in one place.
-
-**_Question: I don't see the folder above being used in any steps described below._**
+**/data/incoming/**: This stores the equivalent of DICOMs copied from the workstation to the server. There'll be some duplication of files, but the advantage is that then you have everything that's passed the Qctool in one place.
 
 **/data/ndn/bin/**: this stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
 
@@ -40,9 +38,9 @@ This profile contains :
 
 1. A scan is uploaded to : /data/workstation/uploads/ using storescp
 
-2. ??? dcmtk listens on /data/workstation/uploads/, picks up new files, process them and move them to the /data/workstation/library
+2. dcmtk listens on /data/workstation/uploads/, picks up new files, process them and move them to the /data/workstation/library
 
-**_Question: What does 'process them' exactly mean? What does dcmtk do to the files?_**
+**_??? Question: What does 'process them' exactly mean? What does dcmtk do to the files?_**
 
  ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1.jpg?raw=true)
 
@@ -82,25 +80,31 @@ The file Config.java is the configuration file, it contains database settings (e
 
 The Qctool was set up using the source code so we can easily modify it if necessary and recompile.
 
+For instance, the expected headers are hard-coded in various Java Classes but as DICOM headers are not standardized, the hard-coded values might need to be changed and the Qctool recompiled (eg. 'patients name' vs 'patient name').
+
 To start the Qctool, use this command:
 
 `install_directory/qctool/qctool`
+
+When launched remotely, the Qctool requires an X Server running so that the applet window can pop-up:
+
+`install_directory/qctool/qctool -X`
 
 _**Input**_
 
 The dicom input files are found using the tarchive table and listed in the java applet (screenshot below).
 
-**Before anonymized process.**
+**Before anonymization process.**
 
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline3.png?raw=true)
 
-**After anonymized process.**
+**After anonymization process.**
 
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline4.png?raw=true)
 
 Save Changes : update the file headers and database value with the new values.
 
-Send Study : makes the study ready to be send to the rest of the pipeline
+Send Study : makes the study ready to be sent to the rest of the pipeline
 
 **How to make patient name and patient id.**
 
