@@ -20,6 +20,7 @@ This profile contains :
 ## Required software and libraries
 - DICOM Listener (3rd party software, available here: http://dicom.offis.de/dcmtk.php.en)
 - Qctool (java software from MNI)
+- Perl libraries: libgetopt-tabular-perl, libmath-round-perl
 
 ## Recommended directory structure
 
@@ -41,9 +42,9 @@ This profile contains :
 
 ## A) Scanner to Workstation (not done for now)
 
-1. A scan is uploaded to : /data/workstation/uploads/ using storescp
+1. A scan is uploaded by user to : /data/workstation/uploads/
 
-2. dcmtk listens on /data/workstation/uploads/, picks up new files, process them and move them to the /data/workstation/library
+2. dcmtk (storescp) listens on /data/workstation/uploads/, picks up new files, process them and moves them to /data/workstation/library/
 
 **_??? Question: What does 'process them' exactly mean? What does dcmtk do to the files?_**
 
@@ -53,9 +54,7 @@ This profile contains :
 
 _**Pre-requisites**_
 
-Make sure packages libgetopt-tabular-perl and libmath-round-perl are installed.
-
-Since part A is not done for now use a script to process and place our file into **/data/workstation/library**
+Since part A is not done for now, just copy files manually into **/data/workstation/library**
 
 **_Schematic_**
 
