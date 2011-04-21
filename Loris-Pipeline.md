@@ -10,12 +10,9 @@ In our test case at the NeuroInfoCore : profile named nicolas was used, the prof
 
 This profile contains :
 
-1 - Database settings
-
-2 - Tarchiveloader settings
-
-3 - Custom settings
-
+1. Database settings
+2. Tarchiveloader settings
+3. Custom settings
 
 ## Required software and libraries
 - DICOM Listener (3rd party software, available here: http://dicom.offis.de/dcmtk.php.en)
