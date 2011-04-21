@@ -20,6 +20,7 @@ This profile contains :
 - java with the swt and mysql jdbc drivers
 - Qctool (java software from MNI)
 - Perl libraries: libgetopt-tabular-perl, libmath-round-perl
+- in /usr/lib/jni files named : libswt-pi-gtk-3555.so and libswt-gtk-3555.so
 
 ## Recommended directory structure
 
@@ -92,6 +93,12 @@ To start the Qctool, use this command:
 When launched remotely, the Qctool requires an X Server running so that the applet window can pop-up:
 
 `install_directory/qctool/qctool -X`
+
+_**Possible error**_
+
+`Exception in thread "main" java.lang.UnsatisfiedLinkError: no swt-gtk-3555 or swt-gtk in swt.library.path, java.library.path or the jar file`
+
+If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. Those 2 files are referenced by jars inside the qctool.
 
 _**Input**_
 
