@@ -102,15 +102,13 @@ The dicom input files are found using the tarchive table and listed in the java 
 
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline4.png?raw=true)
 
-Save Changes : update the file headers and database value with the new values.
-
-Send Study : makes the study ready to be sent to the rest of the pipeline
-
-**How to make patient name and patient id.**
-
 Patient Name : PSCID + _ + CandID + _ + Visit_Label
 
 Patient ID = PSCID
+
+Save Changes : Updates the file headers and database value with the new values.
+
+Send Study : Changes PendingTransfer = 1 in tarchive table
 
 _**Output**_
 
@@ -118,13 +116,9 @@ The tarchive table was updated with the new values input.
 
 The headers of the dicom images were also updated.
 
-The data is now anonymized
+The data is now anonymized.
 
 logs : /usr/local/qctool/qctool.log
-
-**Clicking Send Study will change the status to ready to transfert**
-
-**changes PendingTransfer = 1 in tarchive table**
 
 ## D) Scripts to insert the images into the database
 
