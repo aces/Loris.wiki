@@ -16,6 +16,11 @@ This profile contains :
 
 3 - Custom settings
 
+
+## Required software and libraries
+- DICOM Listener (3rd party software, available here: http://dicom.offis.de/dcmtk.php.en)
+- Qctool (java software from MNI)
+
 ## Recommended directory structure
 
 **/data/**: This is the root directory, that everything will go under:
