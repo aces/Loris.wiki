@@ -143,25 +143,21 @@ logs : /usr/local/qctool/qctool.log
 
 `Exception in thread "main" java.lang.UnsatisfiedLinkError: no swt-gtk-3555 or swt-gtk in swt.library.path, java.library.path or the jar file`
 
-If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. Those 2 files are referenced by jars inside the qctool. They should be placed in /usr/bin/jni. You usaly get those files when you get the swt package, the external jar file named swt needs those files. [libswt-pi-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-pi-gtk-3555.so) [libswt-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-gtk-3555.so)
+If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. Those 2 files are referenced by jars inside the qctool. They should be placed in /usr/bin/jni. You usually get these files when you get the swt package. The external jar file named swt needs them. [libswt-pi-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-pi-gtk-3555.so) [libswt-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-gtk-3555.so)
 
 2-
 
-Some profile are hard-coded in the java code, we had to replace profile ibis with the profile nicolas.
-
+Some profile names are hard-coded in the java code, we had to replace profile ibis with the profile nicolas.
+_**Question: which line, which file?**_
 
 3- 
 
 Check your /data/workstation/qctool/qctool code to make sure all references are valid
-
+_**Question: What do you mean by 'references? How is it different from 2- or 4-?**_
 4- 
 
-Many paths in the qctool code are hard-coded and need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location
-
-
-
-
-
+Many paths in the qctool code are hard-coded and need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location.
+_**Question: which line, which file?**_
 
 ## C) Workstation to LORIS server
 
