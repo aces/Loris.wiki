@@ -1,10 +1,12 @@
-## Settings
+## Intro
 
 Let's consider that we have a _**scanner**_ in the hospital network, a _**workstation**_ on the hospital network node and a _**loris**_ instance running on a server outside the network.
 
 We will be using one computer to simulate this.
 
 The workstation will be represented in /data/workstation/
+
+## Profile setting
 
 The configuration settings are done through a profile.
 
