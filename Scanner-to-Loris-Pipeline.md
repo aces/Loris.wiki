@@ -12,7 +12,9 @@ This profile contains :
 
 1. Database settings
 2. Tarchiveloader settings
-3. Custom settings
+3. Custom settings 
+
+The final output of our pipeline was put into : $data_dir = '/data/ndn/data';
 
 ## Required software and libraries
 - DICOM Listener (3rd party software, available here: [[http://dicom.offis.de/dcmtk.php.en]])
