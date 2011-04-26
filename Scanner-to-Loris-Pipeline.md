@@ -20,7 +20,7 @@ This profile contains :
 - java with the swt and mysql jdbc drivers
 - Qctool (java software from MNI)
 - Perl libraries: libgetopt-tabular-perl, libmath-round-perl
-- in /usr/lib/jni files named : libswt-pi-gtk-3555.so and libswt-gtk-3555.so (if you get problems running the qctool)
+- in /usr/lib/jni files named : libswt-pi-gtk-3555.so and libswt-gtk-3555.so
 
 ## Recommended directory structure
 
