@@ -57,13 +57,15 @@ Case 1: Scanners send the dicom files to the workstation
 
 Case 2: Dicom files are uploaded by a user (we are using this case)
 
-**_??? Question: What does 'process them' exactly mean? What does dcmtk do to the files?_**
 
-**_??? Question: Does dcmtk call dicomTar.pl, who calls dicomTar.pl?_**
 
  ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1a.jpg?raw=true)
 
 Once the data is in the uploads directory an other process moves the files to the library directory
+
+**_??? Question: What does 'process them' exactly mean? What does dcmtk do to the files?_**
+
+**_??? Question: Does dcmtk call dicomTar.pl, who calls dicomTar.pl?_**
 
  ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1b.jpg?raw=true)
 
