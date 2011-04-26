@@ -25,7 +25,7 @@ The final output of our pipeline was put into : $data_dir = '/data/ndn/data';
 - java with the swt and mysql jdbc drivers
 - DICOM Listener (3rd party software, available here: [[http://dicom.offis.de/dcmtk.php.en]])
 - Perl libraries: libgetopt-tabular-perl, libmath-round-perl
-- Sun Grid Engine
+- [Sun Grid Engine] (https://github.com/aces/Loris-Trunk/wiki/Sun-Grid-Engine)
 
 ### Software from the Montreal Neurodevnet team
 - [dicomSummary](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/dicomSummary.zip),  set of scripts from MNI to process DICOM files
