@@ -55,7 +55,7 @@ The final output of our pipeline was put into : $data_dir = '/data/ndn/data';
 
 **/data/workstation/qctool/** : qctool
 
-**/data/ndn/bin/mri/** : mri
+**/data/ndn/bin/mri/** : MRI scripts
 
 # Pipeline parts
 
