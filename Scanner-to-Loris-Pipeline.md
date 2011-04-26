@@ -61,7 +61,7 @@ Case 2: Dicom files are uploaded by a user _(we are using this case)_
 
  ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1a.jpg?raw=true)
 
-Once the data is in the uploads directory an other process moves the files to the library directory
+The data is placed in the uploads directory, an other process moves the files to the library directory
 
 **_??? Question: What does 'process them' exactly mean? What does dcmtk do to the files?_**
 
