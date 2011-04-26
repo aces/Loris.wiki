@@ -28,9 +28,9 @@ The final output of our pipeline was put into : $data_dir = '/data/ndn/data';
 - Sun Grid Engine
 
 ### Software from the Montreal Neurodevnet team
-- [dicomSummary](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/dicomSummary.zip), **/data/workstation/dicomSummary/** : set of scripts from MNI to process DICOM files
-- [qctool](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip), **/data/workstation/qctool/** : java software from MNI
-- [MRI scripts](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/mri.bin.tar.gz), **/data/ndn/bin/mri/** : used for last part of the pipeline
+- [dicomSummary](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/dicomSummary.zip),  set of scripts from MNI to process DICOM files
+- [qctool](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip), java software from MNI
+- [MRI scripts](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/mri.bin.tar.gz), used for last part of the pipeline
 
 
 ## Recommended directory structure
@@ -48,6 +48,14 @@ The final output of our pipeline was put into : $data_dir = '/data/ndn/data';
 **/data/ndn/bin/**: This stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
 
 **/data/ndn/data/**: this stores all the converted MINCs and jivs and pics
+
+### Location of programs
+
+**/data/workstation/dicomSummary/** : dicomSummary
+
+**/data/workstation/qctool/** : qctool
+
+**/data/ndn/bin/mri/** : mri
 
 # Pipeline parts
 
