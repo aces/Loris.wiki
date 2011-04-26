@@ -28,9 +28,9 @@ This profile contains :
 
 **/data/workstation/**: This is a directory that stores everything that would happen on a workstation, so that you have it all in one place.
 
-**/data/workstation/qctool/** : Place your qctool folder there
+**/data/workstation/qctool/** : location of the qctool
 
-**/data/workstation/dicomSummary/** : Place your dicomSummary folder there
+**/data/workstation/dicomSummary/** : location of dicomSummary
 
 **/data/workstation/uploads/**: This stores the files that were uploaded
 
