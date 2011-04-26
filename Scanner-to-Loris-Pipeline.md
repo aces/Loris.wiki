@@ -42,9 +42,6 @@ This profile contains :
 
 **/data/ndn/data/**: this stores all the converted MINCs and jivs and pics
 
-## Summarize view of process
-
-
 
 
 # Pipeline parts
