@@ -55,7 +55,7 @@ mri scripts : **/data/ndn/bin/mri/**
 
 ## A) Scanner to Workstation
 
-Case 1: Scanners send the dicom files to the workstation
+Case 1: Scanner sends the dicom files to the workstation
 
 Case 2: Dicom files are uploaded by a user _(we are using this case)_
 
