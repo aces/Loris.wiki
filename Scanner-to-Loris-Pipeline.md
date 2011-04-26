@@ -65,7 +65,7 @@ Once the data is in the uploads directory an other process moves the files to th
 
 **_??? Question: What does 'process them' exactly mean? What does dcmtk do to the files?_**
 
- ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1b.jpg?raw=true)
+ ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1c.jpg?raw=true)
 
 ## B) Generating the Tarchive
 
