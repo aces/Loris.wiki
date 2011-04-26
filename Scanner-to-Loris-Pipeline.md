@@ -1,6 +1,6 @@
 ## Settings
 
-Let's consider that we have a scanner, a workstation and loris running on a server.
+Let's consider that we have a _**scanner**_, a _**workstation**_ and _**loris**_ running on a server.
 
 The workstation will be represented in /data/workstation/
 
