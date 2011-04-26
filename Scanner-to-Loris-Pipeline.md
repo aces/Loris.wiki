@@ -1,6 +1,8 @@
 ## Settings
 
-Let's consider that we have a _**scanner**_, a _**workstation**_ and _**loris**_ running on a server.
+Let's consider that we have a _**scanner**_, a _**workstation**_ node and _**loris**_ instance running on a server.
+
+In our case the workstation and the loris server will be the same computer.
 
 The workstation will be represented in /data/workstation/
 
