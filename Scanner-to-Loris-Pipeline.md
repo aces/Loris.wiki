@@ -32,7 +32,7 @@ This profile contains :
 
 **/data/workstation/dicomSummary/** : location of dicomSummary
 
-**/data/workstation/uploads/**: This stores the files that were uploaded
+**/data/workstation/uploads/**: This stores the files that were uploaded from the scanner
 
 **/data/workstation/library/**: This stores the files after the DICOM listener has processed them from the uploads directory
 
