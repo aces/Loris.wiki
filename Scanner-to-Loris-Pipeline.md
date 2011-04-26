@@ -18,8 +18,6 @@ This profile contains :
 2. Tarchiveloader settings
 3. Custom settings 
 
-The final output of our pipeline was put into : $data_dir = '/data/ndn/data';
-
 ## Required software and libraries
 ### Software to be downloaded
 - java with the swt and mysql jdbc drivers
