@@ -148,16 +148,16 @@ If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt
 2-
 
 Some profile names are hard-coded in the java code, we had to replace profile ibis with the profile nicolas.
-_**Question: which line, which file?**_
+_**??? Question: which line, which file?**_
 
 3- 
 
 Check your /data/workstation/qctool/qctool code to make sure all references are valid
-_**Question: What do you mean by 'references? How is it different from 2- or 4-?**_
+_**??? Question: What do you mean by 'references? How is it different from 2- or 4-?**_
 4- 
 
 Many paths in the qctool code are hard-coded and need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location.
-_**Question: which line, which file?**_
+_**??? Question: which line, which file?**_
 
 ## C) Workstation to LORIS server
 
