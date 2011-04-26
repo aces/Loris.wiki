@@ -27,6 +27,7 @@ The final output of our pipeline was put into : $data_dir = '/data/ndn/data';
 - java with the swt and mysql jdbc drivers
 
 **Should be present with swt**
+
 - in /usr/lib/jni files named : [libswt-pi-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-pi-gtk-3555.so) and [libswt-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-gtk-3555.so)
 
 ## Recommended directory structure
