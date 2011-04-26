@@ -1,8 +1,3 @@
-
-[name](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/nicolas)
-
-
-
 ## Settings
 
 Let's consider we have a scanner and loris running on a server (no workstation on the hospital network).
@@ -11,7 +6,7 @@ The workstation will be represented in /data/workstation/
 
 The configuration settings are done through a profile.
 
-In our test case at the NeuroInfoCore : profile named nicolas was used, the profile needs to be placed in ~/.neurodb/
+In our test case at the NeuroInfoCore : profile named nicolas(https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/nicolas) was used, the profile needs to be placed in ~/.neurodb/
 
 This profile contains :
 
