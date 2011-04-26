@@ -38,7 +38,7 @@ This profile contains :
 
 **/data/incoming/**: This stores the equivalent of DICOMs copied from the workstation to the server. There'll be some duplication of files, but the advantage is that then you have everything that's passed the Qctool in one place.
 
-**/data/ndn/bin/mri**: location of the **_mri scripts_** this stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
+**/data/ndn/bin/mri**: location of the **_mri scripts_**, this stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
 
 **/data/ndn/data/**: this stores all the converted MINCs and jivs and pics
 
