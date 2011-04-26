@@ -99,11 +99,11 @@ For instance, the expected headers are hard-coded in various Java Classes but as
 
 To start the Qctool, use this command:
 
-`install_directory/qctool/qctool`
+`data/workstation/qctool/qctool`
 
 When launched remotely, the Qctool requires an X Server running so that the applet window can pop-up:
 
-`install_directory/qctool/qctool -X`
+`data/workstation/qctool/qctool -X`
 
 _**Possible error**_
 
