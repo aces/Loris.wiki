@@ -191,7 +191,7 @@ These paths need to be imported for it to find all libraries :
 
 _**Input**_
 
-Sun Grid Engine (SGE) can be used to listen to new files copied in /data/incoming/ and process so the server is well organized and won't overload. To see information on how to install SGE follow this link [https://github.com/aces/Loris-Trunk/wiki/Sun-Grid-Engine](https://github.com/aces/Loris-Trunk/wiki/Sun-Grid-Engine)
+Sun Grid Engine (SGE) can be used to listen to new files copied in /data/incoming/ and process so the server is well organized and won't overload. To see information on how to install SGE follow this link : [https://github.com/aces/Loris-Trunk/wiki/Sun-Grid-Engine](https://github.com/aces/Loris-Trunk/wiki/Sun-Grid-Engine)
 
 This engine calls batch_uploads_tarchive which calls copy_and_process_tarchive and tarchiveLoader.
 
