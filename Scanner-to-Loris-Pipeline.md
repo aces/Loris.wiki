@@ -97,9 +97,7 @@ PatientID = 888, PatientName = TEST^KEVIN, PateintDoB = 1982-12-14, PatientGende
 
 The file Config.java is the configuration file, it contains database settings (encrypted), rules for the patient name and more.
 
-The Qctool was set up using the source code so we can easily modify it if necessary and recompile.
-
-For instance, the expected headers are hard-coded in various Java Classes but as DICOM headers are not standardized, the hard-coded values might need to be changed and the Qctool recompiled (eg. 'patients name' vs 'patient name').
+The Qctool was set up using the source code so we can easily modify it if necessary and recompile. For instance, the expected headers are hard-coded in various Java Classes but, since DICOM headers are not standardized, the hard-coded values might need to be changed and the Qctool recompiled (eg. 'patients name' vs 'patient name').
 
 To start the Qctool, use this command:
 
