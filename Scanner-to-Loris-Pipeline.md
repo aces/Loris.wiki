@@ -28,21 +28,9 @@ The final output of our pipeline was put into : $data_dir = '/data/ndn/data';
 - Sun Grid Engine
 
 ### Software from the Montreal Neurodevnet team
-- [dicomSummary](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/dicomSummary.zip) (set of scripts from MNI to process DICOM files)
-- [Qctool](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip) (java software from MNI)
-- [MRI scripts](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/mri.bin.tar.gz) for the last part of the pipeline
-
-
-
-### Location of programs and scripts
-
-qctool : (placed in **/data/workstation/qctool/**)
-
-dicomSummary : **/data/workstation/dicomSummary/** 
-
-mri scripts : **/data/ndn/bin/mri/**
-
-
+- [dicomSummary](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/dicomSummary.zip) **/data/workstation/dicomSummary/** : set of scripts from MNI to process DICOM files
+- [qctool](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip) **/data/workstation/qctool/** : java software from MNI
+- [MRI scripts](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/mri.bin.tar.gz) **/data/ndn/bin/mri/** : used for last part of the pipeline
 
 
 ## Recommended directory structure
