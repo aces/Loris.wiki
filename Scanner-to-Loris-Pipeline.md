@@ -143,12 +143,16 @@ If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt
 
 2-
 
-some profile are hard-coded in the java code, we had to replace profile ibis with the profile nicolas.
+Some profile are hard-coded in the java code, we had to replace profile ibis with the profile nicolas.
 
 
 3- 
 
-check your /data/workstation/qctool/qctool code to make sure all refenreces are valid
+Check your /data/workstation/qctool/qctool code to make sure all references are valid
+
+4- 
+
+Many scripts in the qctool code need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location
 
 
 
