@@ -2,9 +2,7 @@
 
 Let's consider that we have a _**scanner**_ in the hospital network, a _**workstation**_ on the hospital network node and a _**loris**_ instance running on a server outside the network.
 
-
-
-In our case the workstation and the loris server will be the same computer.
+We will be using one computer to simulate this.
 
 The workstation will be represented in /data/workstation/
 
