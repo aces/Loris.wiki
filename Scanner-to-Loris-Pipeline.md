@@ -33,7 +33,7 @@ This profile contains :
 
 ## Recommended directory structure
 
-**/data/**: This is the root directory, that everything will go under:
+**/data/**: This is the root directory, containing everything else:
 
 **/data/workstation/**: This is a directory that stores everything that would happen on a workstation, so that you have it all in one place.
 
@@ -47,7 +47,7 @@ This profile contains :
 
 **/data/ndn/data/**: this stores all the converted MINCs and jivs and pics
 
-### Location of programs
+### Location of various MNI scripts
 
 **/data/workstation/dicomSummary/** : dicomSummary
 
