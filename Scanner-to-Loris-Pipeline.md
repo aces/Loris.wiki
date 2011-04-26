@@ -133,7 +133,7 @@ The data is now anonymized.
 
 logs : /usr/local/qctool/qctool.log
 
-### Qctool problems
+### Qctool possible problems
 
 1-
 
