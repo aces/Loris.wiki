@@ -39,13 +39,13 @@ This profile contains :
 **/data/ndn/data/**: this stores all the converted MINCs and jivs and pics
 
 
-### Where to place files
+### Location of programs and scripts
 
-**/data/workstation/qctool/** : location of the **_qctool_**
+qctool : **/data/workstation/qctool/**
 
-**/data/workstation/dicomSummary/** : location of **_dicomSummary_**
+dicomSummary : **/data/workstation/dicomSummary/** 
 
-**/data/ndn/bin/mri** : location of **_mri scripts_**
+mri scripts : **/data/ndn/bin/mri**
 
 
 
