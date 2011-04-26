@@ -1,6 +1,6 @@
 ## Settings
 
-Let's consider we have a scanner and loris running on a server (no workstation on the hospital network).
+Let's consider that we have a scanner, a workstation and loris running on a server.
 
 The workstation will be represented in /data/workstation/
 
