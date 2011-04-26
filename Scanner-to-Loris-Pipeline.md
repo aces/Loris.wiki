@@ -51,13 +51,15 @@ mri scripts : **/data/ndn/bin/mri/**
 
 # Pipeline parts
 
-## A) Scanner to Workstation (not done for now)
+## A) Scanner to Workstation
 
-1. A scan is uploaded by user to : /data/workstation/uploads/
+Case 1: Scanners send the dicom files to the workstation
 
-2. dcmtk (storescp) listens on /data/workstation/uploads/, picks up new files, process them and moves them to /data/workstation/library/
+Case 2: Dicom files are uploaded by a user (we are using this case)
 
 **_??? Question: What does 'process them' exactly mean? What does dcmtk do to the files?_**
+
+**_??? Question: Does dcmtk call dicomTar.pl, who calls dicomTar.pl?_**
 
  ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1a.jpg?raw=true)
 
