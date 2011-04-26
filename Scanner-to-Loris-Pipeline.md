@@ -75,8 +75,6 @@ The data is placed in the uploads directory, an other process moves the files to
 
 _**Details**_
 
-Run dicomTar.pl 
-
 `cd /data/workstation/dicomSummary/`
 
 `./dicomTar.pl /data/workstation/library /data/workstation/library -database -profile nicolas`
