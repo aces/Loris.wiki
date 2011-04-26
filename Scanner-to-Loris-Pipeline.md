@@ -160,7 +160,7 @@ Check your /data/workstation/qctool/qctool code to make sure all references are 
 
 4- 
 
-Many scripts in the qctool code need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location
+Many paths in the qctool code are hard-coded and need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location
 
 
 
