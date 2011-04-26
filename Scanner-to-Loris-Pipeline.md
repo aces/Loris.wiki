@@ -75,9 +75,7 @@ Once the data is in the uploads directory an other process moves the files to th
 
 _**Details**_
 
-Run dicomTar.pl (/usr/local/dicomSummary/dicomTar.pl)
-
-`./dicomTar.pl /wherever/your/dicoms/are /data/workstation/library -database -profile profile_name`
+Run dicomTar.pl 
 
 `cd /data/workstation/dicomSummary/`
 
