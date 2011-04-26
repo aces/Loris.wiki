@@ -1,3 +1,8 @@
+
+[name](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/nicolas)
+
+
+
 ## Settings
 
 Let's consider we have a scanner and loris running on a server (no workstation on the hospital network).
