@@ -59,7 +59,9 @@ mri scripts : **/data/ndn/bin/mri/**
 
 **_??? Question: What does 'process them' exactly mean? What does dcmtk do to the files?_**
 
- ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1.jpg?raw=true)
+ ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1a.jpg?raw=true)
+
+ ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1b.jpg?raw=true)
 
 ## B) Generating the Tarchive
 
