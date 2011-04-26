@@ -10,7 +10,9 @@ make sure that the pics and jiv data can be found
 
 <imagePath>/data/ndn/data</imagePath>
 
-## 2- The code of the viewer needs to be change in order for it to locate the correct jars
+## 2- show_jiv function
+
+The code of the viewer needs to be change in order for it to locate the correct jars
 
 loris_path/project/templates/mri_browser_volume_list.tpl
 
