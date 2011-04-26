@@ -21,12 +21,26 @@ This profile contains :
 The final output of our pipeline was put into : $data_dir = '/data/ndn/data';
 
 ## Required software and libraries
+- java with the swt and mysql jdbc drivers
 - DICOM Listener (3rd party software, available here: [[http://dicom.offis.de/dcmtk.php.en]])
+- Perl libraries: libgetopt-tabular-perl, libmath-round-perl
+
+
 - [dicomSummary](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/dicomSummary.zip) (set of scripts from MNI to process DICOM files)
 - [Qctool](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip) (java software from MNI)
-- Perl libraries: libgetopt-tabular-perl, libmath-round-perl
 - [MRI scripts](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/mri.bin.tar.gz) for the last part of the pipeline
-- java with the swt and mysql jdbc drivers
+
+
+
+### Location of programs and scripts
+
+qctool : (placed in **/data/workstation/qctool/**)
+
+dicomSummary : **/data/workstation/dicomSummary/** 
+
+mri scripts : **/data/ndn/bin/mri/**
+
+
 
 
 ## Recommended directory structure
@@ -44,17 +58,6 @@ The final output of our pipeline was put into : $data_dir = '/data/ndn/data';
 **/data/ndn/bin/**: This stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
 
 **/data/ndn/data/**: this stores all the converted MINCs and jivs and pics
-
-
-### Location of programs and scripts
-
-qctool : **/data/workstation/qctool/**
-
-dicomSummary : **/data/workstation/dicomSummary/** 
-
-mri scripts : **/data/ndn/bin/mri/**
-
-
 
 # Pipeline parts
 
