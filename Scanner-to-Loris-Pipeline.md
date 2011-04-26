@@ -105,7 +105,7 @@ When launched remotely, the Qctool requires an X Server running so that the appl
 
 _**Input**_
 
-The dicom input files are found using the tarchive table and listed in the java applet (screenshot below).
+The dicom input files are found using the tarchive database table and listed in the java applet (screenshot below).
 
 **Before anonymization process.**
 
@@ -143,7 +143,13 @@ If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt
 
 2-
 
-Make sure the qctool source code is using the correct profile :
+some profile are hard-coded in the java code, we had to replace profile ibis with the profile nicolas.
+
+
+3- 
+
+check your /data/workstation/qctool/qctool code to make sure all refenreces are valid
+
 
 
 
