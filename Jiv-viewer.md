@@ -12,13 +12,11 @@ make sure that the pics and jiv data can be found
 
 ## 2- show_jiv function
 
-The code of the viewer needs to be change in order for it to locate the correct jars
-
-loris_path/project/templates/mri_browser_volume_list.tpl
+file : loris_path/project/templates/mri_browser_volume_list.tpl
 
 the function named : show_jiv(name, data, combine) need to be changed
 
 line 49,55 and 56 have incorrect url, the paths are absolute and need to be relative
 
-find /mri/jiv and change to mri jiv
+find `/mri/jiv` and change to `mri/jiv`
 
