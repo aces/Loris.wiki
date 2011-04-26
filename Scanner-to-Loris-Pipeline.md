@@ -65,7 +65,7 @@ Once the data is in the uploads directory an other process moves the files to th
 
 **_??? Question: What does 'process them' exactly mean? What does dcmtk do to the files?_**
 
-**_??? Question: Is dcmtk and dicomTar.pl connected ?, same process ?, who calls dicomTar.pl?_**
+**_??? Question: who calls dicomTar.pl?_**
 
  ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1b.jpg?raw=true)
 
