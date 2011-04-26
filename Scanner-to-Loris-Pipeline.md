@@ -21,11 +21,13 @@ The final output of our pipeline was put into : $data_dir = '/data/ndn/data';
 ## Required software and libraries
 - DICOM Listener (3rd party software, available here: [[http://dicom.offis.de/dcmtk.php.en]])
 - [dicomSummary](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/dicomSummary.zip) (set of scripts from MNI to process DICOM files)
-- java with the swt and mysql jdbc drivers
 - [Qctool](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip) (java software from MNI)
 - Perl libraries: libgetopt-tabular-perl, libmath-round-perl
-- in /usr/lib/jni files named : [libswt-pi-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-pi-gtk-3555.so) and [libswt-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-gtk-3555.so)
 - [MRI scripts](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/mri.bin.tar.gz) for the last part of the pipeline
+- java with the swt and mysql jdbc drivers
+
+**Should be present with swt**
+- in /usr/lib/jni files named : [libswt-pi-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-pi-gtk-3555.so) and [libswt-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-gtk-3555.so)
 
 ## Recommended directory structure
 
