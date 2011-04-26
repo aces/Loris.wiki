@@ -66,7 +66,7 @@ Run dicomTar.pl (/usr/local/dicomSummary/dicomTar.pl)
 
 `./dicomTar.pl /wherever/your/dicoms/are /data/workstation/library -database -profile profile_name`
 
-`cd /usr/local/dicomSummary/`
+`cd /data/workstation/dicomSummary/`
 
 `./dicomTar.pl /data/workstation/library /data/workstation/library -database -profile nicolas`
 
