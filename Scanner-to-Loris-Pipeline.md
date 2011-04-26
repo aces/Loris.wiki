@@ -71,10 +71,6 @@ Once the data is in the uploads directory an other process moves the files to th
 
 ## B) Generating the Tarchive
 
-_**Pre-requisites**_
-
-Since part A is not done for now, just copy files manually into **/data/workstation/library**
-
 **_Schematic_**
 
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline2.jpg?raw=true)
