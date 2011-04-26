@@ -21,11 +21,12 @@ This profile contains :
 The final output of our pipeline was put into : $data_dir = '/data/ndn/data';
 
 ## Required software and libraries
+### Sofware that be downloaded
 - java with the swt and mysql jdbc drivers
 - DICOM Listener (3rd party software, available here: [[http://dicom.offis.de/dcmtk.php.en]])
 - Perl libraries: libgetopt-tabular-perl, libmath-round-perl
 
-
+### Sofware that be downloaded
 - [dicomSummary](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/dicomSummary.zip) (set of scripts from MNI to process DICOM files)
 - [Qctool](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip) (java software from MNI)
 - [MRI scripts](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/mri.bin.tar.gz) for the last part of the pipeline
