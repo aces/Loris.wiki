@@ -63,6 +63,8 @@ Case 2: Dicom files are uploaded by a user (we are using this case)
 
  ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1a.jpg?raw=true)
 
+Once the data is in the uploads directory an other process moves the files to the library directory
+
  ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1b.jpg?raw=true)
 
 ## B) Generating the Tarchive
