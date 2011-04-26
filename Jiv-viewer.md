@@ -8,7 +8,7 @@ In your loris_path/project/config.xml
 
 make sure that the pics and jiv data can be found 
 
-<imagePath>/data/ndn/data</imagePath>
+`<imagePath>/data/ndn/data</imagePath>`
 
 ## 2- show_jiv function
 
