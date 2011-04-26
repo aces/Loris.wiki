@@ -28,19 +28,24 @@ This profile contains :
 
 **/data/workstation/**: This is a directory that stores everything that would happen on a workstation, so that you have it all in one place.
 
-**/data/workstation/qctool/** : location of the **_qctool_**
-
-**/data/workstation/dicomSummary/** : location of **_dicomSummary_**
-
 **/data/workstation/uploads/**: This stores the files that were uploaded from the scanner
 
 **/data/workstation/library/**: This stores the files after the DICOM listener has processed them from the uploads directory
 
 **/data/incoming/**: This stores the equivalent of DICOMs copied from the workstation to the server. There'll be some duplication of files, but the advantage is that then you have everything that's passed the Qctool in one place.
 
-**/data/ndn/bin/mri**: location of the **_mri scripts_**, this stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
+**/data/ndn/bin/**: This stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
 
 **/data/ndn/data/**: this stores all the converted MINCs and jivs and pics
+
+
+### Where to place files
+
+**/data/workstation/qctool/** : location of the **_qctool_**
+
+**/data/workstation/dicomSummary/** : location of **_dicomSummary_**
+
+**/data/ndn/bin/mri** : location of **_mri scripts_**
 
 
 
