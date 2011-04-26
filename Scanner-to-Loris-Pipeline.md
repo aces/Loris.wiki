@@ -105,12 +105,6 @@ When launched remotely, the Qctool requires an X Server running so that the appl
 
 `data/workstation/qctool/qctool -X`
 
-_**Possible error**_
-
-`Exception in thread "main" java.lang.UnsatisfiedLinkError: no swt-gtk-3555 or swt-gtk in swt.library.path, java.library.path or the jar file`
-
-If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. Those 2 files are referenced by jars inside the qctool. They should be placed in /usr/bin/jni.
-
 _**Input**_
 
 The dicom input files are found using the tarchive table and listed in the java applet (screenshot below).
@@ -140,6 +134,22 @@ The headers of the dicom images were also updated.
 The data is now anonymized.
 
 logs : /usr/local/qctool/qctool.log
+
+### Qctool problems
+
+1-
+
+`Exception in thread "main" java.lang.UnsatisfiedLinkError: no swt-gtk-3555 or swt-gtk in swt.library.path, java.library.path or the jar file`
+
+If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. Those 2 files are referenced by jars inside the qctool. They should be placed in /usr/bin/jni.
+
+2-
+
+Make sure the qctool source code is using the correct profile :
+
+
+
+
 
 ## C) Workstation to LORIS server
 
