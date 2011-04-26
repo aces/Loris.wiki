@@ -22,7 +22,7 @@ The final output of our pipeline was put into : $data_dir = '/data/ndn/data';
 - java with the swt and mysql jdbc drivers
 - Qctool (java software from MNI)
 - Perl libraries: libgetopt-tabular-perl, libmath-round-perl
-- in /usr/lib/jni files named : libswt-pi-gtk-3555.so and libswt-gtk-3555.so
+- in /usr/lib/jni files named : [libswt-pi-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-pi-gtk-3555.so) and [libswt-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-gtk-3555.so)
 
 ## Recommended directory structure
 
