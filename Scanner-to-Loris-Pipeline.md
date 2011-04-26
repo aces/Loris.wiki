@@ -45,7 +45,7 @@ qctool : **/data/workstation/qctool/**
 
 dicomSummary : **/data/workstation/dicomSummary/** 
 
-mri scripts : **/data/ndn/bin/mri**
+mri scripts : **/data/ndn/bin/mri/**
 
 
 
