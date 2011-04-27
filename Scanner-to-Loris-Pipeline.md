@@ -69,7 +69,7 @@ Case 2: Dicom files are uploaded by a user _(we are using this case)_
 
 In both cases, the data is placed in the uploads directory. dcmtk listens for new files in this directory, process and moves them to the library directory
 
-**_??? Question: What does 'process them' exactly mean? What does dcmtk do to the files?_**
+**_??? Question: What does 'process them' exactly mean? What does dcmtk do to the files, dcmconv, what scripts?_**
 
  ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline1c.jpg?raw=true)
 
