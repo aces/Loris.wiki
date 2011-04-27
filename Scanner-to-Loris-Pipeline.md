@@ -41,7 +41,7 @@ This profile contains :
 
 **/data/workstation/library/**: This stores the files after the DICOM listener has processed them from the uploads directory
 
-**/data/incoming/**: This stores the equivalent of DICOMs copied from the workstation to the server. There'll be some duplication of files, but the advantage is that then you have everything that's passed the Qctool in one place.
+**/data/incoming/**: This stores the equivalent of DICOMs copied from the workstation to the server. There'll be some duplication of files, but the advantage is that then you have everything that's passed the Java Anonymize Tool in one place.
 
 **/data/ndn/bin/**: This stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
 
@@ -51,7 +51,7 @@ This profile contains :
 
 **/data/workstation/dicomSummary/** : dicomSummary
 
-**/data/workstation/qctool/** : qctool
+**/data/workstation/qctool/** : Java Anonymize Tool
 
 **/data/ndn/bin/mri/** : MRI scripts
 
@@ -96,13 +96,13 @@ PatientID = 888, PatientName = TEST^KEVIN, PateintDoB = 1982-12-14, PatientGende
 
 The file Config.java is the configuration file, it contains database settings (encrypted), rules for the patient name and more.
 
-The Qctool was set up using the source code so we can easily modify it if necessary and recompile. For instance, the expected headers are hard-coded in various Java Classes but, since DICOM headers are not standardized, the hard-coded values might need to be changed and the Qctool recompiled (eg. 'patients name' vs 'patient name').
+The Java Anonymize Tool was set up using the source code so we can easily modify it if necessary and recompile. For instance, the expected headers are hard-coded in various Java Classes but, since DICOM headers are not standardized, the hard-coded values might need to be changed and the Java Anonymize Tool recompiled (eg. 'patients name' vs 'patient name').
 
-To start the Qctool, use this command:
+To start the Java Anonymize Tool, use this command:
 
 `data/workstation/qctool/qctool`
 
-When launched remotely, the Qctool requires an X Server running so that the applet window can pop-up:
+When launched remotely, the Java Anonymize Tool requires an X Server running so that the applet window can pop-up:
 
 `data/workstation/qctool/qctool -X`
 
@@ -136,13 +136,13 @@ The data is now anonymized.
 
 logs : /usr/local/qctool/qctool.log
 
-### Qctool possible problems
+### Java Anonymize Tool possible problems
 
 1-
 
 `Exception in thread "main" java.lang.UnsatisfiedLinkError: no swt-gtk-3555 or swt-gtk in swt.library.path, java.library.path or the jar file`
 
-If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. Those 2 files are referenced by jars inside the qctool. They should be placed in /usr/bin/jni. You usually get these files when you get the swt package. The external jar file named swt needs them. [libswt-pi-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-pi-gtk-3555.so) [libswt-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-gtk-3555.so)
+If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. Those 2 files are referenced by jars inside the Java Anonymize Tool. They should be placed in /usr/bin/jni. You usually get these files when you get the swt package. The external jar file named swt needs them. [libswt-pi-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-pi-gtk-3555.so) [libswt-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-gtk-3555.so)
 
 2-
 
@@ -158,7 +158,7 @@ StudyInfoWidget.java, line 308
 
 3- 
 
-Many paths in the qctool code are hard-coded and need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location. 
+Many paths in the Java Anonymize Tool code are hard-coded and need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location. 
 
 QcTool.java, line 26
 
@@ -204,7 +204,7 @@ This path should be the same in you [JIV viewer settings](https://github.com/ace
 
 `$data_dir = '/data/ndn/data'; # where the data goes (no trailing /)`
 
-In your profile there is also a function defining the Subject ID. It has to match the PSCID entered using the Qctool.
+In your profile there is also a function defining the Subject ID. It has to match the PSCID entered using the Java Anonymize Tool.
 This line tells it to take the first 8 letters to find the id using the patient id.
 
 `$subjectID{'PSCID'} =~ s/((\d){8})$//`
