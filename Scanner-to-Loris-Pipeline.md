@@ -227,9 +227,9 @@ tarchiveLoader is the main script where all file processing happens.
 
 **1-** Makes the checksum of the file and compare it with the checksum before the transfer of the file
 
-**2-** Find the center name ( ex: QUE) and the centerID ( ex: 1) and verify that the center name is valid
+**2-** Find the center name (ex: QUE) and the centerID (ex: 1) and verify that the center name is valid using : **table psc**
 
-**3-**  Use file headers to see if the scanner is register in the database ( table mri_scanner ). If the scanner doesn't exist 2 outcomes are possible.
+**3-**  Use file headers to see if the scanner is register in the database (**table mri_scanner**). If the scanner doesn't exist 2 outcomes are possible.
 
 ` if ($register_new) { $scanner_id = registerScanner($manufacturer, $model, $serialNumber, $softwareVersion, $centerID, $dbhr) unless $scanner_id };`
 
