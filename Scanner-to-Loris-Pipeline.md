@@ -240,9 +240,11 @@ if $register_new was set to true in your config file add the scanner in the data
 **table mri_scanner**
 
 
-**4-** Using the PatientName and PatientID check in the database if that candidate exists.
+**4-** Using the PatientID check in the database if that candidate exists.
 
 If setting enable creation of new candidate and candidate do not exist, create a new candidate.
+
+**table candidate**
 
 **6-** Get the visitLabel from the PatientName, if it doesn't exist creat a new one, get the sessionID and put Scan_done = 'Y'
 
