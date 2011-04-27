@@ -241,9 +241,9 @@ if $register_new was set to true in your config file add the scanner in the data
 
 If setting enable creation of new candidate and candidate do not exist, create a new candidate.
 
-**5-** Get the visitLabel from the PatientName, if it doesn't exist creat a new one, get the sessionID and put Scan_done = 'Y'
+**6-** Get the visitLabel from the PatientName, if it doesn't exist creat a new one, get the sessionID and put Scan_done = 'Y'
 
-**5-** Insert info in the database
+**10-** Insert info in the database
 
 `$file->setParameter('ScannerID', $scannerID);`
 
@@ -257,7 +257,7 @@ If setting enable creation of new candidate and candidate do not exist, create a
 
 `$file->setFileData('FileType', 'mnc');`
 
-**6-** Check acquisition protocol ???
+**11-** Check acquisition protocol ???
 
 `my $acquisitionProtocol = &NeuroDB::MRI::identify_scan_db($center_name, $subjectIDsref->{'subprojectID'}, \$file, \$dbh);`
 
