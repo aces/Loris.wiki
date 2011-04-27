@@ -27,7 +27,7 @@ This profile contains :
 
 ### Software from the Montreal LORIS team
 - [dicomSummary](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/dicomSummary.zip),  set of scripts from MNI to process DICOM files
-- [qctool](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip), java software from MNI
+- [Java Anonymise Tool (qctool)](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip), java software from MNI
 - [MRI scripts](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/mri.bin.tar.gz), used for last part of the pipeline
 
 
