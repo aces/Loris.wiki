@@ -149,19 +149,32 @@ If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt
 
 Some profile names are hard-coded in the java code, we had to replace profile ibis with the profile nicolas.
 
-_**??? Question: which line, which file?**_
+SeriesInfoWidget.java, line 204
+
+`String[] command = {"updateHeaders.pl", "-verbose", "-database", "-profile", "ibis", "-series", Integer.toString(series.seriesNumber)`
+
+StudyInfoWidget.java, line 308
+
+`String[] command = { "updateHeaders.pl", study.getPath(), "-verbose", "-database", "-profile", "ibis", "-set"`
 
 3- 
 
-Check your /data/workstation/qctool/qctool code to make sure all references are valid
+Many paths in the qctool code are hard-coded and need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location. 
 
-_**??? Question: What do you mean by 'references? How is it different from 2- or 4-?**_
+QcTool.java, line 26
+logconfig.property,  line 10
+qctool, all paths
 
-4- 
+4-
 
-Many paths in the qctool code are hard-coded and need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location.
+You also need to change the paths from /usr/local/dicomSummary to /data/workstation/dicomSummary
 
-_**??? Question: which line, which file?**_
+displaySeries.pl, line 15
+
+displaySeriesInImageJ.pl, line 14
+
+storeStudy.pl, line 20, line 33
+
 
 ## C) Workstation to LORIS server
 
