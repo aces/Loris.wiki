@@ -92,7 +92,7 @@ PatientID = 888, PatientName = TEST^KEVIN, PateintDoB = 1982-12-14, PatientGende
 
 **The PatientID and PatientName are not anonymized at this stage**
 
-## C) Qctool
+## C) Java Anonymise Tool
 
 The file Config.java is the configuration file, it contains database settings (encrypted), rules for the patient name and more.
 
