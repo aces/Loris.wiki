@@ -162,7 +162,9 @@ StudyInfoWidget.java, line 308
 Many paths in the qctool code are hard-coded and need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location. 
 
 QcTool.java, line 26
+
 logconfig.property,  line 10
+
 qctool, all paths
 
 4-
