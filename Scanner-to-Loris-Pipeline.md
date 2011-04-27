@@ -229,6 +229,14 @@ tarchiveLoader is the main script where all file processing happens.
 
 **2-** Find the center name ( ex: QUE) and the centerID ( ex: 1) and verify that the center name is valid
 
+2a- Use file headers to see if the scanner is register in the database ( table mri_scanner ). If the scanner doesn't exist 2 outcomes are possible.
+
+` if ($register_new) { $scanner_id = registerScanner($manufacturer, $model, $serialNumber, $softwareVersion, $centerID, $dbhr) unless $scanner_id };`
+
+if $register_new was set to true in your config file add the scanner in the database, if not give an error.
+
+
+
 **3-** Using the PatientName and PatientID check in the database if that candidate exists.
 
 If setting enable creation of new candidate and candidate do not exist, create a new candidate.
