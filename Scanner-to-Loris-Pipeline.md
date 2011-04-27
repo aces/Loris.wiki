@@ -20,7 +20,7 @@ This profile contains :
 
 ## Required software and libraries
 ### Software to be downloaded
-- java with the swt and mysql jdbc drivers
+- java with the swt package and mysql jdbc drivers
 - DICOM Listener (3rd party software, available here: [[http://dicom.offis.de/dcmtk.php.en]])
 - Perl libraries: libgetopt-tabular-perl, libmath-round-perl
 - [Sun Grid Engine] (https://github.com/aces/Loris-Trunk/wiki/Sun-Grid-Engine)
