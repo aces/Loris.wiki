@@ -240,7 +240,7 @@ if $register_new was set to true in your config file add the scanner in the data
 **table mri_scanner**
 
 
-**4-** Using the PatientID check in the database if that candidate exists.
+**5-** Using the PatientID check in the database if that candidate exists.
 
 If setting enable creation of new candidate and candidate do not exist, create a new candidate.
 
