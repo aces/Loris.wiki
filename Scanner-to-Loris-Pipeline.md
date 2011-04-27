@@ -206,7 +206,9 @@ This path needs to be connected to the path JIV viewer will look for his files, 
 `$data_dir = '/data/ndn/data'; # where the data goes (no trailing /)`
 
 In your profile there is also a function to get the Subject ID using rules.
-This line tells it to take the first 8 letters to find the id using the patient id
+This line tells it to take the first 8 letters to find the id using the patient id.
+
+`$subjectID{'PSCID'} =~ s/((\d){8})$//`
 
 _**Input**_
 
@@ -220,8 +222,6 @@ In copy_and_process_tarchive you have to set the input directory. See example be
 
 tarchiveLoader is the main script where all file processing happens.
 
-
-`$subjectID{'PSCID'} =~ s/((\d){8})$//`
 
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/lorisPipeline/lorisPipeline5.jpg?raw=true)
 
