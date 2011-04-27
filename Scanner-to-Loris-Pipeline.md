@@ -27,7 +27,7 @@ This profile contains :
 
 ### Software from the Montreal LORIS team
 - [dicomSummary](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/dicomSummary.zip),  set of scripts from MNI to process DICOM files
-- [Java Anonymise Tool (qctool)](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip), java software from MNI
+- [Java Anonymize Tool (qctool)](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip), java software from MNI
 - [MRI scripts](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/mri.bin.tar.gz), used for last part of the pipeline
 
 
@@ -92,7 +92,7 @@ PatientID = 888, PatientName = TEST^KEVIN, PateintDoB = 1982-12-14, PatientGende
 
 **The PatientID and PatientName are not anonymized at this stage**
 
-## C) Java Anonymise Tool (qctool)
+## C) Java Anonymize Tool (qctool)
 
 The file Config.java is the configuration file, it contains database settings (encrypted), rules for the patient name and more.
 
