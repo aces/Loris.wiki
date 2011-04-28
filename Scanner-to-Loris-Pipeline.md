@@ -276,7 +276,7 @@ The MRI_PROTOCOL table is used at this steps and needs to be populate to get a r
 
 To make it work the acquisitionProtocol must be set to something that exists in the mri_scan_type table
 
-mri_scanner, mri_protocol, mri_scan_type
+**mri_scanner**, **mri_protocol**, **mri_scan_type**
 
 ## Tools
 
