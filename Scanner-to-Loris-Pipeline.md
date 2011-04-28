@@ -278,7 +278,7 @@ then in the profile you can set accepted protocols
         `return 1;}`
 `return 0;}`
 
-table **mri_scanner**, **mri_protocol**, **mri_scan_type**
+**table mri_scanner**, **mri_protocol**, **mri_scan_type**
 
 ## Tools
 
