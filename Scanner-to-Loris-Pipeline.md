@@ -242,11 +242,11 @@ If setting enable creation of new candidate and candidate do not exist, create a
 
 **6-** Get the visitLabel from the PatientName, if it doesn't exist creat a new one, get the sessionID and put Scan_done = 'Y'
 
-table **visit_label**, **session**
+**table visit_label**, **session**
 
 **9-** Check if duplicate exists in the database
 
-table **parameter_file**
+**table parameter_file**
 
 **10-** Insert info in the database
 
