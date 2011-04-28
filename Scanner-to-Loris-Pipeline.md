@@ -220,11 +220,11 @@ tarchiveLoader is the main script where all file processing happens.
 
 **table psc**
 
-**3-**  Use file headers to see if the scanner is register in the database. If the scanner doesn't exist 2 outcomes are possible.
+**3-**  Use file headers to see if the scanner is register in the database. 
 
 ` if ($register_new) { $scanner_id = registerScanner($manufacturer, $model, $serialNumber, $softwareVersion, $centerID, $dbhr) unless $scanner_id };`
 
-if $register_new was set to true in your config file add the scanner in the database, if not give an error.
+If the scanner doesn't exist 2 outcomes are possible: if the variable $register_new was set to true in your config file add the scanner in the database, if not give an error no scanner found.
 
 **table mri_scanner**
 
