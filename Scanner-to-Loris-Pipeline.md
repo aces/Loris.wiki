@@ -250,6 +250,10 @@ If setting enable creation of new candidate and candidate do not exist, create a
 
 table **visit_label**, **session**
 
+**9-** Check if duplicate exists in the database
+
+table **parameter_file**
+
 **10-** Insert info in the database
 
 `$file->setParameter('ScannerID', $scannerID);`
@@ -264,13 +268,15 @@ table **visit_label**, **session**
 
 `$file->setFileData('FileType', 'mnc');`
 
-**11-** Check acquisition protocol ???
+**11-** Check acquisition protocol
 
 `my $acquisitionProtocol = &NeuroDB::MRI::identify_scan_db($center_name, $subjectIDsref->{'subprojectID'}, \$file, \$dbh);`
 
 The MRI_PROTOCOL table is used at this steps and needs to be populate to get a result
 
 To make it work the acquisitionProtocol must be set to something that exists in the mri_scan_type table
+
+mri_scanner, mri_protocol, mri_scan_type
 
 ## Tools
 
