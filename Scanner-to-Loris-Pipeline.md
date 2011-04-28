@@ -278,6 +278,14 @@ To make it work the acquisitionProtocol must be set to something that exists in 
 
 **mri_scanner**, **mri_protocol**, **mri_scan_type**
 
+then in the profile you can set accepted protocols
+
+`sub isFileToBeRegisteredGivenProtocol {`
+    `my $acquisitionProtocol = shift;`
+    `if($acquisitionProtocol eq 't1' or $acquisitionProtocol eq 't2' or $acquisitionProtocol eq 'pd' or $acquisitionProtocol eq 'mrs' or $acquisitionProtocol =~ /despot/) {`
+        `return 1;}`
+`return 0;}`
+
 ## Tools
 
 **Dicom to Minc**
