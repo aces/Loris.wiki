@@ -208,8 +208,6 @@ Sun Grid Engine (SGE) can be used to listen to new files copied in /data/incomin
 
 This engine calls batch_uploads_tarchive which calls copy_and_process_tarchive and tarchiveLoader.
 
-In copy_and_process_tarchive you have to set the input directory.
-
 tarchiveLoader is the main script where all file processing happens.
 
 
