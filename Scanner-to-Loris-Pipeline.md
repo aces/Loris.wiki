@@ -272,7 +272,7 @@ table **parameter_file**
 
 `my $acquisitionProtocol = &NeuroDB::MRI::identify_scan_db($center_name, $subjectIDsref->{'subprojectID'}, \$file, \$dbh);`
 
-The MRI_PROTOCOL table is used at this steps and needs to be populate to get a result
+The **mri_protocol** table is used at this steps and needs to be populate to get a result
 
 To make it work the acquisitionProtocol must be set to something that exists in the mri_scan_type table
 
