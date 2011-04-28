@@ -270,8 +270,6 @@ The **mri_protocol** table is used at this steps and needs to be populate to get
 
 To make it work the acquisitionProtocol must be set to something that exists in the mri_scan_type table
 
-**mri_scanner**, **mri_protocol**, **mri_scan_type**
-
 then in the profile you can set accepted protocols
 
 `sub isFileToBeRegisteredGivenProtocol {`
@@ -279,6 +277,8 @@ then in the profile you can set accepted protocols
     `if($acquisitionProtocol eq 't1' or $acquisitionProtocol eq 't2' or $acquisitionProtocol eq 'pd' or $acquisitionProtocol eq 'mrs' or $acquisitionProtocol =~ /despot/) {`
         `return 1;}`
 `return 0;}`
+
+table **mri_scanner**, **mri_protocol**, **mri_scan_type**
 
 ## Tools
 
