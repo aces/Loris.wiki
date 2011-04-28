@@ -204,11 +204,6 @@ This path should be the same in you [JIV viewer settings](https://github.com/ace
 
 `$data_dir = '/data/ndn/data'; # where the data goes (no trailing /)`
 
-In your profile there is also a function defining the Subject ID. It has to match the PSCID entered using the Java Anonymize Tool.
-This line tells it to take the first 8 letters to find the id using the patient id.
-
-`$subjectID{'PSCID'} =~ s/((\d){8})$//`
-
 _**Input**_
 
 Sun Grid Engine (SGE) can be used to listen to new files copied in /data/incoming/ and process so the server is well organized and won't overload. To see information on how to install SGE follow this link : [https://github.com/aces/Loris-Trunk/wiki/Sun-Grid-Engine](https://github.com/aces/Loris-Trunk/wiki/Sun-Grid-Engine)
@@ -241,6 +236,11 @@ if $register_new was set to true in your config file add the scanner in the data
 
 
 **5-** Using the PatientID check in the database if that candidate exists.
+
+In your profile there is also a function defining the Subject ID. It has to match the PSCID entered using the Java Anonymize Tool.
+This line tells it to take the first 8 letters to find the id using the patient id.
+
+`$subjectID{'PSCID'} =~ s/((\d){8})$//`
 
 If setting enable creation of new candidate and candidate do not exist, create a new candidate.
 
