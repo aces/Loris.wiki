@@ -101,11 +101,11 @@ The Java Anonymize Tool was set up using the source code so we can easily modify
 
 To start the Java Anonymize Tool, use this command:
 
-`data/workstation/qctool/qctool`
+`/data/workstation/qctool/qctool`
 
 When launched remotely, the Java Anonymize Tool requires an X Server running so that the applet window can pop-up:
 
-`data/workstation/qctool/qctool -X`
+`/data/workstation/qctool/qctool -X`
 
 _**Input**_
 
