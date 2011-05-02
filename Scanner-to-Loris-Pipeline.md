@@ -26,6 +26,7 @@ This profile contains :
 - [Sun Grid Engine] (https://github.com/aces/Loris-Trunk/wiki/Sun-Grid-Engine)
 - [DCMTK libraries] (http://dicom.offis.de/dcmtk.php.en)
 
+
 ### Software from the Montreal LORIS team
 - [dicomSummary](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/dicomSummary.zip),  set of scripts from MNI to process DICOM files
 - [Java Anonymize Tool (qctool)](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip), java software from MNI
@@ -296,3 +297,9 @@ then in the profile you can set accepted protocols
 **To view Dicom Headers**
 
 `dcmdump file.dcm`
+
+### CentOS install
+
+To install on CentOS
+
+I needed to install (imagemagick)[http://www.imagemagick.org/script/index.php] and many others classes were missing. I references all classes in CIVET to make it work.
