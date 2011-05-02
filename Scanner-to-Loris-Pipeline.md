@@ -300,6 +300,4 @@ then in the profile you can set accepted protocols
 
 ### CentOS install
 
-To install on CentOS
-
 I needed to install [imagemagick](http://www.imagemagick.org/script/index.php) and many others classes were missing. I references all classes in CIVET to make it work. DCMTK needs to be referenced.
