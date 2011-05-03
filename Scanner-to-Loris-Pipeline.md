@@ -31,6 +31,7 @@ This profile contains :
 - [dicomSummary](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/dicomSummary.zip),  set of scripts from MNI to process DICOM files
 - [Java Anonymize Tool (qctool)](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip), java software from MNI
 - [MRI scripts](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/mri.bin.tar.gz), used for last part of the pipeline
+- a profile placed in ~/.neurodb/profile and .bictransfer in ~/.bictransfer
 
 
 ## Recommended directory structure
