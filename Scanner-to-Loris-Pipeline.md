@@ -24,7 +24,6 @@ This profile contains :
 - DICOM Listener (3rd party software, available here: [[http://dicom.offis.de/dcmtk.php.en]])
 - Perl libraries: libgetopt-tabular-perl, libmath-round-perl, time
 - [Sun Grid Engine] (https://github.com/aces/Loris-Trunk/wiki/Sun-Grid-Engine)
-- [DCMTK libraries] (http://dicom.offis.de/dcmtk.php.en)
 
 
 ### Software from the Montreal LORIS team
