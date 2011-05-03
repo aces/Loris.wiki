@@ -158,6 +158,10 @@ StudyInfoWidget.java, line 308
 
 `String[] command = { "updateHeaders.pl", study.getPath(), "-verbose", "-database", "-profile", "ibis", "-set"`
 
+change profile from .bictransfer to right one
+
+in sendStudy.pl line 6
+
 3- 
 
 Many paths in the Java Anonymize Tool code are hard-coded and need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location. 
@@ -177,6 +181,7 @@ displaySeries.pl, line 15
 displaySeriesInImageJ.pl, line 14
 
 storeStudy.pl, line 20, line 33
+
 
 
 ## C) Workstation to LORIS server
