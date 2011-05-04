@@ -15,35 +15,28 @@ D) config.java
 
 #!/bin/bash
 
-`TMPDIR=/usr/tmp`
-`export TMPDIR`
-`PATH=/usr/local/qctool/scripts:/usr/local/dicomSummary:/usr/local/dcmtk/bin:${PATH}`
-`export PATH`
 
-`/usr/local/java/bin/java -Djava.library.path=/usr/local/qctool/extlibs/swt-M20060921-0945-gtk-linux-x86 \`
-`-cp /usr/local/qctool/extlibs/mysql-connector-java-5.0.4-bin.jar:/usr/local/qctool/extlibs/swt-M20060921-0945-gtk-linux-x86/swt.jar:/usr/local/qctool/bin \`
-`ca.mcgill.mni.bic.QcTool`
 
 Change to
 
-#!/bin/bash
+`#!/bin/bash`
 
-######################################
-###       CONFIGURATION PART       ###
-######################################
+`######################################`
+`###       CONFIGURATION PART       ###`
+`######################################`
 
-# where is the QCTOOL installed
-QCTOOL_ROOT=/home/nicolas/workspace/qctool
+`# where is the QCTOOL installed`
+`QCTOOL_ROOT=/home/nicolas/workspace/qctool`
 
-# where is your DCMTK source
-DCMTK_SOURCE=/usr/local/dcmtk/bin
+`# where is your DCMTK source`
+`DCMTK_SOURCE=/usr/local/dcmtk/bin`
 
-# where is your DicomToolKit source
-DICOM_SOURCE=/data/workstation/dicomSummary
+`# where is your DicomToolKit source`
+`DICOM_SOURCE=/data/workstation/dicomSummary`
 
-######################################
-### THIS PART SHOULD NOT BE CHANGE ###
-######################################
+`######################################`
+`### THIS PART SHOULD NOT BE CHANGE ###`
+`######################################`
 
 `#library that will be needed by perl`
 `PATH=$QCTOOL_ROOT/scripts:$DICOM_SOURCE:$DCMTK_SOURCE:${PATH}`
