@@ -130,7 +130,7 @@ Send Study : Changes PendingTransfer = 1 in tarchive table
 
 _**Output**_
 
-The tarchive table was updated with the new values input.
+The tarchive table was updated with the new anonymized values.
 
 The headers of the dicom images were also updated.
 
