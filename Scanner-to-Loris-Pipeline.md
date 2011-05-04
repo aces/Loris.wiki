@@ -43,7 +43,7 @@ This profile contains :
 
 **/data/workstation/library/**: This stores the files after the DICOM listener has processed them from the uploads directory
 
-**/data/incoming/**: This stores the equivalent of DICOMs copied from the workstation to the server. There'll be some duplication of files, but the advantage is that then you have everything that's passed the Java Anonymize Tool in one place.
+**/data/incoming/**: This stores the equivalent of DICOMs copied from the workstation to the server. There'll be some duplication of files, but the advantage is that then you have everything that's passed the Java Anonymizer in one place.
 
 **/data/ndn/bin/**: This stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
 
@@ -53,7 +53,7 @@ This profile contains :
 
 **/data/workstation/dicomSummary/** : dicomSummary
 
-**/data/workstation/qctool/** : Java Anonymize Tool
+**/data/workstation/qctool/** : Java Anonymizer
 
 **/data/ndn/bin/mri/** : MRI scripts
 
