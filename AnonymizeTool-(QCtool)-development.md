@@ -43,7 +43,7 @@ ca.mcgill.mni.bic.QcTool
 
 After changes:
 
- #!/bin/bash
+    #!/bin/bash
 
     ######################################
     ###       CONFIGURATION PART       ###
