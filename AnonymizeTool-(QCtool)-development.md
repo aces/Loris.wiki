@@ -37,9 +37,7 @@ Before changes:
      PATH=/usr/local/qctool/scripts:/usr/local/dicomSummary:/usr/local/dcmtk/bin:${PATH}
      export PATH
 
-     /usr/local/java/bin/java -Djava.library.path=/usr/local/qctool/extlibs/swt-M20060921-0945-gtk-linux-x86 \
--cp /usr/local/qctool/extlibs/mysql-connector-java-5.0.4-bin.jar:/usr/local/qctool/extlibs/swt-M20060921-0945-gtk-linux-x86/swt.jar:/usr/local/qctool/bin \
-ca.mcgill.mni.bic.QcTool
+     /usr/local/java/bin/java -Djava.library.path=/usr/local/qctool/extlibs/swt-M20060921-0945-gtk-linux-x86 -cp /usr/local/qctool/extlibs/mysql-connector-java-5.0.4-bin.jar:/usr/local/qctool/extlib/swt-M20060921-0945-gtk-linux-x86/swt.jar:/usr/local/qctool/bin ca.mcgill.mni.bic.QcTool
 
 After changes:
 
