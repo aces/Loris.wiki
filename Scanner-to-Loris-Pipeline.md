@@ -303,6 +303,10 @@ then in the profile you can set accepted protocols
 
 `dcmdump file.dcm`
 
+**To change value of a Header**
+
+dcmodify -m "(0010,0010)=newValue" dcmfile.dcm
+
 ### CentOS install
 
 I needed to install [imagemagick](http://www.imagemagick.org/script/index.php) and many others classes were missing. I references all classes in CIVET to make it work. DCMTK needs to be referenced.
