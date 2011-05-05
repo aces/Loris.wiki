@@ -174,10 +174,10 @@ This path should be the same in you [JIV viewer settings](https://github.com/ace
 
 **2. Database tables that should be populated at the start of the study**
 
-* psc
-* mri_scanner
-* mri_protocol
-* mri_scan_type
+* psc (collecting site information)
+* mri_scanner (scanner information)
+* mri_protocol (protocol accepted ranges)
+* mri_scan_type (allowed scan types; e.g. T1, T2)
 
 _**Input**_
 
