@@ -96,9 +96,9 @@ PatientID = 888, PatientName = TEST^KEVIN, PateintDoB = 1982-12-14, PatientGende
 
 ## C) anonymizeTool (qctool)
 
-The file Config.java is the configuration file, it contains database settings (encrypted), rules for the patient name and more.
+See page [[AnonymizeTool (QCtool) development]] for more details.
 
-The anonymizeTool was set up using the source code so we can easily modify it if necessary and recompile. For instance, the expected headers are hard-coded in various Java Classes but, since DICOM headers are not standardized, the hard-coded values might need to be changed and the anonymizeTool recompiled (eg. 'PatientsName' vs 'PatientName').
+Note: the expected headers are hard-coded in various Java Classes but, since DICOM headers are not standardized, the hard-coded values might need to be changed and the anonymizeTool recompiled (eg. 'PatientsName' vs 'PatientName').
 
 To start the anonymizeTool, use this command:
 
@@ -106,7 +106,7 @@ To start the anonymizeTool, use this command:
 
 When launched remotely, the anonymizeTool requires an X Server running so that the applet window can pop-up:
 
-`/data/workstation/qctool/qctool -X`
+`/data/workstation/anonymizeTool/anonymizeTool -X`
 
 _**Input**_
 
@@ -136,7 +136,7 @@ The headers of the dicom images were also updated.
 
 The data is now anonymized.
 
-logs : /usr/local/qctool/qctool.log
+logs : /data/workstation/anonymizeTool/anonymizeTool.log
 
 ### anonymizeTool possible problems
 
@@ -144,7 +144,7 @@ logs : /usr/local/qctool/qctool.log
 
 `Exception in thread "main" java.lang.UnsatisfiedLinkError: no swt-gtk-3555 or swt-gtk in swt.library.path, java.library.path or the jar file`
 
-If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. Those 2 files are referenced by jars inside the anonymizeTool. They should be placed in /usr/bin/jni. You usually get these files when you get the swt package. The external jar file named swt needs them. [libswt-pi-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-pi-gtk-3555.so) [libswt-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-gtk-3555.so)
+If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. These 2 files are referenced by jars inside the anonymizeTool. They should be placed in /usr/bin/jni. You usually get these files when you get the swt package. The external jar file named swt needs them. [libswt-pi-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-pi-gtk-3555.so) [libswt-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-gtk-3555.so)
 
 2-
 
