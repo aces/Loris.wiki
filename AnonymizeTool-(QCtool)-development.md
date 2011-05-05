@@ -128,11 +128,11 @@ Change to :
 
 File : logconfig.property
 
- log4j.appender.R.File=/Users/STLIBIS/qctool.log
+    log4j.appender.R.File=/Users/STLIBIS/qctool.log
 
 Change to :
 
-log4j.appender.R.File=${anonymizeToolRoot}/anonymizeTool.log
+    log4j.appender.R.File=${anonymizeToolRoot}/anonymizeTool.log
 
 ### Change 5- Removing hard-coded profile
 File : config.java
