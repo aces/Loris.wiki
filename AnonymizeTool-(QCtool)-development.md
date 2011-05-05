@@ -104,7 +104,7 @@ File : AnonymizeTool.java (Previously QcTool.java)
 
 Change to :
 
-        public static void main(String[] args) {
+       public static void main(String[] args) {
         
         String anonymizeToolRoot = System.getProperty("anonymizeToolRoot");
 
