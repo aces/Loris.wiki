@@ -45,36 +45,36 @@ After changes:
 
  #!/bin/bash
 
-######################################
-###       CONFIGURATION PART       ###
-######################################
+    ######################################
+    ###       CONFIGURATION PART       ###
+    ######################################
 
-# anonymizeTool location
-ANONYMIZER_ROOT=/data/workstation/anonymizeTool
+    # anonymizeTool location
+    ANONYMIZER_ROOT=/data/workstation/anonymizeTool
 
-# DCMTK source location
-DCMTK_SOURCE=/usr/local/dcmtk/bin
+    # DCMTK source location
+    DCMTK_SOURCE=/usr/local/dcmtk/bin
 
-# dicomSummary source location
-DICOM_SOURCE=/data/workstation/dicomSummary
+    # dicomSummary source location
+    DICOM_SOURCE=/data/workstation/dicomSummary
 
-#######################################
-### THIS PART SHOULD NOT BE CHANGED ###
-#######################################
+    #######################################
+    ### THIS PART SHOULD NOT BE CHANGED ###
+    #######################################
 
-# Adding these path to the environment variables
-PATH=$ANONYMIZER_ROOT/scripts:$DICOM_SOURCE:$DCMTK_SOURCE:${PATH}
-export PATH
+    # Adding these path to the environment variables
+    PATH=$ANONYMIZER_ROOT/scripts:$DICOM_SOURCE:$DCMTK_SOURCE:${PATH}
+    export PATH
 
-TMPDIR=/tmp
-export TMPDIR
+    TMPDIR=/tmp
+    export TMPDIR
 
-# Adding 2 System properties to get rid of hard-coded paths:
-# java.library.path = path to required java libraries (needed by swt)
-# anonymizeToolRoot = path to anonymizeTool (to generate logs)
-# the last part adds class paths and starts the anonymizeTool
+    # Adding 2 System properties to get rid of hard-coded paths:
+    # java.library.path = path to required java libraries (needed by swt)
+    # anonymizeToolRoot = path to anonymizeTool (to generate logs)
+    # the last part adds class paths and starts the anonymizeTool
 
-/usr/bin/java  -Djava.library.path=$ANONYMIZER_ROOT/extlibs/jni -DanonymizeToolRoot=$ANONYMIZER_ROOT -cp $ANONYMIZER_ROOT/extlibs/*:$ANONYMIZER_ROOT/bin/ ca.mcgill.mni.bic.AnonymizeTool
+    /usr/bin/java  -Djava.library.path=$ANONYMIZER_ROOT/extlibs/jni -DanonymizeToolRoot=$ANONYMIZER_ROOT -cp $ANONYMIZER_ROOT/extlibs/*:$ANONYMIZER_ROOT/bin/ ca.mcgill.mni.bic.AnonymizeTool
 
 ### Change 3- Including all libraries needed by the anonymizeTool
 
