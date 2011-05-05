@@ -28,7 +28,7 @@ This profile contains :
 
 ### Software from the Montreal LORIS team
 - [dicomSummary](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/dicomSummary.zip),  set of scripts from MNI to process DICOM files
-- [Java Anonymizer (qctool)](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip), java software from MNI
+- [anonymizeTool (qctool)](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/qctool.zip), java software from MNI
 - [MRI scripts](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/mri.bin.tar.gz), used for last part of the pipeline
 - a profile placed in ~/.neurodb/profile and .bictransfer in ~/.bictransfer
 
@@ -43,7 +43,7 @@ This profile contains :
 
 **/data/workstation/library/**: This stores the files after the DICOM listener has processed them from the uploads directory
 
-**/data/incoming/**: This stores the equivalent of DICOMs copied from the workstation to the server. There'll be some duplication of files, but the advantage is that then you have everything that's passed the Java Anonymizer in one place.
+**/data/incoming/**: This stores the equivalent of DICOMs copied from the workstation to the server. There'll be some duplication of files, but the advantage is that then you have everything that's passed the anonymizeTool in one place.
 
 **/data/ndn/bin/**: This stores the CIVET quarantine, which includes all the scripts that are needed for working with the MINCs.
 
@@ -53,7 +53,7 @@ This profile contains :
 
 **/data/workstation/dicomSummary/** : dicomSummary
 
-**/data/workstation/qctool/** : Java Anonymizer
+**/data/workstation/anonymizeTool/** : anonymizeTool
 
 **/data/ndn/bin/mri/** : MRI scripts
 
@@ -94,17 +94,17 @@ PatientID = 888, PatientName = TEST^KEVIN, PateintDoB = 1982-12-14, PatientGende
 
 **The PatientID and PatientName are not anonymized at this stage**
 
-## C) Java Anonymizer (qctool)
+## C) anonymizeTool (qctool)
 
 The file Config.java is the configuration file, it contains database settings (encrypted), rules for the patient name and more.
 
-The Java Anonymizer was set up using the source code so we can easily modify it if necessary and recompile. For instance, the expected headers are hard-coded in various Java Classes but, since DICOM headers are not standardized, the hard-coded values might need to be changed and the Java Anonymizer recompiled (eg. 'PatientsName' vs 'PatientName').
+The anonymizeTool was set up using the source code so we can easily modify it if necessary and recompile. For instance, the expected headers are hard-coded in various Java Classes but, since DICOM headers are not standardized, the hard-coded values might need to be changed and the anonymizeTool recompiled (eg. 'PatientsName' vs 'PatientName').
 
-To start the Java Anonymizer, use this command:
+To start the anonymizeTool, use this command:
 
-`/data/workstation/qctool/qctool`
+`/data/workstation/anonymizeTool/anonymizeTool`
 
-When launched remotely, the Java Anonymizer requires an X Server running so that the applet window can pop-up:
+When launched remotely, the anonymizeTool requires an X Server running so that the applet window can pop-up:
 
 `/data/workstation/qctool/qctool -X`
 
@@ -138,13 +138,13 @@ The data is now anonymized.
 
 logs : /usr/local/qctool/qctool.log
 
-### Java Anonymizer possible problems
+### anonymizeTool possible problems
 
 1-
 
 `Exception in thread "main" java.lang.UnsatisfiedLinkError: no swt-gtk-3555 or swt-gtk in swt.library.path, java.library.path or the jar file`
 
-If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. Those 2 files are referenced by jars inside the Java Anonymizer. They should be placed in /usr/bin/jni. You usually get these files when you get the swt package. The external jar file named swt needs them. [libswt-pi-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-pi-gtk-3555.so) [libswt-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-gtk-3555.so)
+If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. Those 2 files are referenced by jars inside the anonymizeTool. They should be placed in /usr/bin/jni. You usually get these files when you get the swt package. The external jar file named swt needs them. [libswt-pi-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-pi-gtk-3555.so) [libswt-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-gtk-3555.so)
 
 2-
 
@@ -164,7 +164,7 @@ in sendStudy.pl line 6
 
 3- 
 
-Many paths in the Java Anonymizer code are hard-coded and need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location. 
+Many paths in the anonymizeTool code are hard-coded and need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location. 
 
 QcTool.java, line 26
 
@@ -238,7 +238,7 @@ If the scanner doesn't exist 2 outcomes are possible: if the variable $register_
 
 **5-** Using the PatientID check in the database if that candidate exists.
 
-In your profile there is also a function defining the Subject ID. It has to match the PSCID entered using the Java Anonymizer.
+In your profile there is also a function defining the Subject ID. It has to match the PSCID entered using the anonymizeTool.
 This line tells it to take the first 8 letters to find the id using the patient id.
 
 `$subjectID{'PSCID'} =~ s/((\d){8})$//`
