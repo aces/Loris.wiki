@@ -1,4 +1,4 @@
-Background
+### Background
 
 Lets change the anonymizeTool so it doesn't use any hard coded path and doesn't depend on other libraries.
 
@@ -16,15 +16,15 @@ D) config.java
 The software uses many different configuration files and contains hard coded paths.
 
 It starts with a bash file that calls a java process, which in turn calls perl scripts.
-Proposed Changes
+## Proposed Changes
 
 They have been implemented in the branch named "anonymizeTool" in stgeorgn/Loris-QCTool in Github.
-Change 1- New name: anonymizeTool
+### Change 1- New name: anonymizeTool
 
 All scripts, files and classes using the word "qctool" now use "anonymizeTool".
 
 This changes nothing to the software; just rename and replace all qctool.
-Change 2- File : $ANONYMIZER_ROOT/anonymizeTool (previously qctool)
+### Change 2- File : $ANONYMIZER_ROOT/anonymizeTool (previously qctool)
 
 The goal here is to define all paths at this stage and create system variables that can be used at all stages by the software.
 
@@ -76,14 +76,14 @@ export TMPDIR
 
 /usr/bin/java  -Djava.library.path=$ANONYMIZER_ROOT/extlibs/jni -DanonymizeToolRoot=$ANONYMIZER_ROOT -cp $ANONYMIZER_ROOT/extlibs/*:$ANONYMIZER_ROOT/bin/ ca.mcgill.mni.bic.AnonymizeTool
 
-Change 3- Including all libraries needed by the anonymizeTool
+### Change 3- Including all libraries needed by the anonymizeTool
 
 The file $ANONYMIZER_ROOT/extlibs/swt.jar depends on libswt-gtk-3555.so and libswt-pi-gtk-3555.so.
 Let's add these 2 files to $ANONYMIZER_ROOT/extlibs/jni/.
 
     NOTE : Unsure which version of swt the Montreal team is using. swt-M20060921-0945-gtk-linux-x86 seems to be missing.
 
-Change 4- Removing hard-coded paths for logs
+### Change 4- Removing hard-coded paths for logs
 File : AnonymizeTool.java (Previously QcTool.java)
 
  public static void main(String[] args) {
@@ -104,7 +104,7 @@ File : AnonymizeTool.java (Previously QcTool.java)
 
 Change to :
 
-public static void main(String[] args) {
+        public static void main(String[] args) {
         
         String anonymizeToolRoot = System.getProperty("anonymizeToolRoot");
 
@@ -126,7 +126,7 @@ public static void main(String[] args) {
         @SuppressWarnings("unused")
         AnonymizeToolMainWindow mainWindow = new AnonymizeToolMainWindow(tarDb);
         logger.info("Closing AnonymizeTool");
-    }
+         }
 
 File : logconfig.property
 
@@ -136,7 +136,7 @@ Change to :
 
 log4j.appender.R.File=${anonymizeToolRoot}/anonymizeTool.log
 
-Change 5- Removing hard-coded profile
+### Change 5- Removing hard-coded profile
 File : config.java
 
 Let's add the profile name in this configuration file.
@@ -173,7 +173,7 @@ Change to :
                 patientSexField.getText(), "-set", "PatientsBirthDate",
                 patientDoBField.getText().replaceAll("-", "") };
 
-Other suggested developments
+### Other suggested developments
 
     * Reduce to only one configuration file
 
