@@ -176,8 +176,8 @@ This path should be the same in you [JIV viewer settings](https://github.com/ace
 
 * psc
 * mri_scanner
-*mri_protocol
-*mri_scan_type
+* mri_protocol
+* mri_scan_type
 
 _**Input**_
 
