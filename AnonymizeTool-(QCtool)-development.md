@@ -143,14 +143,14 @@ Let's add the profile name in this configuration file.
 
 File : SeriesInfoWidget.java
 
- String[] command = {"updateHeaders.pl", "-verbose", "-database", "-profile", "ibis", "-series", Integer.toString(series.seriesNumber),
+     String[] command = {"updateHeaders.pl", "-verbose", "-database", "-profile", "ibis", "-series",    Integer.toString(series.seriesNumber),
                 "-set", "SeriesDescription", seriesDescriptionField.getText(),
                 series.parentStudy.getPath()};
 
 Change to :
 
-Config config = Config.singleton();
-String[] command = {"updateHeaders.pl", "-verbose", "-database", "-profile", config.profile, "-series", Integer.toString(series.seriesNumber),
+     Config config = Config.singleton();
+     String[] command = {"updateHeaders.pl", "-verbose", "-database", "-profile", config.profile, "-series", Integer.toString(series.seriesNumber),
                 "-set", "SeriesDescription", seriesDescriptionField.getText(),
                 series.parentStudy.getPath()};
 
@@ -166,10 +166,10 @@ Change to :
 
       Config config = Config.singleton();
       String[] command = { "updateHeaders.pl", study.getPath(), "-verbose", "-database", "-profile", config.profile, "-set",
-      "PatientsName", patientNameField.getText(), "-set",
-      "PatientID", patientIdField.getText(), "-set", "PatientsSex",
-      patientSexField.getText(), "-set", "PatientsBirthDate",
-      patientDoBField.getText().replaceAll("-", "") };
+                "PatientsName", patientNameField.getText(), "-set",
+                "PatientID", patientIdField.getText(), "-set", "PatientsSex",
+                patientSexField.getText(), "-set", "PatientsBirthDate",
+                patientDoBField.getText().replaceAll("-", "") };
 
 ### Other suggested developments
 
