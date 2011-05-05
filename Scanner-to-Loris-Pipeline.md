@@ -138,50 +138,11 @@ The data is now anonymized.
 
 logs : /data/workstation/anonymizeTool/anonymizeTool.log
 
-### anonymizeTool possible problems
-
-1-
+### anonymizeTool possible problem
 
 `Exception in thread "main" java.lang.UnsatisfiedLinkError: no swt-gtk-3555 or swt-gtk in swt.library.path, java.library.path or the jar file`
 
 If you get this error, it means you are missing libswt-pi-gtk-3555.so and libswt-gtk-3555.so. These 2 files are referenced by jars inside the anonymizeTool. They should be placed in /usr/bin/jni. You usually get these files when you get the swt package. The external jar file named swt needs them. [libswt-pi-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-pi-gtk-3555.so) [libswt-gtk-3555.so](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiFiles/libswt-gtk-3555.so)
-
-2-
-
-Some profile names are hard-coded in the java code, we had to replace profile ibis with the profile nicolas.
-
-SeriesInfoWidget.java, line 204
-
-`String[] command = {"updateHeaders.pl", "-verbose", "-database", "-profile", "ibis", "-series", Integer.toString(series.seriesNumber)`
-
-StudyInfoWidget.java, line 308
-
-`String[] command = { "updateHeaders.pl", study.getPath(), "-verbose", "-database", "-profile", "ibis", "-set"`
-
-change profile from .bictransfer to right one
-
-in sendStudy.pl line 6
-
-3- 
-
-Many paths in the anonymizeTool code are hard-coded and need to have values changed from /usr/local/qctool to /data/workstation/qctool, if you put your qctool at that location. 
-
-QcTool.java, line 26
-
-logconfig.property,  line 10
-
-qctool, all paths
-
-4-
-
-You also need to change the paths from /usr/local/dicomSummary to /data/workstation/dicomSummary
-
-displaySeries.pl, line 15
-
-displaySeriesInImageJ.pl, line 14
-
-storeStudy.pl, line 20, line 33
-
 
 
 ## C) Workstation to LORIS server
