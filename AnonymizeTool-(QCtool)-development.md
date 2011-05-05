@@ -1,78 +1,192 @@
-Lets change the qctool so it doesn't use any hardcoded path and doesn't depends on other libraries.
+Background
 
-CONFIGUATION FILES USED
+Lets change the anonymizeTool so it doesn't use any hard coded path and doesn't depend on other libraries.
+
+Lets consider $ANONYMIZER_ROOT the path where the anonymizeTool is installed.
+List of configuration files used by the anonymizeTool
 
 A) .bictranfert
+
 B) profile
-C) $qctool_root
+
+C) $ANONYMIZER_ROOT/anonymizeTool (previously qctool)
+
 D) config.java
 
+The software uses many different configuration files and contains hard coded paths.
 
+It starts with a bash file that calls a java process, which in turn calls perl scripts.
+Proposed Changes
 
+They have been implemented in the branch named "anonymizeTool" in stgeorgn/Loris-QCTool in Github.
+Change 1- New name: anonymizeTool
 
+All scripts, files and classes using the word "qctool" now use "anonymizeTool".
 
-1- File : $qctool_root/qctool
+This changes nothing to the software; just rename and replace all qctool.
+Change 2- File : $ANONYMIZER_ROOT/anonymizeTool (previously qctool)
 
-#!/bin/bash
+The goal here is to define all paths at this stage and create system variables that can be used at all stages by the software.
 
+Before changes:
 
+ #!/bin/bash
 
-Change to
+TMPDIR=/usr/tmp
+export TMPDIR
+PATH=/usr/local/qctool/scripts:/usr/local/dicomSummary:/usr/local/dcmtk/bin:${PATH}
+export PATH
 
-`#!/bin/bash`
+/usr/local/java/bin/java -Djava.library.path=/usr/local/qctool/extlibs/swt-M20060921-0945-gtk-linux-x86 \
+-cp /usr/local/qctool/extlibs/mysql-connector-java-5.0.4-bin.jar:/usr/local/qctool/extlibs/swt-M20060921-0945-gtk-linux-x86/swt.jar:/usr/local/qctool/bin \
+ca.mcgill.mni.bic.QcTool
 
-`######################################`
+After changes:
 
-`###       CONFIGURATION PART       ###`
+ #!/bin/bash
 
-`######################################`
+######################################
+###       CONFIGURATION PART       ###
+######################################
 
-`# where is the QCTOOL installed`
+# anonymizeTool location
+ANONYMIZER_ROOT=/data/workstation/anonymizeTool
 
-`QCTOOL_ROOT=/home/nicolas/workspace/qctool`
+# DCMTK source location
+DCMTK_SOURCE=/usr/local/dcmtk/bin
 
-`# where is your DCMTK source`
+# dicomSummary source location
+DICOM_SOURCE=/data/workstation/dicomSummary
 
-`DCMTK_SOURCE=/usr/local/dcmtk/bin`
+#######################################
+### THIS PART SHOULD NOT BE CHANGED ###
+#######################################
 
-`# where is your DicomToolKit source`
+# Adding these path to the environment variables
+PATH=$ANONYMIZER_ROOT/scripts:$DICOM_SOURCE:$DCMTK_SOURCE:${PATH}
+export PATH
 
-`DICOM_SOURCE=/data/workstation/dicomSummary`
+TMPDIR=/tmp
+export TMPDIR
 
-`######################################`
+# Adding 2 System properties to get rid of hard-coded paths:
+# java.library.path = path to required java libraries (needed by swt)
+# anonymizeToolRoot = path to anonymizeTool (to generate logs)
+# the last part adds class paths and starts the anonymizeTool
 
-`### THIS PART SHOULD NOT BE CHANGE ###`
+/usr/bin/java  -Djava.library.path=$ANONYMIZER_ROOT/extlibs/jni -DanonymizeToolRoot=$ANONYMIZER_ROOT -cp $ANONYMIZER_ROOT/extlibs/*:$ANONYMIZER_ROOT/bin/ ca.mcgill.mni.bic.AnonymizeTool
 
-`######################################`
+Change 3- Including all libraries needed by the anonymizeTool
 
-`#library that will be needed by perl`
+The file $ANONYMIZER_ROOT/extlibs/swt.jar depends on libswt-gtk-3555.so and libswt-pi-gtk-3555.so.
+Let's add these 2 files to $ANONYMIZER_ROOT/extlibs/jni/.
 
-`PATH=$QCTOOL_ROOT/scripts:$DICOM_SOURCE:$DCMTK_SOURCE:${PATH}`
+    NOTE : Unsure which version of swt the Montreal team is using. swt-M20060921-0945-gtk-linux-x86 seems to be missing.
 
-`export PATH`
+Change 4- Removing hard-coded paths for logs
+File : AnonymizeTool.java (Previously QcTool.java)
 
-`TMPDIR=/tmp`
+ public static void main(String[] args) {
+        PropertyConfigurator.configure("/usr/local/qctool/logconfig.property");
 
-`export TMPDIR`
+        logger.info("Starting QcTool");
+        
+        logger.debug("Environment: \n" + System.getenv());
+        
+        logger.debug("Creating TarchiveDatabase");
+        tarDb = new TarchiveDatabase();
+        
+        logger.debug("Starting main window");
+        @SuppressWarnings("unused")
+        QcToolMainWindow mainWindow = new QcToolMainWindow(tarDb);
+        logger.info("Closing QcTool");
+    }
 
-`# Adding 2 System properties, `
+Change to :
 
-`# java.library.path is needed by the swt to find 2 files it needs`
+public static void main(String[] args) {
+        
+        String anonymizeToolRoot = System.getProperty("anonymizeToolRoot");
 
-`# qcToolRoot will be used by the log configurator to make it dynamic`
+        if(anonymizeToolRoot != null){
+            PropertyConfigurator.configure(anonymizeToolRoot+"/logconfig.property");
+        }
+        else{
+            PropertyConfigurator.configure("/usr/local/anonymizeTool/logconfig.property");
+        }
 
-`# the last part reference the needed classpaths and start the qctool`
+        logger.info("Starting AnonymizeTool");
+        
+        logger.debug("Environment: \n" + System.getenv());
+        
+        logger.debug("Creating TarchiveDatabase");
+        tarDb = new TarchiveDatabase();
+        
+        logger.debug("Starting main window");
+        @SuppressWarnings("unused")
+        AnonymizeToolMainWindow mainWindow = new AnonymizeToolMainWindow(tarDb);
+        logger.info("Closing AnonymizeTool");
+    }
 
-`/usr/bin/java  -Djava.library.path=$QCTOOL_ROOT/extlibs/jni -DqcToolRoot=$QCTOOL_ROOT -cp $QCTOOL_ROOT/extlibs/*:$QCTOOL_ROOT/bin/ ca.mcgill.mni.bic.QcTool`
+File : logconfig.property
 
- 
+ log4j.appender.R.File=/Users/STLIBIS/qctool.log
 
+Change to :
 
+log4j.appender.R.File=${anonymizeToolRoot}/anonymizeTool.log
 
+Change 5- Removing hard-coded profile
+File : config.java
 
+Let's add the profile name in this configuration file.
 
-TO DO
+ public String profile = "your_profile_name";
 
-take off all qctool (change name)
-( make more simple configuration file (should be 1 file)
-problem with perl
+File : SeriesInfoWidget.java
+
+ String[] command = {"updateHeaders.pl", "-verbose", "-database", "-profile", "ibis", "-series", Integer.toString(series.seriesNumber),
+                "-set", "SeriesDescription", seriesDescriptionField.getText(),
+                series.parentStudy.getPath()};
+
+Change to :
+
+Config config = Config.singleton();
+String[] command = {"updateHeaders.pl", "-verbose", "-database", "-profile", config.profile, "-series", Integer.toString(series.seriesNumber),
+                "-set", "SeriesDescription", seriesDescriptionField.getText(),
+                series.parentStudy.getPath()};
+
+File : StudyInfoWidget.java
+
+ String[] command = { "updateHeaders.pl", study.getPath(), "-verbose", "-database", "-profile", "ibis", "-set",
+                "PatientsName", patientNameField.getText(), "-set",
+                "PatientID", patientIdField.getText(), "-set", "PatientsSex",
+                patientSexField.getText(), "-set", "PatientsBirthDate",
+                patientDoBField.getText().replaceAll("-", "") };
+
+Change to :
+
+ Config config = Config.singleton();
+ String[] command = { "updateHeaders.pl", study.getPath(), "-verbose", "-database", "-profile", config.profile, "-set",
+                "PatientsName", patientNameField.getText(), "-set",
+                "PatientID", patientIdField.getText(), "-set", "PatientsSex",
+                patientSexField.getText(), "-set", "PatientsBirthDate",
+                patientDoBField.getText().replaceAll("-", "") };
+
+Other suggested developments
+
+    * Reduce to only one configuration file
+
+For example the .bictranfer is not needed and could be put in the profile.
+
+BASH script could transfer variables to Java and Java to Perl.
+
+Using an xml file for the java configuration is another option.
+
+    * Remove hard-coded paths to libraries in Perl scripts located in $ANONYMIZER_ROOT/scripts.
+
+These paths are not needed since they are exported in $ANONYMIZER_ROOT/anonymizeTool.
+
+However, while using eclipse these paths need to be defined somewhere.
+
+    * Clean tool code, not all classes, files and scripts are needed
