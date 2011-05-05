@@ -86,7 +86,7 @@ Let's add these 2 files to $ANONYMIZER_ROOT/extlibs/jni/.
 ### Change 4- Removing hard-coded paths for logs
 File : AnonymizeTool.java (Previously QcTool.java)
 
- public static void main(String[] args) {
+        public static void main(String[] args) {
         PropertyConfigurator.configure("/usr/local/qctool/logconfig.property");
 
         logger.info("Starting QcTool");
@@ -100,7 +100,7 @@ File : AnonymizeTool.java (Previously QcTool.java)
         @SuppressWarnings("unused")
         QcToolMainWindow mainWindow = new QcToolMainWindow(tarDb);
         logger.info("Closing QcTool");
-    }
+        }
 
 Change to :
 
