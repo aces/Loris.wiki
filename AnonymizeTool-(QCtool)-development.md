@@ -30,14 +30,14 @@ The goal here is to define all paths at this stage and create system variables t
 
 Before changes:
 
- #!/bin/bash
+     #!/bin/bash
 
-TMPDIR=/usr/tmp
-export TMPDIR
-PATH=/usr/local/qctool/scripts:/usr/local/dicomSummary:/usr/local/dcmtk/bin:${PATH}
-export PATH
+     TMPDIR=/usr/tmp
+     export TMPDIR
+     PATH=/usr/local/qctool/scripts:/usr/local/dicomSummary:/usr/local/dcmtk/bin:${PATH}
+     export PATH
 
-/usr/local/java/bin/java -Djava.library.path=/usr/local/qctool/extlibs/swt-M20060921-0945-gtk-linux-x86 \
+     /usr/local/java/bin/java -Djava.library.path=/usr/local/qctool/extlibs/swt-M20060921-0945-gtk-linux-x86 \
 -cp /usr/local/qctool/extlibs/mysql-connector-java-5.0.4-bin.jar:/usr/local/qctool/extlibs/swt-M20060921-0945-gtk-linux-x86/swt.jar:/usr/local/qctool/bin \
 ca.mcgill.mni.bic.QcTool
 
