@@ -305,6 +305,8 @@ then in the profile you can set accepted protocols
 
 **To change value of a Header**
 
+header (0010,0010)
+
 dcmodify -m "(0010,0010)=newValue" dcmfile.dcm
 
 ### CentOS install
