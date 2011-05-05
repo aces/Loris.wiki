@@ -10,6 +10,8 @@ make sure that the pics and jiv files can be found
 
 `<imagePath>/data/ndn/data</imagePath>`
 
+This path should be the same as $data_dir which is set in your profile.
+
 ## 2- show_jiv function
 
 file : loris_path/project/templates/mri_browser_volume_list.tpl
