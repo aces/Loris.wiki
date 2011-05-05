@@ -156,7 +156,7 @@ String[] command = {"updateHeaders.pl", "-verbose", "-database", "-profile", con
 
 File : StudyInfoWidget.java
 
- String[] command = { "updateHeaders.pl", study.getPath(), "-verbose", "-database", "-profile", "ibis", "-set",
+      String[] command = { "updateHeaders.pl", study.getPath(), "-verbose", "-database", "-profile", "ibis", "-set",
                 "PatientsName", patientNameField.getText(), "-set",
                 "PatientID", patientIdField.getText(), "-set", "PatientsSex",
                 patientSexField.getText(), "-set", "PatientsBirthDate",
@@ -164,12 +164,12 @@ File : StudyInfoWidget.java
 
 Change to :
 
- Config config = Config.singleton();
- String[] command = { "updateHeaders.pl", study.getPath(), "-verbose", "-database", "-profile", config.profile, "-set",
-                "PatientsName", patientNameField.getText(), "-set",
-                "PatientID", patientIdField.getText(), "-set", "PatientsSex",
-                patientSexField.getText(), "-set", "PatientsBirthDate",
-                patientDoBField.getText().replaceAll("-", "") };
+      Config config = Config.singleton();
+      String[] command = { "updateHeaders.pl", study.getPath(), "-verbose", "-database", "-profile", config.profile, "-set",
+      "PatientsName", patientNameField.getText(), "-set",
+      "PatientID", patientIdField.getText(), "-set", "PatientsSex",
+      patientSexField.getText(), "-set", "PatientsBirthDate",
+      patientDoBField.getText().replaceAll("-", "") };
 
 ### Other suggested developments
 
