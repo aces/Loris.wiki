@@ -50,36 +50,38 @@ Chosen rule = siteAbbrev + 4 digits (example : K0001)
 
 'generation' can be one of two choices : sequential or user
 
-sequential : the id is automatically generated. for the PSCID and CandID.
+**sequential** : the id is automatically generated. for the PSCID and CandID.
 
-user : the user is prompted to enter the value that must follow the defined rules.
-CandID
+**user** : the user is prompted to enter the value that must follow the defined rules.
+
+## CandID
 
 The CandID is a random 6-digit number generated in Candidate.class.inc (example : 990776).
-Candidate.class.inc
 
-define('CANDIDATE_MIN_CANDID', 100000);
-define('CANDIDATE_MAX_CANDID', 999999);
+### Candidate.class.inc
 
- function _generateCandID()
-{
-    // get a database connection
-    $db =& Database::singleton();
-    if(PEAR::isError($db)) {
+     define('CANDIDATE_MIN_CANDID', 100000);
+     define('CANDIDATE_MAX_CANDID', 999999);
+
+      function _generateCandID()
+     {
+        // get a database connection
+        $db =& Database::singleton();
+        if(PEAR::isError($db)) {
         return $db;
-    }
+        } 
 
-    // generate a candidate id
-    $candID = rand(CANDIDATE_MIN_CANDID, CANDIDATE_MAX_CANDID);
+        // generate a candidate id
+        $candID = rand(CANDIDATE_MIN_CANDID, CANDIDATE_MAX_CANDID);
 
-    // make sure the cand id is not used
-    while($db->pselectOne("SELECT count(CandID) FROM candidate WHERE CandID=:CandID", array(":CandID" => $candID)) > 0) {
+        // make sure the cand id is not used
+        while($db->pselectOne("SELECT count(CandID) FROM candidate WHERE CandID=:CandID", array(":CandID" => $candID)) > 0) {
         // pick a new candidate id
         $candID = rand(CANDIDATE_MIN_CANDID, CANDIDATE_MAX_CANDID);
-    }
+        }
 
-    return $candID;
-}
+        return $candID;
+     }
 
 Visit Label
 
