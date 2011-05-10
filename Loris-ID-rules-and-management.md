@@ -2,23 +2,27 @@
 
 Each candidate scan is identified by 2 ID and 1 visit label.
 
-PSCID == Patient ID : unique identifier, site-specific
+**PSCID == Patient ID** : unique identifier, site-specific
 
-CandID == DCCID : unique identifier generated at the data centre level
+**CandID == DCCID** : unique identifier generated at the data centre level
 
-Visit label : used to differentiate between the various visits a patient can be subjected to
-Rules Chosen for the FASD project
+**Visit label** : used to differentiate between the various visits a patient can be subjected to
 
-1- The PSCID must start by the letter K followed by 4 digits (example : K0001)
+### Rules Chosen for the FASD project
 
-2 - The CandID must be 6 random digits (example : 990776)
+1- The **PSCID** must start by the letter K followed by 4 digits (example : K0001)
 
-3 - The Visit label must start by the letter V followed by 2 digits (example : V01)
-A) Generation of IDs using Loris Interface
+2 - The **CandID** must be 6 random digits (example : 990776)
+
+3 - The **Visit label** must start by the letter V followed by 2 digits (example : V01)
+
+# A) Generation of IDs using Loris Interface
 
 The generation of these IDs are defined in config.xml and the psc table.
-PSCID
-psc table
+
+## PSCID
+
+### psc table
 
 The table named : psc has information about the siteID.
 
@@ -28,7 +32,7 @@ In this example : K, that will be used to create PSCID (K0001)
 
 psc table example :
 
-(`CenterID`, `Name`, `PSCArea`, `Address`, `City`,   `StateID`, `ZIP`, `Phone1`, `Phone2`, `Contact1`, `Contact2`, `Alias`,   `MRI_alias`, `Account`, `Study_site`) VALUES
+     (`CenterID`, `Name`, `PSCArea`, `Address`, `City`,   `StateID`, `ZIP`, `Phone1`, `Phone2`, `Contact1`, `Contact2`, `Alias`,   `MRI_alias`, `Account`, `Study_site`) VALUES
 (1, 'kington', 'BC', '', 'Vancouver', 0, '', '', '', '', '', 'K', 'K', '', 'Y');
 
 config.xml
