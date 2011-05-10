@@ -161,18 +161,20 @@ The visit Label is used at STEP 6 of the tarchiveLoader to find the session. If 
 
      $query = "INSERT INTO session SET CandID=".$dbh->quote($subjectIDref->{'CandID'}).",  Visit_label=".$dbh->quote($subjectIDref->{'visitLabel'}).",
 
-     CenterID=$centerID, VisitNo=$newVisitNo, Current_stage='Not Started', Scan_done='Y', Submitted='N', SubprojectID=".$dbh->quote($objective);
+     CenterID=$centerID, VisitNo=$newVisitNo, Current_stage='Not Started', Scan_done='Y', Submitted='N', 
+      SubprojectID=".$dbh->quote($objective);
 
 example :
 
-     INSERT INTO session SET CandID='990776', Visit_label='4', CenterID=1, VisitNo=7, Current_stage='Not   Started', Scan_done='Y', Submitted='N', SubprojectID='1'
+     INSERT INTO session SET CandID='990776', Visit_label='4', CenterID=1, VisitNo=7, Current_stage='Not 
+     Started', Scan_done='Y', Submitted='N', SubprojectID='1'
 
 ## Questions
 
-1- Why is PSCID blank in the session table?
+**1- Why is PSCID blank in the session table?**
 
-2 - In the anonymizeTool the patientID is not checked though it is inserted later in candidate table
+**2 - In the anonymizeTool the patientID is not checked though it is inserted later in candidate table**
 
-3 - In the pipeline, why do patient ID and patientName have redundant information (ex: K0000)
+**3 - In the pipeline, why do patient ID and patientName have redundant information (ex: K0000)**
 
-4- The CandID entered in the Patient Name is not checked neither is it really used in the pipeline
+**4- The CandID entered in the Patient Name is not checked neither is it really used in the pipeline**
