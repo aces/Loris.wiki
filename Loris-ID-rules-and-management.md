@@ -18,7 +18,7 @@ Each candidate scan is identified by 2 ID and 1 visit label.
 
 # A) Generation of IDs using Loris Interface
 
-The generation of these IDs are defined in config.xml and the psc table.
+The generation of these IDs are defined in **config.xml** and the **psc** table.
 
 ## PSCID
 
