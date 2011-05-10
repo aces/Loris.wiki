@@ -1,4 +1,4 @@
-# Background
+## Background
 
 Lets change the anonymizeTool so it doesn't use any hard coded path and doesn't depend on other libraries.
 
