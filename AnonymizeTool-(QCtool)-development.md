@@ -16,6 +16,9 @@ D) config.java
 The software uses many different configuration files and contains hard coded paths.
 
 It starts with a bash file that calls a java process, which in turn calls perl scripts.
+
+more information on the ID rules can be found [here](https://github.com/aces/Loris-Trunk/wiki/Loris-ID-rules-and-management).
+
 # Proposed Changes
 
 They have been implemented in the branch named "anonymizeTool" in stgeorgn/Loris-QCTool in Github.
