@@ -83,9 +83,9 @@ The CandID is a random 6-digit number generated in Candidate.class.inc (example 
         return $candID;
      }
 
-Visit Label
+## Visit Label
 
- <visitLabel subprojectID="1">
+        <visitLabel subprojectID="1">
             <generation>?????</generation>
             <regex>/^V[0-9]{2}$/i</regex>
             <suggest>V%value%</suggest>
@@ -101,11 +101,13 @@ Visit Label
 
 'generation' can be one of two choices : sequential or user
 
-sequential : The visit label is set with static values (item values).
+**sequential** : The visit label is set with static values (item values).
 
-user : the user is prompted to enter the value that must follow the defined regex rule and length.
-B) Generation of IDs using the pipeline
-AnonymizeTool
+**user** : the user is prompted to enter the value that must follow the defined regex rule and length.
+
+# B) Generation of IDs using the pipeline
+
+## AnonymizeTool
 
 The AnonymizeTool will check that the patient Name provided is correct based on regex rules located in file Config.java.
 
@@ -113,15 +115,15 @@ Current Rule:
 
 The first letter must be K.
 
-public String centerNames= "K";
+     public String centerNames= "K";
 
 followed by 4 digits, then a 6-digit CandID, and a 3-digit visit label.
 
- private String[] patientNameRegexps = {
+      private String[] patientNameRegexps = {
 			centerNames + "[0-9]{4}_[0-9]{6}_V[0-9]{2}"};
 
-!!! However, it never checkes that the CandID actually match the PSCID in the database!!!
-tarchiveLoader script
+**!!! However, it never checkes that the CandID actually match the PSCID in the database!!!**
+**tarchiveLoader script**
 
 The script calls the profile (e.g. ./neurodb/nicolas). The method getSubjectIDs (see below) gets the Patient ID and Patient Name from the tarchive table.
 
