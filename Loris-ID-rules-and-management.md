@@ -128,7 +128,7 @@ followed by 4 digits, then a 6-digit CandID, and a 3-digit visit label.
 
 The script calls the profile (e.g. ./neurodb/nicolas). The method getSubjectIDs (see below) gets the Patient ID and Patient Name from the tarchive table.
 
-It extracts the visit label from the patient Name (!!! Changed !!!).
+It extracts the visit label from the patient Name (**!!! Changed !!!**).
 
     sub getSubjectIDs {
     my ($patientName, $patientID, $scannerID, $dbhr) = @_;
