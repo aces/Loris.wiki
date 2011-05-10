@@ -160,9 +160,11 @@ It extracts the visit label from the patient Name (**!!! Changed !!!**).
 The visit Label is used at STEP 6 of the tarchiveLoader to find the session. If no session with this visit label exists, it will create a new session:
 
      $query = "INSERT INTO session SET CandID=".$dbh->quote($subjectIDref->{'CandID'}).",  Visit_label=".$dbh->quote($subjectIDref->{'visitLabel'}).",
-CenterID=$centerID, VisitNo=$newVisitNo, Current_stage='Not Started', Scan_done='Y', Submitted='N', SubprojectID=".$dbh->quote($objective);
+
+     CenterID=$centerID, VisitNo=$newVisitNo, Current_stage='Not Started', Scan_done='Y', Submitted='N', SubprojectID=".$dbh->quote($objective);
 
 example :
+
      INSERT INTO session SET CandID='990776', Visit_label='4', CenterID=1, VisitNo=7, Current_stage='Not   Started', Scan_done='Y', Submitted='N', SubprojectID='1'
 
 ## Questions
