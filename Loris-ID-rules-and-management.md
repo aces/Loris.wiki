@@ -24,11 +24,11 @@ The generation of these IDs are defined in config.xml and the psc table.
 
 ### psc table
 
-The table named : psc has information about the siteID.
+The table named : **psc** has information about the siteID.
 
 The fields : Alias and MRI_alias represent the first part of the PSCID.
 
-In this example : K, that will be used to create PSCID (K0001)
+In this example : **K**, that will be used to create PSCID (**K**0001)
 
 psc table example :
 
@@ -38,7 +38,7 @@ psc table example :
 
 ### config.xml
 
-Chosen rule = siteAbbrev + 4 digits (example : K0001)
+Chosen rule = siteAbbrev + 4 digits (example : K**0001**)
 
       <PSCID>
           <generation>?????</generation>
