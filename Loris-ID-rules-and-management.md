@@ -123,13 +123,14 @@ followed by 4 digits, then a 6-digit CandID, and a 3-digit visit label.
 			centerNames + "[0-9]{4}_[0-9]{6}_V[0-9]{2}"};
 
 **!!! However, it never checkes that the CandID actually match the PSCID in the database!!!**
-**tarchiveLoader script**
+
+## tarchiveLoader script
 
 The script calls the profile (e.g. ./neurodb/nicolas). The method getSubjectIDs (see below) gets the Patient ID and Patient Name from the tarchive table.
 
 It extracts the visit label from the patient Name (!!! Changed !!!).
 
- sub getSubjectIDs {
+    sub getSubjectIDs {
     my ($patientName, $patientID, $scannerID, $dbhr) = @_;
     my %subjectID;
     
@@ -154,17 +155,17 @@ It extracts the visit label from the patient Name (!!! Changed !!!).
     # $subjectID{'subprojectID'} = NeuroDB::MRI::getObjective(\$subjectID, $dbhr);
     
     return \%subjectID;
-}
+    }
 
 The visit Label is used at STEP 6 of the tarchiveLoader to find the session. If no session with this visit label exists, it will create a new session:
 
-$query = "INSERT INTO session SET CandID=".$dbh->quote($subjectIDref->{'CandID'}).", Visit_label=".$dbh->quote($subjectIDref->{'visitLabel'}).",
+     $query = "INSERT INTO session SET CandID=".$dbh->quote($subjectIDref->{'CandID'}).",  Visit_label=".$dbh->quote($subjectIDref->{'visitLabel'}).",
 CenterID=$centerID, VisitNo=$newVisitNo, Current_stage='Not Started', Scan_done='Y', Submitted='N', SubprojectID=".$dbh->quote($objective);
 
 example :
- INSERT INTO session SET CandID='990776', Visit_label='4', CenterID=1, VisitNo=7, Current_stage='Not Started', Scan_done='Y', Submitted='N', SubprojectID='1'
+     INSERT INTO session SET CandID='990776', Visit_label='4', CenterID=1, VisitNo=7, Current_stage='Not   Started', Scan_done='Y', Submitted='N', SubprojectID='1'
 
-Questions
+## Questions
 
 1- Why is PSCID blank in the session table?
 
