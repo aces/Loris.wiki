@@ -1,4 +1,4 @@
-# ID definitions
+## ID definitions
 
 Each candidate scan is identified by 2 ID and 1 visit label.
 
