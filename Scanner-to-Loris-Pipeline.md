@@ -18,6 +18,8 @@ This profile contains :
 2. Tarchiveloader settings
 3. Custom settings 
 
+more information regarding ID rules can be found [here](https://github.com/aces/Loris-Trunk/wiki/Loris-ID-rules-and-management).
+
 ## Required software and libraries
 ### Software to be downloaded
 - java with the swt package and mysql jdbc drivers
