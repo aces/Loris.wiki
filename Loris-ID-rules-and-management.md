@@ -32,20 +32,21 @@ In this example : K, that will be used to create PSCID (K0001)
 
 psc table example :
 
-     (`CenterID`, `Name`, `PSCArea`, `Address`, `City`,   `StateID`, `ZIP`, `Phone1`, `Phone2`, `Contact1`, `Contact2`, `Alias`,   `MRI_alias`, `Account`, `Study_site`) VALUES
-(1, 'kington', 'BC', '', 'Vancouver', 0, '', '', '', '', '', 'K', 'K', '', 'Y');
+     (`CenterID`, `Name`, `PSCArea`, `Address`, `City`,   `StateID`, `ZIP`, `Phone1`, `Phone2`, `Contact1`, 
+     `Contact2`, `Alias`,   `MRI_alias`, `Account`, `Study_site`) VALUES
+     (1, 'kington', 'BC', '', 'Vancouver', 0, '', '', '', '', '', 'K', 'K', '', 'Y');
 
-config.xml
+### config.xml
 
 Chosen rule = siteAbbrev + 4 digits (example : K0001)
 
- <PSCID>
-        <generation>?????</generation>
-        <structure>
-        <seq type="siteAbbrev"/>
-        <seq type="numeric" length="4"/>
-        </structure>
-</PSCID>
+      <PSCID>
+          <generation>?????</generation>
+          <structure>
+          <seq type="siteAbbrev"/>
+          <seq type="numeric" length="4"/>
+          </structure>
+      </PSCID>
 
 'generation' can be one of two choices : sequential or user
 
