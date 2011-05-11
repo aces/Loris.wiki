@@ -34,7 +34,7 @@ psc table example :
 
      (`CenterID`, `Name`, `PSCArea`, `Address`, `City`,   `StateID`, `ZIP`, `Phone1`, `Phone2`, `Contact1`, 
      `Contact2`, `Alias`,   `MRI_alias`, `Account`, `Study_site`) VALUES
-     (1, 'kington', 'BC', '', 'Vancouver', 0, '', '', '', '', '', 'K', 'K', '', 'Y');
+     (1, 'kingston', 'BC', '', 'Vancouver', 0, '', '', '', '', '', 'K', 'K', '', 'Y');
 
 ### config.xml
 
