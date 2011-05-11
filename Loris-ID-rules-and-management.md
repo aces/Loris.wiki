@@ -174,7 +174,7 @@ example :
 
 **1- Why is PSCID blank in the session table?**
 
-**2 - In the anonymizeTool the patientID is not checked though it is inserted later in candidate table**
+**2 - In the anonymizeTool the patientID is not checked though it is inserted later in the candidate table**
 
 **3 - In the pipeline, why do patient ID and patientName have redundant information (ex: K0000)**
 
