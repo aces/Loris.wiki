@@ -8,9 +8,19 @@ Each candidate scan is identified by 2 ID and 1 visit label.
 
 **Visit label** : used to differentiate between the various visits a patient can be subjected to
 
-# Rules Chosen for one center in the FASD project
+# Rules Chosen for the FASD project
 
-1- The **PSCID** must start by the letter K followed by 4 digits (example : K0001)
+1- The **PSCID** must start with the center-specific letter followed by 4 digits (examples below)
+
+K0001, Queen's University, Kingston, Ontario
+
+E0001, University of Alberta, Edmonton, Alberta
+
+W0001, Manitoba FASD Centre, Winnipeg, Manitoba
+
+C0001, Children's Hospital of Eastern Ontario (CHEO), Ottawa, Ontario
+
+L0001, Lakeland Centre for FASD, Cold Lake, Alberta
 
 2 - The **CandID** must be 6 random digits (example : 990776)
 
