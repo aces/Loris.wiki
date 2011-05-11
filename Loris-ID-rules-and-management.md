@@ -8,7 +8,7 @@ Each candidate scan is identified by 2 ID and 1 visit label.
 
 **Visit label** : used to differentiate between the various visits a patient can be subjected to
 
-# Rules Chosen for the FASD project
+# Rules Chosen for one center in the FASD project
 
 1- The **PSCID** must start by the letter K followed by 4 digits (example : K0001)
 
