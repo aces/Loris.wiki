@@ -197,6 +197,10 @@ tarchiveLoader is the main script where all file processing happens.
 
 **2-** Checks the center name and centerID (**table psc**)
 
+example : 
+
+`SELECT CenterID, Alias, MRI_alias FROM psc WHERE mri_alias <> '' LIMIT 0 , 30`
+
 **3-**  Checks the scanner (**table mri_scanner**)
 
 ` if ($register_new) { $scanner_id = registerScanner($manufacturer, $model, $serialNumber, $softwareVersion, $centerID, $dbhr) unless $scanner_id };`
