@@ -229,6 +229,8 @@ If settings enable creation of new candidate and candidate does not exist, creat
 
 `my $acquisitionProtocol = &NeuroDB::MRI::identify_scan_db($center_name, $subjectIDsref->{'subprojectID'}, \$file, \$dbh);`
 
+The header values found in the **tarchive** table are compared to the value range set in the **mri_protocol** table. The tr, te, ti, slice thickness, etc can be check. If all values are in the correct range the scan_type field is return and we can find the mri_scan_type.
+
 The acquisitionProtocol must be set to something that exists in the mri_scan_type table.
 
 Accepted protocols are also set in the profile:
