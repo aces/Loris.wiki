@@ -22,6 +22,8 @@ C0001, Children's Hospital of Eastern Ontario (CHEO), Ottawa, Ontario
 
 L0001, Lakeland Centre for FASD, Cold Lake, Alberta
 
+V0001, BC Children's and Women's Hospital, Vancouver, British Columbia 
+
 2 - The **CandID** must be 6 random digits (example : 990776)
 
 3 - The **Visit label** must start by the letter V followed by 2 digits (example : V01)
