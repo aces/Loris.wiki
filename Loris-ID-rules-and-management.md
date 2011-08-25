@@ -67,7 +67,7 @@ Chosen rule = siteAbbrev + 4 digits (example : K**0001**)
 * alphanumeric: any alphabetic or numeric character
 * numeric: any numeric character
 * static: any static string, such as <seq type="static">foo</seq> will require that the string "foo" is there
-* set: If there's a | in it, it will be a | delimited list of options, otherwise a bunch of single character options. So <seq type="set">foo|bar</seq> needs to be either foo or bar, while <seq type="set">abc</seq> needs to be a, b, or c.
+* set: If there's a | in it, it will be a | delimited list of options, otherwise a bunch of single character options. So <seq type="set">foo|bar</seq> needs to be either foo or bar, while <seq type="set">abc</seq> needs to be a, b, or c.  For the NeuroDevNet project we used <seq type="set">KEWCLV</seq>.
 
 
 'generation' can be one of two choices : sequential or user
