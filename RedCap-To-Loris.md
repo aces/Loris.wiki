@@ -1,3 +1,5 @@
+#### *New -- at bottom* : Extracting list of locked tables from REDCap
+
 ### Building the form
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/1.jpg?raw=true)
 ### Populating the form with data
@@ -20,7 +22,7 @@ Once tables are locked in REDCap, their data is ready for export and import into
 1. Get cookies : <BR>
 curl --dump-header REDCap_Alberta_header.txt --data "username=MyUsername&password=MyPassword&redcap_login_a38us_09i85=&submitted=1" https://cric.med.ualberta.ca/neurodevnet/index.php
 
-2. Get csv table of locked/unlocked records  &nbsp; for Project id 30 : FASD_copy <BR>
+2. Get csv table of locked/unlocked records  &nbsp; e.g. for Project id 30 : FASD_copy <BR>
 curl --cookie REDCap_Alberta_header.txt "https://cric.med.ualberta.ca/neurodevnet/redcap_v4.3.3/Locking/esign_locking_management.php?pid=30&csv" >REDCap_Alberta_FASD-copy_Locking_read.csv
 
 3. Parse & filter the output file into a list of only the table names registered as Locked.  <BR>
@@ -38,4 +40,4 @@ curl --user NDNUsername:NDNPassword --dump-header REDCap_chibi_header.txt --data
 2. Get csv table of locked/unlocked records  &nbsp; e.g. for Project id 2 : Example Database (Longitudinal) <BR>
 curl --user NDNUsername:NDNPassword  --cookie REDCap_chibi_header.txt "http://nd-vs-05.chibi.ubc.ca/list/redcap/redcap_v4.2.1/Locking/esign_locking_management.php?pid=2&csv" >REDCap_chibi_Locking_read.csv
 
-3. Extracting locked tables : see # 3 above. 
+3. Extracting list of locked tables : see # 3 above. 
