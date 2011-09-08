@@ -15,8 +15,9 @@ Data entry must be complete
 Administration : None, Partial, All  (we can choose what we want)
 validity : If you doubt the data you can use that field
 
-### Extracting names of Locked Tables from REDCap : 
-Once tables are locked in REDCap, their data is ready for export and import into LORIS.
+### Extracting List of Locked Tables from REDCap : 
+Once tables are locked in REDCap, their data is ready for export and import into LORIS.<br>
+Here's how to generate a list of which tables in REDCap are already locked. 
 
 #### From "Public" NDN REDCap on cric.med.alberta.ca 
 1. Get cookies : <BR>
