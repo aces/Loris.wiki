@@ -37,12 +37,12 @@ curl --dump-header REDCap_Alberta_header.txt --data "username=MyUsername&passwor
 2. Get csv table of locked/unlocked records  &nbsp; e.g. for Project id 30 : FASD_copy <BR>
 curl --cookie REDCap_Alberta_header.txt "https://cric.med.ualberta.ca/neurodevnet/redcap_v4.3.3/Locking/esign_locking_management.php?pid=30&csv" >REDCap_Alberta_FASD-copy_Locking_read.csv
 
-3. Parse and filter the output file into a csv file of candidate && instrument pairs for which the data record is Locked.  Note: output file will be in .csv format, consisting of "candidate,instrument" pairs <BR>
-This assumes that no candidate will ever have 2 records of the same instrument, e.g. on 2 separate visits as in common in IBIS or other multi-visit studies. 
+3. Parse and filter the output file into a csv file of candidate && instrument pairs for which the data record is Locked.<br>
+Note: output file will be in .csv format, consisting of "candidate,instrument" pairs <BR>
+*This assumes that no candidate will ever have 2 records of the same instrument, e.g. on 2 separate visits as in common in IBIS or other multi-visit studies. *
 e.g for FASD-copy : test,Demographics (there's just one locked record) <BR>
 If awk is available, use :  <BR>
 cat REDCap_Alberta_FASD-copy_Locking_read.csv | awk -F, '{if ($3 && NR>1) print $1","$2}'  > REDCap_FASD-copy_Locked_Records.csv
-Note output 
 
 Note: The cric/Alberta server may require submitted=1, likely due to different versions of REDCap installed here.   <BR>
 chibi at UBC, however, has a second layer of security (the neurodevnet group login) 
