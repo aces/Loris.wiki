@@ -45,9 +45,9 @@ cat REDCap_Alberta_FASD-copy_Locking_read.csv | awk -F, '{if ($3 && NR>1) print 
 e.g for FASD-copy : "test,Demographics" (there's just one locked record) <BR>
 Note: output file will be in .csv format, consisting of "candidate,instrument" pairs <BR>
 
-Note: The cric/Alberta server may require submitted=1, likely due to different versions of REDCap installed here.
+Note: The cric/Alberta server may require submitted=1, likely due to different versions of REDCap installed here.<BR>
+Note from Elodie: I do not require submitted=1 to get the cookies from the index page. It might be a setting specific to the MNI server.   
 
-Note from Elodie: I do not require submitted=1 to get the cookies from the index page. It might be a setting specific to the MNI server.   <BR>
 chibi at UBC, however, has a second layer of security (the neurodevnet group login) 
 
 #### From "Sandbox" REDCap on chibi/UBC 
