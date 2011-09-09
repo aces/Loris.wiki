@@ -1,5 +1,11 @@
 #### *New -- at bottom* : Extracting list of locked tables from REDCap
 
+### REDCap :: LORIS terminology
+Table  == One Record of one subject's data on one instrument, at one timepoint (visit)<br>
+Record == PSCID (unique subject/participant)<br>
+Form   == Instrument (E.g. Demographics)<br>
+Event  == Visit / timepoint <br>
+
 ### Building the form
 ![form](https://github.com/stgeorgn/Loris-Trunk/blob/master/docs/wikiImages/1.jpg?raw=true)
 ### Populating the form with data
@@ -16,9 +22,14 @@ Administration : None, Partial, All  (we can choose what we want)
 validity : If you doubt the data you can use that field
 
 ### Extracting List of Locked Tables from REDCap : 
-Once tables are locked in REDCap, their data is ready for export and then import into LORIS.<br>
-Here's how to generate a list of which tables in REDCap are already locked. 
+Once a given participant's instrument data is finalized and locked, the data is ready for export and then import into LORIS.<br> 
 
+Side note on terminology [ please also see Terminology at the top of this page ]  
+In REDCap, one participant's instrument data is known  as a "table".  <BR>
+In LORIS it would be called a single record in a table, specifically: a candidate-visit (timepoint) record in a given instrument table.  
+<br>
+Here's how to generate a list of which candidate-visit-instrument records or "tables" in REDCap are already locked. 
+<br>
 #### From "Public" NDN REDCap on cric.med.alberta.ca 
 1. Get cookies : <BR>
 curl --dump-header REDCap_Alberta_header.txt --data "username=MyUsername&password=MyPassword&redcap_login_a38us_09i85=&submitted=1" https://cric.med.ualberta.ca/neurodevnet/index.php
@@ -26,12 +37,14 @@ curl --dump-header REDCap_Alberta_header.txt --data "username=MyUsername&passwor
 2. Get csv table of locked/unlocked records  &nbsp; e.g. for Project id 30 : FASD_copy <BR>
 curl --cookie REDCap_Alberta_header.txt "https://cric.med.ualberta.ca/neurodevnet/redcap_v4.3.3/Locking/esign_locking_management.php?pid=30&csv" >REDCap_Alberta_FASD-copy_Locking_read.csv
 
-3. Parse & filter the output file into a list of only the table names registered as Locked.  <BR>
-e.g for FASD-copy : Demographics (there's just one locked table) <BR>
-If awk and sed tools are available (and commas are never used in record & form names), use :  <BR>
-cat REDCap_Alberta_FASD-copy_Locking_read.csv | sed '1d' | awk -F, '{if ($3 != "") print $2}' > REDCap_FASD-copy_Locked_Tables.dat
+3. Parse and filter the output file into a csv file of candidate && instrument pairs for which the data record is Locked.  Note: output file will be in .csv format, consisting of "candidate,instrument" pairs <BR>
+This assumes that no candidate will ever have 2 records of the same instrument, e.g. on 2 separate visits as in common in IBIS or other multi-visit studies. 
+e.g for FASD-copy : test,Demographics (there's just one locked record) <BR>
+If awk is available, use :  <BR>
+cat REDCap_Alberta_FASD-copy_Locking_read.csv | awk -F, '{if ($3 && NR>1) print $1","$2}'  > REDCap_FASD-copy_Locked_Records.csv
+Note output 
 
-Note: The cric/Alberta server requires submitted=1, probably due to different versions of REDCap installed here.   <BR>
+Note: The cric/Alberta server may require submitted=1, likely due to different versions of REDCap installed here.   <BR>
 chibi at UBC, however, has a second layer of security (the neurodevnet group login) 
 
 #### From "Sandbox" REDCap on chibi/UBC 
