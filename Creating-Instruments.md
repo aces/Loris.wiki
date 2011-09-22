@@ -36,6 +36,11 @@ For example:
 
 INSERT INTO test_names VALUES ('', 'saliva_36', 'Saliva 36 Months', '0', '1', NULL);
 
+If Not Paged (if the instrument is very short and all questions appear on a single page)
+* remove the switch in the _setupForm method 
+* all elements should be added directly in the main method (i.e. the createElement() statements).	
+Do not execute any sql statements to insert into instrument_subtests. 
+
 If Paged...
 
 Insert one record per page into the table "instrument_subtests" where Subtest_name is the page name (case for $this->page in the instrument)
@@ -51,8 +56,6 @@ Example SQL statement:
 INSERT INTO instrument_subtests(ID, Test_name, Subtest_name, Description, Order_number) VALUES('', 'saliva_36', 'saliva_36_page1', 'Page 1', 1);
 
 INSERT INTO instrument_subtests(ID, Test_name, Subtest_name, Description, Order_number) VALUES('', 'saliva_36', 'saliva_36_page2', 'Page 2', 2);
-
-If not paged, remove the switch in the _setupForm method and add all elements directly in this method.	
 
 ### 4. Assign the instrument to a test battery
 
