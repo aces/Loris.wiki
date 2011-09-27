@@ -32,34 +32,13 @@ add any multiple select elements to the _selectMultipleElements array.  This way
 
 Quickform element names should not end in "_status".  This word is reserved for the names of select boxes accompanying text fields and causes particular (peculiar?) functionality.
 
-### 3. To view this instrument, insert the necessary records into database
+Brief note on XIN rules, which are sometimes used instead of wrappers to execute constraints on fields: 
 
-Insert a record into the table "test_names" where Test_name = <TEST_NAME> and Full_name is a full text title, LimitAge=0 (worthless field), Sub_group is = the appropriate id from the test_subgroups table.
+1. How to make a field within a group (i.e. a field + field_status pair) optional : 
+$this->XINRegisterRule("WASI_performance_iq_standard", array("WASI_performance_iq_standard{@}=={@}NEVER_REQUIRED"), "",  "WASI_performance_iq_standard_group");
 
-For example:
-
-INSERT INTO test_names VALUES ('', 'saliva_36', 'Saliva 36 Months', '0', '1', NULL);
-
-If Not Paged (if the instrument is very short and all questions appear on a single page)
-* remove the switch in the _setupForm method 
-* all elements should be added directly in the main method (i.e. the createElement() statements).	
-Do not execute any sql statements to insert into instrument_subtests. 
-
-If Paged...
-
-Insert one record per page into the table "instrument_subtests" where Subtest_name is the page name (case for $this->page in the instrument)
-
-Format of the instrument_subtests table:
-
-   | ID | Test_name    | Subtest_name       | Description | Order_number |
-
-   |  1 | bayley_behav | bayley_behav_page1 | Items 1-30  |            1 |
-
-Example SQL statement:
-
-INSERT INTO instrument_subtests(ID, Test_name, Subtest_name, Description, Order_number) VALUES('', 'saliva_36', 'saliva_36_page1', 'Page 1', 1);
-
-INSERT INTO instrument_subtests(ID, Test_name, Subtest_name, Description, Order_number) VALUES('', 'saliva_36', 'saliva_36_page2', 'Page 2', 2);
+2. How to make a field within a group mandatory, i.e. force fill if its _status field is empty
+$this->XINRegisterRule("WASI_full_scale_iq_standard", array("WASI_full_scale_iq_standard_status{@}=={@}"), "This field is mandatory.", "WASI_full_scale_iq_standard_group");
 
 ### 4. Assign the instrument to a test battery
 
