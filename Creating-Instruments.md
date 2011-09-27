@@ -89,7 +89,7 @@ run the command:   php generate_tables_sql.php
 
 This will create an sql CREATE TABLE file in the tools/tables_sql directory for each instrument in the 
 
-ip_output.txt staging file.  It will be named <TEST_NAME>.sql.
+ip_output.txt staging file.  It will be named <INSTRUMENT_NAME>.sql.
 
 Run (source) this file in mysql (or copy paste it in).
 
