@@ -8,6 +8,10 @@ Name the file NDB_BVL_Instrument_<TEST_NAME>.class.inc where <TEST_NAME> is the 
 
 Likewise, the class name should be NDB_BVL_Instrument_<TEST_NAME>.class.inc and should be placed in lorisdb/project/instruments/
 
+To activate XIN rules, include this line in the main() : 
+        $this->form->addFormRule(array(&$this,'XINValidate'));
+
+
 ### 2. Add Questions to the Quickform.
 
 replace all instances of <TEST_NAME> in the template.
