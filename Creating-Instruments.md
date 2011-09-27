@@ -93,6 +93,7 @@ ip_output.txt staging file.  It will be named <INSTRUMENT_NAME>.sql.
 
 Run (source) this file in mysql (or copy paste it in).
 
+source wasi.sql
 
 If you want this instrument to apply to pre-existing candidates at pre-existing visits/timepoint, you should also run : 
 
