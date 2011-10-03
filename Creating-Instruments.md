@@ -61,7 +61,9 @@ Format of the instrument_subtests table:
 | ID | Test_name    | Subtest_name       | Description | Order_number |
 |  1 | bayley_behav | bayley_behav_page1 | Items 1-30  |            1 |
 Example SQL statement:
+
 -INSERT INTO instrument_subtests(ID, Test_name, Subtest_name, Description, Order_number) VALUES('', 'saliva_36', 'saliva_36_page1', 'Page 1', 1);
+
 INSERT INTO instrument_subtests(ID, Test_name, Subtest_name, Description, Order_number) VALUES('', 'saliva_36', 'saliva_36_page2', 'Page 2', 2);
 
 ### 4. Assign the instrument to a test battery
