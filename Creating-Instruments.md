@@ -51,6 +51,9 @@ If Not Paged (if the instrument is very short and all questions appear on a sing
 * all elements should be added directly in the main method (i.e. the createElement() statements).	
 
 Do not execute any sql statements to insert into instrument_subtests. 
+... or maybe ?  insert just one page
+insert into instrument_subtests VALUES('', 'vineland_abridged', 'vineland_abridged', 'Vineland (abridged)', 1);
+
 
 If Paged... 	
 
