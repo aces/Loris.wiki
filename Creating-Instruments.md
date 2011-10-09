@@ -50,9 +50,7 @@ If Not Paged (if the instrument is very short and all questions appear on a sing
 * remove the switch in the _setupForm method 
 * all elements should be added directly in the main method (i.e. the createElement() statements).	
 
-Do not execute any sql statements to insert into instrument_subtests. 
-... or maybe ?  insert just one page
-insert into instrument_subtests VALUES('', 'vineland_abridged', 'vineland_abridged', 'Vineland (abridged)', 1);
+Do Not execute any sql statements to insert into instrument_subtests. 
 
 
 If Paged... 	
@@ -65,9 +63,9 @@ Format of the instrument_subtests table:
 |  1 | bayley_behav | bayley_behav_page1 | Items 1-30  |            1 |
 Example SQL statement:
 
--INSERT INTO instrument_subtests(ID, Test_name, Subtest_name, Description, Order_number) VALUES('', 'saliva_36', 'saliva_36_page1', 'Page 1', 1);
+-INSERT INTO instrument_subtests (ID, Test_name, Subtest_name, Description, Order_number) VALUES('', 'saliva_36', 'saliva_36_page1', 'Page 1', 1);
 
-INSERT INTO instrument_subtests(ID, Test_name, Subtest_name, Description, Order_number) VALUES('', 'saliva_36', 'saliva_36_page2', 'Page 2', 2);
+INSERT INTO instrument_subtests (ID, Test_name, Subtest_name, Description, Order_number) VALUES('', 'saliva_36', 'saliva_36_page2', 'Page 2', 2);
 
 ### 4. Assign the instrument to a test battery
 
