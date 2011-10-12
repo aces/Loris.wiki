@@ -18,25 +18,25 @@ visible to you in the front end User Accounts tab, and thereby assignable to oth
 It's also best to grant permissions using the front end, because it can get messy in the back end, requiring changes in multiple tables. 
 
 Table of permissions (from IBIS project)
-|      1 | superuser                      | There can be only one Highlander
-|      2 | user_accounts                  | User management
-|      3 | user_accounts_multisite        | Across all sites create and edit users
-|      4 | context_help                   | Edit help documentation
-|      5 | bvl_feedback                   | Behavioural QC
-|      6 | mri_feedback                   | Edit MRI feedback threads
-|      8 | send_to_dcc                    | Send to DCC
-|      9 | unsend_to_dcc                  | Reverse Send from DCC
-|     10 | access_all_profiles            | Across all sites access candidate profiles
-|     11 | data_entry                     | Data entry
-|     12 | certification                  | Certify examiners
-|     13 | certification_multisite        | Across all sites certify examiners
-|     14 | timepoint_flag                 | Edit exclusion flags
-|     15 | timepoint_flag_evaluate        | Evaluate overall exclusionary criteria for the timepoint
-|     16 | mri_safety                     | Review MRI safety form for accidental findings
-|     17 | reliability_edit_all           | Access alll relibaility
-|     18 | video_upload                   | Access the videos
-|     19 | edit_final_radiological_review | Can edit final radiological reviews
-|     20 | view_final_radiological_review | Can see final radiological reviews
-|     21 | reliability_swap_candidates    | Can swap reliability candidates
-|     24 | blind_swap_candidates          | Swap Blind Coding Candidates
-|     25 | blind_add_candidates           | Add Blind Coding Candidates
+|      1 | superuser                      | There can be only one Highlander<br>
+|      2 | user_accounts                  | User management<br>
+|      3 | user_accounts_multisite        | Across all sites create and edit users<br>
+|      4 | context_help                   | Edit help documentation<br>
+|      5 | bvl_feedback                   | Behavioural QC<br>
+|      6 | mri_feedback                   | Edit MRI feedback threads<br>
+|      8 | send_to_dcc                    | Send to DCC<br>
+|      9 | unsend_to_dcc                  | Reverse Send from DCC<br>
+|     10 | access_all_profiles            | Across all sites access candidate profiles<br>
+|     11 | data_entry                     | Data entry<br>
+|     12 | certification                  | Certify examiners<br>
+|     13 | certification_multisite        | Across all sites certify examiners<br>
+|     14 | timepoint_flag                 | Edit exclusion flags<br>
+|     15 | timepoint_flag_evaluate        | Evaluate overall exclusionary criteria for the timepoint<br>
+|     16 | mri_safety                     | Review MRI safety form for accidental findings<br>
+|     17 | reliability_edit_all           | Access all reliability<br>
+|     18 | video_upload                   | Access the videos<br>
+|     19 | edit_final_radiological_review | Can edit final radiological reviews<br>
+|     20 | view_final_radiological_review | Can see final radiological reviews<br>
+|     21 | reliability_swap_candidates    | Can swap reliability candidates<br>
+|     24 | blind_swap_candidates          | Swap Blind Coding Candidates<br>
+|     25 | blind_add_candidates           | Add Blind Coding Candidates<br>
