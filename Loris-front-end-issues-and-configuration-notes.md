@@ -17,7 +17,7 @@ Therefore in the back end, you must give yourself data_entry permission (for exa
 visible to you in the front end User Accounts tab, and thereby assignable to other users by you there.  
 It's also best to grant permissions using the front end, because it can get messy in the back end, requiring changes in multiple tables. 
 
-Table of permissions (from IBIS project)
+Table of permissions (from IBIS project)<br>
 |      1 | superuser                      | There can be only one Highlander<br>
 |      2 | user_accounts                  | User management<br>
 |      3 | user_accounts_multisite        | Across all sites create and edit users<br>
