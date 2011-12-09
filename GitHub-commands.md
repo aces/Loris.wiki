@@ -43,7 +43,8 @@ add pics to your neurodb folder
 `git push`
 
 ### Compare past versions of a file using Git command line
-Note: for the moment we don't know how to do this through github
+Note: for the moment we don't know how to do this through the github site
+
 1. fetch all changes (without applying them)
 
 `git fetch aces`
