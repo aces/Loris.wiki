@@ -42,3 +42,17 @@ add pics to your neurodb folder
 
 `git push`
 
+### Compare past versions of a file using Git command line
+Note: for the moment we don't know how to do this through github
+1. fetch all changes (without applying them)
+
+`git fetch aces`
+
+2. check log to identify commits you want to diff
+
+`git log aces/master`
+
+3. diff them -- e.g. 0000-00-00_schema.sql Nov.24 vs. Dec.09 (last) commit
+
+`git diff cb4a17d4127879193af4ac2acc33949d61f4cfc7 0320f43197f2eea9a584c5d392e0b14a522f8e5c | less`
+
