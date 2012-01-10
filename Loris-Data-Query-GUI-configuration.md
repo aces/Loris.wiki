@@ -13,9 +13,13 @@ It is important to note that derived variables are stored in the parameter_sessi
 The quat scripts (which also populate the DQG with behavioural data) will find and populated data from this table based on the SessionID. 
 
 In order to generate each derived variable, each Loris project typically has a script that will:
+
 1. Get the ParameterTypeID from the parameter_type table for that variable
+
 2. Delete from parameter_session WHERE ParameterTypeID=the above (to clear old, outdated values)
+
 3. Re-insert into parameter_session all data for each session 
+
 This is performed before the quat script is run.
 
 Example (simplified from IBIS script) - deriving variable named MRI_Native_T1_File :
