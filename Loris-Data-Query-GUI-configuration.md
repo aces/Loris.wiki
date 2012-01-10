@@ -1,4 +1,4 @@
-This page contains any notes on installation, configuration, and other information concerning the Data Query GUI (henceforth DQG), which is the LORIS module that permits users to query, filter and export (to .csv) specific data fields across multiple database tables.  In particular, it is extremely useful for comparing select data across multiple instruments. 
+This page contains any notes on installation, configuration, and other information concerning the Data Query GUI (henceforth DQG), which is the LORIS module that permits users to query, filter and export (to .csv) specific data fields across multiple database tables.  In particular, the DQG is extremely useful for comparing select data across multiple instruments. 
 
 # Derived Variables - for MRI data
 
