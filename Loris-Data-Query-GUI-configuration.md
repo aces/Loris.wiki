@@ -1,7 +1,5 @@
 This page contains any notes on installation, configuration, and other information concerning the Data Query GUI (henceforth DQG), which is the LORIS module that permits users to query, filter and export (to .csv) specific data fields across multiple database tables.  In particular, it is extremely useful for comparing select data across multiple instruments. 
 
-From text by Dave MacFarlane.
-
 # Derived Variables - for MRI data
 
 A derived variable is a data field which is not directly stored in the Loris database tables, but is useful for end-user queries from the DQG, and is therefore calculated in the indexed data (quat tables) used by the DQG module.  
@@ -21,6 +19,7 @@ In order to generate each derived variable, each Loris project typically has a s
 This is performed before the quat script is run.
 
 Example (simplified from IBIS script) - derive variable named MRI_Native_T1_File :
+
     $t1_ptid = $db->pselectOne("SELECT ParameterTypeID FROM parameter_type WHERE Name=:parametertype", array('parametertype' => 'MRI_Native_T1_File'));
     $db->delete('parameter_session', array('ParameterTypeID'=>$t1_ptid);
 
@@ -43,3 +42,4 @@ Example (simplified from IBIS script) - derive variable named MRI_Native_T1_File
     }
 
 
+-- From text by Dave MacFarlane.
