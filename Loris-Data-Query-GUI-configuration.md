@@ -18,9 +18,10 @@ In order to generate each derived variable, each Loris project typically has a s
 3. Re-insert into parameter_session all data for each session 
 This is performed before the quat script is run.
 
-Example (simplified from IBIS script) - derive variable named MRI_Native_T1_File :
+Example (simplified from IBIS script) - deriving variable named MRI_Native_T1_File :
 
-    $t1_ptid = $db->pselectOne("SELECT ParameterTypeID FROM parameter_type WHERE Name=:parametertype", array('parametertype' => 'MRI_Native_T1_File'));
+    $t1_ptid = $db->pselectOne("SELECT ParameterTypeID FROM parameter_type WHERE Name=:parametertype", 
+           array('parametertype' => 'MRI_Native_T1_File'));
     $db->delete('parameter_session', array('ParameterTypeID'=>$t1_ptid);
 
     /* This gets every selected scan. Only 1 scan per session should be selected */
