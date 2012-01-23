@@ -85,5 +85,13 @@ Populate as follows: [ignoring ParameterTypeID field]
     (9) Queryable = true
     (10) SourceCondition - ignore
 
-There's one last field used in IBIS : "isFile" -- may not be applicable to other projects.
-Indicates whether the field there's a ptr to a file, or some other data [true/false]
+There's one last field used in IBIS : "isFile" -- may not be currently applicable to other projects, but is a worthwhile addition in anticipation of upcoming features.
+Indicates whether the field there is a ptr to a file, or some other data [true/false]
+
+This is because the parameter_type table is, in fact, a data dictionary for the quat table.
+
+So the binary field isFile was used in IBIS to flag whether this quat
+table field is expected to hold data (normal field, like a numerical
+value or date or text field) or a pointer to a file.
+isFile is true for T1 and T2, because there are scans (files)
+associated with these fields.  Leave it false for everything else.
