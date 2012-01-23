@@ -52,7 +52,8 @@ Example (simplified from IBIS script) - deriving variable named MRI_Native_T1_Fi
 Derived variables (for MRI) should be inserted into the parameter_type table in LORIS.
 
 Fields & values to populate -- based on ASD table structure (11 fields):
-   mysql> desc parameter_type;
+
+    mysql> desc parameter_type;
     +-----------------+------------------+------+-----+---------+----------------+
      | Field           | Type             | Null | Key | Default | Extra          |
      +-----------------+------------------+------+-----+---------+----------------+
@@ -70,7 +71,9 @@ Fields & values to populate -- based on ASD table structure (11 fields):
      +-----------------+------------------+------+-----+---------+----------------+
      11 rows in set (0.03 sec)
 
+
 Populate as follows: [ignoring ParameterTypeID field]
+
     (1) Name: the field name, as it should appear in the DQG
     (2) Type - database type e.g. varchar 255
     (3) Description - long-form description of the field
