@@ -1,7 +1,7 @@
 This page contains any notes on installation, configuration, and other information concerning the Data Query GUI (henceforth DQG), which is the LORIS module that permits users to query, filter and export (to .csv) specific data fields across multiple database tables.  In particular, the DQG is extremely useful for comparing select data across multiple instruments. 
 
 # Derived Variables - for MRI data
-
+(From text by Dave MacFarlane)
 A derived variable is a data field which is not directly stored in the Loris database tables, but is useful for end-user queries from the DQG, and is therefore calculated in the indexed data (quat tables) used by the DQG module.  
 
 Each Loris installation typically has its own customized set of derived variables.  For example, the IBIS project derives a site-id variable from the MRI scanner serial number, to determine whether the scan was performed on the research or hospital scanner.
@@ -46,37 +46,41 @@ Example (simplified from IBIS script) - deriving variable named MRI_Native_T1_Fi
            $db->insert("parameter_session", $val);
     }
 
--- From text by Dave MacFarlane.
 
-== How to Populate the parameter_type table ==
-e.g. for the NDN-ASD project: 
-  mysql> desc parameter_type
-      -> ;
-+-----------------+------------------+------+-----+---------+----------------+
-| Field           | Type             | Null | Key | Default | Extra          |
-+-----------------+------------------+------+-----+---------+----------------+
-| ParameterTypeID | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
-| Name            | varchar(255)     | NO   | MUL |         |                |
-| Type            | varchar(1024)    | YES  |     | NULL    |                |
-| Description     | text             | YES  |     | NULL    |                |
-| RangeMin        | double           | YES  |     | NULL    |                |
-| RangeMax        | double           | YES  |     | NULL    |                |
-| SourceField     | text             | YES  |     | NULL    |                |
-| SourceFrom      | text             | YES  |     | NULL    |                |
-| CurrentGUITable | varchar(255)     | YES  |     | NULL    |                |
-| Queryable       | tinyint(1)       | YES  |     | 1       |                |
-| SourceCondition | varchar(255)     | YES  |     | NULL    |                |
-+-----------------+------------------+------+-----+---------+----------------+
-11 rows in set (0.03 sec)
 
-(1) Name: the field name that shows up in the DQG 
-type - database type e.g. varchar 255 
-(3) description - what the variable is (text)  
-(4) rangeMin & max - ignore 
-(5) sourceField for a derived variable is usually empty
- (6)SourceFrom = "parameter_session"
- (7) Gurrent GuiTable - auto populated by quat script
- (8) queryable = true 
-(9) sourcecondition - ignore 
-(11) isFile (ibis only - do you have it??) does the field hold a ptr to a file, or some other data? (true/false) 
+# How to Populate the parameter_type table 
+Derived variables (for MRI) should be inserted into the parameter_type table in LORIS.
 
+Fields & values to populate -- based on ASD table structure (11 fields):
+ mysql> desc parameter_type;
+ +-----------------+------------------+------+-----+---------+----------------+
+ | Field           | Type             | Null | Key | Default | Extra          |
+ +-----------------+------------------+------+-----+---------+----------------+
+ | ParameterTypeID | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+ | Name            | varchar(255)     | NO   | MUL |         |                |
+ | Type            | varchar(1024)    | YES  |     | NULL    |                |
+ | Description     | text             | YES  |     | NULL    |                |
+ | RangeMin        | double           | YES  |     | NULL    |                |
+ | RangeMax        | double           | YES  |     | NULL    |                |
+ | SourceField     | text             | YES  |     | NULL    |                |
+ | SourceFrom      | text             | YES  |     | NULL    |                |
+ | CurrentGUITable | varchar(255)     | YES  |     | NULL    |                |
+ | Queryable       | tinyint(1)       | YES  |     | 1       |                |
+ | SourceCondition | varchar(255)     | YES  |     | NULL    |                |
+ +-----------------+------------------+------+-----+---------+----------------+
+ 11 rows in set (0.03 sec)
+
+[ignoring ParameterTypeID field]
+(1) Name: the field name, as it should appear in the DQG
+(2) Type - database type e.g. varchar 255
+(3) Description - long-form description of the field
+(4) RangeMin - NULL  (ignore: these aren't really used)
+(5) RangeMax - NULL
+(6) SourceField - for a derived variable, this is usually empty
+(7) SourceFrom = "parameter_session"
+(8) CurrentGUITable - auto populated by quat script
+(9) Queryable - set to True
+(10) SourceCondition - ignore
+
+There's one last field used in IBIS : "isFile" -- may not be applicable to other projects.
+Indicates whether the field there's a ptr to a file, or some other data [true/false]
