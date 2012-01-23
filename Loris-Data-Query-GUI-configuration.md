@@ -46,5 +46,37 @@ Example (simplified from IBIS script) - deriving variable named MRI_Native_T1_Fi
            $db->insert("parameter_session", $val);
     }
 
-
 -- From text by Dave MacFarlane.
+
+== How to Populate the parameter_type table ==
+e.g. for the NDN-ASD project: 
+  mysql> desc parameter_type
+      -> ;
++-----------------+------------------+------+-----+---------+----------------+
+| Field           | Type             | Null | Key | Default | Extra          |
++-----------------+------------------+------+-----+---------+----------------+
+| ParameterTypeID | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+| Name            | varchar(255)     | NO   | MUL |         |                |
+| Type            | varchar(1024)    | YES  |     | NULL    |                |
+| Description     | text             | YES  |     | NULL    |                |
+| RangeMin        | double           | YES  |     | NULL    |                |
+| RangeMax        | double           | YES  |     | NULL    |                |
+| SourceField     | text             | YES  |     | NULL    |                |
+| SourceFrom      | text             | YES  |     | NULL    |                |
+| CurrentGUITable | varchar(255)     | YES  |     | NULL    |                |
+| Queryable       | tinyint(1)       | YES  |     | 1       |                |
+| SourceCondition | varchar(255)     | YES  |     | NULL    |                |
++-----------------+------------------+------+-----+---------+----------------+
+11 rows in set (0.03 sec)
+
+(1) Name: the field name that shows up in the DQG 
+type - database type e.g. varchar 255 
+(3) description - what the variable is (text)  
+(4) rangeMin & max - ignore 
+(5) sourceField for a derived variable is usually empty
+ (6)SourceFrom = "parameter_session"
+ (7) Gurrent GuiTable - auto populated by quat script
+ (8) queryable = true 
+(9) sourcecondition - ignore 
+(11) isFile (ibis only - do you have it??) does the field hold a ptr to a file, or some other data? (true/false) 
+
