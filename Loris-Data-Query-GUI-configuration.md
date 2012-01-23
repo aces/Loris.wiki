@@ -52,35 +52,35 @@ Example (simplified from IBIS script) - deriving variable named MRI_Native_T1_Fi
 Derived variables (for MRI) should be inserted into the parameter_type table in LORIS.
 
 Fields & values to populate -- based on ASD table structure (11 fields):
- mysql> desc parameter_type;
- +-----------------+------------------+------+-----+---------+----------------+
- | Field           | Type             | Null | Key | Default | Extra          |
- +-----------------+------------------+------+-----+---------+----------------+
- | ParameterTypeID | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
- | Name            | varchar(255)     | NO   | MUL |         |                |
- | Type            | varchar(1024)    | YES  |     | NULL    |                |
- | Description     | text             | YES  |     | NULL    |                |
- | RangeMin        | double           | YES  |     | NULL    |                |
- | RangeMax        | double           | YES  |     | NULL    |                |
- | SourceField     | text             | YES  |     | NULL    |                |
- | SourceFrom      | text             | YES  |     | NULL    |                |
- | CurrentGUITable | varchar(255)     | YES  |     | NULL    |                |
- | Queryable       | tinyint(1)       | YES  |     | 1       |                |
- | SourceCondition | varchar(255)     | YES  |     | NULL    |                |
- +-----------------+------------------+------+-----+---------+----------------+
- 11 rows in set (0.03 sec)
+   mysql> desc parameter_type;
+    +-----------------+------------------+------+-----+---------+----------------+
+     | Field           | Type             | Null | Key | Default | Extra          |
+     +-----------------+------------------+------+-----+---------+----------------+
+     | ParameterTypeID | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+     | Name            | varchar(255)     | NO   | MUL |         |                |
+     | Type            | varchar(1024)    | YES  |     | NULL    |                |
+     | Description     | text             | YES  |     | NULL    |                |
+     | RangeMin        | double           | YES  |     | NULL    |                |
+     | RangeMax        | double           | YES  |     | NULL    |                |
+     | SourceField     | text             | YES  |     | NULL    |                |
+     | SourceFrom      | text             | YES  |     | NULL    |                |
+     | CurrentGUITable | varchar(255)     | YES  |     | NULL    |                |
+     | Queryable       | tinyint(1)       | YES  |     | 1       |                |
+     | SourceCondition | varchar(255)     | YES  |     | NULL    |                |
+     +-----------------+------------------+------+-----+---------+----------------+
+     11 rows in set (0.03 sec)
 
-[ignoring ParameterTypeID field]
-(1) Name: the field name, as it should appear in the DQG
-(2) Type - database type e.g. varchar 255
-(3) Description - long-form description of the field
-(4) RangeMin - NULL  (ignore: these aren't really used)
-(5) RangeMax - NULL
-(6) SourceField - for a derived variable, this is usually empty
-(7) SourceFrom = "parameter_session"
-(8) CurrentGUITable - auto populated by quat script
-(9) Queryable - set to True
-(10) SourceCondition - ignore
+Populate as follows: [ignoring ParameterTypeID field]
+    (1) Name: the field name, as it should appear in the DQG
+    (2) Type - database type e.g. varchar 255
+    (3) Description - long-form description of the field
+    (4) RangeMin - NULL  (ignore: these aren't really used)
+    (5) RangeMax - NULL
+    (6) SourceField - for a derived variable, this is usually empty
+    (7) SourceFrom = "parameter_session"
+    (8) CurrentGUITable - auto populated by quat script
+    (9) Queryable = true
+    (10) SourceCondition - ignore
 
 There's one last field used in IBIS : "isFile" -- may not be applicable to other projects.
 Indicates whether the field there's a ptr to a file, or some other data [true/false]
