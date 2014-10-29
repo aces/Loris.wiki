@@ -1,6 +1,6 @@
-How to create an instrument from scratch.
+For instruments whose complexity exceeds the Instrument Builder: 
+## How to create an instrument from scratch - hand-coding PHP 
 
-## A. Detailed instructions
 ### 1. The instrument file
 Use the blank instrument template found at lorisdb/docs/instruments/NDB_BVL_Instrument_TEMPLATE.class.inc
 
@@ -189,5 +189,4 @@ php generate_tables_sql.php
 cd tables_sql
 
 sql file named same as instrument name should be there (demographic.sql)
-
 
