@@ -1,19 +1,2 @@
-*Welcome to the Loris-Trunk wiki!*
-
-https://github.com/aces/Loris-Trunk/wiki/_pages[Click here] to access Loris Pages
-
-
-*LORIS demo recording 20110214:*
-
-Create time:	2/14/11 1:09 pm  
-
-File size:	202.19MB  
-
-Duration:	58 minutes  
-
-Streaming recording link: https://pavlab.webex.com/pavlab/ldr.php?AT=pb&SP=MC&rID=50722612&rKey=9d81b436f4a40473
-
-Download recording link: https://pavlab.webex.com/pavlab/lsr.php?AT=dw&SP=MC&rID=50722612&rKey=650d33daf3e91ea3
-  
-
+*Welcome to the Loris wiki!*
 
