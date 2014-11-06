@@ -1,2 +1,17 @@
-*Welcome to the Loris wiki!*
+*Welcome to the https://loris.ca[LORIS] wiki!*
 
+LORIS is a web-accessible database solution for neuroimaging, providing a secure infrastructure to automate the flow of clinical data for complex multi-site neuroimaging studies.
+
+
+*To get started with LORIS:*
+
+Please consult the https://github.com/aces/Loris[README] and follow all Installation steps.  https://github.com/aces/Loris/blob/master/INSTALL.Mac.md[(Mac Install Guide here.)] 
+
+Notes for post-installation setup are presently found in the https://docs.google.com/document/d/129T2SfqzKTTOkoXRykzCLe5Vy70A9Dzjw1O3vqgwsPQ/edit?usp=sharing[LORIS Developer's Guide].
+
+Please feel free to subscribe to the http://www.bic.mni.mcgill.ca/mailman/listinfo/loris-dev[LORIS Developers mailing list] to ask any LORIS-related questions.
+
+
+*How to cite LORIS:* 
+
+http://journal.frontiersin.org/Journal/10.3389/fninf.2011.00037/full#f3[Das S, Zijdenbos AP, Harlap J, Vins D & Evans AC (2012)  LORIS: a web-based data management system for multi-center studies.  Front. Neuroinform. 5:37]
