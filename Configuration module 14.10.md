@@ -5,7 +5,7 @@ This page provides basic descriptions of Configuration Module settings (see "Lab
 Note for existing projects: the first table column provides the old config.xml tag/variable name.
 
 ## Study variables
-Name|Label in Configuration Module|Notes|Value
+Name|Label|Description|Value
 ----|-----|-----------|-----
 additional_user_info|Display additional user fields in User Accounts page|Additional fields can be added to the user accounts page, such as Academic Position, Institution, etc. To enable these extra fields, set this value to 1. |0/1
 title|Descriptive study title|The study title will appear on multiple pages, including the login page|string
