@@ -1,4 +1,4 @@
-# Configuration Module (Release 14.10)
+# Configuration Module (14.10)
 
 This page provides basic descriptions of Configuration Module settings (see "Label" column) for LORIS Release 14.10.
 
