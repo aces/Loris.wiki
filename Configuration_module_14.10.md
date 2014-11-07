@@ -1,6 +1,7 @@
 # Configuration Module (Release 14.10)
 
 This page provides basic descriptions of Configuration Module settings (see "Label" column).
+
 For existing projects, the first table column provides the old config.xml tag/variable name.
 
 ## Study variables
