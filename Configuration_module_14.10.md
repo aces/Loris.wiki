@@ -22,7 +22,7 @@ useProband|Show proband section on the candidate parameter page|When this field 
 useProjects|Whether or not study involves more than one project where each project has multiple cohorts/subprojects||false/true
 useScreening|Whether or not there is a screening stage with its own intruments done before the visit stage||false/true
 excluded_instruments|Instruments to be excluded from the Data Dictionary and the Data Query tool||empty
-instrument|Instrument to be excluded from the data dictionary and the data query tool||instrument name
+instrument|Instrument to be excluded from the data dictionary and the data query tool|Use the instrument test name (e.g. hand_preference)|instrument name
 DoubleDataEntryInstruments|Instruments for which double data entry should be enabled|You must enter at least two instruments. Use the instrument test name (e.g. hand_preference)|instrument name
 
 ## Path Settings
@@ -77,7 +77,7 @@ showTransferStatus|Show transfer status in the DICOM archive table||false/true
 Name|Label|Description|Value
 ----|-----|-----------|-----
 statistics|Statistics settings||empty
-excludedMeasures|Excluded measures|Instruments to exclude from the Statistics module|instrument name
+excludedMeasures|Excluded measures|Instruments to exclude from the Statistics module. Use the instrument test name (e.g. hand_preference)|instrument name
 
 ## Mail Settings
 Name|Label|Description|Value
