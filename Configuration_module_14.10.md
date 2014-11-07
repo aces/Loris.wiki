@@ -18,9 +18,9 @@ useFamilyID|Use family ID|When this field is set to true, the family information
 startYear|Project's start year||integer (year)
 endYear|Project's end year||integer (year)
 useExternalID|Use external ID field - false unless data is used for blind data distribution, or from external data sources||false/true
-useProband|Show proband section on the candidate parameter page|When this field is set to true, the proband information panel is displayed on the candidate parameter page. This allows the insertion of proband information, such as proband ID, gender and date of birth.|false/true
+useProband|Show proband section on the candidate parameter page|When this field is set to true, the proband information panel is displayed on the Candidate Parameter page. This allows the insertion of proband information, such as proband ID, gender and date of birth.|false/true
 useProjects|Whether or not study involves more than one project where each project has multiple cohorts/subprojects||false/true
-useScreening|Whether or not there is a screening stage with its own intruments done before the visit stage||false/true
+useScreening|Whether or not there is a screening stage with its own instruments done before the visit stage||false/true
 excluded_instruments|Instruments to be excluded from the Data Dictionary and the Data Query tool||empty
 instrument|Instrument to be excluded from the data dictionary and the data query tool|Use the instrument test name (e.g. hand_preference)|instrument name
 DoubleDataEntryInstruments|Instruments for which double data entry should be enabled|You must enter at least two instruments. Use the instrument test name (e.g. hand_preference)|instrument name
@@ -66,12 +66,11 @@ recruitmentTarget|Target number of participants for the study|The target number 
 ## DICOM Archive Settings
 Name|Label|Description|Value
 ----|-----|-----------|-----
-dicom_archive|DICOM archive settings||empty
 patientIDRegex|Regex for masking the patient ID||string
 patientNameRegex|Regex for masking the patient name||string
-LegoPhantomRegex|Regex to be used on a Lego Phantom scan||string
-LivingPhantomRegex|Regex to be used on Living Phantom scan||string
-showTransferStatus|Show transfer status in the DICOM archive table||false/true
+LegoPhantomRegex|Regex to be used on a Lego Phantom scan|for identifying phantom scan from header|string
+LivingPhantomRegex|Regex to be used on Living Phantom scan|for identifying phantom scan from header|string
+showTransferStatus|Show transfer status in the DICOM Archive table||false/true
 
 ## Statistics Settings
 Name|Label|Description|Value
