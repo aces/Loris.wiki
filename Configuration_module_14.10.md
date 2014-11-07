@@ -74,10 +74,9 @@ Name|Label|Description|Value
 ----|-----|-----------|-----
 excludedMeasures|Excluded measures|Instruments to exclude from the Statistics module. Use the instrument test name (e.g. hand_preference)|instrument name
 
-## Mail Settings
+## Mail Settings : Headers
 Name|Label|Description|Value
 ----|-----|-----------|-----
-headers|Headers||empty
 From|From||email
 Reply-to|Reply-to||email
 X-MimeOLE|X-MimeOLE||string
