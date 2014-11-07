@@ -1,11 +1,11 @@
 # Configuration Module (Release 14.10)
 
-This page documents the Configuration module settings.
+This page documents the Configuration Module settings.
+For existing projects, the first column provides the old config.xml tag/variable name.
 
-## Study Settings
-Name|Description|Instructions|Value
+## Study variables
+Name|Configuration Module setting|Notes|Value
 ----|-----|-----------|-----
-study|Study variables||empty
 additional_user_info|Display additional user fields in User Accounts page|Additional fields can be added to the user accounts page, such as Academic Position, Institution, etc. To enable these extra fields, set this value to 1. |0/1
 title|Descriptive study title|The study title will appear on multiple pages, including the login page|string
 studylogo|Logo of the study|The logo file should be located under the /var/www/$projectname/htdocs/images/ folder. The value for this field should be images/$logofile|filename
@@ -28,7 +28,6 @@ DoubleDataEntryInstruments|Instruments for which double data entry should be ena
 ## Path Settings
 Name|Label|Description|Value
 ----|-----|-----------|-----
-paths|Path settings||empty
 imagePath|Path to images||path
 base|Base path||path
 data|Path to data||path
@@ -42,7 +41,6 @@ MRICodePath|Path to MRI code||path
 ## GUI Settings
 Name|Label|Description|Value
 ----|-----|-----------|-----
-gui|GUI settings||empty
 css|CSS file used for rendering|The file should be in the htdocs folder|filename
 rowsPerPage|Number of table rows to appear, per page|This specifies the number of table rows to appear on pages with tables that can be filtered|integer
 showTiming|Show breakdown of timing information for page loading|This is development feature that displays the time taken to load various aspects of the web page. To turn it on, set this field to 1. This should not be on for production databases.|0/1
@@ -51,7 +49,6 @@ showPearErrors|Print PEAR errors|This is a development feature that prints PEAR 
 ## WWW Settings
 Name|Label|Description|Value
 ----|-----|-----------|-----
-www|WWW settings||empty
 host|Host||string
 url|Main project URL||string
 mantis_url|Bug tracker URL||string
@@ -59,7 +56,6 @@ mantis_url|Bug tracker URL||string
 ## Dashboard Settings
 Name|Label|Description|Value
 ----|-----|-----------|-----
-dashboard|Dashboard settings||empty
 projectDescription|Description of the project that will be displayed in the top panel of the dashboard||string
 recruitmentTarget|Target number of participants for the study|The target number will be used to generate the recruitment progress bar on the dashboard|integer
 
@@ -75,13 +71,11 @@ showTransferStatus|Show transfer status in the DICOM Archive table||false/true
 ## Statistics Settings
 Name|Label|Description|Value
 ----|-----|-----------|-----
-statistics|Statistics settings||empty
 excludedMeasures|Excluded measures|Instruments to exclude from the Statistics module. Use the instrument test name (e.g. hand_preference)|instrument name
 
 ## Mail Settings
 Name|Label|Description|Value
 ----|-----|-----------|-----
-mail|Mail settings||empty
 headers|Headers||empty
 From|From||email
 Reply-to|Reply-to||email
