@@ -1,8 +1,8 @@
 # Configuration Module (Release 14.10)
 
-This page provides basic descriptions of Configuration Module settings (see "Label" column).
+This page provides basic descriptions of Configuration Module settings (see "Label" column) for LORIS Release 14.10.
 
-For existing projects, the first table column provides the old config.xml tag/variable name.
+Note for existing projects: the first table column provides the old config.xml tag/variable name.
 
 ## Study variables
 Name|Label in Configuration Module|Notes|Value
