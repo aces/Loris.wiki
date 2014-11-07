@@ -15,11 +15,11 @@ useEDC|Use EDC (Expected Date of Confinement) - false unless the study focuses o
 ageMin|Minimum candidate age in years (0+)||integer
 ageMax|Maximum candidate age in years||integer
 multipleSites|More than one site in the project||false/true
-useFamilyID|Use family ID|When this field is set to true, the family information panel is shown on the Candidate Information page. It allows family members who are part of the same study to be linked. The ID of the family member and their relationship to the candidate shows up in the panel.|false/true
+useFamilyID|Use family ID|When this field is set to true, the family information panel is shown on the Candidate Parameters page. It allows family members who are part of the same study to be linked. The ID of the family member and their relationship to the candidate shows up in the panel.|false/true
 startYear|Project's start year||integer (year)
 endYear|Project's end year||integer (year)
 useExternalID|Use external ID field - false unless data is used for blind data distribution, or from external data sources||false/true
-useProband|Show proband section on the candidate parameter page|When this field is set to true, the proband information panel is displayed on the Candidate Information (Candidate Parameter) page. This allows the insertion of proband information, such as proband ID, gender and date of birth.|false/true
+useProband|Show proband section on the candidate parameter page|When this field is set to true, the proband information panel is displayed on the Candidate Parameters page. This allows the insertion of proband information, such as proband ID, gender and date of birth.|false/true
 useProjects|Whether or not study involves more than one project where each project has multiple cohorts/subprojects||false/true
 useScreening|Whether or not there is a screening stage with its own instruments done before the visit stage||false/true
 excluded_instruments|Instruments to be excluded from the Data Dictionary and the Data Query tool||empty
