@@ -1,0 +1,91 @@
+**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[IMAGING DATABASE|Imaging Database]]**
+
+***
+
+1. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
+2. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
+3. [Queue Manager](#queue-manager-optionalrecommended)
+4. [3D Visualization: BrainBrowser](#3d-visualization-brainbrowser)
+5. [Quality Control within the Imaging Browser](#quality-control-within-the-imaging-browser)
+6. [Anonymization](#anonymization)
+7. [Post-processing (CBRAIN)](#post-processing-cbrain)
+
+***
+
+1. ### Set up MRI insertion scripts
+
+   Before attempting to run these Perl-based scripts on raw dicom files, first configure LORIS for the pipeline: 
+
+   1. #### Populate database tables for MRI parameters
+
+      1. ##### psc table
+
+         MRI_alias field must be populated for each site contributing scans for its candidates
+
+      2. ##### mri_protocol table
+
+         Populate with one entry for every (type of) acquisition in the study protocol. Ranges of values (e.g. TE) are permitted. Scan_type column must match id from mri_scan_type table (e.g. t1=44), which was populated by default (fmri/bold entries should be added).
+ 
+   2. #### Identifying scan types
+
+      In the /data/$projectname/bin/mri/dicom-archive/.loris_mri/prod (subroutine isFileToBeRegisteredGivenProtocol), modify if statement to include all modalities. Labels must match Scan_type values in the mri_scan_type table:
+
+      ```
+      if($acquisitionProtocol eq 't1' or $acquisitionProtocol eq 't2' or $acquisitionProtocol eq 'dti' or $acquisitionProtocol eq 'bold' or $acquisitionProtocol =~ /fmri/) { return 1; }
+      ```
+
+   3. #### DICOM header masking/anonymizing:
+
+      In the Configuration module, section “Dicom archive settings”, enter regex patterns which will detect and mask identifying information in the PatientID and PatientName DICOM header fields, when displayed in the DICOM Archive module.  Additional regex fields in this Configuration section enable identification of living and Lego phantom scans.
+
+      > Note: Host and main project URL fields in Configuration module (within the “WWW settings” section) may default to localhost, requiring modification.
+
+2. ### Executing the MRI insertion scripts 
+
+   The following sequence can be developed into a customized script for executing the Imaging pipeline.
+
+   - DicomTar.pl: Tars DICOMs into /data/$projectname/data/tarchive and loads tarchive table with header data.
+   - batch_uploads_tarchive: uploads imaging datasets and stores header information into the files and parameter_file tables; Creates candidate sessions if none exists (via tarchive_loader script).
+
+    Once a scan session has been uploaded, verify in the Imaging Browser’s View Session page that a jpg showing 3 slice orientations displays properly; if not, verify your permissions and restart apache:
+
+   ```bash
+sudo chmod o+r /data/$projectname/bin
+sudo chmod o+r /data/$projectname/data 
+sudo service apache2 restart
+   ```
+
+   > Note that your lorisadmin user must also be part of the apache group (e.g. www-data). 
+
+3. ### Queue Manager (optional/recommended)
+
+   Installing Sun GridEngine (SGE) is useful for managing the server processing load for all scripts. 
+
+4. ### 3D Visualization: BrainBrowser
+
+   1. #### 2D Volume viewer
+
+      Verify in the Configuration module under “Path settings” that the “Path to MINC files” has been configured correctly. By default this path is set to /data/$projectname/data/  MINC Apache’s path configuration for mincs should be verified as well. There may be compatibility issue with older graphics cards.
+ 
+   2. #### 3D Surface viewer:
+
+      A web-enabled viewer for real-time exploration of 3D images.
+
+   > **Note:** If database queries appear, image volumes will not display properly in the Imaging Browser.
+
+5. ### Quality Control within the Imaging Browser
+
+   The Imaging Browser enables web-based Quality Control (QC) of imaging data, viewable in 3D space for ease of examination. QC flags, comments and statistics are fully integrated and can be enabled by:
+Grant QC permissions in User Accounts (or add ‘mri_feedback’ permission in user_perm_rel table). 
+Scan types will be populated automatically once images are inserted in the database.
+QC comments should already be enabled via the feedback_mri_comment_types table. 
+
+6. ### Anonymization
+
+   All DICOM data transferred to the DCC must be free of any identifying information (e.g. patient name). A tool can be provided to the sites to facilitate anonymization. Please contact the LORIS team for details.
+
+7. ### Post-processing (CBRAIN)
+
+   LORIS is agnostic to external processing pipelines. Contact us for more information about CBRAIN links.
+
+> NB: Check out the UML diagram of the MRI and DICOM tar pipeline to gain a better understanding of the designs. 

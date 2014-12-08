@@ -1,0 +1,1 @@
+If you would like to contribute to the LORIS codebase, please fork our repository and send us a pull request.
