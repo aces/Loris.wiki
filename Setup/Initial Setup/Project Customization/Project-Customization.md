@@ -117,7 +117,7 @@
               <seq type="numeric" minLength=4/> <!-- Ex: AAA1111 -->
           </structure>
       </PSCID>
-      <PSCID> <!-- Ex 2: generation type is random>
+      <PSCID> <!-- Ex 2: generation type is random-->
           <generation>random</generation> 
           <structure>
               <seq type=”siteAbbrev”>
