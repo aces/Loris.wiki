@@ -103,6 +103,29 @@
 
       **PSCID** (Project Study Centers ID) may contain the site abbreviation, followed by sequential or randomized digits (e.g. ‘MTL0006’). **CandID** (Candidate ID), also known as the **DCCID**, is a unique randomized ID generated upon candidate registration (e.g. ‘436792’), for complete site anonymization.
 
+      ```xml
+      <PSCID> <!-- Ex 1: generation type is user-->
+          <generation>user</generation> 
+          <structure>
+              <seq type="alphanumeric" minLength=4/> <!-- Ex: AAA1-->
+          </structure>
+      </PSCID>
+      <PSCID> <!-- Ex 2: generation type is sequential-->
+          <generation>sequential</generation> 
+          <structure>
+              <seq type="siteAbbrev">
+              <seq type="numeric" minLength=4/> <!-- Ex: AAA1111 -->
+          </structure>
+      </PSCID>
+      <PSCID> <!-- Ex 2: generation type is random>
+          <generation>random</generation> 
+          <structure>
+              <seq type=”siteAbbrev”>
+              <seq type=”numeric” minLength=4/> <!-- Ex: AAA1111 -->
+          </structure>
+      </PSCID>
+      ```
+
 5. ### Useful Apache configuration options
 
    Session timeout, file upload maximum size, and other parameters can be configured in Apache by adding the following lines to /etc/php5/apache2/php.ini:
