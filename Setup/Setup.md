@@ -23,7 +23,7 @@ Follow these steps to setup and customize your LORIS
 
 ### Updating your LORIS
 
-To upgrade LORIS to the latest version, pull the latest code from GitHub and then update your table schema by applying any new MySQL patches, otherwise some features may break.  Patches are contained in the SQL/ subdirectory of the Loris repository and must be run in order from oldest merged to most recent.  Carefully note modifications to data columns and data type definitions.  Be sure to consult the most recent Release Notes.
+To upgrade LORIS to the latest version, pull the latest code from GitHub and then update your table schema by applying any new MySQL patches, otherwise some features may break.  Patches are contained under the SQL/ directory of the Loris repository and must be run in order from oldest merged to most recent -- beginning in the SQL/Archive/... subdirectories for patches predating the most recent release. Carefully note modifications to data columns and data type definitions. Also be sure to consult the most recent Release Notes.
 
 It may help to update tables to utf8 character set, and re-grant the administrative user all available permissions:
 
