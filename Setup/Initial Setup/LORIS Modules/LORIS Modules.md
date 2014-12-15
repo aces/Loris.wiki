@@ -1,4 +1,4 @@
-**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[LORIS Modules|LORIS Modules]]**
+**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[LORIS MODULES|LORIS Modules]]**
 
 ***
 
