@@ -9,7 +9,7 @@ Follow these steps to setup and customize your LORIS
 1. [[Project Customization|Project Customization]]
 2. [[Behavioural Database|Behavioural Database]]
 3. [[Imaging Database|Imaging Database]]
-4. [[Modules and LORIS Extensions|Modules and LORIS Extensions]]
+4. [[LORIS Modules|LORIS Modules]]
 5. [[Data Querying Tool|Data Querying Tool]]
 6. [[Backups|Backups]]
 7. [[Security: Enabling SSL|Security: Enabling SSL]]
