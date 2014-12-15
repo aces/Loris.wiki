@@ -1,11 +1,13 @@
-**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[MODULES AND LORIS EXTENSIONS|Modules-and-LORIS-Extensions]]**
+**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[LORIS MODULES|LORIS Modules]]** > **[[CANDIDATE INFORMATION PAGE|Candidate-Information-Page]]**
 
 Initial Setup
 
 1. [[Project Customization|Project Customization]]
 2. [[Behavioural Database|Behavioural Database]]
 3. [[Imaging Database|Imaging Database]]
-4. **[[Modules and LORIS Extensions|Modules and LORIS Extensions]]**
+4. [[LORIS Modules|LORIS Modules]]
+   - [[Candidate Parameters|Candidate-Parameters]]
+   - **[[Candidate Information Page|Candidate-Information-Page]]**
 5. [[Data Querying Tool|Data Querying Tool]]
 6. [[Backups|Backups]]
 7. [[Security: Enabling SSL|Security: Enabling SSL]]

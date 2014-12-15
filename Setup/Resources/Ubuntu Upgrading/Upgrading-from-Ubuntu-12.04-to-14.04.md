@@ -1,4 +1,4 @@
-**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[LORIS SCRIPTS IN THE TOOLS/ DIRECTORY|LORIS scripts in the tools  directory]]**
+**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[UPGRADING FROM UBUNTU 12.04 TO 14.04|Upgrading-from-Ubuntu-12.04-10-14.04]]**
 
 When upgrading LORIS from Ubuntu 12.04 to 14.04, modify your Apache config by adding file extension *.conf . 
 The current LORIS codebase is unaffected by the PHP upgrade within this Ubuntu upgrade.

@@ -1,13 +1,11 @@
-**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[MODULES AND LORIS EXTENSIONS|Modules-and-LORIS-Extensions]]** > **[[CANDIDATE PARAMETERS|Candidate-Parameters]]**
+**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[LORIS SCRIPTS IN THE TOOLS/ DIRECTORY|LORIS scripts in the tools  directory]]**
 
 Initial Setup
 
 1. [[Project Customization|Project Customization]]
 2. [[Behavioural Database|Behavioural Database]]
 3. [[Imaging Database|Imaging Database]]
-4. [[Modules and LORIS Extensions|Modules and LORIS Extensions]]
-   - **[[Candidate Parameters|Candidate-Parameters]]**
-   - [[Candidate Information Page|Candidate-Information-Page]]
+4. [[LORIS Modules|LORIS Modules]]
 5. [[Data Querying Tool|Data Querying Tool]]
 6. [[Backups|Backups]]
 7. [[Security: Enabling SSL|Security: Enabling SSL]]
@@ -15,6 +13,6 @@ Initial Setup
 
 Resources
 
-- [[LORIS scripts in the tools/ directory|LORIS scripts in the tools/ directory]]
+- **[[LORIS scripts in the tools/ directory|LORIS scripts in the tools/ directory]]**
 - [[Instrument Coding Guide|Instrument Coding Guide]]
 - [[Upgrading from Ubuntu 12.04 to 14.04|Upgrading from Ubuntu 12.04 to 14.04]]
