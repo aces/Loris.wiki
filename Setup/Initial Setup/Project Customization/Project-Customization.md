@@ -120,7 +120,7 @@
       <PSCID> <!-- Ex 2: generation type is random-->
           <generation>random</generation> 
           <structure>
-              <seq type=”siteAbbrev”>
+              <seq type=”siteAbbrev”/>
               <seq type=”numeric” minLength=4/> <!-- Ex: AAA1111 -->
           </structure>
       </PSCID>
