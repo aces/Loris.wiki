@@ -22,7 +22,7 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
 
    As an example: follow along with NDB_BVL_Instrument_TEMPLATE.class.inc or NDB_BVL_Instrument_mri_parameter_form.class.inc from docs/instruments/ directory
 
-   1. For a single page, include all questions in main() and delete functions _page[1-9]{}. If the instrument is “paged”, add QuickForm elements inside functions _page[1-9].
+   1. For a single page, include all questions in main() and delete functions _page[1-9]{}. If the instrument is "paged", add QuickForm elements inside functions _page[1-9].
 
    2. Wrappers are included in NDB_BVL_Instrument.class.inc e.g. `addTextElement()`, `addYesNoElement()`, `addTextAreaElement()`. See <http://pear.php.net/> for Quickform documentation. Many wrappers also use XinRegisterRule.
 
@@ -32,7 +32,7 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
 
    5. For multiple-select elements, use `_selectMultipleElements` array
 
-   6. To ensure instrument completeness for all pages, modify `_requiredElements()` array to include ‘Examiner’ field and first question of each page, e.g. `$this->_requiredElements=array('Examiner', 'q1', 'q19', 'q37', 'q55'));` Array items must be entered to mark instrument as ‘Complete’
+   6. To ensure instrument completeness for all pages, modify `_requiredElements()` array to include 'Examiner' field and first question of each page, e.g. `$this->_requiredElements=array('Examiner', 'q1', 'q19', 'q37', 'q55'));` Array items must be entered to mark instrument as 'Complete'
 
    7. It may be desirable to exclude certain instrument columns from the Conflict Resolver module, such as Comment fields. These fields should be added to the instrument class array `_doubleDataEntryDiffIgnoreColumns` within the instrument php file.  By default, the base class already excludes the following fields: `CommentID`, `UserID`, `Testdate`, `Window_Difference`, `Candidate_Age`, `Data_entry_completion_status`
 
@@ -80,7 +80,7 @@ log into the mysql database back-end, then:
    4. **Test battery:** Insert a record to define the test battery for any given candidate:
 
       ```
-      INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Active, Stage, SubprojectID, Visit_label, CenterID) VALUES ('$test', '1', '99999', 'Y', 'Visit', '1', ‘2’, NULL);
+      INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Active, Stage, SubprojectID, Visit_label, CenterID) VALUES ('$test', '1', '99999', 'Y', 'Visit', '1', '2', NULL);
       ```
 
       > **Note:** In the test_battery table, CenterID and VisitLabel can be unspecified e.g. CenterID = NULL if test is administered across all sites.  Each instrument must have (minimum) one entry per Subproject/cohort.
@@ -99,7 +99,7 @@ log into the mysql database back-end, then:
 
    When testing the instrument, enter sample data of different kinds, test each field and logic constraints.
 
-   In general, for troubleshooting php code, the `<showDatabaseQueries>` flag in config.xml can be toggled to “1” or “0” to show or hide MySQL queries. This is _never_ advised for production instances, but can be very useful for debugging on a sandbox installation.
+   In general, for troubleshooting php code, the `<showDatabaseQueries>` flag in config.xml can be toggled to '1' or '0' to show or hide MySQL queries. This is _never_ advised for production instances, but can be very useful for debugging on a sandbox installation.
 
 6. ### Update bug tracker
 
