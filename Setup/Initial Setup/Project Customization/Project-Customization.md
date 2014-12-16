@@ -113,7 +113,7 @@
       <PSCID> <!-- Ex 2: generation type is sequential-->
           <generation>sequential</generation> 
           <structure>
-              <seq type="siteAbbrev">
+              <seq type="siteAbbrev"/>
               <seq type="numeric" minLength=4/> <!-- Ex: AAA1111 -->
           </structure>
       </PSCID>
