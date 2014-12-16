@@ -107,14 +107,14 @@
       <PSCID> <!-- Ex 1: generation type is user-->
           <generation>user</generation> 
           <structure>
-              <seq type="alphanumeric" minLength=4/> <!-- Ex: AAA1-->
+              <seq type="alphanumeric" minLength="4"/> <!-- Ex: AAA1-->
           </structure>
       </PSCID>
       <PSCID> <!-- Ex 2: generation type is sequential-->
           <generation>sequential</generation> 
           <structure>
               <seq type="siteAbbrev"/>
-              <seq type="numeric" minLength=4/> <!-- Ex: AAA1111 -->
+              <seq type="numeric" minLength="4"/> <!-- Ex: AAA1111 -->
           </structure>
       </PSCID>
       <PSCID> <!-- Ex 2: generation type is random-->
