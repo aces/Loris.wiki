@@ -26,11 +26,11 @@ viewable for users with appropriate permissions. Give full permissions to store 
 chmod 777 /var/www/$projectname/htdocs/document_repository
 ```
 
-A mail server will be required for sending out email notifications. In addition to that, in the Configuration Module under the “WWW settings” section, “Main project URL” must be set. See [[here|Project-Customization#useful-apache-configuration-options]] for more information on configuring Apache’s file upload size limit.
+A mail server will be required for sending out email notifications. In addition to that, in the Configuration Module under the "WWW" settings section, "Main LORIS URL" must be set. See [[here|Project-Customization#useful-apache-configuration-options]] for more information on configuring Apache's file upload size limit.
 
 ### Statistics
 
-Includes tab delineated customizable Summary data, Demographics, Behavioural & Imaging data and Reliability rate. MySQL queries can be customized for project-specific batteries by editing php code. For example, to configure list of instruments for Behavioural statistics, copy NDB_Menu_statistics_site.class.inc from modules/statistics/php/libraries to project/libraries, and populate “var $instruments = array(...)" with instrument names.
+Includes tab delineated customizable Summary data, Demographics, Behavioural & Imaging data and Reliability rate. MySQL queries can be customized for project-specific batteries by editing php code. For example, to configure list of instruments for Behavioural statistics, copy NDB_Menu_statistics_site.class.inc from modules/statistics/php/libraries to project/libraries, and populate "var $instruments = array(...)" with instrument names.
 
 ### Bug Tracker for LORIS and Imaging QC
 
@@ -38,7 +38,7 @@ LORIS installations are typically accompanied by the installation of bug tracker
 
 ### Double Data Entry (DDE) and Conflict Resolver module
 
-To enable specific DDE instruments, add **at least 2** instruments within the “Study variables” section of Configuration Module. Once initial entry and DDE are complete, conflicts are resolved in the Conflict Resolver module, located under the ‘Clinical’ menu, accessible to front-end users by granting ‘conflict_resolver’ permission. Then timepoints with DDE instruments can be marked as ‘Passed’. 
+To enable specific DDE instruments, add **at least 2** instruments within the "Study variables" section of Configuration Module. Once initial entry and DDE are complete, conflicts are resolved in the Conflict Resolver module, located under the 'Clinical' menu, accessible to front-end users by granting 'conflict_resolver' permission. Then timepoints with DDE instruments can be marked as 'Passed'. 
 
 ### Data Integrity Flag and Data Team Helper (Beta in 14.10)
 
@@ -79,8 +79,8 @@ Running this script is also a **pre-requisite to loading the [[Data Query Tool|D
 
 ### Candidate Parameters
 
-Candidate Parameter fields, displayed in the Candidate Information page, store data relevant to the candidate across all timepoints, such as race/ethnicity, comorbidities, blood type, and IDs from other studies. Please see the [[Candidate Parameters page|Candidate-Parameters]] for further instructions.
+Candidate Parameter fields, displayed in the Candidate Information page, store data relevant to the candidate across all timepoints, such as race/ethnicity, co-morbidities, blood type, and IDs from other studies. Please see the [[Candidate Parameters page|Candidate-Parameters]] for further instructions.
 
 ### Candidate Information
 
-All information regarding overall candidate, proband, participant status across timepoints including consent status is displayed in the front-end Candidate Information page, accessible via the “Edit Candidate Info” button. For more information, please see the [[Candidate Information page|Candidate-Information-Page]]
+All information regarding overall candidate, proband, participant status across timepoints including consent status is displayed in the front-end Candidate Information page, accessible via the "Edit Candidate Info" button. For more information, please see the [[Candidate Information page|Candidate-Information-Page]]
