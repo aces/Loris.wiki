@@ -31,12 +31,12 @@
    Populate the psc table per Project Study Center (PSC). Default schema includes Data Coordinating Center DCC entry (CenterID=1). Insert additional sites as follows, starting with CenterID=2:
 
    ```sql
-   INSERT INTO psc (CenterID, Name, Alias, MRI_alias, Study_site) VALUES (‘2’,’Montreal’,'MTL',‘MTL’, 'Y');
+   INSERT INTO psc (CenterID, Name, Alias, MRI_alias, Study_site) VALUES ('2','Montreal','MTL','MTL','Y');
    ```
 
 4. ### Study Variables
 
-   1. A project’s **cohorts or subprojects** are defined in loris/project/config.xml:
+   1. A project's **cohorts or subprojects** are defined in loris/project/config.xml:
 
       ```xml
       <subprojects><!-- used to define battery of measures -->
@@ -50,11 +50,11 @@
       </subprojects>
       ```
 
-      If using **Estimated Date of Confinement** (EDC) instead of Date of Birth, enable “Use EDC” settings both for the whole project via the Configuration module, as well as for each applicable cohort/subproject in the config.xml file.
+      If using **Estimated Date of Confinement** (EDC) instead of Date of Birth, enable "Use EDC" settings both for the whole project via the Configuration module, as well as for each applicable cohort/subproject in the config.xml file.
 
    2. If **multiple projects** are involved in a study:
 
-      1. Enable multi-project support: In the Configuration module under the “Study variables” section, go to the field “Whether or not study involves more than one project where each project has multiple cohorts/subprojects” and enter “true”.
+      1. Enable multi-project support: In the Configuration module under the "Study variables" section, go to the field "Whether or not study involves more than one project where each project has multiple cohorts/subprojects" and enter "true".
       2. For each project, populate the project ID and title in loris/project/config.xml:
 
          ```xml
@@ -87,21 +87,21 @@
        </visitLabel>
        ```
 
-      > **Note:** `<generation>` can be set to either 'sequence' to show a drop-down select box of visit labels in the front end, or ‘user’ for manual entry into a text box. However, it is recommended to use ‘sequence’, and populate `<labelSet>` with one `<item>` per visit label, replacing %value% with {V1, V2, etc} per example above.
+      > **Note:** `<generation>` can be set to either 'sequence' to show a drop-down select box of visit labels in the front end, or 'user' for manual entry into a text box. However, it is recommended to use 'sequence', and populate `<labelSet>` with one `<item>` per visit label, replacing %value% with {V1, V2, etc} per example above.
 
    4. **Visit Windows**:
 
       This table must be populated with visit labels - the Imaging Pipeline critically depends on this.  To populate with visit labels, run tools/populate_visit_windows.php - or manually insert study-specific information:
 
       ```sql
-      INSERT INTO Visit_Windows (Visit_label,  WindowMinDays, WindowMaxDays, OptimumMinDays, OptimumMaxDays, WindowMidpointDays) VALUES (‘V1’, ‘0’, ‘100’, ‘40’,’60’,’50’);
+      INSERT INTO Visit_Windows (Visit_label,  WindowMinDays, WindowMaxDays, OptimumMinDays, OptimumMaxDays, WindowMidpointDays) VALUES ('V1', '0', '100', '40', '60', '50');
       ```
 
       > If age is a not critical factor in study visit scheduling, define Min value as 0, and Max value as 39999.
 
    5. **Customizable Identifiers**:
 
-      **PSCID** (Project Study Centers ID) may contain the site abbreviation, followed by sequential or randomized digits (e.g. ‘MTL0006’). **CandID** (Candidate ID), also known as the **DCCID**, is a unique randomized ID generated upon candidate registration (e.g. ‘436792’), for complete site anonymization.
+      **PSCID** (Project Study Centers ID) may contain the site abbreviation, followed by sequential or randomized digits (e.g. 'MTL0006'). **CandID** (Candidate ID), also known as the **DCCID**, is a unique randomized ID generated upon candidate registration (e.g. '436792'), for complete site anonymization.
 
       ```xml
       <PSCID> <!-- Ex 1: generation type is user-->
@@ -120,8 +120,8 @@
       <PSCID> <!-- Ex 2: generation type is random-->
           <generation>random</generation> 
           <structure>
-              <seq type=”siteAbbrev”/>
-              <seq type=”numeric” minLength=4/> <!-- Ex: AAA1111 -->
+              <seq type="siteAbbrev"/>
+              <seq type="numeric" minLength="4"/> <!-- Ex: AAA1111 -->
           </structure>
       </PSCID>
       ```
