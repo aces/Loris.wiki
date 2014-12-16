@@ -36,9 +36,9 @@
 
    3. #### DICOM header masking/anonymizing:
 
-      In the Configuration module, section “Dicom archive settings”, enter regex patterns which will detect and mask identifying information in the PatientID and PatientName DICOM header fields, when displayed in the DICOM Archive module.  Additional regex fields in this Configuration section enable identification of living and Lego phantom scans.
+      In the Configuration module, section "DICOM Archive" settings, enter regex patterns which will detect and mask identifying information in the PatientID and PatientName DICOM header fields, when displayed in the DICOM Archive module.  Additional regex fields in this Configuration section enable identification of living and Lego phantom scans.
 
-      > Note: Host and main project URL fields in Configuration module (within the “WWW settings” section) may default to localhost, requiring modification.
+      > Note: Host and main project URL fields in Configuration module (within the "WWW" settings section) may default to localhost, requiring modification.
 
 2. ### Executing the MRI insertion scripts 
 
@@ -47,7 +47,7 @@
    - DicomTar.pl: Tars DICOMs into /data/$projectname/data/tarchive and loads tarchive table with header data.
    - batch_uploads_tarchive: uploads imaging datasets and stores header information into the files and parameter_file tables; Creates candidate sessions if none exists (via tarchive_loader script).
 
-    Once a scan session has been uploaded, verify in the Imaging Browser’s View Session page that a jpg showing 3 slice orientations displays properly; if not, verify your permissions and restart apache:
+    Once a scan session has been uploaded, verify in the Imaging Browser's View Session page that a jpg showing 3 slice orientations displays properly; if not, verify your permissions and restart apache:
 
    ```bash
 sudo chmod o+r /data/$projectname/bin
@@ -65,7 +65,7 @@ sudo service apache2 restart
 
    1. #### 2D Volume viewer
 
-      Verify in the Configuration module under “Path settings” that the “Path to MINC files” has been configured correctly. By default this path is set to /data/$projectname/data/  MINC Apache’s path configuration for mincs should be verified as well. There may be compatibility issue with older graphics cards.
+      Verify in the Configuration module under "Path settings" that the "Path to MINC files" has been configured correctly. By default this path is set to /data/$projectname/data/  MINC Apache’s path configuration for mincs should be verified as well. There may be compatibility issue with older graphics cards.
  
    2. #### 3D Surface viewer:
 
@@ -76,7 +76,7 @@ sudo service apache2 restart
 5. ### Quality Control within the Imaging Browser
 
    The Imaging Browser enables web-based Quality Control (QC) of imaging data, viewable in 3D space for ease of examination. QC flags, comments and statistics are fully integrated and can be enabled by:
-Grant QC permissions in User Accounts (or add ‘mri_feedback’ permission in user_perm_rel table). 
+Grant QC permissions in User Accounts (or add 'mri_feedback' permission in user_perm_rel table). 
 Scan types will be populated automatically once images are inserted in the database.
 QC comments should already be enabled via the feedback_mri_comment_types table. 
 
