@@ -79,8 +79,8 @@ Running this script is also a **pre-requisite to loading the [[Data Query Tool|D
 
 ### Candidate Parameters
 
-Candidate Parameter fields, displayed in the Candidate Information page, store data relevant to the candidate across all timepoints, such as race/ethnicity, co-morbidities, blood type, and IDs from other studies. Please see the [[Candidate Parameters page|Candidate-Parameters]] for further instructions.
+Candidate Parameter fields, displayed in the [[Candidate Information page|Candidate-Information-Page]], store data relevant to the candidate across all timepoints, such as race/ethnicity, co-morbidities, blood type, and IDs from other studies. Please see the [[Candidate Parameters|Candidate-Parameters]] wiki page for further instructions.
 
 ### Candidate Information
 
-All information regarding overall candidate, proband, participant status across timepoints including consent status is displayed in the front-end Candidate Information page, accessible via the "Edit Candidate Info" button. For more information, please see the [[Candidate Information page|Candidate-Information-Page]]
+All information regarding overall candidate, proband, participant status across timepoints including consent status is displayed in the front-end Candidate Information page, accessible via the "Edit Candidate Info" button. For more information, please see the [[Candidate Information|Candidate-Information-Page]] wiki page. 
