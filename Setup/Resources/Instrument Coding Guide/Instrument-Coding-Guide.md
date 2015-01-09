@@ -42,7 +42,7 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
 
    ```bash
 cd /var/www/$projectname/tools
-find ../project/instruments/NDB_BVL_Instrument_<TEST_NAME>.class.inc | php quickform_parser.php 
+find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php quickform_parser.php 
 
 find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php generate_tables_sql.php
    ```
@@ -71,7 +71,7 @@ log into the mysql database back-end, then:
       INSERT INTO test_subgroups (ID,Subgroup_name) VALUES (1,'Subgroup_name');
       ```
 
-   3. **Instrument subtests:** For pagination of large forms, Subtest_name field must match the page name as defined in the instrument php code (inside case statement for `$this->page`).
+   3. **Instrument subtests:** For pagination of large forms, Subtest_name field must match the page name as defined in the instrument php code (inside case statement for '$this->page').
 
       ```
       INSERT INTO instrument_subtests(Test_name, Subtest_name, Description, Order_number) VALUES ('$test', '$test_page1', '$Test_name', 1);
@@ -99,7 +99,7 @@ log into the mysql database back-end, then:
 
    When testing the instrument, enter sample data of different kinds, test each field and logic constraints.
 
-   In general, for troubleshooting php code, the `<showDatabaseQueries>` flag in config.xml can be toggled to '1' or '0' to show or hide MySQL queries. This is _never_ advised for production instances, but can be very useful for debugging on a sandbox installation.
+   In general, for troubleshooting php code, the <showDatabaseQueries> flag in config.xml can be toggled to '1' or '0' to show or hide MySQL queries. This is _never_ advised for production instances, but can be very useful for debugging on a sandbox installation.
 
 6. ### Update bug tracker
 
