@@ -13,9 +13,9 @@ Candidate Parameter fields, displayed in the [[Candidate Information page|Candid
 
    2. Display fields in front-end:
 
-       By default, all candidate_parameter fields for the candidate are displayed on the Candidate Info page,  once they are stored as Candidate Parameters in the parameter_type table.
+       By default, all candidate_parameter fields for the candidate are displayed on the Candidate Info page.
 
-       To override the default Candidate Information Page in the front end (e.g. to modify the field order or default format), copy the file modules/candidate_parameters/php/NDB_Form_candidate_parameter.class.inc to the project/libraries/ directory and modify.   
+       To override the default Candidate Information Page in the front end (e.g. to modify the field order or default display format), copy the file modules/candidate_parameters/php/NDB_Form_candidate_parameter.class.inc to the project/libraries/ directory and modify.   
 
    3. Populating values in parameter_candidate table:
 
