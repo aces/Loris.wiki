@@ -150,4 +150,4 @@ exit(0);
 
 6. ### Excluding Instruments
 
-   To exclude instruments from the Data Dictionary and Data Querying Tool, go to the Configuration module under the "Study Variables" section and add the test_name value to the "instruments to be excluded from the data dictionary and the data query tool" field (e.g. mri_parameter_form).
+   To exclude instruments from the Data Dictionary and Data Query Tool, go to the Configuration module under the "Study" section under "Excluded instruments" and add/select a valid Test Name (e.g. MRI Parameter Form).
