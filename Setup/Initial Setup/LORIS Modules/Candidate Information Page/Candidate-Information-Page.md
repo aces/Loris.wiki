@@ -1,6 +1,8 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[LORIS MODULES|LORIS Modules]]** > **[[CANDIDATE INFORMATION PAGE|Candidate-Information-Page]]**
 
-   All information regarding overall candidate, proband, participant status across timepoints including consent status is displayed in the front-end Candidate Information page, accessible via the “Edit Candidate Info” button. The Candidate Information page contains several sections:
+   All information regarding overall candidate, proband, participant status across timepoints including consent status is displayed in the front-end Candidate Information page, accessible via the “Edit Candidate Info” button.
+In the back-end of LORIS, all Candidate Information fields and data known as and managed via [[Candidate Parameters|Candidate-Parameters]]. 
+ The Candidate Information page contains several sections:
 
    1. **Candidate information** main panel displays the following fields:
 
