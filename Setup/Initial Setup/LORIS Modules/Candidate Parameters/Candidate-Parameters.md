@@ -11,10 +11,12 @@ Candidate Parameter fields, displayed in the [[Candidate Information page|Candid
 ('candidate_plan', "enum('6month', '12month')", 'Visit plan for candidate', 'parameter_candidate', 1);
       ```
 
-   2. Add field to the front-end:
+   2. Display fields in front-end:
 
-       To override the default Candidate Information Page in the front end, copy from the file modules/candidate_parameters/php/NDB_Form_candidate_parameter.class.inc to the project/libraries/ directory and modify by adding a new input field to the php form. Also update mysql statements to retrieve and update the new candidate parameter.  
+       By default, all candidate_parameter fields for the candidate are displayed on the Candidate Info page,  once they are stored as Candidate Parameters in the parameter_type table.
+
+       To override the default Candidate Information Page in the front end (e.g. to modify the field order or default format), copy the file modules/candidate_parameters/php/NDB_Form_candidate_parameter.class.inc to the project/libraries/ directory and modify.   
 
    3. Populating values in parameter_candidate table:
 
-      Candidate parameter values are added in the Candidate Information page. Using the ParameterTypeID value from the parameter_type table, values can also be added via the MySQL back-end to the parameter_candidate table for individual candidates. Note: values must conform to the field definition provided in the Type column of the parameter_type table, e.g. "enum('6month', '12month')".
+      Candidate parameter values are entered via the Candidate Information page.  In the back end, values can also be inserted or modified via the parameter_candidate table, using the ParameterTypeID value from the parameter_type table to identify each field. Note: values must conform to the field definition provided in the Type column of the parameter_type table, e.g. "enum('6month', '12month')".
