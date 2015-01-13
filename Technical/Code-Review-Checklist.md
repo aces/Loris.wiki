@@ -1,0 +1,24 @@
+# Code Review Checklist
+
+We use the following checklist as a guideline for code review. Please make sure any pull request you send addresses the following issues.
+
+## Checklist
+
+Done? | Item
+------|------
+      | 1.  Does it pass Travis CI? (Green checkmark)
+      | 2.  Do database calls use prepared statements?
+      | 3.  Does PHPCS appear to have been run? (If a new file, was it run through phpcs and added to travis.yml to ensure no regressing?)
+      | 4.  Are there automated tests for new code/modules? (And added to travis.yml so that they're autorun)
+      | 5.  Is there any CSS/Javascript/PHP/HTML intertwined or are they all separated?
+      | 6.  Are there any schema patches? If so, is the default schema modified and a patch provided?
+      | 7.  Are the comments reasonable/understandable?
+      | 8.  Are the variable names meaningful? In the proper scope?
+      | 9.  Does the logic/structure make sense?
+      | 10. Are inheritance/classes/etc used appropriately, or is everything thrown into one class when it should be separated (don't be NDB_BVL_Instrument)?
+      | 11. Is there any copy/pasted code or are things in functions where possible?
+      | 12. Are functions short (ideally within one page unless there's a good reason not to be?)
+      | 13. Are the commit messages meaningful, atomic, and rebased/squashed into a clean tree?
+      | 14. Is the comment on the pull request meaningful and does it have all the information someone external would need to understand it? Is the pull request appropriately tagged? (Milestone, tags...)
+      | 15. Are there any other implications for existing projects that need to be documented or address? (E.g. tags in config.xml, pull request comments should reflect instructions to go into Release notes.)
+      | 16. Are things done in a backwards compatible manner where possible?
