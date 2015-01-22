@@ -2,7 +2,7 @@
 
 ***
 
-0. [Install Loris-MRI codebase]
+1. [Install Loris-MRI codebase](#install-loris-imaging-codebase)
 1. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
 2. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
 3. [Queue Manager](#queue-manager-optionalrecommended)
@@ -13,11 +13,11 @@
 
 ***
 
-0. ### Pre-requisite: Install the [LORIS-MRI Imaging codebase](https://github.com/aces/Loris-MRI)
+1. ### Install [LORIS Imaging codebase](https://github.com/aces/Loris-MRI)
 
 Please see [Readme in the LORIS-MRI git repository](https://github.com/aces/Loris-MRI). 
 
-1. ### Set up MRI insertion scripts
+2. ### Set up MRI insertion scripts
 
    Before attempting to run these Perl-based scripts on raw dicom files, first configure LORIS for the pipeline: 
 
@@ -45,7 +45,7 @@ Please see [Readme in the LORIS-MRI git repository](https://github.com/aces/Lori
 
       > Note: Host and main project URL fields in Configuration module (within the "WWW" settings section) may default to localhost, requiring modification.
 
-2. ### Executing the MRI insertion scripts 
+3. ### Executing the MRI insertion scripts 
 
    The following sequence can be developed into a customized script for executing the Imaging pipeline.
 
@@ -62,11 +62,13 @@ sudo service apache2 restart
 
    > Note that your lorisadmin user must also be part of the apache group (e.g. www-data). 
 
-3. ### Queue Manager (optional/recommended)
+> NB: Check out the [UML diagram of the MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) to gain a better understanding of the designs. 
+
+4. ### Queue Manager (optional/recommended)
 
    Installing Sun GridEngine (SGE) is useful for managing the server processing load for all scripts. 
 
-4. ### 3D Visualization: BrainBrowser
+5. ### 3D Visualization: BrainBrowser
 
    1. #### 2D Volume viewer
 
@@ -78,19 +80,17 @@ sudo service apache2 restart
 
    > **Note:** If database queries appear, image volumes will not display properly in the Imaging Browser.
 
-5. ### Quality Control within the Imaging Browser
+6. ### Quality Control within the Imaging Browser
 
    The Imaging Browser enables web-based Quality Control (QC) of imaging data, viewable in 3D space for ease of examination. QC flags, comments and statistics are fully integrated and can be enabled by:
 Grant QC permissions in User Accounts (or add 'mri_feedback' permission in user_perm_rel table). 
 Scan types will be populated automatically once images are inserted in the database.
 QC comments should already be enabled via the feedback_mri_comment_types table. 
 
-6. ### Anonymization
+7. ### Anonymization
 
    All DICOM data transferred to the DCC must be free of any identifying information (e.g. patient name). A tool can be provided to the sites to facilitate anonymization. Please contact the LORIS team for details.
 
-7. ### Post-processing (CBRAIN)
+8. ### Post-processing (CBRAIN)
 
    LORIS is agnostic to external processing pipelines. Contact us for more information about CBRAIN links.
-
-> NB: Check out the [UML diagram of the MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) to gain a better understanding of the designs. 
