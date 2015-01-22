@@ -1,6 +1,8 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]**
 
-If you are installing LORIS, please see the [README](https://github.com/aces/Loris) and follow all Installation steps. [(Mac Install Guide here.)](https://github.com/aces/Loris/blob/master/INSTALL.Mac.md) 
+If you are installing LORIS, please see the [README](https://github.com/aces/Loris) and follow all Installation steps. 
+
+[(Mac Install Guide here.)](https://github.com/aces/Loris/blob/master/INSTALL.Mac.md) 
 
 ### Initial Setup and Configuration
 
