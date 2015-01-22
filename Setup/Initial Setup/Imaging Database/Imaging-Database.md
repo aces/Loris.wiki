@@ -33,7 +33,9 @@
  
    2. #### Identifying scan types
 
-      In the /data/$projectname/bin/mri/dicom-archive/.loris_mri/prod (subroutine isFileToBeRegisteredGivenProtocol), modify if statement to include all modalities. Labels must match Scan_type values in the mri_scan_type table:
+      Modify the imaging pipeline configuration file called /data/$projectname/bin/mri/dicom-archive/.loris_mri/prod  : 
+
+      In the subroutine isFileToBeRegisteredGivenProtocol, modify the if statement to include all modalities. Labels must match Scan_type values in the mri_scan_type table:
 
       ```
       if($acquisitionProtocol eq 't1' or $acquisitionProtocol eq 't2' or $acquisitionProtocol eq 'dti' or $acquisitionProtocol eq 'bold' or $acquisitionProtocol =~ /fmri/) { return 1; }
