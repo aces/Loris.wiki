@@ -21,7 +21,7 @@
 
    Before attempting to run these Perl-based scripts on raw dicom files, first configure LORIS for the pipeline: 
 
-   1. #### Populate database tables for MRI parameters
+   1. #### Populate Loris database tables for MRI parameters
 
       1. ##### psc table
 
