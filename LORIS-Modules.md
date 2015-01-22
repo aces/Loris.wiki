@@ -23,10 +23,10 @@ The Document Repository enables users to upload and organize project files of an
 viewable for users with appropriate permissions. Give full permissions to store documents on server:
 
 ```bash
-chmod 777 /var/www/$projectname/htdocs/document_repository
+chmod 777 /var/www/$projectname/modules/document_repository/user_uploads
 ```
 
-A mail server will be required for sending out email notifications. In addition to that, in the Configuration Module under the "WWW" settings section, "Main LORIS URL" must be set. See [[here|Project-Customization#useful-apache-configuration-options]] for more information on configuring Apache's file upload size limit.
+A mail server will be required for sending out email notifications about Document Repository updates. In addition to that, in the Configuration Module under the "WWW" settings section, "Main LORIS URL" must be set. See [[here|Project-Customization#useful-apache-configuration-options]] for more information on configuring Apache's file upload size limit.
 
 ### Statistics
 
