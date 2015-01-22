@@ -2,6 +2,9 @@
 
 ***
 
+This page details LORIS Imaging Pipeline and Database Setup and Configuration
+Pre-requisite:  Installation of [LORIS Imaging codebase](https://github.com/aces/Loris-MRI)
+
 1. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
 2. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
 3. [Queue Manager](#queue-manager-optionalrecommended)
