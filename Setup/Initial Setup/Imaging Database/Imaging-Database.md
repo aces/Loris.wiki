@@ -2,7 +2,7 @@
 
 ***
 
-1. [Install LORIS Imaging codebase](#install-loris-imaging-codebase)
+1. [Install imaging pipeline codebase](#install-loris-imaging-codebase)
 2. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
 3. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
 4. [Queue Manager](#queue-manager-optionalrecommended)
@@ -13,9 +13,9 @@
 
 ***
 
-1. ### Install [LORIS Imaging codebase](https://github.com/aces/Loris-MRI)
+1. ### Install [imaging pipeline codebase](https://github.com/aces/Loris-MRI)
 
-   Please see [Readme in the LORIS-MRI git repository](https://github.com/aces/Loris-MRI). 
+   Please follow [Readme in the LORIS-MRI git repository](https://github.com/aces/Loris-MRI). 
 
 
 2. ### Set up MRI insertion scripts
