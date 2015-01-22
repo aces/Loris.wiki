@@ -2,7 +2,7 @@
 
 ***
 
-1. [Install Loris-MRI codebase](#install-loris-imaging-codebase)
+1. [Install LORIS Imaging codebase](#install-loris-imaging-codebase)
 2. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
 3. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
 4. [Queue Manager](#queue-manager-optionalrecommended)
