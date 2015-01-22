@@ -17,7 +17,6 @@
 
    Please follow [Readme in the LORIS-MRI git repository](https://github.com/aces/Loris-MRI). 
 
-
 2. ### Set up MRI insertion scripts
 
    Before attempting to run these Perl-based scripts on raw dicom files, first configure LORIS for the pipeline: 
@@ -49,6 +48,7 @@
 3. ### Executing the MRI insertion scripts 
 
    The following sequence can be developed into a customized script for executing the Imaging pipeline.
+   > See also [UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
 
    - DicomTar.pl: Tars DICOMs into /data/$projectname/data/tarchive and loads tarchive table with header data.
    - batch_uploads_tarchive: uploads imaging datasets and stores header information into the files and parameter_file tables; Creates candidate sessions if none exists (via tarchive_loader script).
@@ -62,8 +62,6 @@ sudo service apache2 restart
    ```
 
    > Note that your lorisadmin user must also be part of the apache group (e.g. www-data). 
-
-> NB: Check out the [UML diagram of the MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) to gain a better understanding of the designs. 
 
 4. ### Queue Manager (optional/recommended)
 
