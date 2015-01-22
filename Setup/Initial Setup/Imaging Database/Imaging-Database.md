@@ -2,9 +2,7 @@
 
 ***
 
-This page details LORIS Imaging Pipeline and Database Setup and Configuration
-Pre-requisite:  Installation of [LORIS Imaging codebase](https://github.com/aces/Loris-MRI)
-
+0. [Install Loris-MRI codebase]
 1. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
 2. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
 3. [Queue Manager](#queue-manager-optionalrecommended)
@@ -14,6 +12,10 @@ Pre-requisite:  Installation of [LORIS Imaging codebase](https://github.com/aces
 7. [Post-processing (CBRAIN)](#post-processing-cbrain)
 
 ***
+
+0. ### Pre-requisite: Install the [LORIS-MRI Imaging codebase](https://github.com/aces/Loris-MRI)
+
+Please see [Readme in the LORIS-MRI git repository](https://github.com/aces/Loris-MRI). 
 
 1. ### Set up MRI insertion scripts
 
@@ -91,4 +93,4 @@ QC comments should already be enabled via the feedback_mri_comment_types table.
 
    LORIS is agnostic to external processing pipelines. Contact us for more information about CBRAIN links.
 
-> NB: Check out the UML diagram of the MRI and DICOM tar pipeline to gain a better understanding of the designs. 
+> NB: Check out the [UML diagram of the MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) to gain a better understanding of the designs. 
