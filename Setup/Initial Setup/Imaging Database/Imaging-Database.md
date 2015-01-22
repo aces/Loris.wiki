@@ -3,19 +3,20 @@
 ***
 
 1. [Install Loris-MRI codebase](#install-loris-imaging-codebase)
-1. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
-2. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
-3. [Queue Manager](#queue-manager-optionalrecommended)
-4. [3D Visualization: BrainBrowser](#3d-visualization-brainbrowser)
-5. [Quality Control within the Imaging Browser](#quality-control-within-the-imaging-browser)
-6. [Anonymization](#anonymization)
-7. [Post-processing (CBRAIN)](#post-processing-cbrain)
+2. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
+3. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
+4. [Queue Manager](#queue-manager-optionalrecommended)
+5. [3D Visualization: BrainBrowser](#3d-visualization-brainbrowser)
+6. [Quality Control within the Imaging Browser](#quality-control-within-the-imaging-browser)
+7. [Anonymization](#anonymization)
+8. [Post-processing (CBRAIN)](#post-processing-cbrain)
 
 ***
 
 1. ### Install [LORIS Imaging codebase](https://github.com/aces/Loris-MRI)
 
-Please see [Readme in the LORIS-MRI git repository](https://github.com/aces/Loris-MRI). 
+   Please see [Readme in the LORIS-MRI git repository](https://github.com/aces/Loris-MRI). 
+
 
 2. ### Set up MRI insertion scripts
 
