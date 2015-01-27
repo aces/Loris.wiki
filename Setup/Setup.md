@@ -22,11 +22,12 @@ Follow these steps to setup and customize your LORIS
 We recommend upgrading to the most recent [LORIS release](https://github.com/aces/Loris/releases), by pulling the release code and applying the MySQL patch associated with that release in the SQL/ directory.
 Carefully note modifications to data columns and data type definitions. Also be sure to consult the most recent Release Notes.
 
-Projects updating their codebase to] the _development branch_ - please note: 
+Projects updating their codebase beyond release 14.12 to the _development branch_ - please note: 
 - Composer must be installed
 - Recent merges tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Aclosed+milestone%3A15.04)
 
-To upgrade LORIS to the development branch, pull the latest code from GitHub and then update your table schema by applying any new MySQL patches, otherwise some features may break.  Patches are contained under the SQL/ directory of the Loris repository and must be run in order from oldest merged to most recent.  If you have not updated to the most recent release, it is recommended to do so first, and to first apply patches pre-dating that release found in SQL/Archive/ subdirectories. 
+If you have not updated to the most recent release, it is recommended to do so first, and to first apply patches pre-dating that release found in SQL/Archive/ subdirectories. 
+To upgrade LORIS to the development branch, pull the latest code from GitHub and then update your table schema by applying any new MySQL patches, otherwise some features may break.  Patches are contained under the SQL/ directory of the Loris repository and must be run in order from oldest merged to most recent.  
 
 It may help to update tables to utf8 character set, and re-grant the administrative user all available permissions:
 
