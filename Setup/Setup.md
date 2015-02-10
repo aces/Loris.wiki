@@ -1,6 +1,6 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]**
 
-If you are installing LORIS, please see the [README](https://github.com/aces/Loris) and follow all Installation steps. 
+If you are installing LORIS, please see the [README](https://github.com/aces/Loris) and follow all Installation steps, before following the Setup and Configuration instructions in this wiki. 
 
 [(Mac Install Guide here.)](https://github.com/aces/Loris/blob/master/INSTALL.Mac.md) 
 
@@ -21,10 +21,9 @@ Follow these steps to setup and customize your LORIS
 
 We recommend upgrading to the **most recent [LORIS release](https://github.com/aces/Loris/releases)**.  
 
-_**Existing projects:** If you are used to upgrading to the latest code in the Development branch, we **no longer recommend** this practice as of late 2014._
-
-
 Update your LORIS by pulling the release code and applying the MySQL patch associated with that release in the SQL/ directory.  Carefully note modifications to data columns and data type definitions. Also be sure to consult the most recent Release Notes.
+
+**Existing projects:** If you are used to upgrading to the latest code in the Development branch, we _no longer recommend_ this practice as of late 2014. 
 
 Projects updating their codebase beyond release 14.12 to the _development branch_ - please note: 
 - Composer must be installed
