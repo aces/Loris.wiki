@@ -4,6 +4,8 @@ Welcome to the LORIS Wiki.  Our **Developers Notes** have moved here as of relea
 
 We recommend downloading the most recent [LORIS release](https://github.com/aces/Loris/releases). 
 
+As of 2015, we _no longer recommend_ following the development branch.  
+
 Projects using or [updating their codebase to](https://github.com/aces/Loris/wiki/Setup#updating-your-loris) the _development branch_ - please note: 
 - Composer must be installed
 - Recent merges tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Aclosed+milestone%3A15.04)
