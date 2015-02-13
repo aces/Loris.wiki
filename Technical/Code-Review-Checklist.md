@@ -21,4 +21,5 @@ Done? | Item
       | 13. Are the commit messages meaningful, atomic, and rebased/squashed into a clean tree?
       | 14. Is the comment on the pull request meaningful and does it have all the information someone external would need to understand it? Is the pull request appropriately tagged? (Milestone, tags...)
       | 15. Are there any other implications for existing projects that need to be documented or addressed? (E.g. tags in config.xml. Pull request comments should reflect instructions to go into Release notes.)
-      | 16. Are things done in a backwards compatible manner where possible?
+      | 16. Is there any potential impact on critical scripts in the tools/ directory?
+      | 17. Are things done in a backwards compatible manner where possible?
