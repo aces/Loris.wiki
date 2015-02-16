@@ -11,7 +11,7 @@ Before continuing to the subsequent sections ensure that the following tools are
  * PHP Composer
  * Smarty 3
 
-The following commands assume that you are working from a bare installation of CentOS, without any of the above programs installed. 
+The following commands assume that you are working from a bare installation of CentOS, without any of the above programs installed. Run the commands one at a time on the CentOS command-line.
 
 ```
 sudo yum install httpd
@@ -43,14 +43,14 @@ then visit [http://localhost/info.php](http://localhost/info.php) or the IP addr
 
 In this section we'll add a new user `lorisadmin` and give it permission to do administrative tasks.
 
-````
+```
 sudo useradd -U -m -s /bin/bash lorisadmin
 sudo passwd lorisadmin
 sudo visudo
-# insert this line at...
+# the
 lorisadmin    ALL=(ALL) ALL
 su - lorisadmin
-````
+```
 
 ## Installing LORIS Code Base
 
