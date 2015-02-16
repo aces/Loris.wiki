@@ -39,7 +39,7 @@ echo "<?php phpinfo(); ?>" > /var/www/html/info.php
 ```
 then visit [http://localhost/info.php](http://localhost/info.php) or the IP address of the machine you are working on, e.g. [http://192.168.33.10/info.php](http://192.168.33.10/info.php). You should see the php info page.
 
-### Setting up users
+### Set up admin user
 
 In this section we'll add a new user `lorisadmin` and give it permission to do administrative tasks.
 
@@ -53,7 +53,7 @@ lorisadmin    ALL=(ALL) ALL
 su - lorisadmin
 ```
 
-## Installing LORIS Code Base
+### Installing LORIS Code Base
 
 This section goes over how to obtain the LORIS code base and setup the database on your local machine.
 
