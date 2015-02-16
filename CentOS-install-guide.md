@@ -33,13 +33,24 @@ sudo chkconfig mysqld on
 sudo service httpd restart
 ```
 
-test apache and php
+Do a test of apache and php
 ```
 echo "<?php phpinfo(); ?>" > /var/www/html/info.php
 ```
-visit http://localhost/info.php
+then visit [http://localhost/info.php](http://localhost/info.php) or the static IP of the machine you are working on. You should see the php info page.
 
 ## Setting up users/groups
+
+In this section we'll add a new user `lorisadmin` and give it permission to do administrative tasks.
+
+````
+sudo useradd -U -m -s /bin/bash lorisadmin
+sudo passwd lorisadmin
+sudo visudo
+# insert this line at...
+lorisadmin    ALL=(ALL) ALL
+su - lorisadmin
+````
 
 ## Installing LORIS Code Base
 
