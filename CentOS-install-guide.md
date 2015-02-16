@@ -1,0 +1,67 @@
+#LORIS CentOS Install Guide
+
+This is an a guide how to get a LORIS instance Running on CentOS. It has been tested for CentOS version 6.5. 
+
+### 1. System Requirements
+
+Before continuing to the subsequent sections ensure that the following tools are installed.  Sudo permission is required.  This section covers installation and recommended versions of:
+
+ * Apache2
+ * PHP
+ * PEAR
+ * MySQL
+ * PHP Composer
+ * Smarty 3
+
+The following commands assume that you are working from a bare installation of CentOS, without any of the above programs installed. If you're not sure, you can proceed with all the steps
+
+```
+sudo yum install httpd
+sudo service httpd start
+sudo yum install mysql-server
+sudo service mysqld start
+sudo /usr/bin/mysql_secure_installation
+sudo yum install php php-mysql 
+sudo yum install php-pear
+sudo yum install nano
+# composer
+curl -sS https://getcomposer.org/installer | php
+sudo mv composer.phar /usr/bin/composer
+
+# tell services to start on boot
+sudo chkconfig httpd on
+sudo chkconfig mysqld on
+```
+
+### Setting up users/groups
+
+### Installing LORIS Code Base
+
+This section goes over how to obtain the LORIS code base and setup the database on your local machine.
+
+Download the latest release from the [releases page](https://github.com/aces/Loris/releases) and
+extract it to `~/Sites/$projectname`
+
+<i>$projectname ⇾ “loris” or one-word project name</i>
+
+Installing LORIS
+
+Run installer script to install core code, libraries, and MySQL schema (see Loris Installation Schematic). The script will prompt for information, including usernames and folders which it will create automatically.
+
+```
+cd ~/Sites/$projectname/tools
+./install.sh
+```
+
+### 3. Apache configs...
+
+Restart your apache server:
+
+```
+sudo apachectl restart
+```
+
+You can now access you LORIS sandbox using the url <a>http://localhost/~$username/loris/htdocs</a>
+
+To access your sandbox on another device, replace ```localhost``` with your IP address for your machine.
+
