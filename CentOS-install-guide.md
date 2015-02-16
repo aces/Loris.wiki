@@ -1,8 +1,6 @@
-#LORIS CentOS Install Guide
-
 This is an a guide how to get a LORIS instance Running on CentOS. It has been tested for CentOS version 6.5. 
 
-### 1. System Requirements
+## 1. System Requirements
 
 Before continuing to the subsequent sections ensure that the following tools are installed.  Sudo permission is required.  This section covers installation and recommended versions of:
 
@@ -33,9 +31,9 @@ sudo chkconfig httpd on
 sudo chkconfig mysqld on
 ```
 
-### Setting up users/groups
+## Setting up users/groups
 
-### Installing LORIS Code Base
+## Installing LORIS Code Base
 
 This section goes over how to obtain the LORIS code base and setup the database on your local machine.
 
@@ -53,7 +51,7 @@ cd ~/Sites/$projectname/tools
 ./install.sh
 ```
 
-### 3. Apache configs...
+## 3. Apache configs...
 
 Restart your apache server:
 
