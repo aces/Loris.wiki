@@ -46,8 +46,8 @@ In this section we'll add a new user `lorisadmin` and give it permission to do a
 ```
 sudo useradd -U -m -s /bin/bash lorisadmin
 sudo passwd lorisadmin
-sudo visudo
-# the
+sudo nano /etc/sudoers
+# the previous command will open the sudoers file for editing. Insert the next line into that file at line 98, then save (ctrl+o) and exit (ctrl+x).
 lorisadmin    ALL=(ALL) ALL
 su - lorisadmin
 ```
