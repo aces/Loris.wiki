@@ -11,25 +11,33 @@ Before continuing to the subsequent sections ensure that the following tools are
  * PHP Composer
  * Smarty 3
 
-The following commands assume that you are working from a bare installation of CentOS, without any of the above programs installed. If you're not sure, you can proceed with all the steps
+The following commands assume that you are working from a bare installation of CentOS, without any of the above programs installed. 
 
 ```
 sudo yum install httpd
 sudo service httpd start
 sudo yum install mysql-server
 sudo service mysqld start
+# sets mysql root password. 
 sudo /usr/bin/mysql_secure_installation
 sudo yum install php php-mysql 
 sudo yum install php-pear
 sudo yum install nano
-# composer
+sudo yum install git
+# php composer
 curl -sS https://getcomposer.org/installer | php
 sudo mv composer.phar /usr/bin/composer
-
 # tell services to start on boot
 sudo chkconfig httpd on
 sudo chkconfig mysqld on
+sudo service httpd restart
 ```
+
+test apache and php
+```
+echo "<?php phpinfo(); ?>" > /var/www/html/info.php
+```
+visit http://localhost/info.php
 
 ## Setting up users/groups
 
