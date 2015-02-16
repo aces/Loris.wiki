@@ -1,6 +1,6 @@
 This is an a guide how to get a LORIS instance Running on CentOS. It has been tested for CentOS version 6.5. 
 
-## 1. System Requirements
+### System Requirements
 
 Before continuing to the subsequent sections ensure that the following tools are installed.  Sudo permission is required.  This section covers installation and recommended versions of:
 
@@ -37,9 +37,9 @@ Do a test of apache and php
 ```
 echo "<?php phpinfo(); ?>" > /var/www/html/info.php
 ```
-then visit [http://localhost/info.php](http://localhost/info.php) or the static IP of the machine you are working on. You should see the php info page.
+then visit [http://localhost/info.php](http://localhost/info.php) or the IP address of the machine you are working on, e.g. [http://192.168.33.10/info.php](http://192.168.33.10/info.php). You should see the php info page.
 
-## Setting up users/groups
+### Setting up users/groups
 
 In this section we'll add a new user `lorisadmin` and give it permission to do administrative tasks.
 
