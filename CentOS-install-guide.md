@@ -1,4 +1,4 @@
-This is an a guide how to get a LORIS instance Running on CentOS. It has been tested for CentOS version 6.5. 
+This is an a guide how to get a LORIS instance Running on CentOS. It has been tested for CentOS version 6.5.  Status note: This guide is under development and should only be used by the Loris dev team.
 
 ### System Requirements
 
@@ -68,7 +68,8 @@ sudo mkdir -m 775 -p /var/www/$projectname
 sudo chown lorisadmin.lorisadmin /var/www/$projectname
 ```
 
-Download the latest release from the [releases page](https://github.com/aces/Loris/releases) to the home directory (~/), unzip it, and copy the contents to  `/var/www/$projectname`.
+Download the latest release from the [releases page](https://github.com/aces/Loris/releases) to the home directory (~/), unzip it, and copy the contents to  `/var/www/$projectname`. Note: Currently the CentOS installer script is only available to developers with access to the `centos-installer` branch. 
+
 
 ```
 wget https://github.com/aces/Loris/archive/loris-14.12.zip
