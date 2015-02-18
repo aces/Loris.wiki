@@ -37,7 +37,7 @@ Today I just want to explain the general big picture framework of Loris.
 
 ## Loris on GitHub
 
-On the screen here I have our GitHub account, which I'll walk people through. This is the main Loris GitHub account. It’s divided up into various sections, not a whole lot. And I’ll just start going through them one by one.
+On the screen here I have our [GitHub account](https://github.com/aces/Loris/), which I'll walk people through. This is the main Loris GitHub account. It’s divided up into various sections, not a whole lot. And I’ll just start going through them one by one.
 
 ## SQL Directory
 
