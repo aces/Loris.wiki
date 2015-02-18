@@ -13,7 +13,7 @@ So, without any further adieu. We’ll be recording all of this stuff. So if any
 
 ## Dave - Introduction
 
-Okay, so for those of you who don’t know me, there’s some new hires here, I’m Dave, and I’ve been working on Loris since 2010, so I know a bit about it. I’ve done quite a bit of work on it, I’ve rewritten the data query tool, I came up with the module structure in Loris, and a lot of general bug fixing.
+Okay,  for those of you who don’t know me, there’s some new hires here, I’m Dave, and I’ve been working on Loris since 2010, so I know a bit about it. I’ve done quite a bit of work on it, I’ve rewritten the data query tool, I came up with the module structure in Loris, and a lot of general bug fixing.
 
 Today I want to get people to know Loris as a framework because a lot of people are using Loris and it helps to know it. My plan for today is mostly to go over basically the structure of the file system in Loris, what all the directories are, what’s in them, what they do, and then go through a couple of the base classes used in the php framework that the Loris front end is built on.
 
@@ -21,9 +21,9 @@ I don’t know how long that’s going to take. I imagine it won’t take the wh
 
 ## What is Loris?
 
-So people who aren’t that familiar with Loris. I should probably start by just explaining a little bit about what Loris is.
+For people who aren’t that familiar with Loris, I should probably start by just explaining a little bit about what Loris is.
 
-The honest answer is that it varies based on the context. It’s a suite of programs for a neuroimaging database. There’s a lot of components of that. There’s the php front-end, which is what most people see and think of when they think of Loris. There’s the data query tool, which is the method of extracting data. There’s the Loris MRI pipelines, which are used for inserting data into the MySQL databases. There’s the dicom anonymizer, and there’s a whole suite of other things that have to do with Loris.
+The honest answer is that it varies based on the context. It’s a suite of programs for a neuroimaging database. There’s a lot of components of that. There’s the php frontend, which is what most people see and think of when they think of Loris. There’s the data query tool, which is the method of extracting data. There’s the Loris MRI pipelines, which are used for inserting data into the MySQL databases. There’s the dicom anonymizer, and there’s a whole suite of other things that have to do with Loris.
 
 ## Today's Topic
 
