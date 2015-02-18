@@ -27,7 +27,7 @@ The honest answer is that it varies based on the context. It’s a suite of prog
 
 ## Today's Topic
 
-What I’m talking about today, is basically the php framework used to build the frontend of Loris. It’s sold mostly as a neuroimaging database, but it’s actually flexible enough that it can be used for any sort of database driven web application. A good example of this is if you go to bigbrain.loris.ca there’s a suite of modules that were written just for that, to show the BigBrain data, and it’s all built on this structure.
+What I’m talking about today, is basically the php framework used to build the frontend of Loris. It’s sold mostly as a neuroimaging database, but it’s actually flexible enough that it can be used for any sort of database driven web application. A good example of this is if you go to <https://bigbrain.loris.ca> there’s a suite of modules that were written just for that, to show the BigBrain data, and it’s all built on this structure.
 
 I’m not going to go into a lot of depth into the individual modules, other than the structure of them, because there’s just too many of them. Even one of them could take up an entire talk.
 
