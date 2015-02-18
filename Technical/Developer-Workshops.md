@@ -11,7 +11,7 @@ of the session.
 
    Date      | Presenter       | Topics
 -------------|-----------------|--------------------------------------------------------------------------------------------------------|----------
-2015-02-13   | Dave MacFarlane | [Overall structure of Loris and file system layout|Developer-Workshop-2015-02-13] (video: coming soon) | Bell Room
+2015-02-13   | Dave MacFarlane | (Overall structure of Loris and file system layout|Developer-Workshop-2015-02-13) (video: coming soon) | Bell Room
 2015-03-02   | Dave MacFarlane | (Upcoming) Core PHP libraries and database tables                                                      | BT-100
 TBD          | Dave MacFarlane | (Upcoming) Hands on: Module writing                                                                    | TBD
 TBD          | TBD             | (Upcoming) TBD based on participant interest                                                           | TBD
