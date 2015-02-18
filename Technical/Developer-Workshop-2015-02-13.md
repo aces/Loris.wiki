@@ -31,7 +31,7 @@ What I’m talking about today, is basically the php framework used to build the
 
 I’m not going to go into a lot of depth into the individual modules, other than the structure of them, because there’s just too many of them. Even one of them could take up an entire talk.
 
-> Samir: And there will be future talks where we dive into those}
+> Samir: And there will be future talks where we dive into those
 
 Today I just want to explain the general big picture framework of Loris.
 
@@ -53,11 +53,11 @@ So I guess that’s all I have to say about SQL at this point. Does anyone have 
 
 ## Questions on SQL Directory
 
-> Question: Couldn’t hear - something about archive}
+> Question: Couldn’t hear - something about archive
 
 So when we have a release, we move these patches into archive, just so this main SQL directory stays relatively clean. And there’s the version of when it was archived, so we can easily recreate the big patch that’s used for version upgrades.
 
-> Question: So the original one is never updated?}
+> Question: So the original one is never updated?
 
 The original one is updated at the same time that you add a patch. So when you send a pull request or some sort of change that requires some sort of modification to the table schema, you update the default schema in the 0000 file, so that new installs will have your changes, and you include a patch for existing projects. So the patch for existing projects will be run by people when they update their code. Generally as a developer, if you do a GIT pull and you see new SQL patches, you should look at them and run them, otherwise things might break because you’re missing a column or something that’s referenced in the code.
 
@@ -84,7 +84,7 @@ A little historical context: This directory used to just be full of stuff from d
 
 Things like lost_password.php obviously you need to have, you can’t be logged in, to retrieve your lost password. Main.php is the main entry point to Loris if you are ever trying to trace through anything, that’s probably what you care about. There’s a few libraries that we use like Bootstrap and JQuery that are stored in various subdirectories here, but that’s about it for this directory.
 
-> Question: Why do you have feedback_popups in the htdocs?}
+> Question: Why do you have feedback_popups in the htdocs?
 
 Mostly because they haven’t been taken out.
 
@@ -92,7 +92,7 @@ Well, it’s not just that they haven’t been taken out. These two feedback pop
 
 They haven’t been turned into modules. They should be, but there’s no obvious one that they belong to. And they are separate pop-up windows.
 
-> Samir: We will be doing that in the next little while}.
+> Samir: We will be doing that in the next little while.
 
 At some point they will be taken out, I’m pretty sure. There’s no obvious way to do it. Because the main.php does things like add the menus, and the sidebars and the footers, and you don’t want those in these popup windows. That’s a good question.
 
