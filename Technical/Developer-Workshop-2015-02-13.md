@@ -5,7 +5,7 @@
 
 ## Introduction by Samir:
 
-This is our first Loris developer session. And the point of this is to be able to go through some topics of Loris, as well as actually address development issues that we maybe don’t have a forum for in other meetings that we have. So it’s a great idea. And it’s Dave’s idea. And I really think this a good place to do a lot of things that we’re missing.
+This is our first Loris developer session. The point of this is to be able to go through some topics of Loris, as well as address development issues that we maybe don’t have a forum for in other meetings that we have. It’s a great idea. And it’s Dave’s idea. And I really think this a good place to do a lot of things that we’re missing.
 
 Tom’s been having some interesting development ideas. There’s kind of interesting development ideas that will be part of a many part series that we’re going to try to commit to over the next while and I would encourage anyone who knows of other Loris developers, that are interested in figuring out the technical parts of this to come to a meeting like this. That would probably be very beneficial for them.
 
@@ -13,9 +13,9 @@ So, without any further adieu. We’ll be recording all of this stuff. So if any
 
 ## Dave - Introduction
 
-Okay, so for those of you who don’t know me, there’s some new hires and whatnot, I’m Dave, and I’ve been working on Loris since 2010, so I know a bit about it. I’ve done quite a bit of work on it, I’ve rewritten the data query tool, I came up with the module structure in Loris, and a lot of general bug fixing and stuff.
+Okay, so for those of you who don’t know me, there’s some new hires here, I’m Dave, and I’ve been working on Loris since 2010, so I know a bit about it. I’ve done quite a bit of work on it, I’ve rewritten the data query tool, I came up with the module structure in Loris, and a lot of general bug fixing.
 
-Today I want to get people to know Loris as framework because a lot of people are using Loris and it helps to know it. My plan for today is mostly to go over basically the structure of the file system in Loris, what all the directories are, what’s in them, what they do, and then go through a couple of the base classes used in the php framework that the Loris front end is built on.
+Today I want to get people to know Loris as a framework because a lot of people are using Loris and it helps to know it. My plan for today is mostly to go over basically the structure of the file system in Loris, what all the directories are, what’s in them, what they do, and then go through a couple of the base classes used in the php framework that the Loris front end is built on.
 
 I don’t know how long that’s going to take. I imagine it won’t take the whole hour that I’ve allocated, but I also want to save some time at the end for just feedback on content of workshops, what you want, what schedule would work, if this is a good time, if other times are better, and what topics we’re interested in. So I’m leaving around 20 minutes for that at the end, and also time for discussion or any questions that anyone has.
 
@@ -31,7 +31,7 @@ What I’m talking about today, is basically the php framework used to build the
 
 I’m not going to go into a lot of depth into the individual modules, other than the structure of them, because there’s just too many of them. Even one of them could take up an entire talk.
 
-{Samir: And there will be future talks where we dive into those}
+> Samir: And there will be future talks where we dive into those}
 
 Today I just want to explain the general big picture framework of Loris.
 
@@ -53,11 +53,11 @@ So I guess that’s all I have to say about SQL at this point. Does anyone have 
 
 ## Questions on SQL Directory
 
-{Question: Couldn’t hear - something about archive}
+> Question: Couldn’t hear - something about archive}
 
 So when we have a release, we move these patches into archive, just so this main SQL directory stays relatively clean. And there’s the version of when it was archived, so we can easily recreate the big patch that’s used for version upgrades.
 
-{Question: So the original one is never updated?}
+> Question: So the original one is never updated?}
 
 The original one is updated at the same time that you add a patch. So when you send a pull request or some sort of change that requires some sort of modification to the table schema, you update the default schema in the 0000 file, so that new installs will have your changes, and you include a patch for existing projects. So the patch for existing projects will be run by people when they update their code. Generally as a developer, if you do a GIT pull and you see new SQL patches, you should look at them and run them, otherwise things might break because you’re missing a column or something that’s referenced in the code.
 
@@ -84,7 +84,7 @@ A little historical context: This directory used to just be full of stuff from d
 
 Things like lost_password.php obviously you need to have, you can’t be logged in, to retrieve your lost password. Main.php is the main entry point to Loris if you are ever trying to trace through anything, that’s probably what you care about. There’s a few libraries that we use like Bootstrap and JQuery that are stored in various subdirectories here, but that’s about it for this directory.
 
-{Question: Why do you have feedback_popups in the htdocs?}
+> Question: Why do you have feedback_popups in the htdocs?}
 
 Mostly because they haven’t been taken out.
 
@@ -92,7 +92,7 @@ Well, it’s not just that they haven’t been taken out. These two feedback pop
 
 They haven’t been turned into modules. They should be, but there’s no obvious one that they belong to. And they are separate pop-up windows.
 
-{Samir: We will be doing that in the next little while}.
+> Samir: We will be doing that in the next little while}.
 
 At some point they will be taken out, I’m pretty sure. There’s no obvious way to do it. Because the main.php does things like add the menus, and the sidebars and the footers, and you don’t want those in these popup windows. That’s a good question.
 
@@ -116,13 +116,15 @@ Smarty is a templating language. It’s what Loris uses for templates, for html 
 
 "test" is where our tests go. We use phpunit for our tests, we’ve divided them into unit tests and integration tests. Our integration tests solely consists of a test that logs into Loris automatically and makes sure that it didn’t crash. Our tests are run automatically every time you send a pull request by using Travis. So you can be confident that you did not completely break the login if you get the green checkmark from Travis. If you get a red “X”, it might mean that you’ve completely broken everything. It means a test failed. So you should probably look into that before pushing to get your code commited.
 
-{Question: How do you tell if a test failed?} When you go to a pull request, which we can do here, there is this little icon here, a green check mark means passed, a red “X” means failed. A grey “X” generally means that there was a syntax error in your php.
+> Question: How do you tell if a test failed?
 
-{Question: So all the tests have to go in here and not in the Module specific directory?}
+When you go to a pull request, which we can do here, there is this little icon here, a green check mark means passed, a red “X” means failed. A grey “X” generally means that there was a syntax error in your php.
+
+> Question: So all the tests have to go in here and not in the Module specific directory?
 
 Well, no. So unitests are a separate thing which we also have. Our unitests, I don’t think we have very many unitests, are things that test the base classes in the php libraries. We have some tests for the, well, it should be for all the base classes
 
-{Samir: We’re just starting. This is something new}
+> Samir: We’re just starting. This is something new
 
 A red “X” could also mean that you broke menu filters. [To answer the question of ]module specific tests: we don’t have a convention yet. I would support them going in the Module test directory because the whole point of the Module is that it is self-contained. But If you did put it in integrationtests, it would be fine, it would run automatically with the Travis, with every pull request. As long as your test is good, it will work fine.
 
@@ -131,17 +133,17 @@ A red “X” could also mean that you broke menu filters. [To answer the questi
 
 Tools is just a bunch of scripts, that are command-line scripts that you might as an administrator of Loris use. They’re never used on the front end. They do things like, things that you might want to run from a prompt like import your data into the CouchDB data query tool. Some of them do checking of various things. There’s too many of them to really go into here, but Tools is basically command-line tools. You can think of it as like a “bin” directory.
 
-{Question: Are there descriptions that let you know what each of them does there? Can you find a description for each one?}
+> Question: Are there descriptions that let you know what each of them does there? Can you find a description for each one?
 
 Not really.
 
-{Samir: They’re all in my head}
+> Samir: They’re all in my head
 
-{Rathi: They show usage when you run them without arguments.}
+> Rathi: They show usage when you run them without arguments.
 
 There’s honestly not very good documentation for them. Some of them will have a comment at the top that explains what they do. Some of them won’t. Some of them will do what Rathi just said and if you don’t provide the correct arguments will say this is the correct usage, others won’t.
 
-{Samir: But it’s funny that you should be the one to mention that, because I had this little plan and idea that someone could document it, an external user who isn’t as familiar with Loris so they could do this in an intuitive way.}
+> Samir: But it’s funny that you should be the one to mention that, because I had this little plan and idea that someone could document it, an external user who isn’t as familiar with Loris so they could do this in an intuitive way.
 
 ## Old tools no longer useful
 
@@ -149,17 +151,22 @@ Some of them are also honestly not useful any more. I have a pull request to del
 
 So I would wait until the useless ones are deleted before going through and writing excessive documentation on, for instance, this graphHelp.php which just prints some weird thing to the screen in the help hierarchy. I don’t know where this came from or why, but it’s not useful.
 
-{Samir: Some of them are really useful}
+> Samir: Some of them are really useful
 
 Well if you need them, you can get them out of GitHub revision history.
 
-{Samir: And some of them we’re going to push to the front end}
+> Samir: And some of them we’re going to push to the front end
 
 And some of them were only for one project. There’s a lot of them that I deleted that were clearly …the first thing was, “if the instrument was equal to Das”, or “if things that were specific to this one project”, then “do that”. So things like that, I don’t think we really need.
 
 These are mostly php scripts. The exception is the Install.sh, which is the installation script which I’ve referred to a couple of times, which is a shell script. When you’re installing Loris, all the documentation is going to tell you to run the script at some point.
 
-{Samir: On that last point about the Install script, we’re still also moving forward with trying to make them more efficient, work on different flavours of different operating systems, Ted was maybe going to help out with that. At some point we were going to try to have them as part of a package manager for different operating systems. Maybe if we had a really talented sysadmin around here, we could make that happen somehow. Anyway, so that’s also in the roadmap. So just to know}
+> Samir: On that last point about the Install script, we’re still also moving forward with
+> trying to make them more efficient, work on different flavours of different operating
+> systems, Ted was maybe going to help out with that. At some point we were going to try to
+> have them as part of a package manager for different operating systems. Maybe if we had a 
+> really talented sysadmin around here [Samir looks at Sylvain Milot], we could make that 
+> happen somehow. Anyway, so that’s also in the roadmap. So just to know.
 
 
 ## Modules
@@ -192,7 +199,9 @@ The other important directory is the Project directory. So this is the Loris cor
 
 So now that we’ve been through the general file system layout, does anyone have any questions about Loris? About what I talked about, or anything?
 
-{Question: I’m curious to know, you’re probably getting to this, but what is the architecture of a individual module and how does that depend upon the form? Like can a module be anything, or is there a module template that you start from?}
+> Question: I’m curious to know, you’re probably getting to this, but what is the architecture 
+> of a individual module and how does that depend upon the form? Like can a module be anything,
+> or is there a module template that you start from?
 
 You could start with a simple module, something similar and base it on that, but generally that’s probably in depth enough for a different talk...
 
@@ -200,7 +209,11 @@ No, actually I’ll get into that a little. So modules generally have a menu whi
 
 {Dave loads up Loris}
 
-{Samir: While he’s loading it up, the history of what these modules are, were different functionalities that we slowly started to include in our database as a group and they weren’t necessarily part of the core database anymore, they had their own specific little things. As we started expanding to different projects, and include more things, we started adding more functionality. So eventually it was organized into a more modular kind of way.}
+> Samir: While he’s loading it up, the history of what these modules are, were different 
+> functionalities that we slowly started to include in our database as a group and they 
+> weren’t necessarily part of the core database anymore, they had their own specific little 
+> things. As we started expanding to different projects, and include more things, we started 
+> adding more functionality. So eventually it was organized into a more modular kind of way.
 
 ## Example of Loris Module to Show Architecture
 
@@ -210,28 +223,36 @@ Basically, in a menu you define a query to generate the table that’s displayed
 
 I don’t know 100% why it’s called test_name to be honest with you.
 
-{Samir: Was that because that’s how we initially started?}
+> Samir: Was that because that’s how we initially started?
 
 I imagine it has something to do with it being originally for instruments.
 
-{Samir: Initially we only had instruments, and then we started adding other functionally. This is one example. Initially all the data in the database was in minc format here, but people started to want to know a little bit about the dicom source data that came in. So Sebastian Muehlbock who used to be a Loris developer, he created this dicom archive tool, and this is the front end for it so you can also see the dicom tables, which are not part of the Loris core structure, they are very much like a module, self-contained}
+> Samir: Initially we only had instruments, and then we started adding other functionally. 
+> This is one example. Initially all the data in the database was in minc format here, 
+> but people started to want to know a little bit about the dicom source data that came in. 
+> So Sebastian Muehlbock who used to be a Loris developer, he created this dicom archive tool, 
+> and this is the front end for it so you can also see the dicom tables, which are not part of 
+> the Loris core structure, they are very much like a module, self-contained
 
 Yeah, they are very much self-contained. So we can have something like a template to generate this, and it also has subpages, like this {Dave clicks on a link in the dicom archive} . You can see up here, subtest. That is the subpage of the module. So viewDetails is going to look for the function called viewDetails in the NDB_Form, in the dicom archive module. It is going to use that to determine what to render. You can have an arbitrary number of subtests, which potentially do different things. I can’t think of any example right now, but I’m sure that there are some. And divide up or drill down your data however you want. This one [the viewDetails page], I guess is also very tabular, so it’s not that interesting, but it’s a submodule of a module.
 
 So generally you have one top level menu, and a menu is basically a table generated by a query. These are not menus {Dave points to drop-down menus in Loris}. When I started working here, that is what I expected a menu to be. But a menu is in fact, this whole page. It’s like, if you consider a menu into the module, to cause the modules to interact with a specific set of the data in the database, whether it’s the dicom archive or the candidate list, then it sort of makes sense.
 
-{It’s like a restaurant menu}
+> Someone: It’s like a restaurant menu
 
-{Samir: There are a lot of historic terms that are coded everywhere that it’s not worth changing. Rather it’s easier to document. Maybe one day we’ll change it, when we have extra time, which will never happen, I’m sure. Then we’ll change all that}.
+> Samir: There are a lot of historic terms that are coded everywhere that it’s not
+> worth changing. Rather it’s easier to document. Maybe one day we’ll change it, 
+> when we have extra time, which will never happen, I’m sure. Then we’ll change all that
 
 
 ## Remove a Module
 
-{So if you’re customizing, is it easy to just remove a module? If you don’t want it to be part of Loris?}
+> Athena: So if you’re customizing, is it easy to just remove a module? If you don’t want it to be part of Loris?
 
 Yes, there are basically two things you would have to do. One, delete it from the module structure, which I guess you don’t have to, but if you want to. And two, delete it from the menu.
 
-{Samir: But you can also customize it so that it’s viewable or not viewable. You could delete it, but you don’t have to. You can have it where you don’t use it and it’s in the configuration}
+> Samir: But you can also customize it so that it’s viewable or not viewable. You could delete 
+> it, but you don’t have to. You can have it where you don’t use it and it’s in the configuration.
 
 This menu here is completely configurable from some database tables. So you can just remove it from there. If you are afraid that, this module, who knows what’s in it, I don’t trust it, you can delete it and remove it from the menu and it’s fine. If you go to bigbrain.loris.ca, that’s actually what I did there. I took the Loris, there are modules written specifically for bigbrain.loris.ca. There’s a separate GitHub repository for that so I just checked that out into the modules directory and threw away the dicom_archive which has nothing to do with BigBrain, because it was easier and cleaner.
 
@@ -239,25 +260,29 @@ This menu here is completely configurable from some database tables. So you can 
 
 So, we’ve been through a general walk through of all the code. Should I go into some of these framework classes?
 
-{Samir: Does anyone have questions about how the structure of Loris is created or was created? Is there any ambiguity?}
+> Samir: Does anyone have questions about how the structure of Loris is created or was 
+> created? Is there any ambiguity?
 
-{Question: Why do you need sudo access for installation?}
+> Question: Why do you need sudo access for installation?
 
 In the Apache configuration, to configure the Apache. I think installation script creates some directories, like it creates a /data directory I think. So before the php composer, the Vender directory that I briefly mentioned, it used to require Pear, which installs php libraries system wide. So that had to be done with sudo. But that is no longer the case anymore. Now I think it might only be for Apache that it needs to be, that you need sudo access.
 
-{Maybe some package or the imaging scripts}. Yeah, there’s also the imaging side of things, like the pipeline scripts that insert imaging data into the database.
+> Someone: Maybe some package or the imaging scripts.
 
-{Samir: But I think probably this is also a commentary that maybe we could try to have it so that it doesn’t require sudo access. Maybe the Apache could be configured separately.}
+Yeah, there’s also the imaging side of things, like the pipeline scripts that insert imaging data into the database.
+
+> Samir: But I think probably this is also a commentary that maybe we could try to have 
+> it so that it doesn’t require sudo access. Maybe the Apache could be configured separately.
 
 So maybe I won’t go into these classes now. Maybe it would be better to leave time for figuring out what people want. What sort of schedule works for future workshops? Those sort of questions. Or I could explain a few of these classes.
 
 ## Testing Loris
 
-{Question: I have a question for the testing part of Loris. You only test the logging in?}
+> Question: I have a question for the testing part of Loris. You only test the logging in?
 
 That is the only functional test that we have automated right now. We test things like, there’s a php program called PHP code sniffer, which does static analysis to ensure that the style is clean..
 
-{Samir: But actual unit testing, it is part of our roadmap for this coming release}
+> Samir: But actual unit testing, it is part of our roadmap for this coming release
 
 Yeah, we’re working on getting better with that.
 
@@ -265,22 +290,34 @@ Yeah, we’re working on getting better with that.
 
 Does anyone have any ideas for what they want?
 
-{Yeah, two requests. It would be good if we could go through the MySQL tables, saying what each one does. Just a suggestion.}
+> Tom: Yeah, two requests. It would be good if we could go through the MySQL tables, saying what each one does. Just a suggestion.
 
 That is actually a good idea, but I think that would take hours, there’s a lot of them.
 
-{Another suggestion is creating a module from scratch, so do you need to make Smarty templates? I have no idea. And how do you link it to your tables? Does it need to link to x table or y table?}
+> Another suggestion is creating a module from scratch, so do you need to make Smarty templates?
+> I have no idea. And how do you link it to your tables? Does it need to link to x table or y table?
 
 I think those are good ideas, in fact that’s probably where I would have been going for the next workshop anyway. But before getting to that I think you need to have a basic understanding of the framework.
 
-{Samir: So I think the point is, is that this is the first workshop of trying to give people an idea of what Loris is, and how it works. But as we go along, we’re going to have other workshops that could be like that, exactly. One is to create a module. One is to create an instrument. There’s other components that we haven’t really touched upon here, which is, like he said the base classes, actually going through the functions and showing you what they’re doing, there’s also we have Dave who’s created a data querying tool, or recreated a new one based on CouchDB which you’re very familiar with now. There’s also all the imaging preprocessing side that we deal with. There’s many components to Loris. There’s creating instruments, there’s the instrument builder. All these kinds of things, right? So going through each of them would probably be a one-hour workshop unto itself. So this is a good time to make those kinds of suggestions. If anyone else has other ones.}
+> Samir: So I think the point is, is that this is the first workshop of trying to give people 
+> an idea of what Loris is, and how it works. But as we go along, we’re going to have other
+> workshops that could be like that, exactly. One is to create a module. One is to create an 
+> instrument. There’s other components that we haven’t really touched upon here, which is, like
+> he said the base classes, actually going through the functions and showing you what they’re
+> doing, there’s also we have Dave who’s created a data querying tool, or recreated a new one
+> based on CouchDB which you’re very familiar with now. There’s also all the imaging preprocessing
+> side that we deal with. There’s many components to Loris. There’s creating instruments, there’s
+> the instrument builder. All these kinds of things, right? So going through each of them would
+> probably be a one-hour workshop unto itself. So this is a good time to make those kinds of
+> suggestions. If anyone else has other ones.
 
 So I thought I would get to it today but it’s already been almost an hour, and I’m sure people are tired of listening to me. But it’s important to know what these classes are before you can write a module. Or we could do one on how to write a module, and then, just sort of implicitly use some of these, and then go back into more depth. I’m okay with either way. But I think from my perspective, there are a lot of components, as Samir said. It would make sense to me to stick to the php framework, like the front end part. And then go into one of the other code bases, like the data query tool, or mri insertions, instead of jumping around, so that people don’t get as confused.
 
 
 ## Example of Base Class - Database.class
 
-{Samir: For today, you could just show one of these quickly. Just to show what it’s like and how they’re organized a little bit, and then we could have a more detailed meeting on base classes}
+> Samir: For today, you could just show one of these quickly. Just to show what it’s like and how 
+> they’re organized a little bit, and then we could have a more detailed meeting on base classes
 
 Sure, I’m just going to cheat a little and show.. oh wait, I can’t. I have a branch I created where I organized these better, because these different base classes do different things. There’s different subsets of these which are conceptually different. The Database class, for instance, is a wrapper around MySQL, to select, update, whatever from the database. CouchDB is obviously a similar one for CouchDB.
 
@@ -290,7 +327,8 @@ Update is clearly a wrapper around SQL update of the table. You give it an array
 
 So that’s probably the single most important one, for writing things in Loris like modules. That, or the NDB_Config, which is a wrapper around our configuration structure. NDB_Config.
 
-{Samir: And by the way, just as a little pop quiz, does anyone actually know what “NDB” stands for? Who’s not a Loris developer? It stands for neurological database.}
+> Samir: And by the way, just as a little pop quiz, does anyone actually know what “NDB” stands for? 
+> Who’s not a Loris developer? [silence] It stands for neurological database.
 
 It’s still where my Loris is installed on my sandbox.
 
@@ -303,52 +341,67 @@ So NDB_Config is the other most important one. It’s used for extracting settin
 
 So, any questions or thoughts or anything?
 
-{Question: Is the PHP documentation of your code anywhere? I see you have a lot of docs in your code.}
+> Question: Is the PHP documentation of your code anywhere? I see you have a lot of docs in your code.
 
 We don’t use php doc or anything like that.
 
-{Samir: We used to}
+> Samir: We used to
 
 We used to not also have that much documentation. One of the things that php code sniffer really insists on, is that you document things, which is great. So we went through a phase of running php cs on everything, in the Apache root directory and the libraries directory. The modules directories haven’t had that treatment yet. So their documentation is of varying qualities, depending on who wrote it, and when and how old it is, and if they like documenting or not. But it would actually probably be a really good idea to run phpdoc, I think that’s the thing that generates it, on the php libraries directory, but we don’t currently do that.
 
-{Samir: We did that before, so we have had copies of that}
+> Samir: We did that before, so we have had copies of that
 
 It wouldn’t be very hard.
 
-{Samir: When we initially went through an iteration of Loris ten years ago, we organized it such that phpdoc could read all the stuff. We need to constantly maintain it over the years, and it isn’t so good. But what we have done in the last two years or so, is document the database in general, a lot more. How to install it.}
+> Samir: When we initially went through an iteration of Loris ten years ago, we organized it 
+> such that phpdoc could read all the stuff. We need to constantly maintain it over the years, 
+> and it isn’t so good. But what we have done in the last two years or so, is document the
+> database in general, a lot more. How to install it.
 
 The php/libraries directory documentation is actually pretty good. I went through it all when I was running php cs on everything and it’s documented as well as I understand it. So it’s probably a good idea to put that up some time, to autogenerate it and put that up somewhere. Especially since that is the documentation that you need. You probably don’t need code documentation on the modules. But you might, and it certainly wouldn’t hurt.
 
-{Samir: Also, as more people are getting involved in this, it would be good as a general practice, something that we all know but we don’t always do is to try to document whatever you work on. So if you create a new module or there’s a new script or whatever, we’re trying really hard to make sure that we document all the stuff and put it in an organized way everywhere. So if you’re going to create electronic signatures, for example. One of the tasks for that, on top of creating a test suite for it, is also to document it. So that will be good.}
+> Samir: Also, as more people are getting involved in this, it would be good as a general practice, 
+> something that we all know but we don’t always do is to try to document whatever you work on. 
+> So if you create a new module or there’s a new script or whatever, we’re trying really hard to 
+> make sure that we document all the stuff and put it in an organized way everywhere. So if you’re 
+> going to create electronic signatures, for example. One of the tasks for that, on top of creating 
+> a test suite for it, is also to document it. So that will be good.
 
 ## Naming Conventions
 
 Another sort of, not issue, but thing about autogenerated documentation, is that, like I said, this is just one big pile of classes right now, they are not namespaced in any way. And there are conceptually different things here, so there should be a name space enforced on it for that to be really useful, because you’re not going to come in and say, oh hey, I want to know about this NDB_BVL_InstrumentStatus. You’re going to say, I want to know, how do I get to the database? So we should enforce, we should use php namespaces. And that would make the documentation more useful, I think. We could just start by running the php doc.
 
-{Question: Do we know the difference between the ones that have the NDB prefix and the ones that don’t? Is it just historical?}
+> Question: Do we know the difference between the ones that have the NDB prefix and the ones that don’t? Is it just historical?
 
-{Samir: There’s a lot of history. Initially they were part of a NDB class of certain functions. But then after a while we stopped putting them in, right? At his point.}
+> Samir: There’s a lot of history. Initially they were part of a NDB class of certain functions. But then after a while we stopped putting them in, right? At his point.
 
-It’s mostly historical. I was going to say that NDB_something are generally types of pages, but that’s not necessarily true because I just realized that there’s NDB_Client and NDB_Caller and NDB_Breadcrumb and those aren’t pages at all. So it’s mostly historic but I couldn’t even tell you why historically some of them have that and some don’t because it’s not based on their age. Like this SinglePointLogin.class is as old as some of these NDB things
+It’s mostly historical. I was going to say that NDB_something are generally types of pages, but that’s not necessarily true because I just realized that there’s NDB_Client and NDB_Caller and NDB_Breadcrumb and those aren’t pages at all. So it’s mostly historic but I couldn’t even tell you why historically some of them have that and some don’t because it’s not based on their age. Like this SinglePointLogin.class is as old as some of these NDB things.
 
-{Samir: There was logic in it. And SinglePoint was outside of the rest of the forms, so it was a separate thing. Anyway, it’s not important}
+> Samir: There was logic in it. And SinglePoint was outside of the rest of the forms, so it was a separate thing. Anyway, it’s not important.
 
 Yeah, it’s historic, and if we do go the route of using php name spaces, we might do that, and it would become “page”, which would make sense for, you know, a page within the Loris name space, which would make more sense than NDB_Page, at least to new people. So I guess that’s it.
 
 ## Request for Loris User Workshop
 
-{Samir: Wait, one more question}
+> Samir: Wait, one more question
 
-{Question: I’m just going back to the requests for possible sessions, I think it would be helpful, it could even be half of a session, to have somebody who is sort of a power user of Loris to go through all the features and how the end user is actually using them?}
+> Question: I’m just going back to the requests for possible sessions, I think it would be helpful,
+> it could even be half of a session, to have somebody who is sort of a power user of Loris to go
+> through all the features and how the end user is actually using them?
 
 Well, I think separately from Developers’ workshops, it would be a good idea to have Loris User workshops. I don’t think I’m the person to do that. But that would be a good idea
 
-{Samir: We’re probably going to have one, this year for sure, with a project called CCNA, for example. So you guys are going to have 40 sites, maybe, somewhere in that range, each with a ton of users who don’t know how Loris works. So this would probably be a platform to have an actual users’ workshop. Which we’ve had before, but when it was just one project with 8 sites, it was a lot easier. But we still have a lot of people asking questions, giving their input on how they would like the gui different, different functions. That will come.}
+> Samir: We’re probably going to have one, this year for sure, with a project called CCNA, for example.
+>  So you guys are going to have 40 sites, maybe, somewhere in that range, each with a ton of users who 
+> don’t know how Loris works. So this would probably be a platform to have an actual users’ workshop. 
+> Which we’ve had before, but when it was just one project with 8 sites, it was a lot easier. But we 
+> still have a lot of people asking questions, giving their input on how they would like the gui 
+> different, different functions. That will come.
 
 I think that would also be a good presentation for the ADM meeting. Someone like Leigh or Penelope could do it. There could also be a longer one like that. But certainly it would be good to have Loris user training in addition to Loris developer training.
 
-{Samir: In fact, maybe you just volunteered to be presenter for that.}
+> Samir: In fact, maybe you just volunteered to be presenter for that.
 
 ## Scheduling
 
-{We finished by discussing scheduling and agreed upon Tuesdays at 3:30 pm, every other week. The first one could be March 3. Email will be sent out to everyone on Loris-dev. If someone is not on this email list they should contact Samir or Christine.}
+> We finished by discussing scheduling and agreed upon Tuesdays at 3:30 pm, every other week. The first one could be March 3. Email will be sent out to everyone on Loris-dev. If someone is not on this email list they should contact Samir or Christine.
