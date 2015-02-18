@@ -53,7 +53,7 @@ So I guess that’s all I have to say about SQL at this point. Does anyone have 
 
 ## Questions on SQL Directory
 
-> Question: Couldn’t hear - something about archive
+> Question: What's in the Archive directory?
 
 So when we have a release, we move these patches into archive, just so this main SQL directory stays relatively clean. And there’s the version of when it was archived, so we can easily recreate the big patch that’s used for version upgrades.
 
