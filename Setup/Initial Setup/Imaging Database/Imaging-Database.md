@@ -34,7 +34,7 @@
 
       3. ##### Visit_Windows table
 
-         Since the minc insertion script retrieves all visit labels from the Visit_Windows table, please ensure this table is fully populated.  Please see section 4.iv under [Loris Setup: Study Variables](https://github.com/aces/Loris/wiki/Project-Customization#study-variables)
+         Since the minc insertion script checks the visit label against the Visit_Windows table, please ensure this table is fully populated.  Please see section 4.iv under [Loris Setup: Study Variables](https://github.com/aces/Loris/wiki/Project-Customization#study-variables)
  
    2. #### Identifying scan types
 
