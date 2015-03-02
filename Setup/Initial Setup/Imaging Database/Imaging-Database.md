@@ -6,10 +6,11 @@
 2. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
 3. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
 4. [Queue Manager](#queue-manager-optionalrecommended)
-5. [3D Visualization: BrainBrowser](#3d-visualization-brainbrowser)
-6. [Quality Control within the Imaging Browser](#quality-control-within-the-imaging-browser)
-7. [Anonymization](#anonymization)
-8. [Post-processing (CBRAIN)](#post-processing-cbrain)
+5. [Email Notifications](#email-notifications)
+6. [3D Visualization: BrainBrowser](#3d-visualization-brainbrowser)
+7. [Quality Control within the Imaging Browser](#quality-control-within-the-imaging-browser)
+8. [Anonymization](#anonymization)
+9. [Post-processing (CBRAIN)](#post-processing-cbrain)
 
 ***
 
@@ -73,7 +74,11 @@ sudo service apache2 restart
 
    Installing Sun GridEngine (SGE) is useful for managing the server processing load for all scripts. 
 
-5. ### 3D Visualization: BrainBrowser
+5. ### Email Notifications
+
+   Installing a mail server is recommended, as the LORIS Imaging pipeline by default attempts to send notifications about completed or failed uploads.
+
+6. ### 3D Visualization: BrainBrowser
 
    1. #### 2D Volume viewer
 
@@ -85,17 +90,17 @@ sudo service apache2 restart
 
    > **Note:** If database queries appear, image volumes will not display properly in the Imaging Browser.
 
-6. ### Quality Control within the Imaging Browser
+7. ### Quality Control within the Imaging Browser
 
    The Imaging Browser enables web-based Quality Control (QC) of imaging data, viewable in 3D space for ease of examination. QC flags, comments and statistics are fully integrated and can be enabled by:
 Grant QC permissions in User Accounts (or add 'mri_feedback' permission in user_perm_rel table). 
 Scan types will be populated automatically once images are inserted in the database.
 QC comments should already be enabled via the feedback_mri_comment_types table. 
 
-7. ### Anonymization
+8. ### Anonymization
 
    All DICOM data transferred to the DCC must be free of any identifying information (e.g. patient name). A tool can be provided to the sites to facilitate anonymization. Please contact the LORIS team for details.
 
-8. ### Post-processing (CBRAIN)
+9. ### Post-processing (CBRAIN)
 
    LORIS is agnostic to external processing pipelines. Contact us for more information about CBRAIN links.
