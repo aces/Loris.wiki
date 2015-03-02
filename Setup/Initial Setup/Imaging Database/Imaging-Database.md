@@ -30,6 +30,10 @@
       2. ##### mri_protocol table
 
          Populate with one entry for every (type of) acquisition in the study protocol. Ranges of values (e.g. TE) are permitted. Scan_type column must match id from mri_scan_type table (e.g. t1=44), which was populated by default (fmri/bold entries should be added).
+
+      3. ##### Visit_Windows table
+
+         Since the minc insertion script retrieves all visit labels from the Visit_Windows table, please ensure this table is fully populated.  Please see section 4.iv under [Loris Setup: Study Variables](https://github.com/aces/Loris/wiki/Project-Customization#study-variables)
  
    2. #### Identifying scan types
 
