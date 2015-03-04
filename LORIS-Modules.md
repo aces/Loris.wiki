@@ -64,7 +64,11 @@ This module enables review of consistency in clinical assessment, between examin
 
 ### Data Dictionary Tool
 
-Allows users to view/edit the Data Dictionary, which must first be created by running data_dictionary_builder.php script in tools directory.  The input file is called ip_output.txt - to create this file: 
+Allows users to view/edit the Data Dictionary, which must first be created by running data_dictionary_builder.php script in tools directory.  
+
+Before running this script, ensure the parameter_type_category table contains a record where Type = 'Instrument'.
+
+The input file automatically read by this script is called ip_output.txt - to create this file: 
 
 1. For all [[PHP hand-coded instruments|Instrument-Coding-Guide]]:  run the [[quickform_parser.php|Instrument-Coding-Guide#generate-the-mysql-table]] script to generate ip_output.txt
 
