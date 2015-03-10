@@ -1,4 +1,4 @@
-**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[LORIS MODULES|LORIS Modules]]** > **[[CANDIDATE PARAMETERS|Candidate-Parameters]]**
+``**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[LORIS MODULES|LORIS Modules]]** > **[[CANDIDATE PARAMETERS|Candidate-Parameters]]**
 
 Candidate Parameter fields, displayed in the [[Candidate Information page|Candidate-Information-Page]], store data relevant to the candidate across all timepoints, such as race/ethnicity, comorbidities, blood type, and IDs from other studies. To add new candidate parameters, define each field in the parameter_type table and then populate values in parameter_candidate table.
 
@@ -16,7 +16,7 @@ Candidate Parameter fields, displayed in the [[Candidate Information page|Candid
        By default, all candidate_parameter fields for the candidate are displayed on the Candidate Info page. To add the desired parameter type field to Candidate Info page, run the following command:
 
  ```sql
-      INSERT INTO parameter_type_category_rel (ParameterTypeID, ParameterTypeCategoryID) SELECT pt.ParameterTypeID, ptc.ParameterTypeCategoryID FROM parameter_type_category ptc, parameter_type pt WHERE ptc.Name="Candidate Parameters" AND pt.Name="candidate_plan";
+
       ```
 
        To override the default Candidate Information Page in the front end (e.g. to modify the field order or default display format), copy the file modules/candidate_parameters/php/NDB_Form_candidate_parameter.class.inc to the project/libraries/ directory and modify.   
