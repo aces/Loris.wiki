@@ -75,4 +75,4 @@ ALTER TABLE consent_info_history ADD COLUMN draw_blood_consent_date date;
 ALTER TABLE consent_info_history ADD COLUMN draw_blood_consent_withdrawal date;
          ```
 
-      3. Modify project/libraries/NDB_Form_candidate_parameter.class.inc to display, retrieve and update data and form these new columns.
+      3. Modify project/libraries/NDB_Form_candidate_parameter.class.inc to display, retrieve and update data from these new columns.
