@@ -26,7 +26,7 @@ viewable for users with appropriate permissions. Give full permissions to store 
 chmod 777 /var/www/$projectname/modules/document_repository/user_uploads
 ```
 
-A mail server will be required for sending out email notifications about Document Repository updates. In addition to that, in the Configuration Module under the "WWW" settings section, "Main LORIS URL" must be set. Also see [[more information on configuring Apache|Project-Customization#useful-apache-configuration-options]]'s file upload size limit.
+A mail server will be required for sending out email notifications about Document Repository updates. In addition, in the Configuration Module under the "WWW" settings section, "Main LORIS URL" must be set. Also see [[more information on configuring Apache|Project-Customization#useful-apache-configuration-options]]'s file upload size limit.
 
 ### Statistics
 
