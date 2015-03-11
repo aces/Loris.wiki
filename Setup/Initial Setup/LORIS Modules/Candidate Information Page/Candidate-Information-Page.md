@@ -28,7 +28,7 @@ In order to enable this feature, go to the Configuration module under the “Stu
    4. **Participant Status** Displays current status of candidate in the study, with metadata from last status update such as date, comments, and data entry staff. All candidates are Active by default.  
       Click on 'Update Participant Status' button, to update/modify:
 
-      - Participant Status: Active, Refused/Not Enrolled, Ineligible, Excluded, Inactive, Incomplete, 	Complete. For complete status definitions, see the LORIS pop-up Help window
+      - Participant Status: Active, Refused/Not Enrolled, Ineligible, Excluded, Inactive, Incomplete, Complete. Complete definitions of each status option are available in the Help section for this page in LORIS.
       - Reason for status change: Some options have related reasons that are populated as suboptions: Inactive (Unsure, Requiring Further Investigation, Not Responding) and Incomplete (Death, Lost to follow-up). If status is changed to Inactive or Incomplete, selecting a suboption is required.
       - Comments (optional)
 
