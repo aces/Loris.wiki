@@ -57,7 +57,7 @@
    The following sequence can be developed into a customized script for executing the Imaging pipeline.
    > See also [UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
 
-   - DicomTar.pl: Tars DICOMs into /data/$projectname/data/tarchive and loads tarchive table with header data.
+   - dicomTar.pl: Tars DICOMs into /data/$projectname/data/tarchive and loads the tarchive table with DICOM header data.
    - batch_uploads_tarchive: uploads imaging datasets and stores header information into the files and parameter_file tables; Creates candidate sessions if none exists (via tarchive_loader script).
 
     Once a scan session has been uploaded, verify in the Imaging Browser's View Session page that a jpg showing 3 slice orientations displays properly; if not, verify your permissions and restart apache:
@@ -69,6 +69,22 @@ sudo service apache2 restart
    ```
 
    > Note that your lorisadmin user must also be part of the apache group (e.g. www-data). 
+
+#### Re-running the Imaging pipeline
+
+When the need arises to re-load imaging data in LORIS, it is not sufficient to just re-run batch_uploads_tarchive.  The pipeline must be re-run from dicomTar.pl.  Ensure entries from the previous attempt to load the dataset have been removed from the following database tables: 
+* parameter_file
+* tarchive
+* mri_acquisition_dates
+* files (best to delete from this table last)
+* session - only if necessary, and only if no other data is associated to this session e.g. on the Behavioural side of Loris. 
+
+It is also recommended to remove from the tarchive directory the last generated *.tar package for this dataset. 
+
+#### Multiple scanner datasets per session 
+
+In cases where a subject was scanned in two scanner sessions within a single study Timepoint, both datasets should be loaded and associated to the same visit label / session table record. Create separate tarchives for each DICOM dataset upload each to the same visit.  
+
 
 4. ### Queue Manager (optional/recommended)
 
