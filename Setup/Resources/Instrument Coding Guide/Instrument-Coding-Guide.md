@@ -18,6 +18,8 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
 - look-up tables (t-scores etc)
 - age-dependencies in administering the instrument
 
+      > Note: scripts may generate PHP Notice messages, which is normal and should not affect output.
+
 1. ### Code the instrument in PHP
 
    As an example: follow along with NDB_BVL_Instrument_TEMPLATE.class.inc or NDB_BVL_Instrument_mri_parameter_form.class.inc from docs/instruments/ directory. An example of an uploader instrument can be found in the docs/instruments directory.
