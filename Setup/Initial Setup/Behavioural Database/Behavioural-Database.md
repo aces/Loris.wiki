@@ -47,7 +47,7 @@ The Behavioural Database is the part of LORIS that implements a battery of behav
 
    2. Create and add Instrument tables to database
 
-```Note that scripts may generate PHP Notices, which is normal and should not affect output.
+      > Note that scripts may generate PHP Notice messages, which is normal and should not affect output.
 
       Copy the downloaded $TESTNAME.linst file from your local machine into loris/project/instruments/ on the LORIS server. Then generate its MySQL table schema file ($TESTNAME.super_sql) by running the following php script:
 
