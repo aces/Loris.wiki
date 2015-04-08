@@ -11,7 +11,11 @@
 
 ***
 
-The Behavioural Database is the part of LORIS that implements a battery of behavioural, psychological, and clinical tests, known as 'instruments', which can be configured across sites, cohorts, and timepoints. They fall into three categories: basic forms, forms with scoring algorithms, and uploaded data.
+The Behavioural Database is the part of LORIS that implements the battery of tests and questionnaires which are administered and used to collect data on participants in a given study.  
+
+These behavioural, psychological, and clinical tests are known as 'instruments'.  The 'battery' defines which instruments are to be administered on each cohort of participants, and varies per timepoint and study site.  For example, the battery of instruments administered at a participant's first visit (e.g. timepoint V01) may depend upon the participant's cohort and study site. 
+
+Instrument forms fall into three categories: basic forms, forms with scoring algorithms, and uploaded data.
 
 1. ### Instrument Builder
 
