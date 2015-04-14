@@ -2,7 +2,7 @@
 
 ***
 
-1. Configuration settings
+1. [Configuration settings](#configuration-settings)
 2. [Setup backend MySQL user](#setup-backend-mysql-user)
 3. [Populating LORIS front-end users via MySQL](#populating-loris-front-end-users-via-mysql)
 4. [Study sites](#study-sites)
@@ -10,10 +10,12 @@
 6. [Useful Apache configuration options](#useful-apache-configuration-options)
 
 ***
-
 1. ### Configuration settings
 
-Most configuration settings are managed via LORIS' front-end [https://github.com/aces/Loris/wiki/Configuration-module-14.10](Configuration Module).  Additional configuration settings are also found in project/config.xml file.  As of 15.04, settings found in config.xml take precedence over the Configuration Module; for existing projects it is recommended to remove any duplicate/overlapping settings from the config.xml file. 
+   Most configuration settings are managed via LORIS' front-end [Configuration Module](https://github.com/aces/Loris/wiki/Configuration-module-14.10).  
+Additional configuration settings are also found in the file _project/config.xml_  
+
+  > Note: As of 15.04, settings found in config.xml take precedence over the Configuration Module.  For existing projects it is highly recommended to remove any duplicate/overlapping settings from the config.xml file. 
 
 2. ### Setup backend MySQL user
 
@@ -41,7 +43,7 @@ Most configuration settings are managed via LORIS' front-end [https://github.com
 
 5. ### Study Variables
 
-   1. A project's **cohorts or subprojects** are defined in loris/project/config.xml:
+   1. A project's **cohorts or subprojects** are defined in _project/config.xml_:
 
       ```xml
       <subprojects><!-- used to define battery of measures -->
@@ -60,7 +62,7 @@ Most configuration settings are managed via LORIS' front-end [https://github.com
    2. If **multiple projects** are involved in a study:
 
       1. Enable multi-project support: In the Configuration module under the "Study variables" section, go to the field "Whether or not study involves more than one project where each project has multiple cohorts/subprojects" and enter "true".
-      2. For each project, populate the project ID and title in loris/project/config.xml:
+      2. For each project, populate the project ID and title in _project/config.xml_:
 
          ```xml
          <Projects>
