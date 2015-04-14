@@ -53,20 +53,20 @@ Instrument forms fall into three categories: basic forms, forms with scoring alg
 
       > Note: scripts may generate PHP Notice messages, which is normal and should not affect output.
 
-      Copy the downloaded $TESTNAME.linst file from your local machine into loris/project/instruments/ on the LORIS server. Then generate its MySQL table schema file ($TESTNAME.super_sql) by running the following php script:
+      Copy the downloaded $TESTNAME.linst file from your local machine into loris/project/instruments/ on the LORIS server. Then generate its MySQL table schema file ($TESTNAME.sql or $TESTNAME.super_sql) by running the following php script:
 
       ```bash
       cd /var/www/$projectname/tools
       cat ../project/instruments/$TESTNAME.linst | php generate_tables_sql_and_testNames.php
       ```
 
-      In MySQL, source the *.sql file that was generated above:  
+      In MySQL, source the *.sql (or *.super_sql) file that was generated above:  
 
       ```bash
-      > source ../project/tables_sql/$TESTNAME.super_sql
+      > source ../project/tables_sql/$TESTNAME.sql
       ```
 
-      > NOTE: Instrument files (*.linst, *.sql and *.super_sql) should be committed to a project-specific git repository.
+      > NOTE: Instrument files (*.linst, *sql) should be committed to a project-specific git repository.
 
    3. Updating or modifying Instruments - Caveat
 
