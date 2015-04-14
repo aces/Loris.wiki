@@ -2,15 +2,20 @@
 
 ***
 
-1. [Setup backend MySQL user](#setup-backend-mysql-user)
-2. [Populating LORIS front-end users via MySQL](#populating-loris-front-end-users-via-mysql)
-3. [Study sites](#study-sites)
-4. [Study Variables](#study-variables)
-7. [Useful Apache configuration options](#useful-apache-configuration-options)
+1. Configuration settings
+2. [Setup backend MySQL user](#setup-backend-mysql-user)
+3. [Populating LORIS front-end users via MySQL](#populating-loris-front-end-users-via-mysql)
+4. [Study sites](#study-sites)
+5. [Study Variables](#study-variables)
+6. [Useful Apache configuration options](#useful-apache-configuration-options)
 
 ***
 
-1. ### Setup backend MySQL user
+1. ### Configuration settings
+
+Most configuration settings are managed via LORIS' front-end [https://github.com/aces/Loris/wiki/Configuration-module-14.10](Configuration Module).  Additional configuration settings are also found in project/config.xml file.  As of 15.04, settings found in config.xml take precedence over the Configuration Module; for existing projects it is recommended to remove any duplicate/overlapping settings from the config.xml file. 
+
+2. ### Setup backend MySQL user
 
    Create a new MySQL user for developer purposes (e.g. lorisDBadmin) to execute all back-end transactions, both in configuration and in day-to-day operations (i.e. not MySQL root):
 
@@ -18,7 +23,7 @@
    GRANT ALTER, DROP, CREATE, UPDATE, INSERT, SELECT, DELETE, CREATE TEMPORARY TABLES, LOCK TABLES  on $dbname.* to 'lorisDBadmin'@'$dbhost' IDENTIFIED BY '$newpassword' WITH GRANT OPTION ;
    ```
 
-2. ### Populating LORIS front-end users via MySQL
+3. ### Populating LORIS front-end users via MySQL
 
    The installation script adds admin user/password, associated with a dummy email address which should be changed. Additional users and permissions are added in the User Accounts page. For clarity and uniqueness, it is recommended to use an email address as username. To set/reset a user password via MySQL command line:
 
@@ -26,7 +31,7 @@
    UPDATE users SET Password_md5=concat('aa',MD5('aa$password')) WHERE UserID=$username;
    ```
 
-3. ### Study sites
+4. ### Study sites
 
    Populate the psc table per Project Study Center (PSC). Default schema includes Data Coordinating Center DCC entry (CenterID=1). Insert additional sites as follows, starting with CenterID=2:
 
@@ -34,7 +39,7 @@
    INSERT INTO psc (CenterID, Name, Alias, MRI_alias, Study_site) VALUES ('2','Montreal','MTL','MTL','Y');
    ```
 
-4. ### Study Variables
+5. ### Study Variables
 
    1. A project's **cohorts or subprojects** are defined in loris/project/config.xml:
 
@@ -126,7 +131,7 @@
       </PSCID>
       ```
 
-5. ### Useful Apache configuration options
+6. ### Useful Apache configuration options
 
    Session timeout, file upload maximum size, and other parameters can be configured in Apache by adding the following lines to /etc/php5/apache2/php.ini:
 
