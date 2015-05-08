@@ -23,12 +23,12 @@ We recommend upgrading to the **most recent [LORIS release](https://github.com/a
 
 Update your LORIS by pulling the release code and applying the MySQL patch associated with that release in the SQL/ directory.  Carefully note modifications to data columns and data type definitions. Also be sure to consult the most recent Release Notes.
 
-**Existing projects:** If you are used to upgrading to the latest code in the Development branch, we _no longer recommend_ this practice as of late 2014. 
+**Existing projects:** If you are used to upgrading to the latest code in the Development branch, we _no longer recommend_ this practice as of 14.12 in late 2014. 
 
-Projects updating their codebase beyond release 14.12 to the _development branch_ - please note: 
-- Composer must be installed
+Projects updating their codebase beyond the latest release to the _development branch_ - please note: 
+- Composer must be installed as of 15.04
 - Recent merges tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Aclosed+milestone%3A15.04)
-- Don't forget to apply MySQL patches
+- Don't forget to apply MySQL patches in the SQL/ directory (ignore subdirectories)
 
 If you have not updated to the most recent release, it is recommended to do so first, and to first apply patches pre-dating that release found in SQL/Archive/ subdirectories. 
 To upgrade LORIS to the development branch, pull the latest code from GitHub and then update your table schema by applying any new MySQL patches, otherwise some features may break.  Patches are contained under the SQL/ directory of the Loris repository and must be run in order from oldest merged to most recent.  
