@@ -33,6 +33,7 @@ Projects updating their codebase beyond release 14.12 to the _development branch
 If you have not updated to the most recent release, it is recommended to do so first, and to first apply patches pre-dating that release found in SQL/Archive/ subdirectories. 
 To upgrade LORIS to the development branch, pull the latest code from GitHub and then update your table schema by applying any new MySQL patches, otherwise some features may break.  Patches are contained under the SQL/ directory of the Loris repository and must be run in order from oldest merged to most recent.  
 
+#### Updating User Permissions
 It may help to update tables to utf8 character set, and re-grant the administrative user all available permissions:
 
 ```sql
