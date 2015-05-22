@@ -3,6 +3,7 @@
 ***
 
 - [assign_missing_instruments.php](#assign_missing_instrumentsphp)
+- [fix_timepoint_date_problems.php](#fix_timepoint_date_problemsphp)
 
 ***
 
@@ -13,3 +14,21 @@ This section is under construction.
 ### assign_missing_instruments.php
 
 Adds instruments to test battery for candidates after timepoints have already been started and populated. By default this script will only print (but not add) instruments detected missing from candidate timepoints according to the current test battery definitions. Add the command-line argument “confirm” to populate these missing instruments in the database.
+
+### fix_timepoint_date_problems.php
+
+**General description:** This script diagnoses and corrects the date problems in a candidate's profile and adds missing instruments to the behavioural battery. It can also be used to adds an instrument for a candidate, for a specific visit.
+
+**The procedure to correct the problems is:** 
+- run script with command-line argument `fix_date` to UPDATE the date fields in the candidate/session table (as needed)
+- run script with command-line argument `diagnose` to get the difference in batteries
+- run script with command-line argument `add_instrument` to add missing instruments, and create new feedback
+
+**Ways to use this script:**
+- to get a help screen run: `php fix_timepoint_date_problems.php help`
+- to fix dates (when fixing stage dates, sessionID must be specified)
+  - `php fix_timepoint_date_problems.php diagnose <candID> [<sessionID>]`
+  - `php fix_timepoint_date_problems.php diagnose <candID> [<newCorrectDate> <dob/edc/>]`
+  - `php fix_timepoint_date_problems.php diagnose <candID> [<sessionID> <newCorrectDate> <screening/visit>]`
+- to fix behavioural battery (run only once the dates are fixed). This adds an instrument to a candidate's visit/session.
+  - `php fix_timepoint_date_problems.php add_instrument  <candID> <sessionID> <test_name>`
