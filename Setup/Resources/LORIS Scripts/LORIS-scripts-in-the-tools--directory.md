@@ -3,6 +3,7 @@
 ***
 
 - [assign_missing_instruments.php](#assign_missing_instrumentsphp)
+- [detect_conflicts.php](#detect_conflicts.php)
 - [fix_timepoint_date_problems.php](#fix_timepoint_date_problemsphp)
 
 ***
@@ -14,6 +15,22 @@ This section is under construction.
 ### assign_missing_instruments.php
 
 Adds instruments to test battery for candidates after timepoints have already been started and populated. By default this script will only print (but not add) instruments detected missing from candidate timepoints according to the current test battery definitions. Add the command-line argument “confirm” to populate these missing instruments in the database.
+
+### detect_conflicts.php
+
+**General description:** Detects double data entry conflicts missing from the `conflicts_unresolved` database table. 
+
+**Usage:**
+- Detect conflicts for a specific instrument:
+<BR>`php detect_conflicts.php -i InstrumentName`
+- Detect conflicts for a specific instrument and visit/timepoint:
+<BR>`php detect_conflicts.php -i InstrumentName -t Timepoint`
+- Detect conflicts for a all instrument:
+<BR>`php detect_conflicts.php -i all`
+- Detect and insert conflicts into conflicts_unresovled table: use flag -c
+<BR>`php detect_conflicts.php -c -i InstrumentName`
+- To update (remove and re-insert) conflicts into conflicts_unresovled table: use flag -m
+<BR>`php detect_conflicts.php -m -i InstrumentName`
 
 ### fix_timepoint_date_problems.php
 
