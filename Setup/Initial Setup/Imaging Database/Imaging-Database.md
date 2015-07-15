@@ -3,14 +3,15 @@
 ***
 
 1. [Install imaging pipeline codebase](#install-loris-imaging-codebase)
-2. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
-3. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
-4. [Queue Manager](#queue-manager-optionalrecommended)
-5. [Email Notifications](#email-notifications)
-6. [3D Visualization: BrainBrowser](#3d-visualization-brainbrowser)
-7. [Quality Control within the Imaging Browser](#quality-control-within-the-imaging-browser)
-8. [Anonymization](#anonymization)
-9. [Post-processing (CBRAIN)](#post-processing-cbrain)
+2. [Imaging Uploader configuration](#imaging-uploader-configuration)
+3. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
+4. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
+5. [Queue Manager](#queue-manager-optionalrecommended)
+6. [Email Notifications](#email-notifications)
+7. [3D Visualization: BrainBrowser](#3d-visualization-brainbrowser)
+8. [Quality Control within the Imaging Browser](#quality-control-within-the-imaging-browser)
+9. [Anonymization](#anonymization)
+10. [Post-processing (CBRAIN)](#post-processing-cbrain)
 
 ***
 
@@ -18,7 +19,11 @@
 
    Please follow [Readme in the LORIS-MRI git repository](https://github.com/aces/Loris-MRI). 
 
-2. ### Set up MRI insertion scripts
+2. ### Imaging Uploader configuration
+
+   To use the Imaging Uploader (MRI Upload) module for upload and insertion of scans via a browser, please follow the [Imaging Uploader Readme](https://github.com/aces/Loris/modules/mri_upload/README.md). 
+
+3. ### Set up MRI insertion scripts
 
    Before attempting to run these Perl-based scripts on raw dicom files, first configure LORIS for the pipeline: 
 
@@ -52,7 +57,7 @@
 
       > Note: Host and main project URL fields in Configuration module (within the "WWW" settings section) may default to localhost, requiring modification.
 
-3. ### Executing the MRI insertion scripts 
+4. ### Executing the MRI insertion scripts 
 
    The following sequence can be developed into a customized script for executing the Imaging pipeline.
    > See also [UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
@@ -86,15 +91,15 @@ It is also recommended to remove from the tarchive directory the last generated 
 In cases where a subject was scanned in two scanner sessions within a single study Timepoint, both datasets should be loaded and associated to the same visit label / session table record. Create separate tarchives for each DICOM dataset upload each to the same visit.  
 
 
-4. ### Queue Manager (optional/recommended)
+5. ### Queue Manager (optional/recommended)
 
    Installing Sun GridEngine (SGE) is useful for managing the server processing load for all scripts. 
 
-5. ### Email Notifications
+6. ### Email Notifications
 
    Installing a mail server is recommended, as the LORIS Imaging pipeline by default attempts to send notifications about completed or failed uploads.
 
-6. ### 3D Visualization: BrainBrowser
+7. ### 3D Visualization: BrainBrowser
 
    1. #### 2D Volume viewer
 
@@ -106,17 +111,17 @@ In cases where a subject was scanned in two scanner sessions within a single stu
 
    > **Note:** If database queries appear, image volumes will not display properly in the Imaging Browser.
 
-7. ### Quality Control within the Imaging Browser
+8. ### Quality Control within the Imaging Browser
 
    The Imaging Browser enables web-based Quality Control (QC) of imaging data, viewable in 3D space for ease of examination. QC flags, comments and statistics are fully integrated and can be enabled by:
 Grant QC permissions in User Accounts (or add 'mri_feedback' permission in user_perm_rel table). 
 Scan types will be populated automatically once images are inserted in the database.
 QC comments should already be enabled via the feedback_mri_comment_types table. 
 
-8. ### Anonymization
+9. ### Anonymization
 
    All DICOM data transferred to the DCC must be free of any identifying information (e.g. patient name). A tool can be provided to the sites to facilitate anonymization. Please contact the LORIS team for details.
 
-9. ### Post-processing (CBRAIN)
+10. ### Post-processing (CBRAIN)
 
    LORIS is agnostic to external processing pipelines. Contact us for more information about CBRAIN links.
