@@ -21,7 +21,7 @@
 
 2. ### Imaging Uploader configuration
 
-   To use the Imaging Uploader (MRI Upload) module for upload and insertion of scans via a browser, please follow the [Imaging Uploader Readme](https://github.com/aces/Loris/modules/mri_upload/README.md). 
+   To use the Imaging Uploader (MRI Upload) module for upload and insertion of scans via a browser, please follow the [Imaging Uploader Readme](https://github.com/aces/Loris/blob/master/modules/mri_upload/README.md). 
 
 3. ### Set up MRI insertion scripts
 
