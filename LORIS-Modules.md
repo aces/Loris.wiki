@@ -17,6 +17,8 @@
 
 Modules are added and activated via the LorisMenu table. User permissions for viewing and accessing menus and menu items are stored in the LorisMenuPermissions table. For example, the Configuration module is visible under the Admin menu only to users who have config permission.
 
+_The following is a partial list of modules and tools available in LORIS:_ 
+
 ### Document Repository
 
 The Document Repository enables users to upload and organize project files of any type that can easily be 
