@@ -2,6 +2,8 @@
 
 If you are installing LORIS, please see the [README](https://github.com/aces/Loris) and follow all Installation steps, before following the Setup and Configuration instructions in this wiki. 
 
+[(CentOS Install Guide here.)](https://github.com/aces/Loris/wiki/CentOS-install-guide)
+
 [(Mac Install Guide here.)](https://github.com/aces/Loris/blob/master/README.Mac.md) 
 
 ### Initial Setup and Configuration
