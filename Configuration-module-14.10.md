@@ -4,6 +4,8 @@ This page provides basic descriptions of Configuration Module settings (see "Lab
 
 Note for existing projects: the first table column provides the old config.xml tag/variable name.
 
+_Mac users: Please scroll right on the below table for further details on each field. _
+
 ## Study variables
 Name|Label|Description|Value
 ----|-----|-----------|-----
