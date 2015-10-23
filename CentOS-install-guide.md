@@ -1,4 +1,4 @@
-This is an a guide how to get a LORIS instance Running on CentOS. It has been tested for CentOS version 6.5.  Status note: This guide is under development and should only be used by the Loris dev team.
+This is an a guide how to get a LORIS instance Running on CentOS. It has been tested for CentOS version 6.5 for release **14.12**.  Status note: This guide is under development and should only be used by the Loris dev team.
 
 ### System Requirements
 
