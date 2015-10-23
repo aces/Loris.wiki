@@ -17,7 +17,7 @@ Follow these steps to setup and customize your LORIS
 5. [[Data Querying Tool|Data Querying Tool]]
 6. [[Backups|Backups]]
 7. [[Security: Enabling SSL|Security: Enabling SSL]]
-8. [[Enable EMail Server|Enable-mail-server]]
+8. [[Enable Mail Server|Enable-mail-server]]
 
 ### Updating your LORIS
 
