@@ -2,14 +2,15 @@
 
 Initial Setup
 
-1. [[Project Customization|Project Customization]]
-2. **[[Behavioural Database|Behavioural Database]]**
-3. [[Imaging Database|Imaging Database]]
-4. [[LORIS Modules|LORIS Modules]]
-5. [[Data Querying Tool|Data Querying Tool]]
-6. [[Backups|Backups]]
-7. [[Security: Enabling SSL|Security: Enabling SSL]]
-8. [[Enable Mail Server|Enable-mail-server]]
+1. [[Install Script|Install Script]]
+2. [[Project Customization|Project Customization]]
+3. **[[Behavioural Database|Behavioural Database]]**
+4. [[Imaging Database|Imaging Database]]
+5. [[LORIS Modules|LORIS Modules]]
+6. [[Data Querying Tool|Data Querying Tool]]
+7. [[Backups|Backups]]
+8. [[Security: Enabling SSL|Security: Enabling SSL]]
+9. [[Enable Mail Server|Enable-mail-server]]
 
 Resources
 
