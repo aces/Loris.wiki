@@ -1,3 +1,8 @@
+** 15.10** Please see https://raw.githubusercontent.com/aces/Loris/master/README.CentOS6.md
+
+Caveat:  below are older notes on the CentOS installation process.  Not recommended. 
+
+
 **NOTE: As of 15.04** CentOS installation is covered by the main [LORIS README](https://github.com/aces/Loris).   Please follow the Readme and use this guide for secondary install troubleshooting assistance as needed. 
 
 This is an a guide how to get a LORIS instance Running on CentOS. It has been tested for CentOS version 6.5 for release **14.12**.  Status note: This guide is under development and should only be used by the Loris dev team.
