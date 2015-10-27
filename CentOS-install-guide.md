@@ -1,3 +1,5 @@
+**NOTE: As of 15.04** CentOS installation is covered by the main [LORIS README](https://github.com/aces/Loris).   Please follow the Readme and use this guide for secondary install troubleshooting assistance as needed. 
+
 This is an a guide how to get a LORIS instance Running on CentOS. It has been tested for CentOS version 6.5 for release **14.12**.  Status note: This guide is under development and should only be used by the Loris dev team.
 
 ### System Requirements
@@ -83,11 +85,10 @@ Run installer script to install core code, libraries, and MySQL schema (see Lori
 
 ```
 cd /var/www/$projectname/tools
-./install_centos.sh
+./install_centos.sh   **# as of 15.04: ./install.sh** 
 sudo service httpd restart
 ```
 
 You can now access you LORIS sandbox using the url <a>http://localhost/~$username/loris/htdocs</a>
 
 To access your sandbox on another device, replace ```localhost``` with your IP address for your machine.
-
