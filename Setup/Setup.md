@@ -2,9 +2,9 @@
 
 If you are installing LORIS, please see the [README](https://github.com/aces/Loris) and follow all Installation steps, before following the Setup and Configuration instructions in this wiki. 
 
-[(CentOS Install Guide here.)](https://github.com/aces/Loris/wiki/CentOS-install-guide)
+[CentOS Install Readme](https://github.com/aces/Loris/wiki/CentOS-install-guide) - **New for 15.10**
 
-[(Mac Install Guide here.)](https://github.com/aces/Loris/blob/master/README.Mac.md) 
+[Mac Install Readme](https://github.com/aces/Loris/blob/master/README.Mac.md) - Note **Mac OS X is no longer supported as of 15.10**
 
 ### Initial Setup and Configuration
 
