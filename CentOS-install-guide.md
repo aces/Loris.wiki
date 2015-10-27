@@ -1,7 +1,6 @@
 **New for 15.10** Please see [CentOS README](https://raw.githubusercontent.com/aces/Loris/master/README.CentOS6.md)
 
-**_Caveat:  Below are older notes on the CentOS installation process.  Not recommended. _**
-
+_**Caveat:  Below are older notes on the CentOS installation process.  Not recommended.**_
 
 ***
 
