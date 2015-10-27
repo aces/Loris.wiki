@@ -1,7 +1,9 @@
 **New for 15.10** Please see [CentOS README](https://raw.githubusercontent.com/aces/Loris/master/README.CentOS6.md)
 
-Caveat:  below are older notes on the CentOS installation process.  Not recommended. 
+**_Caveat:  Below are older notes on the CentOS installation process.  Not recommended. _**
 
+
+***
 
 **NOTE: As of 15.04** CentOS installation is covered by the main [LORIS README](https://github.com/aces/Loris).   Please follow the Readme and use this guide for secondary install troubleshooting assistance as needed. 
 
