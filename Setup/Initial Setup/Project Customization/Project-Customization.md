@@ -43,21 +43,9 @@ Additional configuration settings are also found in the file _project/config.xml
 
 5. ### Study Variables
 
-   1. A project's **cohorts or subprojects** are defined in _project/config.xml_:
+   1. A project's **cohorts or subprojects** are defined in the configuration module, which can be found under the admin menu item.
 
-      ```xml
-      <subprojects><!-- used to define battery of measures -->
-          <subproject> 
-              <id>1</id>
-              <title>$Subproject1</title>
-              <options>
-                  <useEDC>false</useEDC>
-              </options>
-          </subproject>
-      </subprojects>
-      ```
-
-      If using **Estimated Date of Confinement** (EDC) instead of Date of Birth, enable "Use EDC" settings both for the whole project via the Configuration module, as well as for each applicable cohort/subproject in the config.xml file.
+      If using **Estimated Date of Confinement** (EDC) instead of Date of Birth, enable "Use EDC" settings both for the whole project via the Configuration module, as well as for each applicable cohort/subproject.
 
    2. If **multiple projects** are involved in a study:
 
