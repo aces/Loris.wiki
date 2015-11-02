@@ -87,6 +87,8 @@ log into the mysql database back-end, then:
 
       > **Note:** In the test_battery table, CenterID and VisitLabel can be unspecified e.g. CenterID = NULL if test is administered across all sites.  Each instrument must have (minimum) one entry per Subproject/cohort.
 
+**Please see [[Behavioural Database Setup page|Behavioural-Database]] for further steps to complete instrument setup.** 
+
 4. ### Register any Examiners
 
    See the [[populate examiners table|Behavioural-Database#populate-examiners-table]] section.
