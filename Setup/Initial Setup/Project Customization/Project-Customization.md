@@ -46,7 +46,7 @@ Additional configuration settings are also found in the file _project/config.xml
    #### i. Subprojects or cohorts
    A project's **subprojects or cohorts** are defined in the Configuration module, which can be found in LORIS under the Admin menu.  Click on "To configure study subprojects click here."
   
-   Note that **[[Visit labels|iii.-visit-labels]]** must be defined separately for each subproject in the file _project/config.xml_
+   Note that **[[Visit labels|iii-visit-labels]]** must be defined separately for each subproject in the file _project/config.xml_
 
    If subjects are **pre-natal**, use the **Estimated Date of Confinement** (EDC) features (i.e. due date) instead of Date of Birth.  This should enabled within the Configuration module in two places: first under the Study variables section set "Use EDC" to true for the entire Loris database, and second, "Use EDC" should be enabled in the subproject settings for each applicable subproject.
 
