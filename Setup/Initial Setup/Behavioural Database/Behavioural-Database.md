@@ -9,6 +9,8 @@
 5. [Testing the Instrument in web form](#testing-the-instrument-in-web-form)
 6. [Excluding Instruments](#excluding-instruments)
 7. [Instrument Permissions](#instrument-permissions)
+8. [Instrument Manager](#instrument-manager)
+
 
 ***
 
@@ -189,3 +191,23 @@ exit(0);
         </instrument>
     </instrumentPermissions>
    ```
+
+8. ### Instrument Manager
+
+The Instrument Manager module is designed allow the Loris database Admin superuser to upload and install instrument forms (*.linst files), and to monitor instrument status in LORIS.  
+
+To enable upload and installation of *.linst instrument files created using the Instrument Builder: 
+
+i. Create a separate MySQL user account with CREATE_TABLE as well as Select,Insert,Update and Delete privileges on the database.  This credential should be stored in _project/config.xml_ within the <database> tag section as _quatUser_ and _quatPassword_ : 
+   ```xml
+   <database>
+        ...
+        <quatUser>%USERNAME%</quatUser>
+        <quatPassword>%PASSWORD%</quatPassword>
+        ...
+    </database>
+   ```
+
+ii.  Ensure that both project/instruments/ and project/tables_sql/ directories are writable by Apache
+
+iii.  If your database name is not 'loris', replace 3 instances where the _dbname_ variable is hardcoded as 'loris' in the [[module's php code|https://raw.githubusercontent.com/aces/Loris/master/modules/instrument_manager/php/NDB_Menu_Filter_instrument_manager.class.inc]]
