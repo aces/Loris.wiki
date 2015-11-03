@@ -8,6 +8,7 @@
 4. [Populate Examiners table](#populate-examiners-table)
 5. [Testing the Instrument in web form](#testing-the-instrument-in-web-form)
 6. [Excluding Instruments](#excluding-instruments)
+7. [Instrument Permissions](#instrument-permissions)
 
 ***
 
@@ -161,3 +162,32 @@ exit(0);
 6. ### Excluding Instruments
 
    To exclude instruments from the Data Dictionary and Data Query Tool, go to the Configuration module under the "Study" section under "Excluded instruments" and add/select a valid Test Name (e.g. MRI Parameter Form).
+
+7. ### Instrument Permissions
+
+   Restricting access to certain instruments can be customized in the back-end file _project/config.xml_
+  
+   
+
+   ```xml
+   <instrumentPermissions>
+        <!-- By default (false) anyone has permission -->
+        <useInstrumentPermissions>false</useInstrumentPermissions>
+
+        <!-- Add one <instrument> tag for each instrument that is
+             having its permissions configured. If an instrument
+             is missing, the default is for users to have access -->
+        <instrument>
+            <!-- Instrument name -->
+            <Test_name>sampleInstrument</Test_name>
+            <!-- Permission required for accessing the instrument.
+                 If multiple permissions are added, *any* of them individually 
+                 will allow access to the instrument -->
+            <permission>sampleInstrumentPermissionName</permission>
+        </instrument>
+        <instrument>
+            <Test_name>sampleInstrument2</Test_name>
+            <permission>sampleInstrument2PermissionName</permission>
+        </instrument>
+    </instrumentPermissions>
+   ```
