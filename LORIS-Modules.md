@@ -12,6 +12,7 @@
 - [Data Dictionary Tool](#data-dictionary-tool)
 - [Candidate Parameters](#candidate-parameters)
 - [Candidate Information](#candidate-information)
+- [Radiology Review](#radiology-review)
 
 ***
 
@@ -90,3 +91,7 @@ Candidate Parameter fields, displayed in the [[Candidate Information page|Candid
 ### Candidate Information
 
 All information regarding overall candidate, proband, participant status across timepoints including consent status is displayed in the front-end Candidate Information page, accessible via the "Edit Candidate Info" button. For more information, please see the [[Candidate Information|Candidate-Information-Page]] wiki page. 
+
+### Radiology Review
+
+. 
