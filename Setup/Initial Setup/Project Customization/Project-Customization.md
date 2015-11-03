@@ -43,23 +43,18 @@ Additional configuration settings are also found in the file _project/config.xml
 
 5. ### Study Variables
 
-   1. A project's **cohorts or subprojects** are defined in the configuration module, which can be found under the admin menu item.
+   #### i. Subprojects or cohorts
+   A project's **subprojects or cohorts** are defined in the Configuration module, which can be found in LORIS under the Admin menu.  Click on "To configure study subprojects click here."
+  
+   Note that **[[Visit labels|iii.-visit-labels]]** must be defined separately for each subproject in the file _project/config.xml_
 
-      If using **Estimated Date of Confinement** (EDC) instead of Date of Birth, enable "Use EDC" settings both for the whole project via the Configuration module, as well as for each applicable cohort/subproject.
+   If subjects are **pre-natal**, use the **Estimated Date of Confinement** (EDC) features (i.e. due date) instead of Date of Birth.  This should enabled within the Configuration module in two places: first under the Study variables section set "Use EDC" to true for the entire Loris database, and second, "Use EDC" should be enabled in the subproject settings for each applicable subproject.
 
-   2. If **multiple projects** are involved in a study:
+   #### ii. If multiple Projects are involved in a study
 
-      1. Enable multi-project support: In the Configuration module under the "Study variables" section, go to the field "Whether or not study involves more than one project where each project has multiple cohorts/subprojects" and enter "true".
-      2. For each project, populate the project ID and title in _project/config.xml_:
-
-         ```xml
-         <Projects>
-             <project>
-                 <id>1</id>
-                 <title>$Project1</title>
-             </project>
-         </Projects>
-         ```
+      1. Enable multi-project support: In the Configuration module under the "Study variables" section, set the field "Use Projects" to true.  After changing this setting, be sure to refresh the Configuration module page.
+      2. To define Project labels and recruitment targets, within the Configuration module click on the link at the top of the page indicating "To configure study projects click here." 
+For each project, enter the Project label and (optional) recruitment target, and click Save.  Note that if your current page is titled "New Project", you cannot edit an existing project's settings, as you will instead be creating a new project. Deleting a defined project can be done through the project table in the MySQL back end. 
 
       3. Define all projectID-subprojectID relationships by populating the project_rel table, e.g.
 
@@ -67,7 +62,9 @@ Additional configuration settings are also found in the file _project/config.xml
          INSERT INTO `project_rel` VALUES (1,1),(1,2),(2,3);
          ```
 
-   3. **Visit labels** (timepoints) are defined in config.xml:
+   #### iii. Visit labels
+
+   Visit labels or **timepoints** are defined in the file _project/config.xml_:
 
       ```xml
       <visitLabel subprojectID="1">
@@ -84,7 +81,7 @@ Additional configuration settings are also found in the file _project/config.xml
 
       > **Note:** `<generation>` can be set to either 'sequence' to show a drop-down select box of visit labels in the front end, or 'user' for manual entry into a text box. However, it is recommended to use 'sequence', and populate `<labelSet>` with one `<item>` per visit label, replacing %value% with {V1, V2, etc} per example above.
 
-   4. **Visit Windows**:
+   #### iv. Visit Windows
 
       This table must be populated with visit labels - the Imaging Pipeline critically depends on this.  To populate with visit labels, run tools/populate_visit_windows.php - or manually insert study-specific information:
 
@@ -94,7 +91,7 @@ Additional configuration settings are also found in the file _project/config.xml
 
       > If age is a not critical factor in study visit scheduling, define Min value as 0, and Max value as 39999.
 
-   5. **Customizable Identifiers**:
+   #### v. Customizable Participant Identifiers
 
       **PSCID** (Project Study Centers ID) may contain the site abbreviation, followed by sequential or randomized digits (e.g. 'MTL0006'). **CandID** (Candidate ID), also known as the **DCCID**, is a unique randomized ID generated upon candidate registration (e.g. '436792'), for complete site anonymization.
 
