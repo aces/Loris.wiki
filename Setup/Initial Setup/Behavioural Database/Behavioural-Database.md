@@ -165,9 +165,7 @@ exit(0);
 
 7. ### Instrument Permissions
 
-   Restricting access to certain instruments can be customized in the back-end file _project/config.xml_
-  
-   
+   Access to specific instruments can be controlled by custom permissions, via the back-end file _project/config.xml_
 
    ```xml
    <instrumentPermissions>
