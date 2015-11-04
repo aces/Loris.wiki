@@ -9,9 +9,9 @@ It is recommended to install smarty3 for Ubuntu using:
 apt-get install smarty3
 
 To install Composer: 
-curl -sS https://getcomposer.org/installer | php;
-sudo mv composer.phar /usr/local/bin/composer
-composer install
+  curl -sS https://getcomposer.org/installer | php;
+  sudo mv composer.phar /usr/local/bin/composer
+  composer install
 
 The Install script is designed to be run on Ubuntu (12.04 or 14.04) or CentOS systems. 
 
