@@ -4,6 +4,15 @@
 
 This page provides more information on the Loris install script.  Please ensure you have already completed the preceding steps 1 and 2 in the [Readme](https://github.com/aces/Loris). 
 
+Notes on Required packages: 
+It is recommended to install smarty3 for Ubuntu using: 
+apt-get install smarty3
+
+To install Composer: 
+curl -sS https://getcomposer.org/installer | php;
+sudo mv composer.phar /usr/local/bin/composer
+composer install
+
 The Install script is designed to be run on Ubuntu (12.04 or 14.04) or CentOS systems. 
 
 **Note** for Mac OS X installations, there is a separate Readme, Install script for release 15.04.  
