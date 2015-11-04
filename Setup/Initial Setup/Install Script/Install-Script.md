@@ -2,21 +2,34 @@
 
 ***
 
-This page provides more information on the Loris install script.  Please ensure you have already completed the preceding steps 1 and 2 in the [Readme](https://github.com/aces/Loris). 
+This page provides more information on the Loris install script and installation process.  
 
-Notes on Required packages: 
-It is recommended to install smarty3 for Ubuntu using: 
-apt-get install smarty3
-
-To install Composer: 
-  curl -sS https://getcomposer.org/installer | php;
-  sudo mv composer.phar /usr/local/bin/composer
-  composer install
+### Operating systems: 
 
 The Install script is designed to be run on Ubuntu (12.04 or 14.04) or CentOS systems. 
 
-**Note** for Mac OS X installations, there is a separate Readme, Install script for release 15.04.  
-Mac is not supported as of release 15.10
+The main [[Loris Readme|https://github.com/aces/Loris/blob/master/README.md]] will cover most **Ubuntu** installations.
+
+For **CentOS 6** systems a separate [[CentOS Readme|https://github.com/aces/Loris/blob/master/README.CentOS6.md]] is available.
+
+For **Mac OSX** installations, there is a separate [[Mac Readme|https://raw.githubusercontent.com/aces/Loris/master/README.Mac.md]] developed for release 15.04.  _Mac is not actively supported as of release 15.10_
+ 
+
+### Notes on Required packages: 
+
+**Smarty 3:** It is recommended to install smarty3 for Ubuntu using: 
+```bash
+apt-get install smarty3
+```
+To install **Composer**: 
+```bash
+  curl -sS https://getcomposer.org/installer | php;
+  sudo mv composer.phar /usr/local/bin/composer
+  composer install
+```
+
+**Before continuing further --**  
+Please ensure you have already completed the preceding steps 1 and 2 in the [Readme](https://github.com/aces/Loris). 
 
 The install script will ask for the following input and will offer the following choices: 
 
@@ -55,4 +68,3 @@ You will be asked to enter this password twice.
      newly created MySQL user in part 3).
 
 If you have mysql root access, provide that root account credential.  If you have another account that can create databases, create/drop tables. 
-
