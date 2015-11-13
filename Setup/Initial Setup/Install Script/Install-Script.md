@@ -71,3 +71,6 @@ This should be the directory name created in Step 1 of the main Readme, e.g. "lo
      and/or create and grant privileges to the "lorisuser" MySQL user. 
 
 If you have mysql root access, provide that root account credential.  If you have another account that can create databases, create/drop tables. 
+
+
+**[[NEXT: (2) Project Customization|Project Customization]]**
