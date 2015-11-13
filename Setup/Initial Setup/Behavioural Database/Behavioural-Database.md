@@ -60,7 +60,7 @@ If you are attempting to install an instrument already coded in PHP, please see 
 
       > Note: scripts may generate PHP Notice messages, which is normal and should not affect output.
 
-      Copy the downloaded $TESTNAME.linst file from your local machine into loris/project/instruments/ on the LORIS server. Then generate its MySQL table schema file ($TESTNAME.sql or $TESTNAME.super_sql) by running the following php script:
+      Copy the downloaded $TESTNAME.linst file from your local machine into loris/project/instruments/ on the LORIS server, and the file is apache-readable (e.g. chmod a+r). Then generate its MySQL table schema file ($TESTNAME.sql or $TESTNAME.super_sql) by running the following php script:
 
       ```bash
       cd /var/www/$projectname/tools
