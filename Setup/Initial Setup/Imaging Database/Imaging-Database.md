@@ -126,3 +126,5 @@ QC comments should already be enabled via the feedback_mri_comment_types table.
 10. ### Post-processing (CBRAIN)
 
    LORIS is agnostic to external processing pipelines. Contact us for more information about CBRAIN links.
+
+**[[NEXT: (5) LORIS Modules|LORIS-Modules]]**
