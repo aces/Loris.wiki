@@ -3,7 +3,7 @@
 ***
 
 - [assign_missing_instruments.php](#assign_missing_instrumentsphp)
-- [detect_conflicts.php](#detect_conflicts.php)
+- [detect_conflicts.php](#detect_conflictsphp)
 - [fix_timepoint_date_problems.php](#fix_timepoint_date_problemsphp)
 
 ***
