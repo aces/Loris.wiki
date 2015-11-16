@@ -40,8 +40,6 @@ The install script will ask for the following input and will offer the following
      config.xml file for LORIS, and may also be used to automatically
      create/install apache config files.)
 
-**Prompt:  "Enter project name: "**
-
 This should be the directory name created in Step 1 of the main Readme, e.g. "loris" from /var/www/_loris_
 
   2) MySQL Database name. 
