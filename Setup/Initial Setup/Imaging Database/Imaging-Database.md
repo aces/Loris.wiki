@@ -4,7 +4,7 @@
 
 1. [Install imaging pipeline codebase](#install-loris-imaging-codebase)
 2. [Set up imaging insertion scripts](#set-up-imaging-insertion-scripts)
-3. [Executing the imaging insertion scripts](#executing-the-imaging-insertion-scripts)
+3. [Executing and Troubleshooting the imaging insertion scripts](#executing-and-troubleshooting-the-imaging-insertion-scripts)
 4. [Imaging Uploader configuration](#imaging-uploader-configuration)
 5. [Queue Manager](#queue-manager-optionalrecommended)
 6. [Email Notifications](#email-notifications)
@@ -15,9 +15,15 @@
 
 ***
 
+   LORIS' Imaging insertion pipeline is composed of several Perl-based scripts and configuration files, which are housed in the [Loris-MRI git repo](https://github.com/aces/Loris-MRI).  With modifications, it can handle any modality of imaging data, and by default is designed for DICOM MRI data collected by a longitudinally-organized multisite study with a defined data acquisition protocol.  
+
+   [View: A recent schematic for the LORIS Imaging insertion pipeline flow](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)
+
+Each new instance of LORIS will require some customization in these scripts in order to run the Imaging insertion pipeline, including the Imaging Uploader.  For projects with multiple modalities of imaging data, and/or heterogeneous data collection, further customization and development of these scripts will be required. 
+
 1. ### Install [imaging pipeline codebase](https://github.com/aces/Loris-MRI)
 
-   Please follow [Readme in the LORIS-MRI git repository](https://github.com/aces/Loris-MRI). 
+   Please follow [Readme in the Loris-MRI git repository](https://github.com/aces/Loris-MRI). 
 
 2. ### Set up imaging insertion scripts
 
@@ -27,7 +33,7 @@
 
       1. ##### psc table
 
-         MRI_alias field must be populated for each site contributing scans for its candidates
+         The MRI_alias field must be populated for each site contributing scans for its candidates
 
       2. ##### mri_protocol table
 
@@ -53,9 +59,9 @@
 
       > Note: Host and main project URL fields in Configuration module (within the "WWW" settings section) may default to localhost, requiring modification.
 
-3. ### Executing the imaging insertion scripts 
+3. ### Executing and troubleshooting the imaging insertion scripts 
 
-   The following sequence can be developed into a customized script for executing the Imaging pipeline, which is designed by default for MRI.
+   The following sequence can be developed into a customized script for executing the Imaging pipeline, which is designed by default for MRI.  
    > See also [UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
 
    - dicomTar.pl: Tars DICOMs into /data/$projectname/data/tarchive and loads the tarchive table with DICOM header data.
@@ -71,7 +77,7 @@ sudo service apache2 restart
 
    > Note that your lorisadmin user must also be part of the apache group (e.g. www-data). 
 
-#### Re-running the Imaging pipeline
+    1. #### Re-running the Imaging pipeline
 
 When the need arises to re-load imaging data in LORIS, it is not sufficient to just re-run batch_uploads_tarchive.  The pipeline must be re-run from dicomTar.pl.  Ensure entries from the previous attempt to load the dataset have been removed from the following database tables: 
 * parameter_file
@@ -82,16 +88,16 @@ When the need arises to re-load imaging data in LORIS, it is not sufficient to j
 
 It is also recommended to remove from the tarchive directory the last generated *.tar package for this dataset. 
 
-#### Multiple scanner datasets per session 
+     2. #### Multiple scanner datasets per session 
 
 In cases where a subject was scanned in two scanner sessions within a single study Timepoint, both datasets should be loaded and associated to the same visit label / session table record. Create separate tarchives for each DICOM dataset upload each to the same visit.  
 
-### Imaging Uploader configuration
+4. ### Imaging Uploader configuration
 
    To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, please follow the [Imaging Uploader Readme](https://raw.githubusercontent.com/aces/Loris/master/modules/imaging_uploader/README.md). 
 Please note this file is stored under the modules/mri_upload directory in the Loris codebase.
 
-### 5. Queue Manager (optional/recommended)
+5. ### Queue Manager (optional/recommended)
 
    Installing Sun GridEngine (SGE) is useful for managing the server processing load for all scripts. 
 
