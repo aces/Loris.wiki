@@ -3,8 +3,8 @@
 ***
 
 1. [Install imaging pipeline codebase](#install-loris-imaging-codebase)
-2. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
-3. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
+2. [Set up imaging insertion scripts](#set-up-imaging-insertion-scripts)
+3. [Executing the imaging insertion scripts](#executing-the-imaging-insertion-scripts)
 4. [Imaging Uploader configuration](#imaging-uploader-configuration)
 5. [Queue Manager](#queue-manager-optionalrecommended)
 6. [Email Notifications](#email-notifications)
@@ -19,9 +19,9 @@
 
    Please follow [Readme in the LORIS-MRI git repository](https://github.com/aces/Loris-MRI). 
 
-2. ### Set up MRI insertion scripts
+2. ### Set up imaging insertion scripts
 
-   Before attempting to run these Perl-based scripts on raw dicom files, first configure LORIS for the pipeline: 
+   Before attempting to run these Perl-based scripts on raw DICOM files, first configure LORIS for the pipeline: 
 
    1. #### Populate Loris database tables for MRI parameters
 
@@ -53,9 +53,9 @@
 
       > Note: Host and main project URL fields in Configuration module (within the "WWW" settings section) may default to localhost, requiring modification.
 
-3. ### Executing the MRI insertion scripts 
+3. ### Executing the imaging insertion scripts 
 
-   The following sequence can be developed into a customized script for executing the Imaging pipeline.
+   The following sequence can be developed into a customized script for executing the Imaging pipeline, which is designed by default for MRI.
    > See also [UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
 
    - dicomTar.pl: Tars DICOMs into /data/$projectname/data/tarchive and loads the tarchive table with DICOM header data.
