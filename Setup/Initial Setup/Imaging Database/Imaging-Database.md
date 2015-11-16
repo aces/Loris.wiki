@@ -19,12 +19,7 @@
 
    Please follow [Readme in the LORIS-MRI git repository](https://github.com/aces/Loris-MRI). 
 
-2. ### Imaging Uploader configuration
-
-   To use the Imaging Uploader (MRI Upload) module for upload and insertion of scans via a browser, please follow the [Imaging Uploader Readme](https://raw.githubusercontent.com/aces/Loris/master/modules/imaging_uploader/README.md). 
-Please note this file is stored under the modules/mri_upload directory in the Loris codebase.
-
-3. ### Set up MRI insertion scripts
+2. ### Set up MRI insertion scripts
 
    Before attempting to run these Perl-based scripts on raw dicom files, first configure LORIS for the pipeline: 
 
@@ -58,7 +53,7 @@ Please note this file is stored under the modules/mri_upload directory in the Lo
 
       > Note: Host and main project URL fields in Configuration module (within the "WWW" settings section) may default to localhost, requiring modification.
 
-4. ### Executing the MRI insertion scripts 
+3. ### Executing the MRI insertion scripts 
 
    The following sequence can be developed into a customized script for executing the Imaging pipeline.
    > See also [UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
@@ -91,16 +86,20 @@ It is also recommended to remove from the tarchive directory the last generated 
 
 In cases where a subject was scanned in two scanner sessions within a single study Timepoint, both datasets should be loaded and associated to the same visit label / session table record. Create separate tarchives for each DICOM dataset upload each to the same visit.  
 
+### Imaging Uploader configuration
 
-5. ### Queue Manager (optional/recommended)
+   To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, please follow the [Imaging Uploader Readme](https://raw.githubusercontent.com/aces/Loris/master/modules/imaging_uploader/README.md). 
+Please note this file is stored under the modules/mri_upload directory in the Loris codebase.
+
+### 5. Queue Manager (optional/recommended)
 
    Installing Sun GridEngine (SGE) is useful for managing the server processing load for all scripts. 
 
-6. ### Email Notifications
+### 6. Email Notifications
 
    Installing a mail server is recommended, as the LORIS Imaging pipeline by default attempts to send notifications about completed or failed uploads.
 
-7. ### 3D Visualization: BrainBrowser
+### 3D Visualization: BrainBrowser
 
    1. #### 2D Volume viewer
 
