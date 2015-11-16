@@ -1,6 +1,6 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]**
 
-If you are installing LORIS, please see the [README](https://github.com/aces/Loris) and follow all Installation steps, before following the Setup and Configuration instructions in this wiki. 
+If you are installing LORIS, please see the [README](https://github.com/aces/Loris) and follow all Installation steps for the most recent [Release](https://github.com/aces/Loris/releases), as well as [[additional notes|Install Script]] on how to run the install script and set up Loris for different operating systems.  Then following the Setup and Configuration instructions below in this wiki. 
 
 [CentOS Install Readme](https://github.com/aces/Loris/wiki/CentOS-install-guide) - **New for 15.10**
 
