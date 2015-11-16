@@ -12,7 +12,7 @@ This page provides more information on the Loris install script and installation
 ```bash
 apt-get install smarty3
 ```
-* To install **Composer**  
+* To install **[[Composer|https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx]]**  
 ```bash
   curl -sS https://getcomposer.org/installer | php;
   sudo mv composer.phar /usr/local/bin/composer
