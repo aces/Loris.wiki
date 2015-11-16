@@ -3,9 +3,9 @@
 ***
 
 1. [Install imaging pipeline codebase](#install-loris-imaging-codebase)
-2. [Imaging Uploader configuration](#imaging-uploader-configuration)
-3. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
-4. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
+2. [Set up MRI insertion scripts](#set-up-mri-insertion-scripts)
+3. [Executing the MRI insertion scripts](#executing-the-mri-insertion-scripts)
+4. [Imaging Uploader configuration](#imaging-uploader-configuration)
 5. [Queue Manager](#queue-manager-optionalrecommended)
 6. [Email Notifications](#email-notifications)
 7. [3D Visualization: BrainBrowser](#3d-visualization-brainbrowser)
