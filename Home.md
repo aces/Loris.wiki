@@ -4,7 +4,7 @@ Welcome to the LORIS Wiki.
 
 * **New to LORIS?** Follow our [Setup Guide](https://github.com/aces/Loris/wiki/Setup). We recommend downloading the most recent [LORIS release](https://github.com/aces/Loris/releases). 
 
-* **Updating your LORIS?**  [Notes for Existing Projects here.](https://github.com/aces/Loris/wiki/Setup#updating-your-loris)
+* **Updating your LORIS?**  [Guidelines for Existing Projects here.](https://github.com/aces/Loris/wiki/Setup#updating-your-loris)
 
 [About](https://github.com/aces/Loris/wiki/About)|[Community](https://github.com/aces/Loris/wiki/Community)|[Setup](https://github.com/aces/Loris/wiki/Setup)|[Technical](https://github.com/aces/Loris/wiki/Technical)
 ------------- | ------------- | ------------- | -------------
