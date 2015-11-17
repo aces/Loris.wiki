@@ -2,30 +2,30 @@
 
 ***
 
-1. [Install imaging pipeline codebase](#install-loris-imaging-codebase)
-2. [Set up imaging insertion scripts](#set-up-imaging-insertion-scripts)
-3. [Executing and Troubleshooting the imaging insertion scripts](#executing-and-troubleshooting-the-imaging-insertion-scripts)
-4. [Imaging Uploader configuration](#imaging-uploader-configuration)
-5. [Queue Manager](#queue-manager-optionalrecommended)
-6. [Email Notifications](#email-notifications)
-7. [3D Visualization: BrainBrowser](#3d-visualization-brainbrowser)
-8. [Quality Control within the Imaging Browser](#quality-control-within-the-imaging-browser)
-9. [Anonymization](#anonymization)
-10. [Post-processing (CBRAIN)](#post-processing-cbrain)
+1. [Install the imaging pipeline codebase](#1-install-the-imaging-pipeline-codebase)
+2. [Set up imaging insertion scripts](#2-set-up-imaging-insertion-scripts)
+3. [Executing and Troubleshooting the imaging insertion scripts](#3-executing-and-troubleshooting-the-imaging-insertion-scripts)
+4. [Imaging Uploader configuration](#4-imaging-uploader-configuration)
+5. [Queue Manager](#5-queue-manager-optionalrecommended)
+6. [Email Notifications](#6-email-notifications)
+7. [3D Visualization: BrainBrowser](#7-3d-visualization-brainbrowser)
+8. [Quality Control within the Imaging Browser](#8-quality-control-within-the-imaging-browser)
+9. [Anonymization](#9-anonymization)
+10. [Post-processing (CBRAIN)](#10-post-processing-cbrain)
 
 ***
 
    LORIS' Imaging insertion pipeline is composed of several Perl-based scripts and configuration files, which are housed in the [Loris-MRI git repo](https://github.com/aces/Loris-MRI).  With modifications, it can handle any modality of imaging data, and by default is designed for DICOM MRI data collected by a longitudinally-organized multisite study with a defined data acquisition protocol.  
 
-   [View: A recent schematic for the LORIS Imaging insertion pipeline flow](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)
+   [View recent schematic for the LORIS Imaging insertion pipeline flow](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)
 
 Each new instance of LORIS will require some customization in these scripts in order to run the Imaging insertion pipeline, including the Imaging Uploader.  For projects with multiple modalities of imaging data, and/or heterogeneous data collection, further customization and development of these scripts will be required. 
 
-1. ### Install [imaging pipeline codebase](https://github.com/aces/Loris-MRI)
+### 1) Install the [imaging pipeline codebase](https://github.com/aces/Loris-MRI)
 
    Please follow [Readme in the Loris-MRI git repository](https://github.com/aces/Loris-MRI). 
 
-2. ### Set up imaging insertion scripts
+### 2) Set up imaging insertion scripts
 
    Before attempting to run these Perl-based scripts on raw DICOM files, first configure LORIS for the pipeline: 
 
@@ -59,7 +59,7 @@ Each new instance of LORIS will require some customization in these scripts in o
 
       > Note: Host and main project URL fields in Configuration module (within the "WWW" settings section) may default to localhost, requiring modification.
 
-3. ### Executing and troubleshooting the imaging insertion scripts 
+### 3) Executing and troubleshooting the imaging insertion scripts 
 
    The following sequence can be developed into a customized script for executing the Imaging pipeline, which is designed by default for MRI.  
    > See also [UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
@@ -77,7 +77,7 @@ sudo service apache2 restart
 
    > Note that your lorisadmin user must also be part of the apache group (e.g. www-data). 
 
-    1. #### Re-running the Imaging pipeline
+    #### Re-running the Imaging pipeline
 
 When the need arises to re-load imaging data in LORIS, it is not sufficient to just re-run batch_uploads_tarchive.  The pipeline must be re-run from dicomTar.pl.  Ensure entries from the previous attempt to load the dataset have been removed from the following database tables: 
 * parameter_file
@@ -88,24 +88,24 @@ When the need arises to re-load imaging data in LORIS, it is not sufficient to j
 
 It is also recommended to remove from the tarchive directory the last generated *.tar package for this dataset. 
 
-     2. #### Multiple scanner datasets per session 
+    #### Multiple scanner datasets per session 
 
 In cases where a subject was scanned in two scanner sessions within a single study Timepoint, both datasets should be loaded and associated to the same visit label / session table record. Create separate tarchives for each DICOM dataset upload each to the same visit.  
 
-### Imaging Uploader configuration
+### 4) Imaging Uploader configuration
 
    To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, please follow the [Imaging Uploader Readme](https://raw.githubusercontent.com/aces/Loris/master/modules/imaging_uploader/README.md). 
 Please note this file is stored under the modules/mri_upload directory in the Loris codebase.
 
-5. ### Queue Manager (optional/recommended)
+### 5) Queue Manager (optional/recommended)
 
    Installing Sun GridEngine (SGE) is useful for managing the server processing load for all scripts. 
 
-### 6. Email Notifications
+### 6) Email Notifications
 
    Installing a mail server is recommended, as the LORIS Imaging pipeline by default attempts to send notifications about completed or failed uploads.
 
-### 3D Visualization: BrainBrowser
+### 7) 3D Visualization: BrainBrowser
 
    1. #### 2D Volume viewer
 
@@ -117,14 +117,14 @@ Please note this file is stored under the modules/mri_upload directory in the Lo
 
    > **Note:** If database queries appear, image volumes will not display properly in the Imaging Browser.
 
-8. ### Quality Control within the Imaging Browser
+### 8) Quality Control within the Imaging Browser
 
    The Imaging Browser enables web-based Quality Control (QC) of imaging data, viewable in 3D space for ease of examination. QC flags, comments and statistics are fully integrated and can be enabled by:
 Grant QC permissions in User Accounts (or add 'mri_feedback' permission in user_perm_rel table). 
 Scan types will be populated automatically once images are inserted in the database.
 QC comments should already be enabled via the feedback_mri_comment_types table. 
 
-9. ### Anonymization
+### 9) Anonymization
 
    All DICOM data transferred to the DCC must be free of any identifying information (e.g. patient name). A tool can be provided to the sites to facilitate anonymization. Please contact the LORIS team for details.
 
