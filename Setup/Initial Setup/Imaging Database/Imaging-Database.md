@@ -92,7 +92,7 @@ It is also recommended to remove from the tarchive directory the last generated 
 
 In cases where a subject was scanned in two scanner sessions within a single study Timepoint, both datasets should be loaded and associated to the same visit label / session table record. Create separate tarchives for each DICOM dataset upload each to the same visit.  
 
-4. ### Imaging Uploader configuration
+### Imaging Uploader configuration
 
    To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, please follow the [Imaging Uploader Readme](https://raw.githubusercontent.com/aces/Loris/master/modules/imaging_uploader/README.md). 
 Please note this file is stored under the modules/mri_upload directory in the Loris codebase.
