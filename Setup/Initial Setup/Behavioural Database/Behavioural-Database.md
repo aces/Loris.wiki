@@ -190,11 +190,13 @@ Depending on the use case, either of these scripts will add the instrument to an
 
 ### 7) Double Data Entry
 
-Double Data Entry is the practice of requiring users to manually input the same dataset twice in order to reduce the risk of error in data entry.  
+Double Data Entry (DDE) is the practice of requiring users to manually input the same dataset twice in order to reduce the risk of error in data entry.  A minimum of two instruments must be enabled (as of 14.10) for the Double Data Entry feature.  For DDE-designated instruments, a participant's instrument data collection at a given visit cannot be finalized in LORIS unless both the first data entry form and second (double) data entry form are completed.  
 
-By default, all forms will have a Double Data Entry (DDE) duplicate form created in the back end (flag table and instrument table) when the instrument is populated for a session.  However the Double Data Entry form link does not appear in the front end and is not enforced -- unless the instrument is specified as a Double Data Entry instrument via the Configuration module. 
+To enable an instrument for double data entry, in the Configuration module inside the Study panel, use the "Double data entry instruments" section to add instrument names.  _Be very careful_ when removing an instrument name from this list, regarding the impact on the integrity of the entire dataset. 
 
-Under the Study panel in the Configuration module, use the "Double data entry instruments" section to add instrument names.  _Be very careful_ when removing an instrument name from this list, regarding the impact on the integrity of the entire dataset.  
+Note: by default, all forms will have a Double Data Entry (DDE) duplicate form created in the back end (flag table and instrument table) when the instrument is populated for a session.  However the DDE form link does not appear in the front end and Double Data Entry completion is not enforced unless the instrument is specified as a Double Data Entry instrument via the Configuration module. 
+
+Data entry conflicts detected through between the first and second (double) data entry forms are resolved through the [[Conflict Resolver|LORIS-Modules#double-data-entry-dde-and-conflict-resolver-module]]
 
 ### 8) Excluding Instruments
 
