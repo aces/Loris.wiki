@@ -41,7 +41,11 @@ LORIS installations are typically accompanied by the installation of bug tracker
 
 ### Double Data Entry (DDE) and Conflict Resolver module
 
-To enable specific DDE instruments, add **at least 2** instruments within the "Study variables" section of Configuration Module. Once initial entry and DDE are complete, conflicts are resolved in the Conflict Resolver module, located under the 'Clinical' menu, accessible to front-end users by granting 'conflict_resolver' permission. Then timepoints with DDE instruments can be marked as 'Passed'. 
+To enable specific [[DDE instruments|Behavioural-Database#7-double-data-entry]], add **at least 2** instruments within the "Study variables" section of Configuration Module. 
+
+Once the first data entry form and the double data entry form are complete for a given participant's instrument, data entry conflicts can be resolved in the Conflict Resolver module, located under the 'Clinical' menu.  This module is accessible to front-end users via the 'conflict_resolver' permission. 
+
+After all conflicts are resolved in all instruments for a given participant's timepoint, then that timepoint can be marked as 'Passed' in LORIS. 
 
 ### Data Integrity Flag and Data Team Helper (Beta in 14.10)
 
