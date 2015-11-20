@@ -97,6 +97,8 @@ In cases where a subject was scanned in two scanner sessions within a single stu
    To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, please follow the [Imaging Uploader Readme](https://raw.githubusercontent.com/aces/Loris/master/modules/imaging_uploader/README.md). 
 Please note this file is stored under the modules/mri_upload directory in the Loris codebase.
 
+**15.10: Don't see a visit label you were expecting?** The Imaging Uploader's Visit label options are drawn from the list of all timepoints registered in the database.  If you do not see a particular visit label option in the Uploader's dropdown select, simply create a new timepoint for (any) candidate with that visit label (via Candidate menu, Access Profiles). The visit label should then automatically appear in the Uploader's dropdown options.   
+
 ### 5) Queue Manager (optional/recommended)
 
    Installing Sun GridEngine (SGE) is useful for managing the server processing load for all scripts. 
