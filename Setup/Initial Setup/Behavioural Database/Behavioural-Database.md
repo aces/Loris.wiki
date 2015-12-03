@@ -29,7 +29,7 @@ If you are attempting to install an instrument already coded in PHP, please see 
 
 ### 1) Instrument Builder
 
-The Instrument Builder enables admin-level users to create simple Instrument forms through the LORIS front-end. This module is listed under the Admin menu. (For complex forms please follow the [[Instrument Coding Guide|Instrument Coding Guide]].)
+The Instrument Builder enables admin-level users to create simple Instrument forms through the LORIS front-end. This module is listed under the Tools menu. (For complex forms please follow the [[Instrument Coding Guide|Instrument Coding Guide]].)
 
    i. Create Instrument form (**_*.linst_** file)
 
