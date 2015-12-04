@@ -101,7 +101,7 @@ Please note this file is stored under the modules/mri_upload directory in the Lo
 **15.10: Missing visit label options?** The Imaging Uploader's Visit label options are drawn from the list of all timepoints registered in the database.  If you do not see a particular visit label option in the Uploader's dropdown select, simply create a new timepoint for (any) candidate with that visit label (via Candidate menu, Access Profiles). The visit label should then automatically appear in the Uploader's dropdown options. 
 
 #### Setting up Imaging AutoLaunch
-Note that once the data is uploaded, the Imaging Uploader will _not_ by default automatically launch the imaging insertion pipeline, to preprocess, validate and insert the data into the database.  The Configuration module (Study section) features a "Imaging Uploader Autolaunch" setting which is set to No for new installation of Loris, so that initial pipeline setup and troubleshooting can be supervised manually.  Once the pipeline is configured and running smoothly, this setting may be used to seamlessly run the uploader and insertion pipeline in one step.  
+Note that once the data is uploaded onto your Loris server, the Imaging Uploader will _not_ by default automatically launch the imaging insertion pipeline to preprocess, validate and insert the data into the database.  The Configuration module (Study section) features a "Imaging Uploader Autolaunch" setting which is set to No for new installation of Loris, so that initial pipeline setup and troubleshooting can be supervised manually.  Once the pipeline is configured and running smoothly, this setting may be used to seamlessly run the uploader and insertion pipeline in one step.  
 
 ### 5) Queue Manager (optional/recommended)
 
