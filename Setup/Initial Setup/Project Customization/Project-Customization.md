@@ -12,10 +12,24 @@
 ***
 1. ### Configuration settings
 
-   Most configuration settings are managed via LORIS' front-end [Configuration Module](https://github.com/aces/Loris/wiki/Configuration-module-14.10).  
+   Most configuration settings are managed via LORIS' front-end [Configuration Module](https://github.com/aces/Loris/wiki/Configuration-module-14.10) (Admin menu).  
 Additional configuration settings are also found in the file _project/config.xml_  
 
   > Note: As of 15.04, settings found in config.xml take precedence over the Configuration Module.  For existing projects it is highly recommended to remove any duplicate/overlapping settings from the config.xml file. 
+
+   #### Troubleshooting Configuration settings
+
+   If Loris is having trouble with critical path settings impacting the front-end (e.g. finding the main codebase or the css), it may be difficult to use the front-end Configuration module to correct these path settings.  These path variables can also be accessed and updated via the back-end, where they are stored in the Config database table.  
+
+   To list all configuration settings from the back-end, the following query can be run in the MySQL command line: 
+   ```sql
+    SELECT c.ConfigID, cs.Name, cs.Label, c.Value, cs.Description FROM Config c, ConfigSettings cs WHERE cs.ID=c.ConfigID;
+   ```
+
+   To list all path settings (subset of configuration settings), append the following to the above query : 
+   ```sql
+      AND cs.Parent IN (SELECT ID FROM ConfigSettings WHERE Label ='Paths') ;
+   ```
 
 2. ### Setup backend MySQL user
 
