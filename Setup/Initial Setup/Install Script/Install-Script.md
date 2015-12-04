@@ -77,4 +77,6 @@ To manually install [[Composer|https://getcomposer.org/doc/00-intro.md#installat
 apt-get install smarty3
 ```
 
+Once your install script has finished running, if your Loris does not load and you would like to verify your Loris Configuration settings in the database, see [[Troubleshooting Configuration|Project-Customization#troubleshooting-configuration-settings]] notes.
+
 **[[NEXT: (2) Project Customization|Project Customization]]**
