@@ -8,16 +8,7 @@ This page provides more information on the Loris install script and installation
 
 ### Ubuntu 
 * The main [[Loris Readme|https://github.com/aces/Loris/blob/master/README.md]] will cover most Ubuntu installations.
-* Smarty 3 : For Ubuntu It is recommended to install smarty3 using: 
-```bash
-apt-get install smarty3
-```
-* To install **[[Composer|https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx]]**  
-```bash
-  curl -sS https://getcomposer.org/installer | php;
-  sudo mv composer.phar /usr/local/bin/composer
-  composer install
-```
+* The install script should install Composer and dependencies including smarty3.  There is no need to install these dependencies before running the install script. 
 
 ### CentOS 
 For CentOS 6 systems a separate [[CentOS Readme|https://github.com/aces/Loris/blob/master/README.CentOS6.md]] is available.
@@ -70,5 +61,20 @@ This should be the directory name created in Step 1 of the main Readme, e.g. "lo
 
 If you have mysql root access, provide that root account credential.  If you have another account that can create databases, create/drop tables. 
 
+## Troubleshooting 
+
+If re-running the Install script, remove (rename) the config.xml file stored in the project/ directory.  If this file exists, the install script will abort. 
+
+For Ubuntu installations, if any difficulties are encountered in the install script, [[Composer|https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx]] can be manually installed thus: 
+To manually install [[Composer|https://getcomposer.org/doc/00-intro.md#installation-linux-unix-osx]]
+```bash
+  curl -sS https://getcomposer.org/installer | php;
+  sudo mv composer.phar /usr/local/bin/composer
+  composer install
+```
+* Smarty 3 : For Ubuntu the recommended smarty3 package can be installed using: 
+```bash
+apt-get install smarty3
+```
 
 **[[NEXT: (2) Project Customization|Project Customization]]**
