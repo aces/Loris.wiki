@@ -1,24 +1,26 @@
 This is a walkthrough of steps for correcting and re-loading an MRI dataset when scans have been inserted with incorrect labelling.  E.g. wrong subject IDs, wrong visit label, or wrong acquisition date. 
 
-_BETA VERSION - These instructions should be tested_ 
+**BETA VERSION - These instructions should be tested, and may require updating**
+
+_italics_ means Substitute actual values e.g. /data/_project_/data/  
 
 ### Take Backups
 
 * Create a dump of the entire database:
 
     ```bash
-mysqldump -u PreventADUser -h netmind.cbrain.mcgill.ca PreventAD > PreventAD_dump_`date`.sql@
+mysqldump -u MyProjectUser -h localhost MyProjectDB > MyProject_dump_`date`.sql
     ```
 * Back up key tarchive-specific tables: tarchive, tarchive_files, tarchive_find_new_uploads, tarchive_series:
 
     ```bash
-mysqldump -u PreventADUser -h megamind.cbrain.mcgill.ca PreventAD tarchive tarchive_files tarchive_series tarchive_find_new_uploads > PreventAD_tarchiveTables_20121109.sql
+mysqldump -u MyProjectUser -h localhost MyProjectDB tarchive tarchive_files tarchive_series tarchive_find_new_uploads > MyProject_tarchiveTables_20151109.sql
     ```
 
 * Back up key imaging metadata and QC tables: files, parameter_file, mri_acquisition_date, files_qcstatus, feedback_mri_comments:
 
     ```bash
-mysqldump -u PreventADUser -h megamind.cbrain.mcgill.ca PreventAD files parameter_file mri_acquisition_dates files_qcstatus feedback_mri_comments > PreventAD_tarchiveTables_20121109.sql
+mysqldump -u MyProjectUser -h localhost MyProjectDB files parameter_file mri_acquisition_dates files_qcstatus feedback_mri_comments > MyProject_tarchiveTables_20151109.sql
     ```
 
 * Create duplicates of the different MRI tables:
@@ -46,36 +48,36 @@ UPDATE feedback_mri_comments AS fmc, SeriesUIDs AS S SET fmc.SeriesUID=S.SeriesU
 #### Move tarchive
 
     ```bash
-mv /data/+project+/data/tarchive/*/_CandID\_BadVisitLabel_ /data/incoming/_project_/incoming
+mv /data/_project_/data/tarchive/*/_CandID\_BadVisitLabel_ /data/incoming/_project_/incoming
     ```
 
 #### Untar tarchive
 
     ```bash
-tar -xvf /data/incoming/+project+/incoming/+Tarfile+
-tar -xvzf /data/incoming/+project+/incoming/+BadPatientName.tar.gz+
+tar -xvf /data/incoming/_project_/incoming/_Tarfile_
+tar -xvzf /data/incoming/_project_/incoming/_BadPatientName.tar.gz_
     ```
 
 #### Modify PatientName in all DICOMs
 
     ```mysql
-dcmodify -ma PatientName="GoodPatientName" /data/incoming/+project+/incoming/+BadPatientName+/*
+dcmodify -ma PatientName="GoodPatientName" /data/incoming/_project_/incoming/_BadPatientName_/*
     ```
 
 #### Remove back up files from the directory and rename DICOM folder with the good PatientName
 
     ```bash
-rm /data/incoming/+project+/incoming/+BadPatientName+/*bak
-mv /data/incoming/+project+/incoming/+BadPatientName+ /data/incoming/+project+/incoming/+GoodPatientName+
+rm /data/incoming/_project_/incoming/_BadPatientName_/*bak
+mv /data/incoming/_project_/incoming/_BadPatientName_ /data/incoming/_project_/incoming/_GoodPatientName_
     ```
 
 ### Delete files from the filesystem
 
     ```bash
-rmdir /data/+project+/data/assembly/+CandID+/+Bad_Visit_label+  # minc files
-rm /data/+project+/data/pic/+CandID+/+Bad_Visit_label+               # jpeg files
-rm /data/+project+/data/jiv/+CandID+/+Bad_Visit_label+                # jiv files
-rm /data/+project+/data/tarchive/*/+CandID_BadVisitlabel+            # tarchive file 
+rmdir /data/_project_/data/assembly/_CandID_/_Bad\_Visit\_label_  # minc files
+rm /data/_project_/data/pic/_CandID_/_Bad\_Visit\_label_               # jpeg files
+rm /data/_project_/data/jiv/_CandID_/_Bad\_Visit\_label_                # jiv files
+rm /data/_project_/data/tarchive/*/_CandID\_BadVisitlabel_            # tarchive file 
     ```
 
 ### Remove scans for the MySQL database
@@ -115,7 +117,7 @@ UPDATE session SET Visit_label=$GoodVisitLabel WHERE ID=$SessionID
 ### Run dicomTar.pl on the new incoming folder
 
     ```mysql
-dicomTar.pl /data/incoming/+project+/incoming/+GoodPatientName+ /data/+project+/data/tarchive -database -profile prod -mri_upload_update
+dicomTar.pl /data/incoming/_project_/incoming/_GoodPatientName_ /data/_project_/data/tarchive -database -profile prod -mri_upload_update
     ```
 
 Remove -mri_upload_update option if running older pipeline versions
@@ -156,7 +158,7 @@ UPDATE feedback_mri_comments AS fmc, FileIDsComments AS F SET fmc.FileID=F.FileI
 
 ### Update the selected in parameter_file table
 
-#### in sandbox mysql database load old parameter_file and files table. Create a new table called selecteds with all the selected info. (don't do this on the live database!!)
+#### in sandbox mysql database load old parameter_file and files table. Create a new table called **selecteds** with all the selected info. (don't do this on the live production database!!)
 
     ```mysql
 CREATE TABLE selecteds AS SELECT f.SeriesUID,f.EchoTime,pf.* FROM parameter_file pf JOIN files f ON f.FileID=pf.FileID WHERE ParameterTypeID=1 AND value IS NOT NULL;
