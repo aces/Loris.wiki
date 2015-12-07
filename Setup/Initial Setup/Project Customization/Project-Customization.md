@@ -2,15 +2,15 @@
 
 ***
 
-1. [Configuration settings](#configuration-settings)
-2. [Setup backend MySQL user](#setup-backend-mysql-user)
-3. [Populating LORIS front-end users via MySQL](#populating-loris-front-end-users-via-mysql)
-4. [Study sites](#study-sites)
-5. [Study Variables](#study-variables)
+1. [Database Configuration settings](#1-database-configuration-settings)
+2. [Create front-end Users](#2-create-front-end-users)
+3. [Create back-end accounts](#3-create-back-end-accounts)
+4. [Define study Sites](#4-define-study-sites)
+5. [Configure study Variables](#5-configure-study-Variables)
 6. [Useful Apache configuration options](#useful-apache-configuration-options)
 
 ***
-1. ### Configuration settings
+### 1. Database Configuration settings
 
    Most configuration settings are managed via LORIS' front-end [Configuration Module](https://github.com/aces/Loris/wiki/Configuration-module-14.10) (Admin menu).  
 Additional configuration settings are also found in the file _project/config.xml_  
@@ -31,15 +31,7 @@ Additional configuration settings are also found in the file _project/config.xml
       AND cs.Parent IN (SELECT ID FROM ConfigSettings WHERE Label ='Paths') ;
    ```
 
-2. ### Setup backend MySQL user
-
-   Create a new MySQL user for developer purposes (e.g. lorisDBadmin) to execute all back-end transactions, both in configuration and in day-to-day operations (i.e. not MySQL root):
-
-   ```sql
-   GRANT ALTER, DROP, CREATE, UPDATE, INSERT, SELECT, DELETE, CREATE TEMPORARY TABLES, LOCK TABLES  on $dbname.* to 'lorisDBadmin'@'$dbhost' IDENTIFIED BY '$newpassword' WITH GRANT OPTION ;
-   ```
-
-3. ### Populating LORIS front-end users via MySQL
+### 2. Create front-end Users
 
    The installation script adds admin user/password, associated with a dummy email address which should be changed. Additional users and permissions are added in the User Accounts page. For clarity and uniqueness, it is recommended to use an email address as username. To set/reset a user password via MySQL command line:
 
@@ -47,24 +39,39 @@ Additional configuration settings are also found in the file _project/config.xml
    UPDATE users SET Password_hash=NULL, Password_md5=concat('aa',MD5('aa$password')) WHERE UserID=$username;
    ```
 
-4. ### Study sites
+### 3. Create back-end accounts 
 
-   Populate the psc table per Project Study Center (PSC). Default schema includes Data Coordinating Center DCC entry (CenterID=1). Insert additional sites as follows, starting with CenterID=2:
+   Two types of back-end accounts are useful for administering Loris: MySQL accounts and Unix account.
+
+   It is good practice to create a new MySQL user for developer purposes (e.g. lorisDBadmin) to execute all back-end transactions, both in configuration and in day-to-day operations (i.e. not MySQL root).  This account should be distinct from the MySQL root user as well as distinct from the _lorisuser_ account which the install script created with limited permissions for executing all transactions coming from Loris' PHP code (i.e. from front-end users' activity). 
+
+   ```sql
+   GRANT ALTER, DROP, CREATE, UPDATE, INSERT, SELECT, DELETE, CREATE TEMPORARY TABLES, LOCK TABLES  on $dbname.* to 'lorisDBadmin'@'$dbhost' IDENTIFIED BY '$newpassword' WITH GRANT OPTION ;
+   ```
+
+_lorisadmin_ is the Loris administrator Unix account.  Developers may wish to have their own individual accounts.
+
+### 4. Define study Sites
+
+   Study sites or centres are defined in the **psc** table, with one row per Project Study Centre (PSC). 
+   LORIS' default schema defines the first psc (CenterID=1) as the Data Coordinating Center or #DCC#.  This site is used for testing database features using dummy data and is assumed by the codebase to store non-study data, and so it not recommended to modify or use this site for registering real study data. 
+
+   Populate additional sites via the MySQL command-line, starting with CenterID = **2** :
 
    ```sql
    INSERT INTO psc (CenterID, Name, Alias, MRI_alias, Study_site) VALUES ('2','Montreal','MTL','MTL','Y');
    ```
 
-5. ### Study Variables
+### 5. Configure study Variables
 
-   #### i. Subprojects or cohorts
+#### i. Subprojects or cohorts
    A project's **subprojects or cohorts** are defined in the Configuration module, which can be found in LORIS under the Admin menu.  Click on "To configure study subprojects click here."
   
    Note that **[[Visit labels|Project-Customization#iii-visit-labels]]** must be defined separately for each subproject in the file _project/config.xml_
 
    If subjects are **pre-natal**, use the **Estimated Date of Confinement** (EDC) features (i.e. due date) instead of Date of Birth.  This should enabled within the Configuration module in two places: first under the Study variables section set "Use EDC" to true for the entire Loris database, and second, "Use EDC" should be enabled in the subproject settings for each applicable subproject.
 
-   #### ii. If multiple Projects are involved in a study
+#### ii. If multiple Projects are involved in a study
 
       1. Enable multi-project support: In the Configuration module under the "Study variables" section, set the field "Use Projects" to true.  After changing this setting, be sure to refresh the Configuration module page.
       2. To define Project labels and recruitment targets, within the Configuration module click on the link at the top of the page indicating "To configure study projects click here." 
@@ -76,7 +83,7 @@ For each project, enter the Project label and (optional) recruitment target, and
          INSERT INTO `project_rel` VALUES (1,1),(1,2),(2,3);
          ```
 
-   #### iii. Visit labels
+#### iii. Visit labels
 
    Visit labels or **timepoints** are defined in the file _project/config.xml_:
 
@@ -95,7 +102,7 @@ For each project, enter the Project label and (optional) recruitment target, and
 
       > **Note:** `<generation>` can be set to either 'sequence' to show a drop-down select box of visit labels in the front end, or 'user' for manual entry into a text box. However, it is recommended to use 'sequence', and populate `<labelSet>` with one `<item>` per visit label, replacing %value% with {V1, V2, etc} per example above.
 
-   #### iv. Visit Windows
+#### iv. Visit Windows
 
       This table must be populated with visit labels - the Imaging Pipeline critically depends on this.  To populate with visit labels, run tools/populate_visit_windows.php - or manually insert study-specific information:
 
@@ -105,17 +112,25 @@ For each project, enter the Project label and (optional) recruitment target, and
 
       > If age is a not critical factor in study visit scheduling, define Min value as 0, and Max value as 39999.
 
-   #### v. Customizable Participant Identifiers
+#### v. Customizable Participant Identifiers
 
-      **PSCID** (Project Study Centers ID) may contain the site abbreviation, followed by sequential or randomized digits (e.g. 'MTL0006'). **CandID** (Candidate ID), also known as the **DCCID**, is a unique randomized ID generated upon candidate registration (e.g. '436792'), for complete site anonymization.
+      By default LORIS provides 2 different identifiers for each participant or subject: 
+      * **CandID** also known as the **DCCID** : is a unique randomized 6-digit numeric ID (e.g. '436792').  It is completely anonymous, and is assigned automatically by Loris upon participant registration. 
+      * **PSCID** (Project Study Centre ID) is configurable, can be manually entered when registering a participant, and may contain the site abbreviation, followed by sequential or randomized digits (e.g. 'MTL0006')
 
+The format of the **PSCID** must be configured in _project/config.xml_ 
+Example 1: To enable **manual entry** of the PSCID when registering a new participant,
+set the <generation> tag can be set to _user_:
       ```xml
-      <PSCID> <!-- Ex 1: generation type is user-->
+      <PSCID> <!-- Ex 1: generation type is user-defined -->
           <generation>user</generation> 
           <structure>
               <seq type="alphanumeric" minLength="4"/> <!-- Ex: AAA1-->
           </structure>
       </PSCID>
+      ```
+Example 2: <generation> _sequential_ to generate PSCID sequentially for each new participant registered
+      ```xml
       <PSCID> <!-- Ex 2: generation type is sequential-->
           <generation>sequential</generation> 
           <structure>
@@ -123,16 +138,19 @@ For each project, enter the Project label and (optional) recruitment target, and
               <seq type="numeric" minLength="4"/> <!-- Ex: AAA1111 -->
           </structure>
       </PSCID>
-      <PSCID> <!-- Ex 2: generation type is random-->
+      ```
+Example 3: <generation> _random_ to generate PSCID with random numerical for each new participant registered
+      ```xml
+      <PSCID> <!-- Ex 3: generation type is random-->
           <generation>random</generation> 
           <structure>
               <seq type="siteAbbrev"/>
-              <seq type="numeric" minLength="4"/> <!-- Ex: AAA1111 -->
+              <seq type="numeric" minLength="4"/> <!-- Ex: AAA7623 -->
           </structure>
       </PSCID>
       ```
 
-6. ### Useful Apache configuration options
+### 6. Useful Apache configuration options
 
    Session timeout, file upload maximum size, and other parameters can be configured in Apache by adding the following lines to /etc/php5/apache2/php.ini:
 
