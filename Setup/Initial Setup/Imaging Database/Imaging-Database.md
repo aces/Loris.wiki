@@ -17,7 +17,7 @@
 
    LORIS' Imaging insertion pipeline is composed of several Perl-based scripts and configuration files, which are housed in the [Loris-MRI git repo](https://github.com/aces/Loris-MRI).  With modifications, it can handle any modality of imaging data, and by default is designed for DICOM MRI data collected by a longitudinally-organized multisite study with a defined data acquisition protocol.  
 
-   [View recent schematic for the LORIS Imaging insertion pipeline flow](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)
+   [View recent schematic for the **LORIS Imaging insertion pipeline flow**](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)
 
 Each new instance of LORIS will require some customization in these scripts in order to run the Imaging insertion pipeline, including the Imaging Uploader.  For projects with multiple modalities of imaging data, and/or heterogeneous data collection, further customization and development of these scripts will be required. 
 
@@ -62,7 +62,7 @@ Each new instance of LORIS will require some customization in these scripts in o
 ### 3) Executing and troubleshooting the imaging insertion scripts 
 
    The following sequence can be developed into a customized script for executing the Imaging pipeline, which is designed by default for MRI.  
-   > See also [UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
+   > See also **[Imaging Pipeline Flow Schematic](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)** and [older UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
 
    - dicomTar.pl: Tars DICOMs into /data/$projectname/data/tarchive and loads the tarchive table with DICOM header data.
    - batch_uploads_tarchive: uploads imaging datasets and stores header information into the files and parameter_file tables; Creates candidate sessions if none exists (via tarchive_loader script).
@@ -75,7 +75,7 @@ sudo chmod o+r /data/$projectname/data
 sudo service apache2 restart
    ```
 
-   > Note that your lorisadmin user must also be part of the apache group (e.g. www-data). 
+   > Note that your _lorisadmin_ user must also be part of the apache group (e.g. www-data). 
 
     #### Re-running the Imaging pipeline
 
