@@ -1,6 +1,6 @@
 This is a walkthrough of steps for correcting and re-loading an MRI dataset when scans have been inserted with incorrect labelling.  E.g. wrong subject IDs, wrong visit label, or wrong acquisition date. 
 
-_BETA VERSION_ 
+_BETA VERSION - These instructions should be tested_ 
 
 ### Take Backups
 
