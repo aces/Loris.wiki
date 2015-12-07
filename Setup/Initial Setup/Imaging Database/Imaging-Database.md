@@ -41,7 +41,7 @@ Each new instance of LORIS will require some customization in these scripts in o
 
       3. ##### Visit_Windows table
 
-         Since the minc insertion script checks the visit label against the Visit_Windows table, please ensure this table is fully populated.  Please see [Loris Setup: Study Variables](https://github.com/aces/Loris/wiki/Project-Customization#study-variables)
+         Since the minc insertion script checks the visit label against the Visit_Windows table, please ensure this table is fully populated.  Please see [Loris Setup: Study Variables](https://github.com/aces/Loris/wiki/Project-Customization#5-configure-study-variables)
  
    2. #### Identifying scan types
 
@@ -98,7 +98,7 @@ In cases where a subject was scanned in two scanner sessions within a single stu
    To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, please follow the [Imaging Uploader Readme](https://raw.githubusercontent.com/aces/Loris/master/modules/imaging_uploader/README.md). 
 Please note this file is stored under the modules/mri_upload directory in the Loris codebase.
 
-**15.10: Missing visit label options?** The Imaging Uploader's Visit label options are drawn from the list of all timepoints registered in the database.  If you do not see a particular visit label option in the Uploader's dropdown select, simply create a new timepoint for (any) candidate with that visit label (via Candidate menu, Access Profiles). The visit label should then automatically appear in the Uploader's dropdown options. 
+**Missing visit label options?** The Imaging Uploader's Visit label options are drawn from the list of all timepoints registered in the database _where CenterID != 1_ (this CenterID [is reserved for DCC candidates](https://github.com/aces/Loris/wiki/Project-Customization#4-define-study-sites)).  If you do not see a particular visit label option in the Uploader's dropdown select, simply create a new timepoint for any (non-DCC) candidate with that visit label (via Candidate menu, Access Profiles). The visit label should then automatically appear in the Uploader's dropdown options. 
 
 #### Setting up Imaging AutoLaunch
 Note that once the data is uploaded onto your Loris server, the Imaging Uploader will _not_ by default automatically launch the imaging insertion pipeline to preprocess, validate and insert the data into the database.  The Configuration module (Study section) features a "Imaging Uploader Autolaunch" setting which is set to No for new installation of Loris, so that initial pipeline setup and troubleshooting can be supervised manually.  Once the pipeline is configured and running smoothly, this setting may be used to seamlessly run the uploader and insertion pipeline in one step.  
