@@ -4,6 +4,14 @@
 
 This page provides more information on the Loris install script and installation process.  
 
+***
+
+1. [Notes on Operating systems and Dependencies](#Notes-on-Operating-systems-and-Dependencies)
+2. [Running the Install Script](#Running-the-InstallScript)
+3. [Troubleshooting](#troubleshooting)
+
+***
+
 ## Notes on Operating systems and Dependencies 
 
 ### Ubuntu 
@@ -77,6 +85,8 @@ To manually install [[Composer|https://getcomposer.org/doc/00-intro.md#installat
 apt-get install smarty3
 ```
 
-Once your install script has finished running, if your Loris does not load and you would like to verify your Loris Configuration settings in the database, see [[Troubleshooting Configuration|Project-Customization#troubleshooting-configuration-settings]] notes.
+Once your install script has finished running, if your Loris does not load:
+* Check your apache logs.  e.g. Ubuntu: /var/log/apache2/_$project_-error.log and _$project_-access.log
+* Verify your Loris Configuration settings in the database -- see [[Troubleshooting Configuration|Project-Customization#troubleshooting-configuration-settings]] notes
 
 **[[NEXT: (2) Project Customization|Project Customization]]**
