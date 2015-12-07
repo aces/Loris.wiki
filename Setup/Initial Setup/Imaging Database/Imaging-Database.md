@@ -88,7 +88,9 @@ When the need arises to re-load imaging data in LORIS, it is not sufficient to j
 
 It is also recommended to remove from the tarchive directory the last generated *.tar package for this dataset. 
 
-   #### Multiple scanner datasets per session 
+For backing up, re-labelling and re-loading MRI datasets with QC information, see [Beta Tutorial](https://github.com/aces/Loris/wiki/Reloading-MRI-data-for-mislabelled-session)
+
+#### Multiple scanner datasets per session 
 
 In cases where a subject was scanned in two scanner sessions within a single study Timepoint, both datasets should be loaded and associated to the same visit label / session table record. Create separate tarchives for each DICOM dataset upload each to the same visit.  
 
