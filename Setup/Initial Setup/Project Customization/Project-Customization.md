@@ -6,7 +6,7 @@
 2. [Create front-end Users](#2-create-front-end-users)
 3. [Create back-end accounts](#3-create-back-end-accounts)
 4. [Define study Sites](#4-define-study-sites)
-5. [Configure study Variables](#5-configure-study-Variables)
+5. [Configure study Variables](#5-configure-study-variables)
 6. [Useful Apache configuration options](#useful-apache-configuration-options)
 
 ***
