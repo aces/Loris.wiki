@@ -22,9 +22,14 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
 
 1. ### Code the instrument in PHP
 
-   As an example: follow along with NDB_BVL_Instrument_TEMPLATE.class.inc or NDB_BVL_Instrument_mri_parameter_form.class.inc from docs/instruments/ directory. An example of an uploader instrument can be found in the docs/instruments directory.
+   As an example: follow along with NDB_BVL_Instrument_TEMPLATE.class.inc or NDB_BVL_Instrument_mri_parameter_form.class.inc from docs/instruments/ directory. 
 
-   1. For a single page, include all questions in main() and delete functions _page[1-9]{}. If the instrument is "paged", add QuickForm elements inside functions _page[1-9].
+Copy and rename the file into your project/instruments/ directory, and ensure it is apache-readable.  
+Edit the contents of the file to replace all template placeholders such "TEST_NAME", "<TEST_NAME>", "<INSTRUMENT TITLE>" and "<FIRST QUESTION OF EACH PAGE>".  Note that TEST_NAME within the file must match the TEST_NAME in the file name. 
+
+An example of an uploader instrument (*.linst file) can also be found in the docs/instruments directory.
+
+   1. For a single-page instrument, include all questions in main() and delete functions _page[1-9]{}. If the instrument has multiple pages, add QuickForm elements inside functions _page[1-9].
 
    2. Wrappers are included in NDB_BVL_Instrument.class.inc e.g. `addTextElement()`, `addYesNoElement()`, `addTextAreaElement()`. See <http://pear.php.net/> for Quickform documentation. Many wrappers also use XinRegisterRule.
 
