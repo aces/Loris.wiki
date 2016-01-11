@@ -42,6 +42,8 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
 
    > **Caveat:** this will overwrite the staging file tools/ip_output.txt - this file is also typically used to generate the Data Dictionary.
 
+Your php instrument file should be placed in the project/instruments/ directory.  Ensure the file is apache-readable (e.g. chmod a+r).
+
    ```bash
 cd /var/www/$projectname/tools
 find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php quickform_parser.php 
