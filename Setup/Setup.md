@@ -24,11 +24,15 @@ Follow these steps to setup and customize your LORIS
 
 We recommend upgrading to the **most recent [LORIS release](https://github.com/aces/Loris/releases)**.  
 
-Update your LORIS by pulling the release code and applying the MySQL patch associated with that release in the SQL/ directory.  Carefully note modifications to data columns and data type definitions, and recent merges tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Aclosed+milestone%3A15.10). Also be sure to consult the most recent Release Notes.  Composer must be installed as of release 15.04.
+Update your LORIS in a few steps: 
+* Download the new release codebase. Be careful of overwriting any custom modifications that you may have added - you'll want to merge these with the code updates. 
+* Apply the MySQL release patch found in the SQL/ directory.  Carefully note modifications to data columns and data type definitions
+* Check your project/ directory for code that may be overriding the main Loris codebase - these files may need updating to work with the release codebase. 
+* Review all Release Notes for Existing Projects, following the recommended steps, and note key changes tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Aclosed+milestone%3A15.10). 
 
-If you are used to upgrading to the latest code in the Development branch, we _no longer recommend_ this practice as of release 14.12.  If you are a developer used to working on the development branch, note that as of 15.10 the master branch is reserved for stable releases.  e.g. 16.04-dev is the next development branch. 
+Note: If you are a developer used to working on the development branch, note that as of 15.10 the master branch is reserved for stable releases.  e.g. 16.04-dev is the next development branch. 
 
-It may help to update tables to utf8 character set:
+Upgrade Tips: It may help to update tables to utf8 character set:
 
 ```sql
 ALTER TABLE users CONVERT TO CHARACTER SET utf8;
