@@ -180,7 +180,7 @@ Depending on the use case, either of these scripts will add the instrument to an
 
    Register a DCC candidate, then create a timepoint, then start its visit stage (date must be within test_battery-defined age range), then enter sample data, testing each field's type and logic constraints. 
 
-   For sandbox debugging purposes, ensure the following section appears in config.xml, and toggle <showDatabaseQueries> to show (1) or hide (0) MySQL queries in the browser.  Never advised in production.
+   For sandbox debugging purposes, ensure the following section appears in config.xml, and toggle <showDatabaseQueries> to show (1) or hide (0) MySQL queries in the browser.  This feature may interfere with JavaScript running in the page, and is not recommended for use in production instances.  
 
    ```xml
    <gui>
