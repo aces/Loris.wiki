@@ -2,7 +2,9 @@ Welcome to the LORIS Wiki.
 
 [LORIS](http://loris.ca) is a web-accessible database solution for neuroimaging, providing a secure infrastructure to automate the flow of clinical data for complex multi-site neuroimaging studies.
 
-For an overview of LORIS' features and highlights including publications and global collaborations, please visit the **[LORIS website](http://loris.ca)**
+The **[LORIS website](http://loris.ca)** for an overview of LORIS' features and highlights, including publications and global collaborations.
+
+This wiki contains documentation targeted to user-administrators and developers who are interested in installing, customizing and maintaining an instance of LORIS.
 
 * **New to LORIS?** Follow our [Setup Guide](https://github.com/aces/Loris/wiki/Setup). We recommend downloading the most recent [LORIS release](https://github.com/aces/Loris/releases). 
 
