@@ -1,4 +1,4 @@
-For more information about LORIS, please see the [LORIS website](http://mcin-cnim.ca/neuroimagingtechnologies/loris/).
+For more information about LORIS, please see the [LORIS website](http://loris.ca).
 
 Here is a video which briefly demonstrates how LORIS can be used:
 
