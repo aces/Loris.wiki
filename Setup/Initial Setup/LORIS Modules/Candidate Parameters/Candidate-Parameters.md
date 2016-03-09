@@ -6,10 +6,16 @@ Candidate Parameter fields, displayed in the [[Candidate Information page|Candid
 
       For example, a new field to record each candidate’s assigned Visit plan can be added as follows:
 
+     If not already in the parameter_type_category table, add an entry for Candidate Parameters: 
+     ```sql 
+     INSERT INTO `parameter_type_category` (Name, Type) VALUES ('Candidate Parameters','Metavars');
+     ```
+
+     Then add definitions for the new Candidate Parameter variable/field you wish to add (e.g. _candidate_plan_): 
       ```sql
       INSERT INTO parameter_type (Name, Type, Description, SourceFrom, Queryable) VALUES 
 ('candidate_plan', "enum('6month', '12month')", 'Visit plan for candidate', 'parameter_candidate', 1);
-
+     
       INSERT INTO parameter_type_category_rel (ParameterTypeID, ParameterTypeCategoryID) SELECT 
       pt.ParameterTypeID, ptc.ParameterTypeCategoryID FROM parameter_type_category ptc, 
       parameter_type pt WHERE ptc.Name='Candidate Parameters' AND pt.Name='candidate_plan';
