@@ -37,7 +37,7 @@ Each new instance of LORIS will require some customization in these scripts in o
 
       2. ##### mri_protocol table
 
-         Populate with one entry for every (type of) acquisition in the study protocol. Ranges of values (e.g. TE) are permitted. Scan_type column must match id from mri_scan_type table (e.g. t1=44), which was populated by default (fmri/bold entries should be added).
+         Populate with one entry for every (type of) acquisition in the study protocol. Ranges of values (e.g. TE) are permitted. Scan_type column must match id from mri_scan_type table (e.g. t1=44), which was populated by default (fmri/bold entries should be added).   Note:  Do not include hyphens, spaces or periods in your mri_scan_type.Scan_type column values.
 
       3. ##### Visit_Windows table
 
