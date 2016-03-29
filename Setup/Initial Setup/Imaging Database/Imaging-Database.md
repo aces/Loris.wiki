@@ -21,7 +21,7 @@
 
 Each new instance of LORIS will require some customization in these scripts in order to run the Imaging insertion pipeline, including the Imaging Uploader.  For projects with multiple modalities of imaging data, and/or heterogeneous data collection, further customization and development of these scripts will be required. 
 
-By default, all DICOMS are converted both to [MINC](https://www.mcgill.ca/bic/software/minc) and NIfTI formats by LORIS' imaging insertion pipeline. After installation, conversion to NIfTI can be disabled (or re-enabled) in the _prod_ file via the variable _$no_nii_. (To disable, set $no_nii = 1;) 
+**Formats:** By default, all DICOMS are converted both to [MINC](https://www.mcgill.ca/bic/software/minc) and NIfTI formats by LORIS' imaging insertion pipeline. After installation, conversion to NIfTI can be disabled (or re-enabled) in the _prod_ file via the variable _$no_nii_. (To disable, set $no_nii = 1;) 
 
 ### 1) Install the [imaging pipeline codebase](https://github.com/aces/Loris-MRI)
 
