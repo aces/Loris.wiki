@@ -59,6 +59,11 @@ Each new instance of LORIS will require some customization in these scripts in o
 
       > Note: Host and main project URL fields in Configuration module (within the "WWW" settings section) may default to localhost, requiring modification.
 
+   4. #### DICOM conversion to MINC and NIfTI:
+
+      By default, all DICOMS are converted to MINC and NIfTI by LORIS' imaging insertion pipeline. 
+      Conversion to NIfTI can be disabled (or re-enabled) in the _prod_ file via the variable _$no_nii_. (To disable, set $no_nii = 1;) 
+
 ### 3) Executing and troubleshooting the imaging insertion scripts 
 
    The following sequence can be developed into a customized script for executing the Imaging pipeline, which is designed by default for MRI.  
