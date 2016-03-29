@@ -21,6 +21,8 @@
 
 Each new instance of LORIS will require some customization in these scripts in order to run the Imaging insertion pipeline, including the Imaging Uploader.  For projects with multiple modalities of imaging data, and/or heterogeneous data collection, further customization and development of these scripts will be required. 
 
+By default, all DICOMS are converted both to [MINC](https://www.mcgill.ca/bic/software/minc) and NIfTI formats by LORIS' imaging insertion pipeline. After installation, conversion to NIfTI can be disabled (or re-enabled) in the _prod_ file via the variable _$no_nii_. (To disable, set $no_nii = 1;) 
+
 ### 1) Install the [imaging pipeline codebase](https://github.com/aces/Loris-MRI)
 
    Please follow [Readme in the Loris-MRI git repository](https://github.com/aces/Loris-MRI). 
@@ -58,11 +60,6 @@ Each new instance of LORIS will require some customization in these scripts in o
       In the Configuration module, section "DICOM Archive" settings, enter regex patterns which will detect and mask identifying information in the PatientID and PatientName DICOM header fields, when displayed in the DICOM Archive module.  Additional regex fields in this Configuration section enable identification of living and Lego phantom scans.
 
       > Note: Host and main project URL fields in Configuration module (within the "WWW" settings section) may default to localhost, requiring modification.
-
-   4. #### DICOM conversion to MINC and NIfTI:
-
-      By default, all DICOMS are converted to MINC and NIfTI by LORIS' imaging insertion pipeline. 
-      Conversion to NIfTI can be disabled (or re-enabled) in the _prod_ file via the variable _$no_nii_. (To disable, set $no_nii = 1;) 
 
 ### 3) Executing and troubleshooting the imaging insertion scripts 
 
