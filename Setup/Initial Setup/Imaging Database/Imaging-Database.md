@@ -47,7 +47,7 @@ Each new instance of LORIS will require some customization in these scripts in o
  
    2. #### Identifying scan types
 
-      Modify the imaging pipeline configuration file called /data/$projectname/bin/mri/dicom-archive/.loris_mri/prod  : 
+      Modify the imaging pipeline configuration file called /data/$PROJ/bin/mri/dicom-archive/.loris_mri/prod  : 
 
       In the subroutine isFileToBeRegisteredGivenProtocol, modify the if statement to include all modalities. Labels must match Scan_type values in the mri_scan_type table:
 
@@ -66,14 +66,26 @@ Each new instance of LORIS will require some customization in these scripts in o
    The following sequence can be developed into a customized script for executing the Imaging pipeline, which is designed by default for MRI.  
    > See also **[Imaging Pipeline Flow Schematic](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)** and [older UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
 
-   - dicomTar.pl: Tars DICOMs into /data/$projectname/data/tarchive and loads the tarchive table with DICOM header data.
-   - batch_uploads_tarchive: uploads imaging datasets and stores header information into the files and parameter_file tables; Creates candidate sessions if none exists (via tarchive_loader script).
+   - **dicomTar.pl**: Tars DICOMs into /data/$PROJ/data/tarchive and loads the tarchive table with DICOM header data.  
 
-    Once a scan session has been uploaded, verify in the Imaging Browser's View Session page that a jpg showing 3 slice orientations displays properly; if not, verify your permissions and restart apache:
+E.g. for data organized under $IncomingPath/PSCID_DCCID_VisitLabel, for a sample subject DICOM dataset from site DCC:
 
    ```bash
-sudo chmod o+r /data/$projectname/bin
-sudo chmod o+r /data/$projectname/data 
+cd /data/$PROJ/bin/mri
+dicom-archive/dicomTar.pl /data/$PROJ/data/incoming/DCC0001_513066_V01 /data/$PROJ/data/tarchive -verbose -clobber -database -profile prod -centerName DCC
+   ```
+   - **batch_uploads_tarchive** (via **tarchive_loader** script): loads imaging datasets, runs minc conversion and stores header information into the files and parameter_file tables; Creates candidate sessions if none exists.  Note batch_uploads_tarchive requires an input file containing a list of just tarchive names (DCM*.tar)
+
+   ```bash
+cd /data/$PROJ/bin/mri
+./batch_uploads_tarchive < $file_of_tar_names.txt
+   ```
+
+Once a scan session has been uploaded, verify in the Imaging Browser's View Session page that a jpg showing 3 slice orientations displays properly; if not, verify your permissions and restart apache:
+
+   ```bash
+sudo chmod o+r /data/$PROJ/bin
+sudo chmod o+r /data/$PROJ/data 
 sudo service apache2 restart
    ```
 
@@ -127,7 +139,7 @@ Note that for **15.10** this feature is Beta.  Several modifications are require
 
    1. #### 2D Volume viewer
 
-      Verify in the Configuration module under "Path settings" that the "Path to MINC files" has been configured correctly. By default this path is set to /data/$projectname/data/  MINC Apache’s path configuration for mincs should be verified as well. There may be compatibility issue with older graphics cards.
+      Verify in the Configuration module under "Path settings" that the "Path to MINC files" has been configured correctly. By default this path is set to /data/$PROJ/data/ - set during the imaging_install.sh run.  MINC Apache’s path configuration for mincs should be verified as well in the Configuration module. There may be compatibility issue with older graphics cards.
  
    2. #### 3D Surface viewer:
 
