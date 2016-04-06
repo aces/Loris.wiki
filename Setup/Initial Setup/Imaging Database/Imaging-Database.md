@@ -68,11 +68,11 @@ Each new instance of LORIS will require some customization in these scripts in o
 
    - **dicomTar.pl**: Tars DICOMs into /data/$PROJ/data/tarchive and loads the tarchive table with DICOM header data.  
 
-E.g. for data organized under $IncomingPath/PSCID_DCCID_VisitLabel, for a sample subject DICOM dataset from site DCC:
+E.g. For a pre-registered subject visit from site DCC, given a DICOM dataset organized under $IncomingPath/PSCID_DCCID_VisitLabel :
 
    ```bash
 cd /data/$PROJ/bin/mri
-dicom-archive/dicomTar.pl /data/$PROJ/data/incoming/DCC0001_513066_V01 /data/$PROJ/data/tarchive -verbose -clobber -database -profile prod -centerName DCC
+dicom-archive/dicomTar.pl /data/$PROJ/data/incoming/DCC0001_513066_V01 /data/$PROJ/data/tarchive -verbose -clobber -database -profile prod -centerName DCC   > _yourLogFile.txt_ 2>&1 
    ```
    - **batch_uploads_tarchive** (via **tarchive_loader** script): loads imaging datasets, runs minc conversion and stores header information into the files and parameter_file tables; Creates candidate sessions if none exists.  Note batch_uploads_tarchive requires an input file containing a list of just tarchive names (DCM*.tar)
 
