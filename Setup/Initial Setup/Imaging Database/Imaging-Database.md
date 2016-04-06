@@ -91,7 +91,7 @@ sudo service apache2 restart
 
    > Note that your _lorisadmin_ user must also be part of the apache group (e.g. www-data). 
 
-    #### Re-running the Imaging pipeline
+#### Re-running the Imaging pipeline
 
 When the need arises to re-load imaging data in LORIS, it is not sufficient to just re-run batch_uploads_tarchive.  The pipeline must be re-run from dicomTar.pl.  Ensure entries from the previous attempt to load the dataset have been removed from the following database tables: 
 * parameter_file
