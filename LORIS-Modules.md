@@ -79,7 +79,7 @@ The input file automatically read by this script is called ip_output.txt - to cr
 
 1. For all [[PHP hand-coded instruments|Instrument-Coding-Guide]]:  run the [[quickform_parser.php|Instrument-Coding-Guide#generate-the-mysql-table]] script to generate ip_output.txt
 
-2. Append (cat) all linst files (for all active instruments built using instrument builder module) to ip_output.txt before running the data dictionary builder script. 
+2. Append (cat) all linst files (for all active instruments built using [[instrument builder|https://github.com/aces/Loris/wiki/Behavioural-Database#1-instrument-builder]] module) to ip_output.txt before running the data dictionary builder script. 
 
 Then run: 
 ```bash
