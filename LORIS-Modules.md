@@ -75,13 +75,20 @@ Allows users to view/edit the Data Dictionary, which must first be created by ru
 
 Before running this script, ensure the parameter_type_category table contains a record where Type = 'Instrument'.
 
+Caveat: It is highly recommended to take a backup copy of your parameter_type table before executing this script, as it deletes and re-loads all Instrument type fields in the parameter_type table.    
+
 The input file automatically read by this script is called ip_output.txt - to create this file: 
 
-1. For all [[PHP hand-coded instruments|Instrument-Coding-Guide]]:  run the [[quickform_parser.php|Instrument-Coding-Guide#generate-the-mysql-table]] script to generate ip_output.txt
+1. For all [[PHP hand-coded instruments|Instrument-Coding-Guide]]: run the [[quickform_parser.php|Instrument-Coding-Guide#generate-the-mysql-table]] script on all PHP-coded instruments (in one run) to generate ip_output.txt
 
-2. Append (cat) all linst files (for all active instruments built using [[instrument builder|https://github.com/aces/Loris/wiki/Behavioural-Database#1-instrument-builder]] module) to ip_output.txt before running the data dictionary builder script. 
+2. Also append (cat) all linst files (for all active instruments built using [[instrument builder|https://github.com/aces/Loris/wiki/Behavioural-Database#1-instrument-builder]] module) to ip_output.txt before running the data dictionary builder script. 
 
-Then run: 
+```bash
+cat /var/www/loris/project/instruments/*.linst >> /var/www/loris/tools/ip_output.txt
+```
+Note >> operator : Do not overwrite the ip_output.txt file generated in step 1. 
+
+3. Then run: 
 ```bash
 php data_dictionary_builder.php 
 ```
