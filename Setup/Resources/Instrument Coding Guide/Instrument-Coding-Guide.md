@@ -24,10 +24,10 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
 
    As an example: follow along with NDB_BVL_Instrument_TEMPLATE.class.inc or NDB_BVL_Instrument_mri_parameter_form.class.inc from docs/instruments/ directory. 
 
-Copy and rename the file into your project/instruments/ directory, and ensure it is apache-readable.  
-Edit the contents of the file to replace all template placeholders such "TEST_NAME", "<TEST_NAME>", "<INSTRUMENT TITLE>" and "<FIRST QUESTION OF EACH PAGE>".  Note that TEST_NAME within the file must match the TEST_NAME in the file name. 
+   Copy and rename the file into your project/instruments/ directory, and ensure it is apache-readable.  
+   Edit the contents of the file to replace all template placeholders such "TEST_NAME", "<TEST_NAME>", "<INSTRUMENT TITLE>" and "<FIRST QUESTION OF EACH PAGE>".  Note that TEST_NAME within the file must match the TEST_NAME in the file name. 
 
-An example of an uploader instrument (*.linst file) can also be found in the docs/instruments directory.
+   An example of an uploader instrument (*.linst file) can also be found in the docs/instruments directory.
 
    1. For a single-page instrument, include all questions in main() and delete functions _page[1-9]{}. If the instrument has multiple pages, add QuickForm elements inside functions _page[1-9].
 
@@ -43,30 +43,11 @@ An example of an uploader instrument (*.linst file) can also be found in the doc
 
    7. It may be desirable to exclude certain instrument columns from the Conflict Resolver module, such as Comment fields. These fields should be added to the instrument class array `_doubleDataEntryDiffIgnoreColumns` within the instrument php file.  By default, the base class already excludes the following fields: `CommentID`, `UserID`, `Testdate`, `Window_Difference`, `Candidate_Age`, `Data_entry_completion_status`
 
-2. ### Generate the MySQL table
+   8. Any date elements used should be added to the dateTimeFields array (so that they will be converted between HTML_Quickform and MySQL formats automagically).
+   
+   9. Any multiple select elements should be added to the _selectMultipleElements array.  This way they will be tranfered between the database and the QuickForm smoothly.
 
-   > **Caveat:** this will overwrite the staging file tools/ip_output.txt - this file is also typically used to generate the Data Dictionary.
-
-Your php instrument file should be placed in the project/instruments/ directory.  Ensure the file is apache-readable (e.g. chmod a+r).
-
-   ```bash
-cd /var/www/$projectname/tools
-find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php quickform_parser.php 
-
-find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php generate_tables_sql.php
-   ```
-
-   In MySQL, source the file that was generated above in project/tables_sql:
-
-   ```bash
-cd /var/www/$projectname/project/tables_sql/ 
-log into the mysql database back-end, then:
-> source tables_sql/$TESTNAME.sql
-   ```
-
-   Your table is now loaded into the LORIS database schema.
-
-3. ### Populate instrument metadata tables
+2. ### Populate instrument metadata tables
 
    1. **Test names:**
 
@@ -80,11 +61,14 @@ log into the mysql database back-end, then:
       INSERT INTO test_subgroups (ID,Subgroup_name) VALUES (1,'Subgroup_name');
       ```
 
-   3. **Instrument subtests:** For pagination of large forms, Subtest_name field must match the page name as defined in the instrument php code (inside case statement for '$this->page').
+   3. **Instrument subtests:** For pagination of large forms, Subtest_name field must match the page name as defined in the instrument php code (inside case statement for '$this->page'). Be sure to enter every page of the instrument as it will affect the parsing of the instrument.
 
       ```
-      INSERT INTO instrument_subtests(Test_name, Subtest_name, Description, Order_number) VALUES ('$test', '$test_page1', '$Test_name', 1);
+      INSERT INTO instrument_subtests(Test_name, Subtest_name, Description, Order_number) VALUES ('$test', '$test_page1', '$page_title', 1);
+      INSERT INTO instrument_subtests(Test_name, Subtest_name, Description, Order_number) VALUES ('$test', '$test_page2', '$page_title', 2);
       ```
+
+      > **Note:** The Description field content is displayed in the sidebar of Loris during data entry. Short concise names are recommended (i.e. Page 1, instrument acronyms and page number, page titles, ...).
 
    4. **Test battery:** Insert a record to define the test battery for any given candidate:
 
@@ -94,7 +78,30 @@ log into the mysql database back-end, then:
 
       > **Note:** In the test_battery table, CenterID and VisitLabel can be unspecified e.g. CenterID = NULL if test is administered across all sites.  Each instrument must have (minimum) one entry per Subproject/cohort.
 
-**Please see [[Behavioural Database Setup page|Behavioural-Database]] for further steps to complete instrument setup.** 
+   **Please see [[Behavioural Database Setup page|Behavioural-Database]] for further steps to complete instrument setup.** 
+
+3. ### Generate the MySQL table
+
+   > **Caveat:** this will overwrite the staging file tools/ip_output.txt - this file is also typically used to generate the Data Dictionary.
+
+   Your php instrument file should be placed in the project/instruments/ directory.  Ensure the file is apache-readable (e.g. chmod a+r).
+
+   ```bash
+   cd /var/www/$projectname/tools
+   find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php quickform_parser.php 
+
+   find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php generate_tables_sql.php
+   ```
+
+   In MySQL, source the file that was generated above in project/tables_sql:
+
+   ```bash
+   cd /var/www/$projectname/project/tables_sql/ 
+   log into the mysql database back-end, then:
+   > source tables_sql/$TESTNAME.sql
+   ```
+
+   Your table is now loaded into the LORIS database schema.
 
 4. ### Register any Examiners
 
