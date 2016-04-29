@@ -159,7 +159,7 @@ For multi-page instruments requiring entries in the instrument_subtests table, o
    Insert a record to add the instrument to the test battery for any given cohort, study site, and/or visit:
 
    ```
-   INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Active, Stage, SubprojectID, Visit_label, CenterID, firstVisit) VALUES ('$test', '1', '99999', 'Y', 'Visit', '1', 'V1', NULL,NULL);
+   INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Active, Stage, SubprojectID, Visit_label, CenterID, firstVisit, instr_order) VALUES ('$test', '1', '99999', 'Y', 'Visit', '1', 'V1', NULL, NULL, 1);
    ```
 
 * Each instrument must have (minimum) one entry for every relevant Subproject (cohort) 
@@ -167,7 +167,8 @@ For multi-page instruments requiring entries in the instrument_subtests table, o
 ** Note that the DCC (Data Coordinating Centre) has CenterID=1 and can thus be used to define a 'dummy'
  battery for testing out instrument forms on dummy candidate/session records. 
 * VisitLabel should likewise be NULL if an instrument is administered at all visits
-* firstVisit is NULL by default; Specify firstVisit='Y' if a particular instrument should always be part of all candidates' first registered visit, or firstVisit='N' if this form should never be part of any candidate's first visit.
+* firstVisit is NULL by default; Specify firstVisit='Y' if a particular instrument should always be part of all candidates' first registered visit, or firstVisit='N' if this form should never be part of any candidate's first visit. Note that this column overrides the visit_label entry if the latter not null.
+* The intr_order column allows for an ordering of the instruments within a battery. Note that if any value of that column is NULL in the database, the the remaining values will no longer be taken into consideration and the ordering of the tests will be as it shows in the table.
    
 #### Re-populating instrument forms after battery changes 
 If you are modifying your test battery or an instrument form, you may wish to populate this instrument for timepoints for which data entry is already in progress. 
