@@ -77,7 +77,7 @@ _lorisadmin_ is the Loris administrator Unix account.  Developers may wish to ha
 #### i. Subprojects or cohorts
    A project's **subprojects or cohorts** are defined in the Configuration module, which can be found in LORIS under the Admin menu.  Click on "To configure study subprojects click here."
   
-   You then click on "New SubprojectID", fill in the fields on the right, click save. Then you MUST reload the page to see your new subproject on the left (Do not click save twice!). If you create an extra ID, you have to delete it from the database manually with an sql command.  The process is the same for adding a Project.
+   You then click on "New SubprojectID", fill in the fields on the right, click save.  Immediately refresh the page to view your new subproject.  Clicking save more than once will register a duplicate subproject ID. If you create an extra ID, you will have to delete it from the database manually with an sql command.  The process for adding a new project is identical.
 
    Note that **[[Visit labels|Project-Customization#iii-visit-labels]]** must be defined separately for each subproject in the file _project/config.xml_
 
