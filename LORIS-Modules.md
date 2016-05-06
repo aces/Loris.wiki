@@ -71,7 +71,7 @@ This module enables review of consistency in clinical assessment, between examin
 
 ### Data Dictionary Tool
 
-Allows users to view/edit the Data Dictionary, which must first be created by running data_dictionary_builder.php script in tools directory.  
+This module allows users to view/edit the Data Dictionary, which must first be created by running data_dictionary_builder.php script in tools directory.  
 
 Before running this script, ensure the parameter_type_category table contains a record where Type = 'Instrument'.
 
