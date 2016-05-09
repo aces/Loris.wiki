@@ -68,7 +68,8 @@ php delete_candidate DCCID PSCID
 
 This script takes the ip_output.txt file generated from quickform_parser.php and outputs an sql build file for the table of each instrument it finds in the ip_output.txt file. These sql files are output to the tables_sql/ subdirectory.
 
-Run from the /tools directory:
+To run:
+
 ```php
 php generate_tables_sql.php
 ```
