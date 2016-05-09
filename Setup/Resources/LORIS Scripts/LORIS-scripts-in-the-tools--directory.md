@@ -3,6 +3,7 @@
 ***
 
 - [assign_missing_instruments.php](#assign_missing_instrumentsphp)
+- [delete_candidate.php](#delete_candidatephp)
 - [detect_conflicts.php](#detect_conflictsphp)
 - [fix_timepoint_date_problems.php](#fix_timepoint_date_problemsphp)
 
@@ -15,6 +16,18 @@ This section is under construction.
 ### assign_missing_instruments.php
 
 Adds instruments to test battery for candidates after timepoints have already been started and populated. By default this script will only print (but not add) instruments detected missing from candidate timepoints according to the current test battery definitions. Add the command-line argument “confirm” to populate these missing instruments in the database.
+
+### delete_candidate.php
+
+This script deletes all DB table entries for one candidate.
+
+To run:
+
+```php
+// substitute DCCID and PSCID with the IDs of the candidate you wish to delete
+
+php delete_candidate DCCID PSCID
+```
 
 ### detect_conflicts.php
 
