@@ -6,6 +6,7 @@
 - [delete_candidate.php](#delete_candidatephp)
 - [detect_conflicts.php](#detect_conflictsphp)
 - [fix_timepoint_date_problems.php](#fix_timepoint_date_problemsphp)
+- [generate_tables_sql.php](#generate_tables_sqlphp)
 
 ***
 
@@ -62,3 +63,12 @@ php delete_candidate DCCID PSCID
   - `php fix_timepoint_date_problems.php diagnose <candID> [<sessionID> <newCorrectDate> <screening/visit>]`
 - to fix behavioural battery (run only once the dates are fixed). This adds an instrument to a candidate's visit/session.
   - `php fix_timepoint_date_problems.php add_instrument  <candID> <sessionID> <test_name>`
+
+### generate_tables_sql.php
+
+This script takes the ip_output.txt file generated from quickform_parser.php and outputs an sql build file for the table of each instrument it finds in the ip_output.txt file. These sql files are output to the tables_sql/ subdirectory.
+
+Run from the /tools directory:
+```php
+php generate_tables_sql.php
+```
