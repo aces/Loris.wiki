@@ -7,6 +7,7 @@
 - [detect_conflicts.php](#detect_conflictsphp)
 - [fix_timepoint_date_problems.php](#fix_timepoint_date_problemsphp)
 - [generate_tables_sql.php](#generate_tables_sqlphp)
+- [quickform_parser.php](#quickform_parserphp)
 
 ***
 
@@ -72,4 +73,20 @@ To run:
 
 ```php
 php generate_tables_sql.php
+```
+
+### quickform_parser.php
+
+This parses all of the instruments and generates a staging file (ip_output.txt) which can be used by data_dictionary_builder.php and generate_tables_sql.php. You can also run the script for a single instrument at a time.
+
+To run:
+
+```php
+// For all instruments:
+
+find ../project/instruments/ | php quickform_parser.php
+
+// For a single instrument (replace INSTRUMENTFILE with the correct filename):
+
+find ../project/instruments/INSTRUMENTFILE | php quickform_parser.php
 ```
