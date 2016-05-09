@@ -77,7 +77,7 @@ php generate_tables_sql.php
 
 ### quickform_parser.php
 
-This parses all of the instruments and generates a staging file (ip_output.txt) which can be used by data_dictionary_builder.php and generate_tables_sql.php. You can also run the script for a single instrument at a time.
+This parses all of the instruments and generates a staging file (`ip_output.txt`) which can be used by `data_dictionary_builder.php` and `generate_tables_sql.php`. You can also run the script for a single instrument at a time.
 
 To run:
 
