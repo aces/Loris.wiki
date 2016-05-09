@@ -3,6 +3,7 @@
 ***
 
 - [assign_missing_instruments.php](#assign_missing_instrumentsphp)
+- [config_to_db.php [DEPRECATED]](#config_to_dbphp-deprecated)
 - [delete_candidate.php](#delete_candidatephp)
 - [detect_conflicts.php](#detect_conflictsphp)
 - [fix_timepoint_date_problems.php](#fix_timepoint_date_problemsphp)
@@ -18,6 +19,10 @@ This section is under construction.
 ### assign_missing_instruments.php
 
 Adds instruments to test battery for candidates after timepoints have already been started and populated. By default this script will only print (but not add) instruments detected missing from candidate timepoints according to the current test battery definitions. Add the command-line argument “confirm” to populate these missing instruments in the database.
+
+### config_to_db.php [DEPRECATED]
+
+This script was introduced in a previous version of LORIS ([14.10](https://github.com/aces/Loris/releases/tag/loris-14.10)) as we migrated much of the LORIS configuration from the config.xml file to the MySQL database. This script can be used by projects who are running an old version of LORIS and who have not yet updated to the new configuration module. See the [readme](https://github.com/aces/Loris/blob/master/modules/configuration/readme.md) in the configuration module for more information.
 
 ### delete_candidate.php
 
