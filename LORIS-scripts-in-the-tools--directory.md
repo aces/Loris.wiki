@@ -8,6 +8,7 @@
 - [detect_conflicts.php](#detect_conflictsphp)
 - [fix_timepoint_date_problems.php](#fix_timepoint_date_problemsphp)
 - [generate_tables_sql.php](#generate_tables_sqlphp)
+- [populate_visit_windows.php](#populate_visit_windowsphp)
 - [quickform_parser.php](#quickform_parserphp)
 - [score_instrument.php](#score_instrumentphp)
 
@@ -79,6 +80,18 @@ To run:
 
 ```php
 php generate_tables_sql.php
+```
+
+### populate_visit_windows.php
+
+This script populates the Visit_Windows table based on the config.xml. This should usually be run on a one time basis, and then the Visit_Windows table should be kept up to date manually, though the script will only insert new visits, so it can be run multiple times if need be.
+
+The Visit_Windows table should be kept up to date so that places that don't have access to the config.xml (ie. the MRI pipeline scripts) can still check if a visit is valid. It's also used by the Utility::getVisits utility function in PHP, so if the table is not up to date some drop downs may not appear correctly.
+
+To run:
+
+```php
+php populate_visit_windows.php
 ```
 
 ### quickform_parser.php
