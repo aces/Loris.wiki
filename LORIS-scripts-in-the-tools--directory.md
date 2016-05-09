@@ -9,6 +9,7 @@
 - [fix_timepoint_date_problems.php](#fix_timepoint_date_problemsphp)
 - [generate_tables_sql.php](#generate_tables_sqlphp)
 - [quickform_parser.php](#quickform_parserphp)
+- [score_instrument.php](#score_instrumentphp)
 
 ***
 
@@ -94,4 +95,32 @@ find ../project/instruments/ | php quickform_parser.php
 // For a single instrument (replace INSTRUMENTFILE with the correct filename):
 
 find ../project/instruments/INSTRUMENTFILE | php quickform_parser.php
+```
+
+### score_instrument.php
+
+This tools scores any registered instrument that was built using the NDB_BVL_Instrument class and that has a working score() method. It can be used to score all sessions of a given instrument, or one specific instrument for one candidate, at one session.
+
+**To score all instances of an instrument again:**
+
+The 'all' argument scores all records of an instrument that belong to an active timepoint and whose data entry is completed and administration is not 'None'.
+
+To run:
+
+```php
+// replace <test_name> with the instrument you would like to score
+
+score_instrument.php <test_name> all
+``` 
+
+The non-administered records' scores have to be reset in the DB - this tool does not manage them
+
+**To score for a single candidate:**
+
+```php
+// replace <test_name> with the instrument you would like to score
+// replace <candID> with the ID of the candidate
+// replace <sessionID> with the ID of the session
+
+score_instrument.php <test_name> one <candID> <sessionID>
 ```
