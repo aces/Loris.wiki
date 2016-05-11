@@ -2,6 +2,8 @@
 
 The [Data Query Tool](http://github.com/aces/Data-Query-Tool) is an open-source extension of LORIS which enables users to query and download datasets. Front-end users can design and store queries to extract any data available in LORIS, including imaging data. 
 
+### Installing the Data Query Tool: 
+
 Please see the [Data Query Tool Readme](http://github.com/aces/Data-Query-Tool) (in beta) for installation instructions.  Detailed instructions for some systems are available in the [DQT repository wiki](https://github.com/aces/Data-Query-Tool/wiki) 
 
 ### Loading the Data Query Tool: 
