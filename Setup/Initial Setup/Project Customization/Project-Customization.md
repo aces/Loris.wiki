@@ -26,9 +26,9 @@ Additional configuration settings are also found in the file _project/config.xml
     SELECT c.ConfigID, cs.Name, cs.Label, c.Value, cs.Description FROM Config c, ConfigSettings cs WHERE cs.ID=c.ConfigID;
    ```
 
-   To list all path settings (subset of configuration settings), append the following to the above query : 
+   To list all path settings (subset of configuration settings), the following query can be run in the MySQL command line: 
    ```sql
-      AND cs.Parent IN (SELECT ID FROM ConfigSettings WHERE Label ='Paths') ;
+      SELECT c.ConfigID, cs.Name, cs.Label, c.Value, cs.Description FROM Config c, ConfigSettings cs WHERE cs.ID=c.ConfigID AND cs.Parent IN (SELECT ID FROM ConfigSettings WHERE Label ='Paths') ;
    ```
 
    You may also need to change your URL and HOST settings, which you can do with these commands.
