@@ -12,7 +12,7 @@ Custom php scripts are provided in the LORIS codebase for loading data into the 
 Before attempting to load data into the Data Query Tool, the [Data Dictionary](https://github.com/aces/Loris/wiki/LORIS-Modules#data-dictionary-tool) must be generated.  
 
 In your LORIS tools/ directory, run the CouchDB_Import_* scripts to import each type of data  : 
-* Base candidate data : CouchDB_Import_Demographics.php : Imports the base candidate data, run first
+* Base candidate data : CouchDB_Import_Demographics.php : Run first to import base candidate data
 * Instrument data : CouchDB_Import_Instruments.php - omit if Behavioural data not used
 * Imaging (MRI) data : CouchDB_Import_MRI.php - omit if Imaging data not used
 * Radiological review module data : CouchDB_Import_RadiologicalReview.php - omit unless module in use
@@ -29,5 +29,12 @@ The MRI import script may require some editing or configuration to find the exac
 
 CouchDB_Import_*.php scripts are provided in the tools/ directory to push Demographic, Instrument, MRI and Radiological Review data from LORIS into the DQT. Note that CouchDB_Import_Demographics.php must be run first. 
 
-### Help
+Upon initial import of data, it may take between a few minutes and a few hours to build the initial indexes, depending on the size of your dataset
+
+### Troubleshooting
+
+* If queries do not run immediately after setting up the DQT, note that it may take between a few minutes and a few hours to build the initial indexes, depending on the size of your dataset
+* [Futon](http://docs.couchdb.org/en/stable/intro/tour.html#welcome-to-futon), the built-in administrative interface for CouchDB, is highly useful for debugging
+
+### User Help
  A User Guide is available within the DQT's Help section, by clicking on Question Mark icon in top menu bar.
