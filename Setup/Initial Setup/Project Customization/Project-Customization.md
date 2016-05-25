@@ -43,7 +43,7 @@ _Note: if your CSS fails to load, verify the paths of the resources which were n
 
 ### 2. Create front-end Users
 
-   The installation script adds admin user/password, associated with a dummy email address which should be changed. Additional users and permissions are added in the User Accounts page. For clarity and uniqueness, it is recommended to use an email address as username. To set/reset a user password via MySQL command line:
+   The installation script adds admin user/password, associated with a dummy email address which should be changed. Additional users and permissions are added in the User Accounts page. For clarity and uniqueness, it is recommended to use an email address as username. To set/reset a user password via MySQL command line (ensure to keep the 'aa' in front of $password):
 
    ```sql
    UPDATE users SET Password_hash=NULL, Password_md5=concat('aa',MD5('aa$password')) WHERE UserID=$username;
