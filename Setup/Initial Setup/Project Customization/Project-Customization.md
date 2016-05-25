@@ -48,6 +48,8 @@ _Note: if your CSS fails to load, verify the paths of the resources which were n
    ```sql
    UPDATE users SET Password_hash=NULL, Password_md5=concat('aa',MD5('aa$password')) WHERE UserID=$username;
    ```
+   
+   For the user to be able to log in to the front-end, ensure that the Active='Y', Pending_approval='N', Password_expiry is later than today's date for this user.
 
 ### 3. Create back-end accounts 
 
