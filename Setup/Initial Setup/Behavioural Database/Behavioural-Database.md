@@ -94,7 +94,7 @@ If your instrument battery has been modified, please also see [[Re-populating in
 
 ### 2) Scoring algorithms
 
-   Filename must be in Instrument_name.score format. It can be coded in any scripting language but we suggest using our PHP example. CommentID is passed as the first argument, after which it selects from Instrument_table, performs calculations and updates using the CommentID. Below is a sample scoring script for BMI calculation:
+   Filename must be in Instrument_name.score format. It can be coded in any scripting language but we suggest using our PHP example. CommentID is passed as the first argument, after which it selects from Instrument_table, performs calculations and updates using the CommentID. Below is a sample scoring script for BMI calculation - this file can be copied from the _docs/instruments/_ directory, and should be placed under _project/instruments/_ and made executable:
 
    ```php
 #!/usr/bin/php
