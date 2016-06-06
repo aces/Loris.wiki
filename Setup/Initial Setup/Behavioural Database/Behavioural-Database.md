@@ -67,12 +67,12 @@ Click on the Save tab to Validate, then Save to complete your instrument, which 
 
       > Note: scripts may generate PHP Notice messages, which is normal and should not affect output.
 
-Copy the downloaded $TESTNAME.linst file from your local machine into loris/project/instruments/ on the LORIS server, and ensure the file is apache-readable (e.g. chmod a+r). 
+Copy the downloaded $TESTNAME.linst file from your local machine into /var/www/loris/project/instruments/ on the LORIS server, and ensure the file is apache-readable (e.g. chmod a+r). 
 
 Then generate its MySQL table schema file ($TESTNAME.sql) by running the following php script:
 
    ```bash
-   cd /var/www/$projectname/tools
+   cd /var/www/loris/tools
    cat ../project/instruments/$TESTNAME.linst | php generate_tables_sql_and_testNames.php
    ```
 
