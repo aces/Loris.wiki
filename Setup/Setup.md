@@ -31,7 +31,7 @@ Update your LORIS in a few steps:
 * Review all Release Notes for Existing Projects - follow the recommended steps, and note key changes tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Aclosed+milestone%3A16.0).
 * If old template code continues to be sourced, clear your _smarty/templates_c_ directory where templates are cached (NB: clear smarty/templates_c/ but do _not_ clear smarty/templates/)
 
-Note: If you are a developer used to working on the development branch, note that as of 15.10 the master branch is reserved for stable releases.  e.g. 16.1-dev is the next development branch after the 16.0.*  
+Note: If you are a developer used to working on the development branch, note that as of 15.10 the master branch is reserved for stable releases.  e.g. 16.1-dev is the next development branch after 16.0.*  
 
 Upgrade Tips: It may help to update tables to utf8 character set:
 
