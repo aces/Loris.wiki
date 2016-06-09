@@ -2,7 +2,7 @@
 
 If you are installing LORIS, please see the [README](https://github.com/aces/Loris) and follow all Installation steps for the most recent [Release](https://github.com/aces/Loris/releases), as well as [[additional notes|Install Script]] on how to run the install script and set up Loris for different operating systems.  Then following the Setup and Configuration instructions below in this wiki. 
 
-[CentOS Install Readme](https://github.com/aces/Loris/wiki/CentOS-install-guide) - **New for 15.10**
+[CentOS Install Readme](https://github.com/aces/Loris/wiki/CentOS-install-guide) 
 
 [Mac Install Readme](https://github.com/aces/Loris/blob/master/README.Mac.md) - Note **Mac OS X is no longer supported as of 15.10**
 
@@ -27,8 +27,8 @@ We recommend upgrading to the **most recent [LORIS release](https://github.com/a
 Update your LORIS in a few steps: 
 * Download the new [release codebase](https://github.com/aces/Loris/releases). Be careful of overwriting any custom modifications that you may have added - you'll want to merge these with the code updates. 
 * Apply the MySQL release-upgrade patch found in the SQL/ directory.  Carefully note modifications to data columns and data type definitions
-* Check your project/ directory for code that may be overriding the main Loris codebase - these files may need updating to work with the release codebase.  Note that as of 16.0 release, custom module support has changed
-* Review all Release Notes for Existing Projects for 15.10.* - follow the recommended steps, and note key changes tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Aclosed+milestone%3A15.10). 
+* Check your project/ directory for code that may be overriding the main Loris codebase - these files may need updating to work with the release codebase.  Note that as of 16.0.0 release, custom module support has changed
+* Review all Release Notes for Existing Projects - follow the recommended steps, and note key changes tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Aclosed+milestone%3A16.04). 
 * If old template code continues to be sourced, clear your _smarty/templates_c_ directory where templates are cached (NB: clear smarty/templates_c/ but do _not_ clear smarty/templates/)
 
 Note: If you are a developer used to working on the development branch, note that as of 15.10 the master branch is reserved for stable releases.  e.g. 16.04-dev is the next development branch. 
