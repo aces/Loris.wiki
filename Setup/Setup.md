@@ -28,10 +28,10 @@ Update your LORIS in a few steps:
 * Download the new [release codebase](https://github.com/aces/Loris/releases). Be careful of overwriting any custom modifications that you may have added - you'll want to merge these with the code updates. 
 * Apply the MySQL release-upgrade patch found in the SQL/ directory.  Carefully note modifications to data columns and data type definitions
 * Check your project/ directory for code that may be overriding the main Loris codebase - these files may need updating to work with the release codebase.  Note that as of 16.0.0 release, custom module support has changed
-* Review all Release Notes for Existing Projects - follow the recommended steps, and note key changes tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Aclosed+milestone%3A16.04). 
+* Review all Release Notes for Existing Projects - follow the recommended steps, and note key changes tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Aclosed+milestone%3A16.0).
 * If old template code continues to be sourced, clear your _smarty/templates_c_ directory where templates are cached (NB: clear smarty/templates_c/ but do _not_ clear smarty/templates/)
 
-Note: If you are a developer used to working on the development branch, note that as of 15.10 the master branch is reserved for stable releases.  e.g. 16.04-dev is the next development branch. 
+Note: If you are a developer used to working on the development branch, note that as of 15.10 the master branch is reserved for stable releases.  e.g. 16.1-dev is the next development branch after the 16.0.*  
 
 Upgrade Tips: It may help to update tables to utf8 character set:
 
