@@ -16,7 +16,8 @@ This page provides more information on the Loris install script and installation
 
 ### Ubuntu 
 * The main [[Loris Readme|https://github.com/aces/Loris/blob/master/README.md]] will cover most Ubuntu installations.
-* The install script should install Composer and dependencies including smarty3.  There is no need to install these dependencies before running the install script. 
+* The install script should install Composer and dependencies including smarty3.  There is no need to install these dependencies before running the install script.  
+* Note that PHP *5.6* is the recommended version for Loris 16.0, and MySQL *5.6* is the maximum supported version.  
 
 ### CentOS 
 For CentOS 6 systems a separate [[CentOS Readme|https://github.com/aces/Loris/blob/master/README.CentOS6.md]] is available.
@@ -24,7 +25,7 @@ For CentOS 6 systems a separate [[CentOS Readme|https://github.com/aces/Loris/bl
 ### Mac OSX
 * _Mac is not actively supported as of release 15.10_
 
-For Mac OSX installations, a [[Mac Readme|https://raw.githubusercontent.com/aces/Loris/master/README.Mac.md]] was developed for release 15.04. 
+For Mac OSX installations, a [[Mac Readme|https://raw.githubusercontent.com/aces/Loris/master/README.Mac.md]] was developed for release 15.04. It has not been updated for subsequent releases, e.g. for newer dependencies such as Composer.  Users attempting Mac install may also find Apache setup changes for El Capitan. 
 
 ## Running the Install Script 
 The Install script is designed to be run on Ubuntu (12.04 or 14.04) or CentOS systems. 
