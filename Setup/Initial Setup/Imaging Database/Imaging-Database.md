@@ -98,8 +98,6 @@ sudo chmod o+r /data/$PROJ/data
 sudo service apache2 restart
    ```
 
-   > Note that your _lorisadmin_ user must also be part of the apache group (e.g. www-data). 
-
 #### Re-running the Imaging pipeline
 
 When the need arises to re-load imaging data in LORIS, it is not sufficient to just re-run batch_uploads_tarchive.  The pipeline must be re-run from dicomTar.pl.  Ensure entries from the previous attempt to load the dataset have been removed from the following database tables: 
@@ -123,7 +121,7 @@ In cases where a subject was scanned in two scanner sessions within a single stu
 
 Note that once the data is uploaded onto your Loris server, the Imaging Uploader will _not_ by default automatically launch the imaging pipeline scripts to preprocess, validate and insert the data into the database.  The Imaging AutoLaunch feature can be used to automatically run these imaging pipeline scripts, or a cronjob can be used to run the scripts.
 
-For initial setup and configuration, it is recommended to launch the imaging pipeline via the back-end for each uploaded dataset. 
+For initial setup and configuration, it is recommended to launch the imaging pipeline via the back-end for each uploaded dataset.  Note that your _lorisadmin_ user must also be part of the apache group (e.g. www-data). 
 
 #### Configuration
    To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, please follow the [Imaging Uploader Readme](https://raw.githubusercontent.com/aces/Loris/master/modules/imaging_uploader/README.md). 
@@ -140,7 +138,7 @@ Provide the upload_id value and uploaded dataset name (e.g. 608, AAA0001_513067_
     uploadNeuroDB/imaging_upload_file.pl -profile prod -verbose -upload_id 608 /data/incoming/AAA0001_513067_V01.zip 
 ```
 
-See [re-running the Imaging pipeline](#Re-running-the-imaging-pipeline) section for troubleshooting. 
+See [re-running the Imaging pipeline](#re-running-the-imaging-pipeline) section for troubleshooting. 
 
 #### Setting up Imaging AutoLaunch
 
