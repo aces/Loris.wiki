@@ -5,7 +5,7 @@
 1. [Install the imaging pipeline codebase](#1-install-the-imaging-pipeline-codebase)
 2. [Set up imaging insertion scripts](#2-set-up-imaging-insertion-scripts)
 3. [Executing and Troubleshooting the imaging insertion scripts](#3-executing-and-troubleshooting-the-imaging-insertion-scripts)
-4. [Imaging Uploader configuration](#4-imaging-uploader-configuration)
+4. [Imaging Uploader](#4-imaging-uploader)
 5. [Queue Manager](#5-queue-manager-optionalrecommended)
 6. [Email Notifications](#6-email-notifications)
 7. [3D Visualization: BrainBrowser](#7-3d-visualization-brainbrowser)
@@ -29,7 +29,7 @@ Each new instance of LORIS will require some customization in these scripts in o
 
 ### 2) Set up imaging insertion scripts
 
-   Before attempting to run these Perl-based scripts on raw DICOM files, first configure LORIS for the pipeline: 
+   Before attempting to run these Perl-based scripts on raw DICOM files, first configure LORIS for the imaging pipeline: 
 
    1. #### Populate Loris database tables for MRI parameters
 
@@ -43,7 +43,7 @@ Each new instance of LORIS will require some customization in these scripts in o
 
       3. ##### Visit_Windows table
 
-         Since the minc insertion script checks the visit label against the Visit_Windows table, please ensure this table is fully populated.  Please see [Loris Setup: Study Variables](https://github.com/aces/Loris/wiki/Project-Customization#5-configure-study-variables)
+         Since the MINC insertion script checks the visit label against the Visit_Windows table, please ensure this table is fully populated.  Please see [Loris Setup: Study Variables](https://github.com/aces/Loris/wiki/Project-Customization#5-configure-study-variables)
  
    2. #### Identifying scan types
 
@@ -63,12 +63,14 @@ Each new instance of LORIS will require some customization in these scripts in o
 
 ### 3) Executing and troubleshooting the imaging insertion scripts 
 
-   The following sequence can be developed into a customized script for executing the Imaging pipeline, which is designed by default for MRI.  
+   For projects using the Imaging Uploader front-end module, see [Imaging Uploader](#4-imaging-uploader) section on configuring and running the insertion scripts together with the Imaging Uploader.
+
+   For all LORIS instances (including projects using the Imaging Uploader), the following sequence can be developed into a customized script for executing the Imaging pipeline, which is designed by default for MRI.  
    > See also **[Imaging Pipeline Flow Schematic](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)** and [older UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
 
    - **dicomTar.pl**: Tars DICOMs into /data/$PROJ/data/tarchive and loads the tarchive table with DICOM header data.  
 
-E.g. Sample commmand to load a pre-registered subject visit from site DCC, given a DICOM dataset organized under $IncomingPath/PSCID_DCCID_VisitLabel :
+E.g. Sample command to load a pre-registered subject visit from site DCC, given a DICOM dataset organized under $IncomingPath/PSCID_DCCID_VisitLabel :
 
    ```bash
 cd /data/$PROJ/bin/mri
@@ -115,22 +117,40 @@ For backing up, re-labelling and re-loading MRI datasets with QC information, se
 
 In cases where a subject was scanned in two scanner sessions within a single study Timepoint, both datasets should be loaded and associated to the same visit label / session table record. Create separate tarchives for each DICOM dataset upload each to the same visit.  
 
-### 4) Imaging Uploader configuration
+### 4) Imaging Uploader
 
    The Imaging Uploader provides a user-friendly interface for transferring an imaging dataset to the Loris server, before it is handled by the imaging pre-processing and insertion pipeline scripts.  
+
+Note that once the data is uploaded onto your Loris server, the Imaging Uploader will _not_ by default automatically launch the imaging pipeline scripts to preprocess, validate and insert the data into the database.  The Imaging AutoLaunch feature can be used to automatically run these imaging pipeline scripts, or a cronjob can be used to run the scripts.
+
+For initial setup and configuration, it is recommended to launch the imaging pipeline via the back-end for each uploaded dataset. 
+
+#### Configuration
    To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, please follow the [Imaging Uploader Readme](https://raw.githubusercontent.com/aces/Loris/master/modules/imaging_uploader/README.md). 
-Please note this file is stored under the modules/mri_upload directory in the Loris codebase.
+Please note this file is stored under the modules/imaging_uploader directory in the Loris codebase.
 
 **Missing visit label options?** The Imaging Uploader's Visit label options are drawn from the list of all timepoints registered in the database _where CenterID != 1_ (this CenterID [is reserved for DCC candidates](https://github.com/aces/Loris/wiki/Project-Customization#4-define-study-sites)).  If you do not see a particular visit label option in the Uploader's dropdown select, simply create a new timepoint for any (non-DCC) candidate with that visit label (via Candidate menu, Access Profiles). The visit label should then automatically appear in the Uploader's dropdown options. 
 
-#### Setting up Imaging AutoLaunch
-**BETA for 15.10** : Note that once the data is uploaded onto your Loris server, the Imaging Uploader will _not_ by default automatically launch the imaging insertion pipeline to preprocess, validate and insert the data into the database.  
-For the 15.10 release, it is recommended instead to launch the imaging insertion pipeline via the back-end for each uploaded dataset (manually or by cron job script). 
+### Post-Upload: Pre-processing and Insertion into Loris
 
-The Configuration module (Study section) features a "Imaging Uploader Autolaunch" setting which is set to No for new installation of Loris, so that initial pipeline setup and troubleshooting can be supervised manually.  Once the pipeline is configured and running smoothly, this setting may be used to run the uploader and insertion pipeline in one step, with a few additional modifications.
+   After an imaging dataset is uploaded to the Loris server, run the script _imaging_upload_file.pl_ to run the pre-processing and insertion pipeline scripts to load the imaging data into the Loris database tables. 
+Provide the upload_id value and uploaded dataset name (e.g. 608, AAA0001_513067_V01.zip):
+``` bash
+    cd /data/$PROJ/bin/mri
+    uploadNeuroDB/imaging_upload_file.pl -profile prod -verbose -upload_id 608 /data/incoming/AAA0001_513067_V01.zip 
+```
+
+See [re-running the Imaging pipeline](#Re-running-the-imaging-pipeline) section for troubleshooting. 
+
+#### Setting up Imaging AutoLaunch
+
+Note: This feature is in Beta for 15.10 
+
+The Configuration module (Study section) features a "Imaging Uploader Autolaunch" setting which is set to No for new installation of Loris, so that initial pipeline setup and troubleshooting can be supervised manually.  Once the pipeline is configured and running smoothly, this setting may be used to run the Imaging Upload and insertion pipeline in one step, with a few additional modifications.
 
 #### Server Processes Manager
-The Server Processes Manager module (Admin menu) shows all server jobs launched by Imaging Uploader (mri_upload) to run the imaging insertion pipeline on an uploaded MRI dataset. Paths to the Stdout and Stderr log files and Exit Code file generated by each job are indicated (by default stored under /tmp/).  The Exit Code file contains a descriptive message regarding the exit status of the job.  
+
+The Server Processes Manager module (Admin menu) shows all server jobs launched by Imaging Uploader to run the imaging insertion pipeline on an uploaded MRI dataset. Paths to the Stdout and Stderr log files and Exit Code file generated by each job are indicated (by default stored under /tmp/).  The Exit Code file contains a descriptive message regarding the exit status of the job.  
 
 Note that for **15.10** this feature is Beta.  Several modifications are required, including altering the tarchive table to remove the Not Null constraint on the _CreatingUser_ field. 
 
