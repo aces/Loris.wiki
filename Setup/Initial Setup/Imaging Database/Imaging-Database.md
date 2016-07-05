@@ -187,7 +187,7 @@ QC comments should already be enabled via the feedback_mri_comment_types table.
 
    All DICOM data transferred to the DCC must be free of any identifying information (e.g. patient name). A tool can be provided to the sites to facilitate anonymization. Please contact the LORIS team for details.
 
-10. ### Post-processing (CBRAIN)
+### 10) Post-processing (CBRAIN)
 
    LORIS is agnostic to external processing pipelines. Contact us for more information about CBRAIN links.
 
