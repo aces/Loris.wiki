@@ -142,7 +142,12 @@ Provide the upload_id value and uploaded dataset name (e.g. 608, AAA0001_513067_
     uploadNeuroDB/imaging_upload_file.pl -profile prod -verbose -upload_id 608 /data/incoming/AAA0001_513067_V01.zip 
 ```
 
-See [Logs](#log-files) and [re-running the Imaging pipeline](#re-running-the-imaging-pipeline) section for troubleshooting. 
+See also: [Logs](#log-files)
+
+#### Troubleshooting Insertion of uploaded datasets
+If upload was successful but issues were encountered with the imaging insertion pipeline scripts, manually re-run the entire pipeline sequence using _[imaging_upload_file.pl](#post-upload-pre-processing-and-insertion-into-loris)_, or step-by-step using [_dicomTar_ and _tarchiveLoader_](#3-executing-and-troubleshooting-the-imaging-insertion-scripts) scripts. 
+For example, if one of the final steps such as the MINC conversion is failing, you may wish to just re-run the tarchiveLoader script. 
+See also: [re-running the Imaging pipeline](#re-running-the-imaging-pipeline) section for troubleshooting information.   
 
 #### Setting up Imaging AutoLaunch
 
