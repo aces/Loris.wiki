@@ -135,7 +135,7 @@ Please note this file is stored under the modules/imaging_uploader directory in 
 
 ### Post-Upload: Pre-processing and Insertion into Loris
 
-   After an imaging dataset is uploaded to the Loris server, run the script _imaging_upload_file.pl_ to run the pre-processing and insertion pipeline scripts to load the imaging data into the Loris database tables. 
+   After an imaging dataset is uploaded to the Loris server, run the script _imaging_upload_file.pl_ to run the pre-processing and insertion pipeline scripts that load the imaging data into the Loris database tables. 
 Provide the upload_id value and uploaded dataset name (e.g. 608, AAA0001_513067_V01.zip):
 ``` bash
     cd /data/$PROJ/bin/mri
