@@ -1,5 +1,3 @@
-## Loris Testing
-
 >**IMPORTANT**:
 >
 1. The following instructions are in beta. Please report any inconsistencies or unclear information.
