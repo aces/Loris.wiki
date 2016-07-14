@@ -58,7 +58,6 @@ Once you launch X11 locally and SSH to VM using -X option, you could forward req
 sudo apt-get install xorg openbox
 ```
 
----
 
 ### 2) Install Firefox 45
 
@@ -99,7 +98,6 @@ Running ```firefox``` command should open a new firefox window in local instance
 
 >**Note**: If you get a "DISPLAY" error, go back to step 1 setup on local machine :(
 
----
 
 ### 3) Install and Run Selenium
 
@@ -126,9 +124,8 @@ java -jar selenium-server-standalone-2.53.1.jar
 # Note: The server must remain running for the duration of testing (i.e you need to ssh -x again in the new tab to continue tutorial)
 ```
 
----
 
-## 5) Set up DB connection for testing
+### 4) Set up DB connection for testing
 
 **Step 0: Go to Loris test folder** 
 
@@ -162,7 +159,7 @@ Add a module you want to test under ```<testsuite>```
 </testsuite>
 ```
 
-## 6) Add your tests
+### 5) Add your tests
 
 Under ```$LORIS$/modules/$ModuleName$/test/``` create a file ```$ModuleName$Test.php``` with the following content:
 
@@ -231,7 +228,7 @@ class $ModuleName$Test extends LorisIntegrationTest
 2. [Candidate List](https://github.com/aces/Loris/blob/16.1-dev/modules/candidate_list/test/candidate_listTest.php)
 3. Any other existing [Loris module](https://github.com/aces/Loris/blob/16.1-dev/modules/)
 
-## 7) Run integration tests
+### 6) Run integration tests
 
 Under ```$LORIS$/test/``` run:
 
@@ -250,7 +247,7 @@ FAILURES!
 Tests: X, Assertions: X, Errors: X.
 ```
 
-## 8) Pray 🙏 
+### 7) Pray 🙏 
 
 [...](https://en.wikipedia.org/wiki/List_of_prayers)
 
