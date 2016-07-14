@@ -128,26 +128,29 @@ By default LORIS provides 2 different identifiers for each participant or subjec
 * **PSCID** (Project Study Centre ID) is configurable, can be manually entered when registering a participant, and may contain the site abbreviation, followed by sequential or randomized digits (e.g. 'MTL0006')
 
 The format of the **PSCID** must be configured in _project/config.xml_ 
+Also configure how PSCIDs are created for new subjects, in one of 3 ways: manually entered, sequentially generated, or randomly generated
 
-Example 1: To enable **manual entry** of the PSCID when registering a new participant,
+1: (default) <generation> _sequential_ to generate PSCID sequentially for each new participant registered
+
+      <PSCID> <!-- Ex 1: generation type is sequential-->
+          <generation>sequential</generation> 
+          <structure>
+              <seq type="siteAbbrev"/><!-- will draw from Alias field, in psc table-->
+              <seq type="numeric" minLength="4"/> <!-- Ex: AAA1111 note (siteAbbrev concatenated with a sequentially generated number) -->
+          </structure>
+      </PSCID>
+
+
+2: To enable **manual entry** of the PSCID when registering a new participant,
 set the <generation> tag can be set to _user_:
 
-      <PSCID> <!-- Ex 1: generation type is user-defined -->
+      <PSCID> <!-- Ex 2: generation type is user-defined -->
           <generation>user</generation> 
           <structure>
               <seq type="alphanumeric" minLength="4"/> <!-- Ex: AAA1-->
           </structure>
       </PSCID>
 
-Example 2: <generation> _sequential_ to generate PSCID sequentially for each new participant registered
-
-      <PSCID> <!-- Ex 2: generation type is sequential-->
-          <generation>sequential</generation> 
-          <structure>
-              <seq type="siteAbbrev"/>
-              <seq type="numeric" minLength="4"/> <!-- Ex: AAA1111 -->
-          </structure>
-      </PSCID>
 
 Example 3: <generation> _random_ to generate PSCID with random numerical for each new participant registered
 
