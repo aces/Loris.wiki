@@ -1,4 +1,4 @@
-## Loris Testing Tutorial
+## Loris Testing
 
 >**IMPORTANT**:
 >
