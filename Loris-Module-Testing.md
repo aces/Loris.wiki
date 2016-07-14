@@ -6,6 +6,8 @@
 
 ---
 
+## 📝 Testing Procedure
+
 **Step 1: Write a Test Plan**
   - A test plan consists of a text file containing a set of steps (written in plain English) that a tester needs to follow in order to test the functionality of a given module. These include but are not limited to permission verification (view/edit), button and link clicks, display of appropriate results, etc
   - Create your test plan under ```$LORIS$/modules/$ModuleName$/test/TestPlan.md```
@@ -18,7 +20,7 @@
 
 ---
 
-### X11 Overview
+## 📝 X11 Overview
 
 In current tutorial X11 is used in order to run an application remotely on the server (VM) and see an associated UI locally (on local machine)
 
@@ -28,7 +30,7 @@ Once you launch X11 locally and SSH to VM using -X option, you could forward req
 
 ---
 
-## Setup on Local Machine
+## 💻 Setup on Local Machine
 
 ### 1) Install Firefox 45.0
   - **MAC**: https://ftp.mozilla.org/pub/firefox/releases/45.0/mac/en-US/
@@ -44,7 +46,7 @@ Once you launch X11 locally and SSH to VM using -X option, you could forward req
 
 ---
 
-## Setup on remote Virtual Machine
+## 💻 Setup on remote Virtual Machine
 
 ### 0) Login
 
