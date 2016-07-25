@@ -27,8 +27,7 @@ Each new instance of LORIS will require some customization in these scripts in o
 
    Please follow [Readme in the Loris-MRI git repository](https://github.com/aces/Loris-MRI). 
 
-   Note that it is important to configure permissions on /data/$projectname such that both _lorisadmin_ and the Apache linux user can read/execute on this directory. Imaging files will not be viewable/downloadable without the execute permission. 
-
+   Note: Download and Visualization of imaging files require permissions on /data/$projectname configured such that both _lorisadmin_ and the Apache linux user can read/execute on this directory and subdirectories. 
 
 ### 2) Set up imaging insertion scripts
 
