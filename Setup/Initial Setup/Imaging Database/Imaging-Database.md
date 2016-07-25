@@ -27,7 +27,7 @@ Each new instance of LORIS will require some customization in these scripts in o
 
    Please follow [Readme in the Loris-MRI git repository](https://github.com/aces/Loris-MRI). 
 
-   Note: Download and Visualization of imaging files require permissions on /data/$projectname configured such that both _lorisadmin_ and the Apache linux user can read/execute on this directory and subdirectories. 
+   Note: To enable Download and Visualization of imaging files, /data/$projectname directory and subdirectories must be readable and executable by the Apache linux user.
 
 ### 2) Set up imaging insertion scripts
 
@@ -175,7 +175,7 @@ Note that for **15.10** this feature is Beta.  Several modifications are require
 
    [BrainBrowser](https://brainbrowser.cbrain.mcgill.ca/) comes embedded within LORIS.  
 
-   Note: Download and Visualization of imaging files require permissions on /data/$projectname configured such that both _lorisadmin_ and the Apache linux user can read/execute on this directory and subdirectories. 
+   Note: /data/$projectname directory and subdirectories must be readable and executable by the Apache linux user.
 
    1. #### 2D Volume viewer
 
