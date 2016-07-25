@@ -8,7 +8,7 @@
 4. [Imaging Uploader](#4-imaging-uploader)
 5. [Queue Manager](#5-queue-manager-optionalrecommended)
 6. [Email Notifications](#6-email-notifications)
-7. [3D Visualization: BrainBrowser](#7-3d-visualization-brainbrowser)
+7. [Visualization: BrainBrowser](#7-visualization-brainbrowser)
 8. [Quality Control within the Imaging Browser](#8-quality-control-within-the-imaging-browser)
 9. [Anonymization](#9-anonymization)
 10. [Post-processing (CBRAIN)](#10-post-processing-cbrain)
@@ -171,7 +171,11 @@ Note that for **15.10** this feature is Beta.  Several modifications are require
 
    Installing a mail server is recommended, as the LORIS Imaging pipeline by default attempts to send notifications about completed or failed uploads.
 
-### 7) 3D Visualization: BrainBrowser
+### 7) Visualization: [BrainBrowser](https://brainbrowser.cbrain.mcgill.ca/)
+
+   [BrainBrowser](https://brainbrowser.cbrain.mcgill.ca/) comes embedded within LORIS.  
+
+   Note: Download and Visualization of imaging files require permissions on /data/$projectname configured such that both _lorisadmin_ and the Apache linux user can read/execute on this directory and subdirectories. 
 
    1. #### 2D Volume viewer
 
