@@ -27,6 +27,9 @@ Each new instance of LORIS will require some customization in these scripts in o
 
    Please follow [Readme in the Loris-MRI git repository](https://github.com/aces/Loris-MRI). 
 
+   Note that it is important to configure permissions on /data/$projectname such that both _lorisadmin_ and the Apache linux user can read/execute on this directory. Imaging files will not be viewable/downloadable without the execute permission. 
+
+
 ### 2) Set up imaging insertion scripts
 
    Before attempting to run these Perl-based scripts on raw DICOM files, first configure LORIS for the imaging pipeline: 
