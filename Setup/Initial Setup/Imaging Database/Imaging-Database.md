@@ -29,6 +29,8 @@ Each new instance of LORIS will require some customization in these scripts in o
 
    Note: To enable Download and Visualization of imaging files, /data/$projectname directory and subdirectories must be readable and executable by the Apache linux user.
 
+   **CentOS** installations: please also see [[CentOS Imaging installation transcript]]
+
 ### 2) Set up imaging insertion scripts
 
    Before attempting to run these Perl-based scripts on raw DICOM files, first configure LORIS for the imaging pipeline: 
