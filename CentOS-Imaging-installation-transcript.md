@@ -1,6 +1,5 @@
-CAVEAT: THIS TRANSCRIPT is a record of a successful Loris-MRI 15.10 installation on CentOS.      
-For Loris-MRI 16.0, several of these steps have been automated/included in the install process and need no longer be run manually.
-
+**CAVEAT**: THIS TRANSCRIPT is a record of a successful Loris-MRI **15.10** installation on CentOS.      
+For Loris-MRI **16.0**, several of these steps have been automated/included in the install process and may no longer need to be run manually for CentOS.
 
 1) Checking if some needed dependencies (needed by the minc toolkit and/or dicom toolkit) are installed:
 
