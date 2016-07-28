@@ -16,5 +16,6 @@ Code stored under project/modules/ and project/libraries/ and project/templates/
 
 ## Module override
 
-For projects wishing to customize modules, the recommended best practice is to copy the module code under project/modules/ and modify code there, utilizing the project/ override functionality, and committing these customizations to a private project/ repo.  
+For projects wishing to customize modules, the recommended best practice is to copy _all_ module code from $lorisroot/modules/_$targetmodule/* to a new project/modules/ subdirectory (project/modules/_$targetmodule_/* ) and modify code there.  
+This will use the project/ override functionality of Loris.  These changes should be added and committed to your project-specific private repo. 
 
