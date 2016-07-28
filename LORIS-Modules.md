@@ -20,7 +20,7 @@ Modules are added and activated via the LorisMenu table. User permissions for vi
 
 ## Customizing Loris modules
 
-Projects wishing to customize module code should consult [[technical notes and recommended best practice|Code-Customization#module-override]]
+For notes on how to customize modules, please consult the [[Code Customization page|Code-Customization#module-override]]
 
 ***
 
