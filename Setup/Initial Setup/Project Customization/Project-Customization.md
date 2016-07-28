@@ -11,9 +11,9 @@
 
 ***
 
-```Note for Developers: 
-For details on Code customizations and module overrides, please see [[Code Customization]] page
-```
+This page covers how to set up Loris with basic parameters for research data.  
+
+_Note for Developers:_ Modifying Loris code and overriding modules, see [[Code Customization]] page
 
 ### 1. Database Configuration settings
 
