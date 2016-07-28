@@ -22,6 +22,8 @@ Modules are added and activated via the LorisMenu table. User permissions for vi
 
 Projects wishing to customize module code should consult [[technical notes and recommended best practice|Code-Customization#module-override]]
 
+***
+
 _The following is a partial list of modules and tools available in LORIS:_ 
 
 ### Document Repository
