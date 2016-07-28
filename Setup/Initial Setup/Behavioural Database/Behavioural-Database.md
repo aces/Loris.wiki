@@ -15,7 +15,7 @@
 
 ***
 
-This page covers how to create and install instrument forms in LORIS to capture data from behavioural/clinical/psychometric measures or questionnaires. 
+This page covers how to create and install instrument forms in LORIS to capture data from behavioural/clinical/psychometric measures, tests or questionnaires. 
 
 ***
 
