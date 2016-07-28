@@ -1,5 +1,7 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[SECURITY: ENABLING SSL|Security: Enabling SSL]]**
 
+Note: SSL is not fully supported for the Data Querying Tool.  Individual Loris instances should set up their own SSL for their DQT couchapp hosting. 
+
 ### Enable SSL module in apache
 
 ```bash
