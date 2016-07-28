@@ -66,8 +66,15 @@ source /opt/minc/minc-toolkit-config.sh
 [lorisadmin@PROJ ~]$ wget http://tissuestack.org/downloads/CentOS/dcmtk-3.6.0-0.el6.x86_64.rpm
 [lorisadmin@PROJ ~]$ sudo yum -y install CharLS
 [sudo] password for lorisadmin:
+
 [lorisadmin@PROJ ~]$ sudo rpm -i -v dcmtk-3.6.0-0.el6.x86_64.rpm
 ```
+
+If CharLS is not already installed and is not easily findable, try:
+```
+sudo yum --enablerepo=epel install CharLS
+```
+
 8) Cpan to install needed Perl libraries
 ```
 [lorisadmin@PROJ ~]$ sudo cpan
@@ -89,6 +96,11 @@ cpan7> quit
 ```
 [lorisadmin@PROJ ~]$ sudo yum install perl-Path-Class
 ```
+If this doesn't work for your system, try: 
+```
+sudo yum --enablerepo=epel install perl-Path-Class
+```
+
 10) Source the .bashrc file
 ```
 [lorisadmin@PROJ mri]$ source ~/.bashrc
