@@ -10,6 +10,11 @@
 6. [Useful Apache configuration options](#useful-apache-configuration-options)
 
 ***
+
+```Note for Developers: 
+For details on Code customizations and module overrides, please see [[Code Customization]] page
+```
+
 ### 1. Database Configuration settings
 
    Most configuration settings are managed via LORIS' front-end [Configuration Module](https://github.com/aces/Loris/wiki/Configuration-module-14.10) (Admin menu).  
