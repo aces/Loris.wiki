@@ -18,6 +18,11 @@
 
 Modules are added and activated via the LorisMenu table. User permissions for viewing and accessing menus and menu items are stored in the LorisMenuPermissions table. For example, the Configuration module is visible under the Admin menu only to users who have config permission.
 
+## Code customization and overriding Loris modules
+
+For projects wishing to customize modules, the recommended best practice is to copy the module code under project/modules/ and modify code there, utilizing the project/ override functionality, and committing these customizations to a private project/ repo.  
+It is highly recommended to keep a Readme file under the project/ directory tracking all your project's customizations. This practices will help developers and also be useful at Release upgrade time, when merging any module updates in the codebase with your custom code.
+
 _The following is a partial list of modules and tools available in LORIS:_ 
 
 ### Document Repository
