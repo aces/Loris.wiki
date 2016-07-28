@@ -15,6 +15,10 @@
 
 ***
 
+This page covers how to set up behavioural/clinical instrument forms or questionnaires in LORIS. 
+
+***
+
 The Behavioural Database is the part of LORIS that implements the battery of tests and questionnaires which are administered and used to collect data on participants in a given study.  
 
 These behavioural, psychological, and clinical tests are known as **instruments** or instrument forms.  
