@@ -13,7 +13,7 @@
 
 This page covers how to set up Loris with basic parameters for research data.  
 
-_Note for Developers:_ Modifying Loris code and overriding modules, see [[Code Customization]] page
+_Note for Developers:_ Modifying Loris code and overriding modules? See [[Code Customization]] page
 
 ### 1. Database Configuration settings
 
