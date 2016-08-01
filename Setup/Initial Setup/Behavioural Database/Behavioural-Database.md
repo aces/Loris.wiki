@@ -113,9 +113,6 @@ require_once "../tools/generic_includes.php";
 require_once "Database.class.inc";
 $CommentID = $argv[1];
 $db =& Database::singleton();
-if (Utility::isErrorX($db)) {
-            print "Could not connect to database: " . $db->getMessage();
-                        exit(1); }
 $query = "SELECT * from 'test_name' WHERE CommentID = :CommentID";
 $WhereCriteria = array('CommentID'=>$CommentID);
 $result        = $db->pselectRow($query, $WhereCriteria);
