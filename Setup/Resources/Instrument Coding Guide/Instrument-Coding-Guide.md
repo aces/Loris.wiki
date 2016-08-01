@@ -14,7 +14,7 @@
 A clinical/psychometric/behavioural instrument should likely be coded manually in PHP if it involves:  
 - dependencies between fields (rules)
 - special data formats or restricted types
-- special scoring
+- scoring
 - look-up tables (t-scores etc)
 - age-dependencies in administering the instrument
 
