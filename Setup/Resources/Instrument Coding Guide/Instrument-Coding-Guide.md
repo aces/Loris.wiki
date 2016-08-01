@@ -45,7 +45,7 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
 
    8. Any date elements used should be added to the dateTimeFields array (so that they will be converted between HTML_Quickform and MySQL formats automagically).
    
-   9. Any multiple select elements should be added to the _selectMultipleElements array.  This way they will be tranfered between the database and the QuickForm smoothly.
+   9. Any multiple select elements should be added to the _selectMultipleElements array.  This way they will be transferred between the database and the QuickForm smoothly.
 
 2. ### Populate instrument metadata tables
 
