@@ -98,7 +98,9 @@ If your instrument battery has been modified, please also see [[Re-populating in
 
 ### 2) Scoring algorithms
 
-If an instrument form should include a scoring algorithm, a scoring script can be coded manually to accompany the form.  This scoring script will be executed by Loris automatically when a user saves data entered in the instrument form via their browser.  The script should be stored as an executable file in the _project/instruments/_ directory, and the filename must be called _Instrument_name.score_. It can be coded in any scripting language but we suggest using our PHP example below. CommentID is passed as the first argument, after which it selects from Instrument_table, performs calculations and updates using the CommentID. To test your scoring script, run it from the tools directory and provide CommentID. Below is a sample scoring script for BMI calculation - this file can be copied from the [_docs/instruments/_ directory](https://github.com/aces/Loris/blob/master/docs/instruments/bmi.score):
+If an instrument form should include a scoring algorithm, a scoring script can be coded manually to accompany the form.  This scoring script will be executed by Loris automatically when a user saves data entered in the instrument form via their browser.  The script should be stored as an executable file in the _project/instruments/_ directory, and the filename must be called _Instrument_name.score_. 
+
+It can be coded in any scripting language but we suggest using our PHP example below. CommentID is passed as the first argument, after which it selects from Instrument_table, performs calculations and updates using the CommentID. To test your scoring script, run it from the tools directory and provide CommentID. Below is a sample scoring script for BMI calculation - this file can be copied from the [_docs/instruments/_ directory](https://github.com/aces/Loris/blob/master/docs/instruments/bmi.score):
 
    ```php
 #!/usr/bin/php
