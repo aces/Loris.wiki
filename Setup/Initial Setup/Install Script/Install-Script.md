@@ -56,6 +56,7 @@ This should be the directory name created in Step 1 of the main Readme, e.g. "lo
 
   5) Host address of this machine - from which LORIS system will be connecting 
      (Where Apache is installed)
+This should not end in a slash.  e.g. "http://localhost" _not_ "http://localhost/"
 
   6) A new password for the "lorisuser" MySQL username
 
