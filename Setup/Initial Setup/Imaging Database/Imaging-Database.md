@@ -132,8 +132,10 @@ Note that once the data is uploaded onto your Loris server, the Imaging Uploader
 For initial setup and configuration, it is recommended to launch the imaging pipeline via the back-end for each uploaded dataset.  Note that your _lorisadmin_ user must also be part of the apache group (e.g. www-data). 
 
 #### Configuration
-   To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, please follow the [Imaging Uploader Readme](https://raw.githubusercontent.com/aces/Loris/master/modules/imaging_uploader/README.md). 
+   To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, first please follow the [Imaging Uploader Readme](https://raw.githubusercontent.com/aces/Loris/master/modules/imaging_uploader/README.md). 
 Please note this file is stored under the modules/imaging_uploader directory in the Loris codebase.
+
+   Second, set the path where uploaded imaging files will be stored in the Configuration module.  Under the section "paths", specify your path in the field "MRI-Upload directory". By default this value will be set to _/data/incoming/_ 
 
 **Missing visit label options?** The Imaging Uploader's Visit label options are drawn from the list of all timepoints registered in the database _where CenterID != 1_ (this CenterID [is reserved for DCC candidates](https://github.com/aces/Loris/wiki/Project-Customization#4-define-study-sites)).  If you do not see a particular visit label option in the Uploader's dropdown select, simply create a new timepoint for any (non-DCC) candidate with that visit label (via Candidate menu, Access Profiles). The visit label should then automatically appear in the Uploader's dropdown options. 
 
