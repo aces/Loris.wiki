@@ -78,7 +78,7 @@ E.g. Sample command to load a pre-registered subject visit from site DCC, given 
 
    ```bash
 cd /data/$PROJ/bin/mri
-dicom-archive/dicomTar.pl /data/$PROJ/data/incoming/DCC0001_513066_V01 /data/$PROJ/data/tarchive -verbose -clobber -database -profile prod -centerName DCC -mri_upload_update  > _yourLogFile1.txt_ 2>&1 
+dicom-archive/dicomTar.pl /data/$PROJ/data/incoming/DCC0001_513066_V01 /data/$PROJ/data/tarchive -verbose -clobber -database -profile prod -centerName DCC -mri_upload_update  > yourLogFile1.txt 2>&1 
    ```
    - **tarchive_loader** script (or batch_uploads_tarchive): loads imaging datasets, runs minc conversion and stores header information into the files and parameter_file tables; Creates candidate sessions if none exists.  
 
