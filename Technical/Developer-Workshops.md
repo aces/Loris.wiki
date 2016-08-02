@@ -1,7 +1,6 @@
 # Loris Developer Workshops
 
-The Loris Developer Workshops are a series of workshops for Loris developers that
-are being organized over the coming months to explain the technical details of
+The Loris Developer Workshops are a series of workshops for Loris developers to explain the technical details of
 Loris to anyone interested.
 
 They will be recorded and archived here for future reference.
