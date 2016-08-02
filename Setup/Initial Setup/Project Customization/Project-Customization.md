@@ -44,6 +44,8 @@ Additional configuration settings are also found in the file _project/config.xml
       UPDATE Config SET Value='$yourHostName' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='host');
    ```
 
+Note the 'host' value should not terminate in a slash.  E.g. "http://localhost" not "http://localhost/"
+
 _Note: if your CSS fails to load, verify the paths of the resources which were not found by inspecting their DOM element. If the path looks like this http://$ip/$ip/resource.png, set your url to the empty string ''._
 
 ### 2. Create front-end Users
