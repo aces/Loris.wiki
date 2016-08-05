@@ -11,14 +11,14 @@
 **Example**
 
 In PHP, you can get $baseURL as such: 
-```
+```php
 $factory = NDB_Factory::singleton();
 $baseURL = $factory->settings()->getBaseURL();
 ... = $baseURL . "/$ModuleName$/...";
 ```
 
-In Javascript, a global `loris` variable has a baseUrl property which you can use as such:
-```
+In Javascript, a global `loris` object has a `BaseUrl` property which you can use as such:
+```js
 ... = loris.BaseURL + "/$ModuleName$/";
 ```
 
