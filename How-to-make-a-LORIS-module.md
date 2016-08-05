@@ -62,13 +62,13 @@ The most basic version of a module will require a single `php` file to retrieve 
 
 Once you created the modules as described above, go to `$LORIS$/$ModuleName$` to see your newly created page
 
-For more info see: [[How Loris URLs work]]
+>*For more information, see* [[How Loris URLs work]]
 
 ## 4) Test your module
 
 To test your module, you need to write unit and integration tests, include a Test Plan and provide sample test data.
 
->**For more information**, see [[LORIS Module Testing]]
+>*For more information, see* [[LORIS Module Testing]]
 
 ---
 
