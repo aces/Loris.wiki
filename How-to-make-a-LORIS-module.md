@@ -64,6 +64,12 @@ Once you created the modules as described above, go to `$LORIS$/$ModuleName$` to
 
 For more info see: [[How Loris URLs work]]
 
+## 4) Test your module
+
+To test your module, you need to write unit and integration tests, include a Test Plan and provide sample test data.
+
+>**For more information**, see [[LORIS Module Testing]]
+
 ---
 
 >We welcome your **pull requests** for new modules, please contribute! 💯 
