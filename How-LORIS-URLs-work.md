@@ -1,3 +1,7 @@
+> **Note:** If you are looking for information about **LORIS module creation**, please see [[How to make a LORIS module]]❗
+
+---
+
 **Things to know about LORIS URLs**
 
 1. All URLs must end with a backslash ```/``` 
