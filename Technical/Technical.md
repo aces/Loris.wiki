@@ -3,6 +3,9 @@
 _Under construction_
 
 Documentation includes: 
+* [[How to make a LORIS module]]
+* [[How LORIS URLs work]]
+* [[LORIS module testing]]
 * Notes on [[Code Customization]]
 * [Schema UML diagram](https://github.com/aces/Loris/wiki/LORIS-database-schema)
 * [Schema file (MySQL)](https://raw.githubusercontent.com/aces/Loris/master/SQL/0000-00-00-schema.sql) - Note this is the latest Development branch version.  For release-specific schema, please see the SQL/0000-00-00-schema.sql file in a given release codebase. 
