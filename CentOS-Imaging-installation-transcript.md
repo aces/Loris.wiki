@@ -19,12 +19,12 @@ d) [lorisadmin@PROJ mri]$ yum list installed 'perl*'
 [lorisadmin@PROJ ~]$ mkdir /data/PROJ/bin
 [lorisadmin@PROJ ~]$ mkdir /data/PROJ/bin/mri
 [lorisadmin@PROJ ~]$ mkdir /data/PROJ/data
-[lorisadmin@PROJ ~]$ mkdir /data/PROJ/tarchive
-[lorisadmin@PROJ ~]$ mkdir /data/PROJ/trashbin
-[lorisadmin@PROJ ~]$ mkdir /data/PROJ/assembly
-[lorisadmin@PROJ ~]$ mkdir /data/PROJ/jiv
-[lorisadmin@PROJ ~]$ mkdir /data/PROJ/pic
-[lorisadmin@PROJ ~]$ mkdir /data/PROJ/logs
+[lorisadmin@PROJ ~]$ mkdir /data/PROJ/data/tarchive
+[lorisadmin@PROJ ~]$ mkdir /data/PROJ/data/trashbin
+[lorisadmin@PROJ ~]$ mkdir /data/PROJ/data/assembly
+[lorisadmin@PROJ ~]$ mkdir /data/PROJ/data/jiv
+[lorisadmin@PROJ ~]$ mkdir /data/PROJ/data/pic
+[lorisadmin@PROJ ~]$ mkdir /data/PROJ/data/logs
 
 [lorisadmin@PROJ mri]$ sudo mkdir /data/PROJ/data/batch_output
 [lorisadmin@PROJ mri]$ sudo mkdir /data/PROJ/bin/mri/dicom-archive/.loris_mri
