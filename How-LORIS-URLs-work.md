@@ -1,6 +1,9 @@
-> **Note:** If you are looking for information about **LORIS module creation**, please see [[How to make a LORIS module]]❗
+**[[HOME|Home]]** > **[[TECHNICAL|Technical]]** > **[[How LORIS URLs work]]**
 
 ---
+
+> **Note:** If you are looking for information about **LORIS module creation**, please see [[How to make a LORIS module]]❗
+
 
 **Things to know about LORIS URLs**
 
