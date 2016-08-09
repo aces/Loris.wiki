@@ -28,7 +28,7 @@ After creating your module, push the branch to your fork of `Loris` and create a
 
 *The following tutorial outlines a set of steps to follow in order to create a new Loris module.*
 
->**Note:** this wiki is under construction
+*Note: This wiki is under construction*
 
 
 ### 2) Create directory structure
