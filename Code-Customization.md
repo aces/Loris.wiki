@@ -1,3 +1,7 @@
+See also:
+* [[How to make a new module]]
+* [[Working with React]]
+
 ## The project/ directory
 
 The project/ directory is created by the install script, which installs a config.xml file there as well as an empty substructure of directories to house project-specific code such as instruments.  The project directory and all contents should be committed to a separate private repo (excepting any data).
@@ -16,6 +20,10 @@ Code stored under project/modules/ and project/libraries/ and project/templates/
 
 ## Module override
 
-For projects wishing to customize modules, the recommended best practice is to copy _all_ module code from $lorisroot/modules/_$targetmodule_/* to a new project/modules/ subdirectory (project/modules/_$targetmodule_/* ) and modify code there.  
+For projects wishing to customize existing modules, the recommended best practice is to copy _all_ module code from $lorisroot/modules/_$targetmodule_/* to a new project/modules/ subdirectory (project/modules/_$targetmodule_/* ) and modify code there.  
 This will use the project/ override functionality of Loris.  These changes should be added and committed to your project-specific private repo. 
 
+----
+See also:
+* [[How to make a new module]]
+* [[Working with React]]
