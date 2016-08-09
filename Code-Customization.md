@@ -1,5 +1,5 @@
 See also:
-* [[How to make a new module]]
+* [[How to make a LORIS module]]
 * [[Working with React]]
 
 ## The project/ directory
@@ -25,5 +25,5 @@ This will use the project/ override functionality of Loris.  These changes shoul
 
 ----
 See also:
-* [[How to make a new module]]
+* [[How to make a LORIS module]]
 * [[Working with React]]
