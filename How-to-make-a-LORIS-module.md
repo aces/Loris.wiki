@@ -1,8 +1,22 @@
+**[[HOME|Home]]** > **[[TECHNICAL|Technical]]** > **[[How to make a LORIS module]]**
+
+---
+
+1. [Overview](#1-overview)
+2. [Create directory structure](#2-create-directory-structure)
+3. [Add required files](#3-add-required-files)
+4. [Access module in Loris](#4-access-module-in-loris)
+5. [Add module Permissions](#5-add-module-permissions)
+6. [Add to LorisMenu](#6-add-to-lorismenu)
+7. [Add Configuration settings](#7-add-configuration-settings)
+8. [Test your module](#8-test-your-module)
+
+
 > **Note:** If you are looking for information about how to **adapt** or **override a module**, please see [[Code Customization]]❗
 
 ---
 
-## 📝  Overview
+### 1) Overview 📝
 
 A Loris module consists of a group of pages that perform a specific function or assist with a specific task. In Loris, all active modules are shown as submenu items in the main menu on top of the page. Examples of modules include ```Document Repository```, ```Candidate List (Access Profiles)```, ```Imaging Browser``` ...
 
@@ -14,7 +28,10 @@ After creating your module, push the branch to your fork of `Loris` and create a
 
 *The following tutorial outlines a set of steps to follow in order to create a new Loris module.*
 
-## 1) Create directory structure
+>**Note:** this wiki is under construction
+
+
+### 2) Create directory structure
 
 1. Create a new folder corresponding to your module name under ```$LORIS$/modules/```
   - **Important**: the name you choose for the module will be used as a descriptive URL to access the module, so it is important to have a short and descriptive name (i.e media)
@@ -41,7 +58,7 @@ After creating your module, push the branch to your fork of `Loris` and create a
 │
 ```
 
-## 2) Add required files
+### 3) Add required files
 
 The most basic version of a module will require a single `php` file to retrieve information from database and a single `.tpl` file to render the page.
 
@@ -58,13 +75,25 @@ The most basic version of a module will require a single `php` file to retrieve 
 
 >For an example of this implementation module, see [Media](https://github.com/aces/Loris/tree/16.1-dev/modules/media)
 
-## 3) Access module in Loris
+### 4) Access module in Loris
 
 Once you created the modules as described above, go to `$LORIS$/$ModuleName$` to see your newly created page
 
 >*For more information, see* [[How Loris URLs work]]
 
-## 4) Test your module
+### 5) Add module Permissions
+
+*Under construction*
+
+### 6) Add to LorisMenu
+
+*Under construction*
+
+### 7) Add Configuration settings
+
+*Under construction*
+
+### 8) Test your module
 
 To test your module, you need to write unit and integration tests, include a Test Plan and provide sample test data.
 
