@@ -27,7 +27,7 @@ Please also see the [LORIS website](http://www.loris.ca) for more information.
 * Built-in removal of identification information for imaging and behavioural data
 
 Requirements : 
-LORIS will require installation of the following software -- please see either the [LORIS README from the latest release](https://github.com/aces/Loris/tree/master) or [Development branch README](https://github.com/aces/Loris) for important information on specific versions required for dependencies
+LORIS will require installation of the following software -- please see either the [LORIS README from the latest release](https://github.com/aces/Loris/tree/master) or the [Development branch README](https://github.com/aces/Loris) for important information on specific versions required for dependencies
 * LINUX
 * Apache2
 * MySQL < 5.7 
