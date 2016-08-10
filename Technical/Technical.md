@@ -2,15 +2,16 @@
 
 _Under construction_
 
+* [How to contribute](https://github.com/aces/Loris/wiki/Development)
+
 Documentation includes: 
+* Notes on [[Code Customization]]
 * [[How to make a LORIS module]]
 * [[How LORIS URLs work]]
 * [[LORIS module testing]]
-* Notes on [[Code Customization]]
 * [Schema UML diagram](https://github.com/aces/Loris/wiki/LORIS-database-schema)
-* [Schema file (MySQL)](https://raw.githubusercontent.com/aces/Loris/master/SQL/0000-00-00-schema.sql) - Note this is the latest Development branch version.  For release-specific schema, please see the SQL/0000-00-00-schema.sql file in a given release codebase. 
-* Some [Developer Workshops](https://github.com/aces/Loris/wiki/Developer-Workshops)
-* [How to contribute](https://github.com/aces/Loris/wiki/Development)
+* Schema files (MySQL): From the [Latest Release](https://github.com/aces/Loris/tree/master/SQL) or see [SQL/* on current Development branch](https://github.com/aces/Loris) 
+* Some [Developer Workshops](https://github.com/aces/Loris/wiki/Developer-Workshops) given in 2015
 
 Please also see the [LORIS website](http://www.loris.ca) for more information.
 
@@ -25,9 +26,9 @@ Please also see the [LORIS website](http://www.loris.ca) for more information.
 * Data pipelines automate the conversion of neuroimaging file formats
 * Built-in removal of identification information for imaging and behavioural data
 
-Requirements : see [LORIS README](https://github.com/aces/Loris)
-LORIS will require installation of the following software:
-* LINUX (Optimized for Ubuntu 14.04)
+Requirements : 
+LORIS will require installation of the following software -- please see either the [LORIS README from the latest release](https://github.com/aces/Loris/tree/master) or [Development branch README](https://github.com/aces/Loris) for important information on specific versions required for dependencies
+* LINUX
 * Apache2
 * MySQL < 5.7 
 * PHP (See Readme for version information)
