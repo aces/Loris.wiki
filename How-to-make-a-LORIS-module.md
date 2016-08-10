@@ -10,6 +10,7 @@
 6. [Add to LorisMenu](#6-add-to-lorismenu)
 7. [Add Configuration settings](#7-add-configuration-settings)
 8. [Test your module](#8-test-your-module)
+9. [Add Documentation](#9-add-documentation)
 
 
 > **Note:** If you are looking for information about how to **adapt** or **override a module**, please see [[Code Customization]]❗
@@ -98,6 +99,14 @@ Once you created the modules as described above, go to `$LORIS$/$ModuleName$` to
 To test your module, you need to write unit and integration tests, include a Test Plan and provide sample test data.
 
 >*For more information, see* [[LORIS Module Testing]]
+
+### 9) Add Documentation
+
+*Under construction*
+* User-facing Help text 
+For contributors: 
+* Readme within information on how to set up / configure / populate the module.  If any scripts have been included under tools/ to push data to the DQT, mention them here
+* Add a page for your module in this Wiki
 
 ---
 
