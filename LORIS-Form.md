@@ -1,8 +1,10 @@
-*under construction* 
+---
+
+_**under construction**_
 
 ---
 
-As of LORIS *17.0* (future release late 2016), Loris Form will replace [[HTML QuickForm|https://pear.php.net/package/HTML_QuickForm]] 
+As of LORIS **17.0** (future release late 2016), Loris Form will replace [[HTML QuickForm|https://pear.php.net/package/HTML_QuickForm]] 
 
 Loris form permits only specific element types:  
 * dropdown select
