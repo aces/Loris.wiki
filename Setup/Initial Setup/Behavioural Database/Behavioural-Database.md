@@ -2,6 +2,7 @@
 
 ***
 
+[Introduction]
 1. [Instrument Builder](#1-instrument-builder)
 2. [Scoring algorithms](#2-scoring-algorithms)
 3. [Populate test_names and test_subgroups tables](#3-populate-test_names-and-test_subgroups_tables)
@@ -19,6 +20,8 @@ This page covers how to create and install instrument forms in LORIS to capture 
 
 ***
 
+### Introduction
+
 The Behavioural Database is the part of LORIS that implements the battery of tests and questionnaires which are administered and used to collect data on participants in a given study.  
 
 These behavioural, psychological, and clinical tests are known as **instruments** or instrument forms.  
@@ -29,7 +32,7 @@ Instrument forms fall into three categories: basic forms, forms with scoring alg
 
 For complex forms requiring rules and logical dependencies between fields, please follow the [[Instrument Coding Guide|Instrument Coding Guide]].
 
-If you are attempting to install an instrument already coded in PHP, please see the [[Instrument Coding Guide|Instrument-Coding-Guide#generate-the-mysql-table]].  Examples include the MRI Parameter Form and Radiological Review.
+If you are attempting to install an instrument already coded in PHP, please see the [[Instrument Coding Guide|Instrument-Coding-Guide#generate-the-mysql-table]].  [Example instruments](https://github.com/aces/Loris/tree/master/docs/instruments) are provided in the Loris codebase, such as the MRI Parameter Form and Radiological Review.
 
 ### 1) Instrument Builder
 
