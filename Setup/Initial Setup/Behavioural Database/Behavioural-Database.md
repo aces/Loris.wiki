@@ -1,8 +1,9 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[BEHAVIOURAL DATABASE|Behavioural Database]]**
 
+_INSTRUMENTS: how to create and install them_
+
 ***
 
-[Introduction]
 1. [Instrument Builder](#1-instrument-builder)
 2. [Scoring algorithms](#2-scoring-algorithms)
 3. [Populate test_names and test_subgroups tables](#3-populate-test_names-and-test_subgroups_tables)
