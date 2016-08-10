@@ -69,12 +69,18 @@ The most basic version of a module will require a single `php` file to retrieve 
 1. `NDB_Menu_Filter_$ModuleName$.class.inc` - usually a main page on a module
 2. `menu_$ModuleName$.tpl` - a template associated with `NDB_Menu_Filter_$ModuleName$`
 
+>For an example of this implementation module, see [Media](https://github.com/aces/Loris/tree/16.1-dev/modules/media)
+
 **Option 2**: Page with a regular form (or a placeholder page)
 
 1. `NDB_Form_$ModuleName$.class.inc` - renders a extends `NDB_Form`
 2. `form_$ModuleName$` - a template associated with `NDB_Form_$ModuleName$`
 
->For an example of this implementation module, see [Media](https://github.com/aces/Loris/tree/16.1-dev/modules/media)
+>**Important:** If `NDB_Form_$ModuleName$.class.inc` is used as the entry point for the module, it must contain a function named $ModuleName$ corresponding to the requested URL.
+>
+>*Example*: Going to `$LORIS$/dashboard/` looks in `dashboard` module, finds `NDB_Form_dashboard.class.inc` class and executes `dashboard()` function.
+
+>For an example of this implementation module, see [Dashboard](https://github.com/aces/Loris/tree/16.1-dev/modules/dashboard)
 
 ### 4) Access module in Loris
 
