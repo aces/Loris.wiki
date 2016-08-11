@@ -4,7 +4,12 @@ See also:
 
 ## The project/ directory
 
-The project/ directory is created by the install script, which installs a config.xml file there as well as an empty substructure of directories to house project-specific code such as instruments.  The project directory and all contents should be committed to a separate private repo (excepting any data).
+The project/ directory is designed to house project-specific code such as instruments, and some project-specific data. This folder and its subdirectories are created by the install script, which also installs the _config.xml_ file there.
+
+## Backing up project/
+
+* Important: Commit your project/ directory and its contents to a separate private repo - e.g. on GitHub
+* Equally Important: Exclude all data and the _config.xml_ file (which contains a database credential) stored under project/ from commits/backups to your online repo (such as on GitHub).  Back up this data and the config file elsewhere on another server, using a cronjob. 
 
 ## Tracking changes
 
