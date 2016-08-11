@@ -90,7 +90,9 @@ In MySQL, source the *.sql (or *.super_sql) file that was generated above:
    > source ../project/tables_sql/$TESTNAME.sql
    ```
 
-NOTE: Instrument files (*.linst, *sql) should be committed to a project-specific git repository.
+If you get an error message "CREATE command denied", you have logged into MySQL as a user (e.g. _lorisuser_) with an insufficient privileges to administer this database. Switch to your admin-level credential (see #8 [Install Script Inputs](Install-Script#running-the-install-script)). 
+
+NOTE: Instrument files (*.linst, *sql) should be committed to a [project-specific git repository](Code-Customization#the-project-directory).
 
    iii. Updating or modifying Instruments - Caveat
 
@@ -256,7 +258,5 @@ i. Create a separate MySQL user account with CREATE_TABLE as well as Select,Inse
    ```
 
 ii.  Ensure that both project/instruments/ and project/tables_sql/ directories are writable by Apache
-
-iii.  If your database name is not 'loris', replace 3 instances where the _dbname_ variable is hardcoded as 'loris' in the [[module's php code|https://raw.githubusercontent.com/aces/Loris/master/modules/instrument_manager/php/NDB_Menu_Filter_instrument_manager.class.inc]]
 
 **[[NEXT: (4) Imaging Database|Imaging-Database]]**
