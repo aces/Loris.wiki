@@ -1,4 +1,4 @@
-# aka INSTRUMENTS: How to create and install them
+## aka INSTRUMENTS: How to create and install them
 
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[BEHAVIOURAL DATABASE|Behavioural Database]]**
 
