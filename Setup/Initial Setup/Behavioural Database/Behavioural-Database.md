@@ -21,7 +21,7 @@ This page covers how to create and install instrument forms in LORIS to capture 
 
 ***
 
-### Introduction
+### Introduction to Instruments
 
 The Behavioural Database is the part of LORIS that implements the battery of tests and questionnaires which are administered and used to collect data on participants in a given study.  
 
