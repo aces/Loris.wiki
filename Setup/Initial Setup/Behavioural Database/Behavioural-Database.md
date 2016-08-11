@@ -1,6 +1,6 @@
-**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[BEHAVIOURAL DATABASE|Behavioural Database]]**
+# aka INSTRUMENTS: How to create and install them
 
-_INSTRUMENTS: how to create and install them_
+**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[BEHAVIOURAL DATABASE|Behavioural Database]]**
 
 ***
 
