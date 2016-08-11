@@ -7,7 +7,7 @@ See also:
 The project/ directory is designed to house project-specific code and some data such as documents.  This includes instrument forms , instrument table schemas, and any customizations to other pages or modules in the Loris codebase.  
 The project/ folder and its subdirectories are created by the install script, which also installs the _config.xml_ file there.
 
-Instrument forms (_.linst_ or php) should be stored under project/instruments/ and their table schemas (.sql) should be stored under project/tables_sql/ 
+[Instrument forms](https://github.com/aces/Loris/wiki/Behavioural-Database) (_.linst_ or php) should be stored under project/instruments/ and their table schemas (.sql) should be stored under project/tables_sql/ 
 
 ## Backing up project/
 
@@ -25,7 +25,7 @@ Code stored under project/modules/ and project/libraries/ and project/templates/
 
 ## Module override
 
-For projects wishing to customize existing modules, the recommended best practice is to copy _all_ module code from $lorisroot/modules/_$targetmodule_/* to a new project/modules/ subdirectory (project/modules/_$targetmodule_/* ) and modify code there.  
+For projects wishing to customize existing modules, the recommended best practice is to copy _all_ module code from $lorisroot/modules/_module_name_/* to a new project/modules/ subdirectory (project/modules/_module_name_/* ) and modify code there.  
 This will use the project/ override functionality of Loris.  These changes should be added and committed to your project-specific private repo. 
 
 ----
