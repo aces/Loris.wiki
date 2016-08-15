@@ -6,13 +6,13 @@ _**under construction**_
 
 As of LORIS **17.0** (future release late 2016), Loris Form will replace [[HTML QuickForm|https://pear.php.net/package/HTML_QuickForm]] 
 
-Loris form permits only specific element types (_to be confirmed_):  
+Loris Form permits only specific element types (_to be confirmed_):  
 * dropdown select
 * text
 * numerical
 * date
 * label
-* score columns (static)
+* score columns (static for calculated values, not for data entry)
 * multiselect 
 
 ### Note on Radio buttons and Checkboxes
