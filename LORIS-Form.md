@@ -8,12 +8,13 @@ As of LORIS **17.0** (future release late 2016), Loris Form will replace [[HTML 
 
 Loris Form permits only specific element types (_to be confirmed_):  
 * dropdown select
-* text
+* multiselect 
+* textbox (brief text answers)
+* text area
 * numerical
 * date
 * label
 * score columns (static for calculated values, not for data entry)
-* multiselect 
 
 ### Note on Radio buttons and Checkboxes
 Radio buttons and checkboxes are not allowed by Loris Form for a very important reason: distinguishing No from Not Answered in data entry responses is critical for statistical validity of clinical data.
