@@ -2,7 +2,7 @@
 ***
 
 > _**New:** Search this wiki!_
-> Search a keyword (e.g., _data dictionary_) at the top of the page, then click *Wikis* in the left sidebar to see the results.
+> Search a keyword (e.g. '_data dictionary_') at the top of the page, then click *Wikis* in the left sidebar to see the results.
 
 ***
 
