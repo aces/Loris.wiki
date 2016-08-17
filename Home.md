@@ -2,8 +2,7 @@
 ***
 
 > _**New:** Search this wiki!_
-> Type your keyword in the search box at the top any page e.g. _data dictionary_ <br>
-> Click on "Wikis" to see results found in the Loris wiki.
+> Search a keyword (e.g., _data dictionary_) at the top of the page, then click *Wikis* in the left sidebar to see the results.
 
 ***
 
