@@ -1,6 +1,9 @@
+
 ***
 
-Search the LORIS wiki! Type your search term in the search box at the top any page, e.g. _data_dictionary_
+> _**New:** Search this wiki!_
+> Type your keyword in the search box at the top any page e.g. _data dictionary_ <br>
+> Click on "Wiki" to see results found in the Loris wiki.
 
 ***
 
