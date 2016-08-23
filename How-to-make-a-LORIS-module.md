@@ -92,9 +92,17 @@ Once you created the modules as described above, go to `$LORIS$/$ModuleName$` to
 
 *Under construction*
 
+* View and Edit are our current conventions, for a starting point.  e.g. candidate_parameter_view and candidate_parameter_edit
+* Add to default MysQL schema as well as your MySQL patch for existing projects
+* also see LorisMenuPermissions.  
+
 ### 6) Add to LorisMenu
 
 *Under construction*
+
+LorisMenu and LorisMenuPermissions tables - add to default schema as well as your patch for existing projects.  
+* LorisMenuPermissions should match the hasAccess() function in your module
+
 
 ### 7) Add Configuration settings
 
@@ -117,4 +125,3 @@ For contributors:
 ---
 
 >We welcome your **pull requests** for new modules, please contribute! 💯 
-
