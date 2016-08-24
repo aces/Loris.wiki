@@ -27,11 +27,13 @@ The Behavioural Database is the part of LORIS that implements the battery of tes
 
 These behavioural, psychological, and clinical tests are known as **instruments** or instrument forms.  
 
-The **battery** is a list of which instruments are to be administered on each cohort of participants, and typically varies per timepoint and per study site.  For example, the battery of instruments administered at a participant's first visit (e.g. timepoint V01) may depend on which cohort and study site they belong to.  A participant may be tested on a certain set of instruments if they are in cohort A and from site X, but would be tested on different instruments if they are registered in cohort B at site Y. 
-
 Instrument forms fall into three categories: basic forms, forms with scoring algorithms, and uploaded data.
 
-For complex forms requiring rules and logical dependencies between fields, please follow the [[Instrument Coding Guide|Instrument Coding Guide]].
+The **battery** is a list of which instruments are to be administered on each cohort of participants, and typically varies per timepoint and per study site.  For example, the battery of instruments administered at a participant's first visit (e.g. timepoint V01) may depend on which cohort and study site they belong to.  A participant may be tested on a certain set of instruments if they are in cohort A and from site X, but would be tested on different instruments if they are registered in cohort B at site Y. 
+
+Instruments commonly rate the severity of the symptoms they test through scoring functions. 
+
+Simple forms can be created using the Instrument Builder module. For complex forms requiring rules and logical dependencies between fields, please follow the [[Instrument Coding Guide|Instrument Coding Guide]].
 
 If you are attempting to install an instrument already coded in PHP, please see the [[Instrument Coding Guide|Instrument-Coding-Guide#generate-the-mysql-table]].  [Example instruments](https://github.com/aces/Loris/tree/master/docs/instruments) are provided in the Loris codebase, such as the MRI Parameter Form and Radiological Review.
 
