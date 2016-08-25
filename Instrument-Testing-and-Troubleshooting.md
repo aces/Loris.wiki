@@ -7,6 +7,7 @@ Preparing an instrument for merging includes:
 
 ##Testing
 To test an instrument:
+
 1. Register a DCC candidate
 2. Create a timepoint
 3. Start its visit stage (date must be within test_battery-defined age range)
