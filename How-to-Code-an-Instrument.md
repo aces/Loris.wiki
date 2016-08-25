@@ -50,3 +50,5 @@ class NDB_BVL_Instrument_$TABLE_NAME$ extends NDB_BVL_Instrument
    10. For question dependencies, use [XIN Rules](https://github.com/aces/Loris/wiki/XIN-Rules).
 
    11. For scoring functionality, [implement scoring](https://github.com/aces/Loris/wiki/Instrument-Scoring) through a separate script or a function within the instrument class.
+
+**[[NEXT: (3) Instrument Insertion|Instrument-Insertion]]**
