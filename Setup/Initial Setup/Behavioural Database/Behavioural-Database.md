@@ -17,7 +17,7 @@
 
 ***
 
-> This page covers how to create and install simple linst instrument forms in LORIS to capture data from behavioural/clinical/psychometric measures, tests or questionnaires.
+> This page covers how to create and install simple linst instrument forms in LORIS.
 > For PHP forms, please refer to the [[Developer's Instrument Guide]].
 
 ***
