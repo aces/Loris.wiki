@@ -16,6 +16,17 @@ class NDB_BVL_Instrument_$TABLE_NAME$ extends NDB_BVL_Instrument
    Copy and rename the file into your project/instruments/ directory, and ensure it is apache-readable.  
    Edit the contents of the file to replace all template placeholders such `TEST_NAME`, `<TEST_NAME>`, `<INSTRUMENT TITLE>` and `<FIRST QUESTION OF EACH PAGE>`.  Note that `TEST_NAME` within the file must match the `TEST_NAME` in the file name. 
 
+  1. Make a copy of the  template instrument (from docs/instruments/ directory). 
+  1. Rename it to  “NDB_BVL_$TABLE_NAME$.class.inc”
+  1. Find-replace the template’s instrument name (e.g. TEST_NAME, ABC, etc.) with the proper instrument name in the form of “VisitLabel_TestName”. eg. Clinical_Biosample_Collection.
+  1. Add pages ( if necessary )
+  1. Usually the number of pages corresponds to the number pages in the pdf. 
+  1. Create a new function for every page i.e. function _page2(), function _page3()...
+  1. Add questions to each page using $this->addType() wrappers or use $this->createType() wrappers (in case of table/groups) 
+  1. Run PHPCS on the instrument, and use PHPCBF to fix them. How? → link 
+
+
+
    An example of an uploader instrument (*.linst file) can also be found in the docs/instruments directory.
 
    1. For a single-page instrument, include all questions in main() and delete functions _page[1-9]{}. If the instrument has multiple pages, add QuickForm elements inside functions _page[1-9].
