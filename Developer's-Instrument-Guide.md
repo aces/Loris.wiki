@@ -23,7 +23,7 @@
 2. Create a new git branch based off the up-to-date branch for your [project-specific repo](https://github.com/aces/Loris/wiki/Code-Customization#the-project-directory).
 3. [Create an instrument](https://github.com/aces/Loris/wiki/How-to-Code-an-Instrument) in the project/instruments/ directory.
 4. [Insert the Instrument](https://github.com/aces/Loris/wiki/Instrument-Insertion).
-5. [Front end testing](https://github.com/aces/Loris/wiki/instrument-Testing-and-Troubleshooting)
+5. [Front-end testing](https://github.com/aces/Loris/wiki/instrument-Testing-and-Troubleshooting).
 6. Push branch and create pull request to your [project-specific repo](https://github.com/aces/Loris/wiki/Code-Customization#the-project-directory). Assign relevant tags and tester.
 7. Update any management documents and/or add a category to your bug tracker utility.
 
