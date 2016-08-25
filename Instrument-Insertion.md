@@ -74,9 +74,9 @@ source /var/www/loris/project/tables_sql/$TABLE_NAME$.sql;
 ```
 ## Clean Flag Table
 
-```php
-// Clean up table associated records in the flag table from the MySQL console
-//Repopulate the flag table afterwards
+```SQL
+-- Clean up table associated records in the flag table from the MySQL console
+-- Repopulate the flag table afterwards using a script (see below)
 
 DELETE FROM flag WHERE Test_name="$TABLE_NAME$";
 ```
