@@ -1,6 +1,6 @@
-> NOTE:
+**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[DEVELOPER'S INSTRUMENT GUIDE|Developer's Instrument Guide]]** > **[[INSTRUMENT INSERTION|Instrument Insertion]]**
 
-> $TABLE_NAME$: table name as appears in DB (e.g General_Health_Physical_Activity)
+> NOTE: $TABLE_NAME$: table name as appears in DB (e.g General_Health_Physical_Activity)
 
 > $TABLE_FULL_NAME$: readable version of table name to display on the site (e.g Physical Activity) 
 
