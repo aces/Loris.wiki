@@ -88,6 +88,6 @@ If you are modifying your test battery or an instrument form, you may wish to po
 
 Depending on the use case, either of these scripts will add the instrument to any relevant timepoints according to the contents of the test_battery table.
 
-## Populate Examiners table
+## [Populate Examiners Table](#populate-examiners)
 Populate examiners table with all personnel likely to administer any questionnaires/tests for each study site. This is a pre-requisite to beginning instrument data entry, as data forms will not save without selecting an examiner.
 
