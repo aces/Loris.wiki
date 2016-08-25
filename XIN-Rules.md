@@ -1,6 +1,6 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[DEVELOPER'S INSTRUMENT GUIDE|Developer's Instrument Guide]]** > **[[HOW TO CODE AN INSTRUMENT|How to Code an Instrument]]**  > **[[XIN RULES|XIN Rules]]**
 
-##What are XIN Rules?
+#What are XIN Rules?
 XIN Rules validate your input and prevent you from moving forward if you forget to fill in a required field.
 > i.e. If  A1 is selected in question A and if A2 is selected in question B, then give examiner a break and skip question 3 and 4.
 
