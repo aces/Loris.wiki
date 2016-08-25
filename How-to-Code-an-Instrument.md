@@ -11,7 +11,7 @@
   * Use `addDateElement` wrapper for dates. Modify dateTimeFields array to include all date elements for proper conversion to database date/timestamp format.
   * Any date elements used should be added to the dateTimeFields array (so that they will be converted between HTML_Quickform and MySQL formats automagically).
   * Any multiple select elements should be added to the _selectMultipleElements array.  This way they will be transferred between the database and the QuickForm smoothly.
-1. For question dependencies, use [XIN Rules](https://github.com/aces/Loris/wiki/XIN-Rules).
+  * For question **dependencies**, use [XIN Rules](https://github.com/aces/Loris/wiki/XIN-Rules).
 1. To ensure instrument completeness for all pages, modify `_requiredElements()` array to include 'Examiner' field and first question of each page, e.g. `$this->_requiredElements=array('Examiner', 'q1', 'q19', 'q37', 'q55'));` Array items must be entered to mark instrument as 'Complete'
 7. It may be desirable to exclude certain instrument columns from the Conflict Resolver module, such as Comment fields. These fields should be added to the instrument class array `_doubleDataEntryDiffIgnoreColumns` within the instrument php file.  By default, the base class already excludes the following fields: `CommentID`, `UserID`, `Testdate`, `Window_Difference`, `Candidate_Age`, `Data_entry_completion_status`
 8. For scoring functionality, [implement scoring](https://github.com/aces/Loris/wiki/Instrument-Scoring) through a separate script or a function within the instrument class.
