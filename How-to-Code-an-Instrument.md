@@ -1,3 +1,5 @@
+**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[DEVELOPER'S INSTRUMENT GUIDE|Developer's Instrument Guide]]** > **[[CODE AN INSTRUMENT|Code an Instrument]]**
+
 As an example: follow along with `NDB_BVL_Instrument_TEMPLATE.class.inc` or `NDB_BVL_Instrument_mri_parameter_form.class.inc` from docs/instruments/ directory. 
 
 ```php
