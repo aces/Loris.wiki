@@ -35,6 +35,8 @@ There are two functions for creating an element:  “createElement” and “add
             false
         );
         unset($group);
+
+        // data entry fields
         for ($i = 1; $i < 4; $i++) {
             $group[] =& $this->createText(
                 "concussion_" . $i . "_description",
