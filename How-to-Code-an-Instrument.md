@@ -35,3 +35,5 @@ class NDB_BVL_Instrument_$TABLE_NAME$ extends NDB_BVL_Instrument
    8. Any date elements used should be added to the dateTimeFields array (so that they will be converted between HTML_Quickform and MySQL formats automagically).
    
    9. Any multiple select elements should be added to the _selectMultipleElements array.  This way they will be transferred between the database and the QuickForm smoothly.
+
+   10. For question dependencies, use [XIN Rules](https://github.com/aces/Loris/wiki/XIN-Rules).
