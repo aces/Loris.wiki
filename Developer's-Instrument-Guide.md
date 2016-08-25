@@ -16,12 +16,8 @@
   1. How will all your fields map to the element types allowed by Loris form (beta!) (also see here for a list of allowed elements) 
   1. Does your instrument require certification? Are there certified examiners?  Can/should users be certified as examiners for this instrument using the [[Training module]]?
 2. Create a new git branch based off the up-to-date branch for your [project-specific repo](https://github.com/aces/Loris/wiki/Code-Customization#the-project-directory).
-3. [Create an instrument](https://github.com/aces/Loris/wiki/How-to-Code-an-Instrument) in the project/instruments/ directory
-4. [Insert the Instrument](https://github.com/aces/Loris/wiki/Instrument-Insertion)
-  1. Add database records for your new instrument
-  1. Create and source the instrument sql file into your database. 
+3. [Create an instrument](https://github.com/aces/Loris/wiki/How-to-Code-an-Instrument) in the project/instruments/ directory.
+4. [Insert the Instrument](https://github.com/aces/Loris/wiki/Instrument-Insertion).
 5. [Front end testing](https://github.com/aces/Loris/wiki/instrument-Testing-and-Troubleshooting)
-  1. Populate a record for a dummy candidate using assign_missing_instruments
-  1. Test in your virtual machine to see if it works.
-6. Push branch and create pull request to your project-specific repo, how → link. Assign relevant tags and tester.
+6. Push branch and create pull request to your [project-specific repo](https://github.com/aces/Loris/wiki/Code-Customization#the-project-directory). Assign relevant tags and tester.
 7. Update any management documents, add a category to your bug tracker utility.
