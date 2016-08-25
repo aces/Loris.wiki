@@ -17,7 +17,8 @@
 
 ***
 
-This page covers how to create and install instrument forms in LORIS to capture data from behavioural/clinical/psychometric measures, tests or questionnaires. 
+> This page covers how to create and install simple linst instrument forms in LORIS to capture data from behavioural/clinical/psychometric measures, tests or questionnaires.
+> For PHP forms, please refer to the [[Developer's Instrument Guide]].
 
 ***
 
@@ -33,13 +34,9 @@ The **battery** is a list of which instruments are to be administered on each co
 
 Instruments commonly rate the severity of the symptoms they test through scoring functions. 
 
-Simple forms can be created using the Instrument Builder module. For complex forms requiring rules and logical dependencies between fields, please follow the [[Instrument Coding Guide|Instrument Coding Guide]].
-
-If you are attempting to install an instrument already coded in PHP, please see the [[Instrument Coding Guide|Instrument-Coding-Guide#generate-the-mysql-table]].  [Example instruments](https://github.com/aces/Loris/tree/master/docs/instruments) are provided in the Loris codebase, such as the MRI Parameter Form and Radiological Review.
-
 ### 1) Instrument Builder
 
-The Instrument Builder enables admin-level users to create simple Instrument forms through the LORIS front-end. This module is listed under the Tools menu. (For complex forms please follow the [[Instrument Coding Guide|Instrument Coding Guide]].)
+The Instrument Builder enables admin-level users to create simple Instrument forms through the LORIS front-end. This module is listed under the Tools menu. (For complex forms please follow the [[Developer's Instrument Guide]].)
 
 Please note the Instrument Builder works best with Chrome or Firefox.  (Safari and Explorer not recommended.)
 
