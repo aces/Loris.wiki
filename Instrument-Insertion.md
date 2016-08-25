@@ -16,8 +16,8 @@ INSERT INTO test_names (Test_name, Full_name, Sub_group) VALUES ('$TABLE_NAME$',
 
 ## Populate the test_subgroups table
 ```php
-/* 
-*Test subgroups are used to group or categorize instruments within a timepoint’s list of instruments.
+/**
+* Test subgroups are used to group or categorize instruments within a timepoint’s list of instruments.
 * If using the generate_tables_sql_and_testNames.php script, the default subgroup is set to 1
 * This must be updated manually. 
 */
@@ -25,7 +25,7 @@ INSERT INTO test_names (Test_name, Full_name, Sub_group) VALUES ('$TABLE_NAME$',
 
 ## Populate instrument_subtests
 ```php
-/*
+/**
 * Represents all pages associated with the instrument
 * One page instruments do not need records in this table
 * Each additional page requires one insertion
@@ -43,7 +43,6 @@ INSERT INTO instrument_subtests (Test_name, Subtest_name, Description, Order_num
 * Instruments in the battery automatically get populated when a visit is started
 *
 * This must be done manually, depending on the needs of the study
-* 
 */
 INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Stage, SubprojectID, Visit_label) VALUES ('$TABLE_NAME$', 0, 0, 'Visit', '2', '$VISIT_LABEL$'); 
 
