@@ -74,7 +74,7 @@ ls ../project/instruments/NDB_BVL_Instrument_$TEST_NAME$.class.inc | php generat
 DROP TABLE IF EXISTS $TABLE_NAME$;
 source /var/www/loris/project/tables_sql/$TABLE_NAME$.sql;
 ```
-## Clean Flag Table
+## [Clean Flag Table](clean-flag-table)
 
 ```SQL
 -- Clean up table associated records in the flag table from the MySQL console
