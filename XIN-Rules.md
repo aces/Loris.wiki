@@ -1,6 +1,6 @@
 XIN Rules validate your input and prevent you from moving forward if you forget to fill in a required field. (i.e. If  A1 is selected in question A and if A2 is selected in question B, then give examiner a break and skip question 3 and 4.)
 
-All elements are required if no rule is specified.
+All elements are required if no rule is specified, unless it is part of a group.
 ```php
 $this->XINRegisterRule(
     "field_name1",
@@ -9,7 +9,6 @@ $this->XINRegisterRule(
 );
 ```
 
-1. Field is always required (Always required by default, unless part of a group)
 ```php
 $this->XINRegisterRule(
     "field_name", // field name on which the rule is applied
@@ -27,7 +26,7 @@ $this->addNumericElement();  // Group name:{$fieldName}_group
 $this->addDateElement();  // Group name: {$fieldName}_dategroup
 ```
 
-2. Field is never required
+Field is never required
 ```php
 $this->XINRegisterRule(
     "field_name",
@@ -36,7 +35,7 @@ $this->XINRegisterRule(
     "group1" 
 );
 ```
-3. Field is required based on value of another field (check for equality)
+Field is required based on value of another field (check for equality)
 ```php
 $this->XINRegisterRule(
     "field_name1",
@@ -44,7 +43,7 @@ $this->XINRegisterRule(
     "Required." 
 );
 ```
-4. Field is required based on value of another field (check for equality with multiple valid values)
+Field is required based on value of another field (check for equality with multiple valid values)
 ```php
 $this->XINRegisterRule(
     "field_name1",
@@ -52,7 +51,7 @@ $this->XINRegisterRule(
     "Required." 
 );
 ```
-5. Multiple rules applied in AND fashion
+Multiple rules applied in AND fashion
 ```php
 $this->XINRegisterRule(
     "field_name3",
@@ -60,7 +59,7 @@ $this->XINRegisterRule(
     "Required." 
 );
 ```
-6. Multiple rules applied in OR fashion 
+Multiple rules applied in OR fashion 
 ```php
 $this->XINRegisterRule(
     "field_name3",
