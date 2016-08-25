@@ -2,6 +2,7 @@
 
 > As an example: follow along with `NDB_BVL_Instrument_TEMPLATE.class.inc` or `NDB_BVL_Instrument_mri_parameter_form.class.inc` from docs/instruments/ directory. 
 
+# Code an Instrument in PHP
 1. Make a copy of the template instrument (from docs/instruments/ directory) in your project/instruments/ directory, and ensure it is apache-readable.  
 1. Rename it to  “NDB_BVL_$TABLE_NAME$.class.inc”
 1. Edit the contents of the file to replace all template placeholders such `TEST_NAME`, `<TEST_NAME>`, `<INSTRUMENT TITLE>` and `<FIRST QUESTION OF EACH PAGE>`.  Note that `TEST_NAME` within the file must match the `TEST_NAME` in the file name. 
