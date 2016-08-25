@@ -1,6 +1,6 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[INSTRUMENT CODING GUIDE|Instrument Coding Guide]]**
 
-# DEPRECATED - SEE [[DEVELOPER'S INSTRUMENT GUIDE|Developer's Instrument Guide]]
+## DEPRECATED - SEE [[DEVELOPER'S INSTRUMENT GUIDE|Developer's Instrument Guide]]
 
 ***
 
