@@ -105,6 +105,7 @@ To include instruments in the Reliability module, you must enable `ReliabilityIn
 ```
 
 To enable reliability scoring, you must create a reliability instrument called `NDB_Reliability_$TESTNAME$_reliability.class.inc` in your project/reliability/ directory.
+This class should have the same questions as the original instrument. The difference is in the setup and scoring functions. The reliability instrument needs to compare the values of the original instrument form with the reliability instrument form. If the percentage of equivalent answers is above the threshold value set in the config.xml (see above), the instrument form is marked as "Reliable". 
 
 ```php
 <?php
