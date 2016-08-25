@@ -1,6 +1,7 @@
 See also:
 * [[How to make a LORIS module]]
 * [[Working with React]]
+* [[Developer's Instrument Guide]]
 
 ## The project/ directory
 
@@ -32,3 +33,4 @@ This will use the project/ override functionality of Loris.  These changes shoul
 See also:
 * [[How to make a LORIS module]]
 * [[Working with React]]
+* [[Developer's Instrument Guide]]
