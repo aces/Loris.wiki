@@ -1,33 +1,46 @@
-NOTE 1: $TABLE_NAME$: table name as appears in DB (e.g General_Health_Physical_Activity)
-$TABLE_FULL_NAME$: readable version of table name to display on the site (e.g Physical Activity) 
-Insert into test_names table
-All instruments must appear in this table
-This table is populated by the generate_tables_sql_and_testNames.php
-Survey instruments should set IsDirectEntry to 1
+> NOTE 1: $TABLE_NAME$: table name as appears in DB (e.g General_Health_Physical_Activity)
+> $TABLE_FULL_NAME$: readable version of table name to display on the site (e.g Physical Activity) 
 
+## Insert into test_names table
+```php
+/**
+* All instruments must appear in this table
+* This table is populated by the generate_tables_sql_and_testNames.php
+* Survey instruments should set IsDirectEntry to 1
+*/
 INSERT INTO test_names (Test_name, Full_name, Sub_group) VALUES ('$TABLE_NAME$', '$TABLE_FULL_NAME$', '1');
+```
 
-Populate the test_subgroups table
-Test subgroups are used to group or categorize instruments within a timepoint’s list of instruments.
-If using the generate_tables_sql_and_testNames.php script, the default subgroup is set to 1
-This must be updated manually. 
+## Populate the test_subgroups table
+```php
+/* 
+*Test subgroups are used to group or categorize instruments within a timepoint’s list of instruments.
+* If using the generate_tables_sql_and_testNames.php script, the default subgroup is set to 1
+* This must be updated manually. 
+*/
+```
 
-Populate instrument_subtests
-Represents all pages associated with the instrument
-One page instruments do not need records in this table
-Each additional page requires one insertion
-This table is populated by the generate_tables_sql_and_testNames.php
-
+## Populate instrument_subtests
+```php
+/*
+* Represents all pages associated with the instrument
+* One page instruments do not need records in this table
+* Each additional page requires one insertion
+* This table is populated by the generate_tables_sql_and_testNames.php
+*/
 INSERT INTO instrument_subtests (Test_name, Subtest_name, Description, Order_number) VALUES ('$TABLE_NAME$', '$TABLE_NAME$_page1', "Page 1", 1);
+```
 
-Populate instrument_battery
-A battery is the list of instruments and their order during a visit
-A different cohort could have a different order
+## Populate instrument_battery
+```php
+/**
+* A battery is the list of instruments and their order during a visit
+*A different cohort could have a different order
 Insert a record to add the instrument to the test battery for any relevant cohort, study site, and/or visit
 Instruments in the battery automatically get populated when a visit is started
 CenterID should be set to NULL if administered across all sites
 VisitLabel should be set to NULL if administered across all visits
-firstVisit should be set to ‘Y’ if a particiular instrument should always be part of all candidates’ first registered visit or ‘N’ if it should never be part of any candidate’s first visit
+firstVisit should be set to ‘Y’ if a particular instrument should always be part of all candidates’ first registered visit or ‘N’ if it should never be part of any candidate’s first visit
 This column overrides the visit_label entry, even if the latter is not null
 Instr_order allows for ordering instruments within a battery
 If any value is NULL, the remaining values will not be taken into consideration and the order of the tests will be as shown in the table
@@ -40,24 +53,30 @@ VS:
 
   INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Active, Stage, SubprojectID, Visit_label, CenterID, firstVisit, instr_order) VALUES ('$test', '1', '99999', 'Y', 'Visit', '1', 'V1', NULL, NULL, 1);
 
-Run Scripts
-Run scripts to parse PHP and generate SQL file with table identifying your instrument
+## Run Scripts
+```php
+// Run scripts to parse PHP and generate SQL file with table identifying your instrument
 cd /var/www/loris/tools
 ls ../project/instruments/NDB_BVL_Instrument_$TEST_NAME$.class.inc | php quickform_parser.php
 ls ../project/instruments/NDB_BVL_Instrument_$TEST_NAME$.class.inc | php generate_tables_sql_and_testNames.php
+```
 
-Source SQL
-Create/recreate the instrument table from the MySQL console
-
+## Source SQL
+```SQL
+// Create/recreate the instrument table from the MySQL console
 DROP TABLE IF EXISTS $TABLE_NAME$;
 source /var/www/loris/project/tables_sql/$TABLE_NAME$.sql;
+```
+## Clean Flag Table
 
-Clean Flag Table
-Clean up table associated records in the flag table from the MySQL console
-Repopulate the flag table afterwards
+```php
+// Clean up table associated records in the flag table from the MySQL console
+//Repopulate the flag table afterwards
 
 DELETE FROM flag WHERE Test_name="$TABLE_NAME$";
-Populating Instrument Forms After Battery Change
+```
+
+## Populating Instrument Forms After Battery Change
 If you are modifying your test battery or an instrument form, you may wish to populate this instrument for timepoints for which data entry is already in progress. To add an instrument form to a timepoint whose visit stage has already been started, run assign_missing_instruments.php or fix_timepoint_date.php -- located in the tools/ directory.
 Depending on the use case, either of these scripts will add the instrument to any relevant timepoints according to the contents of the test_battery table.
 Populate Examiners table
