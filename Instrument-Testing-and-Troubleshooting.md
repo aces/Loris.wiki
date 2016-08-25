@@ -21,4 +21,4 @@ To test an instrument:
 ```
 
 ##Troubleshooting
-If you run into an error where “Date of Administration” format is wrong when saving the first page, try cleaning the flag table (link).
+If you run into an error where “Date of Administration” format is wrong when saving the first page, try [cleaning the flag table](https://github.com/aces/Loris/wiki/Instrument-Insertion#clean-flag-table).
