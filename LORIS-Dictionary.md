@@ -63,9 +63,7 @@ LORISForm - link to wiki page
 
 **Metadata Fields:** Examiner, Date taken, Date of Administration, … which can be added to an instrument using the fucntion _addMetadataFields()/
 
-**PHPCS:** PHP Code Sniffer detects coding standard violations (docs/LorisCS.xml). Can mostly be corrected using 
-
-**PHPCBF:**
+**PHPCS:** PHP Code Sniffer detects coding standard violations (docs/LorisCS.xml). Can mostly be corrected using PHPCBF.
 
 **QuickForm:** A package that provides methods for creating, validating, and processing HTML forms. Used up until but not including LORIS 17.0 for instrument forms. 
 
