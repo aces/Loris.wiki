@@ -32,6 +32,6 @@
 ----
 See also:
 * [[XIN Rules]]
-* [[Groups]]
+* [[Instrument Groups]]
 * [[Instrument Scoring]]
 * [[Loris Dictionary]]
