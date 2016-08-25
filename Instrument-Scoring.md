@@ -1,3 +1,5 @@
+**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[DEVELOPER'S INSTRUMENT GUIDE|Developer's Instrument Guide]]** > **[[HOW TO CODE AN INSTRUMENT|How to Code an Instrument]]**  > **[[SCORING|Instrument Scoring]]**
+
 ##Scoring Algorithm Script
 If an instrument form should include a scoring algorithm, a scoring script can be coded manually to accompany the form. This scoring script will be executed by Loris automatically when a user saves data entered in the instrument form via their browser. The script should be stored as an executable file in the project/instruments/ directory, and the filename must be called `Instrument_name.score`.
 
@@ -81,3 +83,4 @@ If your instrument was coded manually in PHP, then your scoring algorithm can be
 
 ##Reliability Scoring
 Under construction.
+
