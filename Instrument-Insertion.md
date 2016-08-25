@@ -38,14 +38,9 @@ INSERT INTO instrument_subtests (Test_name, Subtest_name, Description, Order_num
 * A different cohort could have a different order
 * Insert a record to add the instrument to the test battery for any relevant cohort, study site, and/or visit
 * Instruments in the battery automatically get populated when a visit is started
-* CenterID should be set to NULL if administered across all sites
-* VisitLabel should be set to NULL if administered across all visits
-* firstVisit should be set to ‘Y’ if a particular instrument should always be part of all candidates’ first registered visit or ‘N’ if it should never be part of any candidate’s first visit
-* This column overrides the visit_label entry, even if the latter is not null
-* Instr_order allows for ordering instruments within a battery
-* If any value is NULL, the remaining values will not be taken into consideration and the order of the tests will be as shown in the table
+*
 * This must be done manually, depending on the needs of the study
-* Survey instruments should not be inserted into this table as they are created manually
+* 
 */
 INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Stage, SubprojectID, Visit_label) VALUES ('$TABLE_NAME$', 0, 0, 'Visit', '2', '$VISIT_LABEL$'); 
 
@@ -53,6 +48,15 @@ INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Stage, SubprojectID
 
 INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Active, Stage, SubprojectID, Visit_label, CenterID, firstVisit, instr_order) VALUES ('$test', '1', '99999', 'Y', 'Visit', '1', 'V1', NULL, NULL, 1);
 ```
+
+* CenterID should be set to NULL if administered across all sites
+* VisitLabel should be set to NULL if administered across all visits
+* firstVisit should be set to ‘Y’ if a particular instrument should always be part of all candidates’ first registered visit or ‘N’ if it should never be part of any candidate’s first visit
+* This column overrides the visit_label entry, even if the latter is not null
+* Instr_order allows for ordering instruments within a battery
+* If any value is NULL, the remaining values will not be taken into consideration and the order of the tests will be as shown in the table
+* Survey instruments should not be inserted into this table as they are created manually
+
 
 ## Run Scripts
 ```php
