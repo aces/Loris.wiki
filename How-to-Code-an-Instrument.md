@@ -56,3 +56,10 @@ class NDB_BVL_Instrument_$TABLE_NAME$ extends NDB_BVL_Instrument
 
 
 **[[NEXT: (3) Instrument Insertion|Instrument-Insertion]]**
+
+----
+See also:
+* [[XIN Rules]]
+* [[Instrument Groups]]
+* [[Instrument Scoring]]
+* [[Loris Dictionary]]
