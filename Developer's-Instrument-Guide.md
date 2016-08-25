@@ -2,9 +2,9 @@
 
 ##Should this instrument be coded?
 1. An instrument should likely be coded manually in PHP if it involves:
-  * dependencies between fields (rules)
+  * [dependencies between fields](https://github.com/aces/Loris/wiki/XIN-Rules)
   * special data formats or restricted types
-  * special scoring
+  * [special scoring](https://github.com/aces/Loris/wiki/Instrument-Scoring)
   * look-up tables (t-scores etc)
   * age-dependencies in administering the instrument
 2. Has it been coded before? [link to instruments list] 
