@@ -68,7 +68,7 @@ ls ../project/instruments/NDB_BVL_Instrument_$TEST_NAME$.class.inc | php generat
 
 ## Source SQL
 ```SQL
-// Create/recreate the instrument table from the MySQL console
+-- Create/recreate the instrument table from the MySQL console
 DROP TABLE IF EXISTS $TABLE_NAME$;
 source /var/www/loris/project/tables_sql/$TABLE_NAME$.sql;
 ```
