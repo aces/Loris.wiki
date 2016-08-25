@@ -47,40 +47,53 @@ $result = $db->update('test_name', $scores, $WhereCriteria);
 If your instrument was coded manually in PHP, then your scoring algorithm can be implemented within your instrument’s PHP file as a function. The function must be named score. Below is an example of what a scoring function typically looks like:
 
 ```php
-   /**
-     * Example scoring function
-     *
-     * @return void
-     */
-    function score() {
-       if ($this->_determineDataEntryCompletionStatus() == "Incomplete") {
-            return;
-        }
-        
-        $db =& Database::singleton();
-        //Get raw questions point values
-        $query = "SELECT * FROM " . $this->table .
-            " WHERE CommentID='" . $this->getCommentID() . "'";
-        $record = $db->pselectRow($query, null);
-        
-        $score = array(
-            'score_1' => null,
-        );
-        
-        $score['score_1'] = true;
-        if ($record['abc_1'] <> 'yes') {
-            $score['score_1'] = false;
-        } 
-
-        // save the scores
-        $db->update(
-            $this->table,
-            $score,
-            array('CommentID'=>$this->getCommentID())
-        );
+/**
+* Example scoring function
+*
+* @return void
+*/
+function score() {
+    if ($this->_determineDataEntryCompletionStatus() == "Incomplete") {
+        return;
     }
+        
+    $db =& Database::singleton();
+    //Get raw questions point values
+    $query = "SELECT * FROM " . $this->table .
+        " WHERE CommentID='" . $this->getCommentID() . "'";
+    $record = $db->pselectRow($query, null);
+        
+    $score = array(
+        'score_1' => null,
+    );
+        
+    $score['score_1'] = true;
+    if ($record['abc_1'] <> 'yes') {
+        $score['score_1'] = false;
+    } 
+
+    // save the scores
+    $db->update(
+        $this->table,
+        $score,
+        array('CommentID'=>$this->getCommentID())
+    );
+}
 ```
 
 ##Reliability Scoring
-Under construction.
+> Under construction.
 
+To include instruments in the Reliability module, you must enable `ReliabilityInstruments` in the `config.xml` in your project directory.
+```xml
+<!-- Instruments for reliability module -->
+<ReliabilityInstruments>
+    <Instrument>
+        <Testname>bmi</Testname>
+        <Threshold>0.5</Threshold>
+        <Displayname>BMI</Displayname>
+    </Instrument>
+</ReliabilityInstruments>
+```
+
+To enable reliability scoring, you must create a reliability instrument called `NDB_Reliability_$TESTNAME$_reliability.class.inc` in your project/reliability/ directory.
