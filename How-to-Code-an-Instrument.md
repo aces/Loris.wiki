@@ -26,6 +26,8 @@ class NDB_BVL_Instrument_$TABLE_NAME$ extends NDB_BVL_Instrument
     function setup($commentID, $page)
     {
         // Update the testName and tableName
+        // Update dateTimeFields, _selectMultipleElements, _requiredElements,
+        // _doubleDataEntryDiffIgnoreColumns arrays
     }	
 
     function _setupForm()
