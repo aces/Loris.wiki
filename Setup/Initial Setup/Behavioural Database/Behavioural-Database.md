@@ -123,9 +123,7 @@ $db =& Database::singleton();
 $query = "SELECT * from 'test_name' WHERE CommentID = :CommentID";
 $WhereCriteria = array('CommentID'=>$CommentID);
 $result        = $db->pselectRow($query, $WhereCriteria);
-if (Utility::isErrorX($result)) {
-            print "Query has failed to select: ".$result->getMessage();
-                        exit(2); }
+
 $scores = array();
 
 //check unit of measurement
@@ -147,10 +145,7 @@ else if ($bmi_value >= 30) {$scores['bmi_category'] = 'Obesity';}
 
 //save scores
 $result = $db->update('test_name', $scores, $WhereCriteria);
-if ($db->isError($result)) {
-    print "Could not save total score: ". $result->getMessage();
-    exit(3);}
-exit(0);
+
 ?>
    ```
 
