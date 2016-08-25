@@ -4,8 +4,8 @@
 Preparing an instrument for merging includes:
 * Running PHPCS on the instrument
 * Ensuring the instrument loads on the front-end within the proper visit label and cohorts
-* Ensuring data entry and XIN Rules are enforced by the instrument
-* Creating a pull request to the project-specific repo
+* Ensuring data entry and [XIN Rules](https://github.com/aces/Loris/wiki/XIN-Rules) are enforced by the instrument
+* Creating a pull request to the [project-specific repo](https://github.com/aces/Loris/wiki/Code-Customization#the-project-directory)
 
 ##Testing
 To test an instrument:
