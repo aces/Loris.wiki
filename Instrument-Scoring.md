@@ -92,6 +92,8 @@ function score() {
 ## 3) Reliability Scoring
 > Under construction.
 
+The Reliability module is used to calculate behavioural reliability with respect to gold standard cases and across testing sites by asking another examiner to perform the same evaluation on the same content.
+
 To include instruments in the Reliability module, you must enable `ReliabilityInstruments` in the `config.xml` in your project directory.
 ```xml
 <!-- Instruments for reliability module -->
