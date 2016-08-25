@@ -17,14 +17,6 @@
   1. Does your instrument require certification? Are there certified examiners?  Can/should users be certified as examiners for this instrument using the [[Training module]]?
 2. Create a new git branch based off the up-to-date branch for your [project-specific repo](https://github.com/aces/Loris/wiki/Code-Customization#the-project-directory).
 3. [Create an instrument](https://github.com/aces/Loris/wiki/How-to-Code-an-Instrument) in the project/instruments/ directory
-  1. Make a copy of the  template instrument (from docs/instruments/ directory). 
-  1. Rename it to  “NDB_BVL_$TABLE_NAME$.class.inc”
-  1. Find-replace the template’s instrument name (e.g. TEST_NAME, ABC, etc.) with the proper instrument name in the form of “VisitLabel_TestName”. eg. Clinical_Biosample_Collection.
-  1. Add pages ( if necessary )
-  1. Usually the number of pages corresponds to the number pages in the pdf. 
-  1. Create a new function for every page i.e. function _page2(), function _page3()...
-  1. Add questions to each page using $this->addType() wrappers or use $this->createType() wrappers (in case of table/groups) 
-  1. Run PHPCS on the instrument, and use PHPCBF to fix them. How? → link 
 4. [Insert the Instrument](https://github.com/aces/Loris/wiki/Instrument-Insertion)
   1. Add database records for your new instrument
   1. Create and source the instrument sql file into your database. 
