@@ -3,15 +3,36 @@
 As an example: follow along with `NDB_BVL_Instrument_TEMPLATE.class.inc` or `NDB_BVL_Instrument_mri_parameter_form.class.inc` from docs/instruments/ directory. 
 
 ```php
+<?php
 // Basic Instrument structure
 class NDB_BVL_Instrument_$TABLE_NAME$ extends NDB_BVL_Instrument
 {
-    // Content goes here
-	
+
     function setup($commentID, $page)
     {
         // Update the testName and tableName
-    }		
+    }	
+
+    function _setupForm()
+    {
+        // Update preg_match function for multi-paged instruments
+    }
+
+    function _main()
+    {
+        // First page of instrument
+    }
+
+    function _page1()
+    {
+        // Another page
+    }
+
+    function _page2()
+    {
+        // Another page
+    }
+	
 } 
 ```
 
