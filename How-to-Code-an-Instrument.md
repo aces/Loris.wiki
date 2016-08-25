@@ -15,10 +15,10 @@ class NDB_BVL_Instrument_$TABLE_NAME$ extends NDB_BVL_Instrument
 
 1. ### Code the instrument in PHP
 
-   As an example: follow along with NDB_BVL_Instrument_TEMPLATE.class.inc or NDB_BVL_Instrument_mri_parameter_form.class.inc from docs/instruments/ directory. 
+   As an example: follow along with `NDB_BVL_Instrument_TEMPLATE.class.inc` or `NDB_BVL_Instrument_mri_parameter_form.class.inc` from docs/instruments/ directory. 
 
    Copy and rename the file into your project/instruments/ directory, and ensure it is apache-readable.  
-   Edit the contents of the file to replace all template placeholders such TEST_NAME, <TEST_NAME>, <INSTRUMENT TITLE> and <FIRST QUESTION OF EACH PAGE>.  Note that TEST_NAME within the file must match the TEST_NAME in the file name. 
+   Edit the contents of the file to replace all template placeholders such `TEST_NAME`, `<TEST_NAME>`, `<INSTRUMENT TITLE>` and `<FIRST QUESTION OF EACH PAGE>`.  Note that `TEST_NAME` within the file must match the `TEST_NAME` in the file name. 
 
    An example of an uploader instrument (*.linst file) can also be found in the docs/instruments directory.
 
