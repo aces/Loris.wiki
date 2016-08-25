@@ -91,3 +91,4 @@ Depending on the use case, either of these scripts will add the instrument to an
 ## [Populate Examiners Table](#populate-examiners)
 Populate examiners table with all personnel likely to administer any questionnaires/tests for each study site. This is a pre-requisite to beginning instrument data entry, as data forms will not save without selecting an examiner.
 
+**[[NEXT: (5) Testing and Troubleshooting|Instrument-Testing-and-Troubleshooting]]**
