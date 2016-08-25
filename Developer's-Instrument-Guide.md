@@ -1,3 +1,5 @@
+**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[DEVELOPER'S INSTRUMENT GUIDE|Developer's Instrument Guide]]**
+
 > This guide reflects a typical workflow and best practices used by Loris developers at the MNI.  Some specifics such as git workflow steps may not apply to all projects and implementations. 
 
 ##Should this instrument be coded?
