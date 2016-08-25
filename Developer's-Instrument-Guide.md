@@ -28,3 +28,10 @@
 7. Update any management documents and/or add a category to your bug tracker utility.
 
 **[[NEXT: (2) Create an instrument|How-to-Code-an-Instrument]]**
+
+----
+See also:
+* [[XIN Rules]]
+* [[Groups]]
+* [[Instrument Scoring]]
+* [[Loris Dictionary]]
