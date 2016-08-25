@@ -1,6 +1,14 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[DEVELOPER'S INSTRUMENT GUIDE|Developer's Instrument Guide]]** > **[[HOW TO CODE AN INSTRUMENT|How to Code an Instrument]]**  > **[[SCORING|Instrument Scoring]]**
 
-##Scoring Algorithm Script
+---
+
+1. [Scoring Algorithm Script](#1-scoring-algorithm-script)
+2. [Scoring Function](#2-scoring-function)
+3. [Reliability Scoring](#3-reliability-scoring)
+
+---
+
+## 1) Scoring Algorithm Script
 If an instrument form should include a scoring algorithm, a scoring script can be coded manually to accompany the form. This scoring script will be executed by Loris automatically when a user saves data entered in the instrument form via their browser. The script should be stored as an executable file in the project/instruments/ directory, and the filename must be called `Instrument_name.score`.
 
 It can be coded in any scripting language, but we suggest using our PHP example below. CommentID is passed as the first argument, after which it selects from Instrument_table, performs calculations and updates using the CommentID. To test your scoring script, run it from the tools directory and provide CommentID. Below is a sample scoring script for BMI calculation - this file can be copied from the docs/instruments/ directory:
@@ -43,7 +51,7 @@ else if ($bmi_value >= 30) {$scores['bmi_category'] = 'Obesity';}
 $result = $db->update('test_name', $scores, $WhereCriteria);
 ```
 
-##Scoring Function
+## 2) Scoring Function
 If your instrument was coded manually in PHP, then your scoring algorithm can be implemented within your instrument’s PHP file as a function. The function must be named score. Below is an example of what a scoring function typically looks like:
 
 ```php
@@ -81,7 +89,7 @@ function score() {
 }
 ```
 
-##Reliability Scoring
+## 3) Reliability Scoring
 > Under construction.
 
 To include instruments in the Reliability module, you must enable `ReliabilityInstruments` in the `config.xml` in your project directory.
