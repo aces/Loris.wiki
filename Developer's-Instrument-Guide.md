@@ -14,7 +14,7 @@
   1. Get the entire PDF/paper copy, including any “lookup” tables used for scoring/normalization.
   1. Clarify requirements: which sections of the questionnaire to include/omit. Typically, administrative details included on the original form can be ignored, but instructions that will be helpful for the examiner might be included. 
   1. How will all your fields map to the element types allowed by Loris form (beta!) (also see here for a list of allowed elements) 
-  1. Does your instrument require certification? Are there certified examiners?  Can/should users be certified as examiners for this instrument using the [[Training module]]?
+  1. Does your instrument require certification? Are there certified [examiners](https://github.com/aces/Loris/wiki/Instrument-Insertion#populate-examiners)? Should users be certified as examiners for this instrument using the [[Training module]]?
 2. Create a new git branch based off the up-to-date branch for your [project-specific repo](https://github.com/aces/Loris/wiki/Code-Customization#the-project-directory).
 3. [Create an instrument](https://github.com/aces/Loris/wiki/How-to-Code-an-Instrument) in the project/instruments/ directory.
 4. [Insert the Instrument](https://github.com/aces/Loris/wiki/Instrument-Insertion).
