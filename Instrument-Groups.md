@@ -7,3 +7,70 @@ To recreate this table, we need to first create an array containing the created 
 
 There are two functions for creating an element:  “createElement” and “addElement”. The function with the “add” prefix creates and adds the element to the page. The “create” function creates the element, but it needs to be added to the page manually. 
 
+```php
+        // Table headers
+        $group[] =& $this->form->createElement(
+            "static",
+            null,
+            null,
+            "Incident"
+        );
+        $group[] =& $this->form->createElement(
+            "static",
+            null,
+            null,
+            "Hospitalized?"
+        );
+        $group[] =& $this->form->createElement(
+            "static",
+            null,
+            null,
+            "Age"
+        );
+        $this->form->addGroup(
+            $group,
+            "concussion_titles",
+            null,
+            $this->_GUIDelimiter,
+            false
+        );
+        unset($group);
+        for ($i = 1; $i < 4; $i++) {
+            $group[] =& $this->createText(
+                "concussion_" . $i . "_description",
+                "Incident"
+            );
+            $this->XINRegisterRule(
+                "concussion_" . $i . "_description",
+                array("concussion_" . $i . "_description{@}=={@}NEVER_REQUIRED"),
+                "Required."
+            );
+            $group[] =& $this->createSelect(
+                "concussion_" . $i . "_hospitalized",
+                "Hospitalized?",
+                $yesNoOptions
+            );
+            $this->XINRegisterRule(
+                "concussion_" . $i . "_hospitalized",
+                array("concussion_" . $i . "_hospitalized{@}=={@}NEVER_REQUIRED"),
+                "Required."
+            );
+            $group[] =& $this->createText(
+                "concussion_" . $i . "_age",
+                "Age"
+            );
+            $this->XINRegisterRule(
+                "concussion_" . $i . "_age",
+                array("concussion_" . $i . "_age{@}=={@}NEVER_REQUIRED"),
+                "Required."
+            );
+            $this->form->addGroup(
+                $group,
+                "concussion_table_" . $i,
+                null,
+                $this->_GUIDelimiter,
+                false
+            );
+            unset($group);
+        }
+```
