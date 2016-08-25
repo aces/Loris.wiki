@@ -1,3 +1,5 @@
+**[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[DEVELOPER'S INSTRUMENT GUIDE|Developer's Instrument Guide]]** > **[[TESTING AND TROUBLESHOOTING|Instrument Testing and Troubleshooting]]**
+
 ##Finalizing an Instrument
 Preparing an instrument for merging includes:
 * Running PHPCS on the instrument
