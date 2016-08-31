@@ -34,7 +34,7 @@ Once you launch X11 locally and SSH to VM using -X option, you could forward req
 
 ### 1) Install Firefox 45.0
   - **MAC**: https://ftp.mozilla.org/pub/firefox/releases/45.0/mac/en-US/
-  - **Unix**: For unix install see [Install Firefox on VM](https://github.com/alisterdev/Loris/wiki/Loris-Testing-Tutorial#2-install-firefox-45)
+  - **Unix**: For unix install see [Install Firefox on VM](#2-install-firefox-45)
   
 ### 2) Install X11/XQuartz
   - https://xquartz.macosforge.org/trac
