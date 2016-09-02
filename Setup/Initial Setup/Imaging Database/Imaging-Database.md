@@ -27,11 +27,11 @@ Each new instance of LORIS will require some customization in these scripts in o
 
    Please follow [Readme in the Loris-MRI git repository](https://github.com/aces/Loris-MRI). 
 
-   Note: To enable Download and Visualization of imaging files, /data/$projectname directory and subdirectories must be readable and executable by the Apache linux user.
+   Note: To enable Download and Visualization of imaging files, /data/$PROJ directory and subdirectories must be readable and executable by the Apache linux user.
 
    **CentOS** installations: please also see [[CentOS Imaging installation transcript]]
 
-Troubleshooting: Note the configuration details described in the [Loris-MRI Readme](https://github.com/aces/Loris-mri/tree/master).  Verify if your /data/* subdirectories were created by the imaging install script - if not, it may be due to _root:root_ ownership of the /data/ mount on your system.  Ensure these subdirectory structures are created manually (particularly subdirectories _/data/$projectname/data/* /data/$projectname/bin/mri/_ and _/data/incoming/_), and that your /data/ mount is executable.   
+Troubleshooting: Note the configuration details described in the [Loris-MRI Readme](https://github.com/aces/Loris-mri/tree/master).  Verify if your /data/* subdirectories were created by the imaging install script - if not, it may be due to _root:root_ ownership of the /data/ mount on your system.  Ensure these subdirectory structures are created manually (particularly subdirectories _/data/$PROJ/data/* /data/$PROJ/bin/mri/_ and _/data/incoming/_), and that your /data/ mount is executable.   
 
 ### 2) Set up imaging insertion scripts
 
@@ -75,8 +75,8 @@ Troubleshooting: Note the configuration details described in the [Loris-MRI Read
 
    As of _[Loris 16.1](https://github.com/aces/Loris-MRI/releases/)_, a single script is provided to run the imaging pre-processing and insertion pipeline sequence in one step ([details: MRI-PR#133](https://github.com/aces/Loris-MRI/pull/133)) 
    ```bash 
-   > cd /data/$projectname/bin/mri
-   > **./batch_uploads_imageuploader** -profile prod < imageuploader_list >log_batch_imageuploader.txt 2>&1 
+   cd /data/$PROJ/bin/mri
+   **./batch_uploads_imageuploader** -profile prod < imageuploader_list >log_batch_imageuploader.txt 2>&1 
    ```
 
 Projects wishing to customize the execution of pipeline steps can run the following scripts in sequence:  
@@ -150,9 +150,9 @@ Please note this file is stored under the modules/imaging_uploader directory in 
    Study section:  Set _ImagingUploader Auto-Launch_ as desired.  For initial data upload troubleshooting, it is set to "No" by default.
 
    Paths section: 
-* _LORIS-MRI code_ : /data/$projectname/bin/mri/
+* _LORIS-MRI code_ : /data/$PROJ/bin/mri/
 * _MRI-Upload Directory_ :  /data/incoming/
-* _Images_ /data/$projectname/data/
+* _Images_ /data/$PROJ/data/
 
 Third, note carefully the configuration settings for apache, unix user accounts, and directories described in [Loris-MRI Installation Readme](https://github.com/aces/Loris-mri/tree/master).  After any modifications, ensure you restart apache.  
 
@@ -198,7 +198,7 @@ Note that for **15.10** this feature is Beta.  Several modifications are require
 
    [BrainBrowser](https://brainbrowser.cbrain.mcgill.ca/) comes embedded within LORIS.  
 
-   Note: /data/$projectname directory and subdirectories must be readable and executable by the Apache linux user.
+   Note: /data/$PROJ directory and subdirectories must be readable and executable by the Apache linux user.
 
    1. #### 2D Volume viewer
 
