@@ -31,6 +31,8 @@ Each new instance of LORIS will require some customization in these scripts in o
 
    **CentOS** installations: please also see [[CentOS Imaging installation transcript]]
 
+Troubleshooting: Note the configuration details described in the [Loris-MRI Readme](https://github.com/aces/Loris-mri/tree/master).  Verify if your /data/* subdirectories were created by the imaging install script - if not, it may be due to _root:root_ ownership of the /data/ mount on your system.  Ensure these subdirectory structures are created manually (particularly subdirectories _/data/$projectname/data/* /data/$projectname/bin/mri/_ and _/data/incoming/_).   
+
 ### 2) Set up imaging insertion scripts
 
    Before attempting to run these Perl-based scripts on raw DICOM files, first configure LORIS for the imaging pipeline: 
