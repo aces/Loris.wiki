@@ -138,13 +138,15 @@ For initial setup and configuration, it is recommended to launch the imaging pip
 Please note this file is stored under the modules/imaging_uploader directory in the Loris codebase.
 
    Second, in the Configuration module in the Loris front end: 
+
    Study section:  Set _ImagingUploader Auto-Launch_ as desired.  For initial data upload troubleshooting, it is set to "No" by default.
+
    Paths section: 
 * _LORIS-MRI code_ : /data/$projectname/bin/mri/
 * _MRI-Upload Directory_ :  /data/incoming/
 * _Images_ /data/$projectname/data/
 
-   Third, note carefully the configuration settings for apache, unix user accounts, and directories described in [Loris-MRI Installation Readme](https://github.com/aces/Loris-mri/tree/master).  After any modifications, ensure you restart apache.  
+Third, note carefully the configuration settings for apache, unix user accounts, and directories described in [Loris-MRI Installation Readme](https://github.com/aces/Loris-mri/tree/master).  After any modifications, ensure you restart apache.  
 
 **Missing visit label options?** The Imaging Uploader's Visit label options are drawn from the list of all timepoints registered in the database _where CenterID != 1_ (this CenterID [is reserved for DCC candidates](https://github.com/aces/Loris/wiki/Project-Customization#4-define-study-sites)).  If you do not see a particular visit label option in the Uploader's dropdown select, simply create a new timepoint for any (non-DCC) candidate with that visit label (via Candidate menu, Access Profiles). The visit label should then automatically appear in the Uploader's dropdown options. 
 
