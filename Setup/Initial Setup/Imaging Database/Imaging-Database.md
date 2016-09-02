@@ -47,7 +47,7 @@ Troubleshooting: Note the configuration details described in the [Loris-MRI Read
 
          Populate with one entry for every (type of) acquisition in the study protocol. Ranges of values (e.g. TE) are permitted. Scan_type column must match id from mri_scan_type table (e.g. t1=44), which was populated by default (fmri/bold entries should be added).   Note:  Do not include hyphens, spaces or periods in your mri_scan_type.Scan_type column values.
 
-        * Note as of Loris 16.1, an option exists to force-load an MRI acquisition for a specified scan type, regardless of defined protocol checks.  See [Loris-MRI PR#141](https://github.com/aces/Loris-MRI/pull/141) for more information.
+        * Note as of [Loris 16.1](https://github.com/aces/Loris-MRI/releases), an option exists to force-load an MRI acquisition for a specified scan type, regardless of defined protocol checks.  See [Loris-MRI PR#141](https://github.com/aces/Loris-MRI/pull/141) for more information.
 
       3. ##### Visit_Windows table
 
