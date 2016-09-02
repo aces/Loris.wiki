@@ -31,7 +31,7 @@ Each new instance of LORIS will require some customization in these scripts in o
 
    **CentOS** installations: please also see [[CentOS Imaging installation transcript]]
 
-Troubleshooting: Note the configuration details described in the [Loris-MRI Readme](https://github.com/aces/Loris-mri/tree/master).  Verify if your /data/* subdirectories were created by the imaging install script - if not, it may be due to _root:root_ ownership of the /data/ mount on your system.  Ensure these subdirectory structures are created manually (particularly subdirectories _/data/$projectname/data/* /data/$projectname/bin/mri/_ and _/data/incoming/_).   
+Troubleshooting: Note the configuration details described in the [Loris-MRI Readme](https://github.com/aces/Loris-mri/tree/master).  Verify if your /data/* subdirectories were created by the imaging install script - if not, it may be due to _root:root_ ownership of the /data/ mount on your system.  Ensure these subdirectory structures are created manually (particularly subdirectories _/data/$projectname/data/* /data/$projectname/bin/mri/_ and _/data/incoming/_), and that your /data/ mount is executable.   
 
 ### 2) Set up imaging insertion scripts
 
@@ -134,10 +134,17 @@ Note that once the data is uploaded onto your Loris server, the Imaging Uploader
 For initial setup and configuration, it is recommended to launch the imaging pipeline via the back-end for each uploaded dataset.  Note that your _lorisadmin_ user must also be part of the apache group (e.g. www-data). 
 
 #### Configuration
-   To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, first please follow the [Imaging Uploader Readme](https://raw.githubusercontent.com/aces/Loris/master/modules/imaging_uploader/README.md). 
+   To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, first please follow the [Imaging Uploader Readme](https://github.com/aces/Loris/blob/master/modules/imaging_uploader/README.md). 
 Please note this file is stored under the modules/imaging_uploader directory in the Loris codebase.
 
-   Second, set the path where uploaded imaging files will be stored in the Configuration module.  Under the section "paths", specify your path in the field "MRI-Upload directory". By default this value will be set to _/data/incoming/_ 
+   Second, in the Configuration module in the Loris front end: 
+   Study section:  Set _ImagingUploader Auto-Launch_ as desired.  For initial data upload troubleshooting, it is set to "No" by default.
+   Paths section: 
+* _LORIS-MRI code_ : /data/$projectname/bin/mri/
+* _MRI-Upload Directory_ :  /data/incoming/
+* _Images_ /data/$projectname/data/
+
+   Third, note carefully the configuration settings for apache, unix user accounts, and directories described in [Loris-MRI Installation Readme](https://github.com/aces/Loris-mri/tree/master).  After any modifications, ensure you restart apache.  
 
 **Missing visit label options?** The Imaging Uploader's Visit label options are drawn from the list of all timepoints registered in the database _where CenterID != 1_ (this CenterID [is reserved for DCC candidates](https://github.com/aces/Loris/wiki/Project-Customization#4-define-study-sites)).  If you do not see a particular visit label option in the Uploader's dropdown select, simply create a new timepoint for any (non-DCC) candidate with that visit label (via Candidate menu, Access Profiles). The visit label should then automatically appear in the Uploader's dropdown options. 
 
