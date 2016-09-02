@@ -47,6 +47,8 @@ Troubleshooting: Note the configuration details described in the [Loris-MRI Read
 
          Populate with one entry for every (type of) acquisition in the study protocol. Ranges of values (e.g. TE) are permitted. Scan_type column must match id from mri_scan_type table (e.g. t1=44), which was populated by default (fmri/bold entries should be added).   Note:  Do not include hyphens, spaces or periods in your mri_scan_type.Scan_type column values.
 
+        * Note as of Loris 16.1, an option exists to force-load an MRI acquisition for a specified scan type, regardless of defined protocol checks.  See [Loris-MRI PR#141](https://github.com/aces/Loris-MRI/pull/141) for more information.
+
       3. ##### Visit_Windows table
 
          Since the MINC insertion script checks the visit label against the Visit_Windows table, please ensure this table is fully populated.  Please see [Loris Setup: Study Variables](https://github.com/aces/Loris/wiki/Project-Customization#5-configure-study-variables)
@@ -69,10 +71,16 @@ Troubleshooting: Note the configuration details described in the [Loris-MRI Read
 
 ### 3) Executing and troubleshooting the imaging insertion scripts 
 
-   For projects using the Imaging Uploader front-end module, see [Imaging Uploader](#4-imaging-uploader) section on configuring and running the insertion scripts together with the Imaging Uploader.
+   For projects using the Imaging Uploader front-end module, see [Imaging Uploader](#4-imaging-uploader) section on configuring and running the Imaging pipeline together with the Imaging Uploader.   Note the Imaging pipeline has been designed by default for MRI, and assumes raw DICOM data insertion.  
 
-   For all LORIS instances (including projects using the Imaging Uploader), the following sequence can be developed into a customized script for executing the Imaging pipeline, which is designed by default for MRI.  
-   > See also **[Imaging Pipeline Flow Schematic](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)** and [older UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
+   As of _[Loris 16.1](https://github.com/aces/Loris-MRI/releases/)_, a single script is provided to run the imaging pre-processing and insertion pipeline sequence in one step ([details: MRI-PR#133](https://github.com/aces/Loris-MRI/pull/133)) 
+   ```bash 
+   > cd /data/$projectname/bin/mri
+   > **./batch_uploads_imageuploader** -profile prod < imageuploader_list >log_batch_imageuploader.txt 2>&1 
+   ```
+
+Projects wishing to customize the execution of pipeline steps can run the following scripts in sequence:  
+   > See also **[2015 Imaging Pipeline Flow Schematic](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)** and [older UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
 
    - **dicomTar.pl**: Tars DICOMs into /data/$PROJ/data/tarchive and loads the tarchive table with DICOM header data.  
 
