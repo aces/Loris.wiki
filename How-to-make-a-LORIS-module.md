@@ -69,7 +69,7 @@ The most basic version of a module will require a single `php` file to retrieve 
 1. `NDB_Menu_Filter_$ModuleName$.class.inc` - usually a main page on a module
 2. `menu_$ModuleName$.tpl` - a template associated with `NDB_Menu_Filter_$ModuleName$`
 
->For an example of this implementation module, see [Media](https://github.com/aces/Loris/tree/16.1-dev/modules/media)
+>For an example of this implementation module, see [Media](https://github.com/aces/Loris/tree/master/modules/media)
 
 **Option 2**: Page with a regular form (or a placeholder page)
 
@@ -81,6 +81,9 @@ The most basic version of a module will require a single `php` file to retrieve 
 >*Example*: Going to `$LORIS$/dashboard/` looks in `dashboard` module, finds `NDB_Form_dashboard.class.inc` class and executes `dashboard()` function.
 
 >For an example of this implementation module, see [Dashboard](https://github.com/aces/Loris/tree/16.1-dev/modules/dashboard)
+
+Tips: 
+* Selection Filters: Don't forget to include code to handle the UseProjects config mode in Loris
 
 ### 4) Access module in Loris
 
@@ -110,7 +113,8 @@ LorisMenu and LorisMenuPermissions tables - add to default schema as well as you
 
 ### 8) Test your module
 
-To test your module, you need to write unit and integration tests, include a Test Plan and provide sample test data.
+* Commit a test plan.  Don't forget to include permission checks/tests
+* Write unit and integration tests, and provide sample test data if possible
 
 >*For more information, see* [[LORIS Module Testing]]
 
