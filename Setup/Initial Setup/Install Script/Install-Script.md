@@ -82,9 +82,10 @@ To manually install [[Composer|https://getcomposer.org/doc/00-intro.md#installat
   sudo mv composer.phar /usr/local/bin/composer
   composer install
 ```
-* Smarty 3 : For Ubuntu the recommended smarty3 package can be installed using: 
-```bash
-apt-get install smarty3
+
+``` 
+NOTE: Smarty 3 is installed by Composer. For Ubuntu the recommended smarty3 package can be manually installed using: 
+> apt-get install smarty3
 ```
 
 Once your install script has finished running, if your Loris does not load:
