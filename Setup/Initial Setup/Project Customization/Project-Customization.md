@@ -22,7 +22,7 @@ Additional configuration settings are also found in the file _project/config.xml
 
   > Note: As of 15.04, settings found in config.xml take precedence over the Configuration Module.  For existing projects it is highly recommended to remove any duplicate/overlapping settings from the config.xml file. 
 
-   #### Troubleshooting Configuration settings
+#### Troubleshooting Configuration settings
 
    If Loris is having trouble with critical path settings impacting the front-end (e.g. finding the main codebase or the css), it may be difficult to use the front-end Configuration module to correct these path settings.  These path variables can also be accessed and updated via the back-end, where they are stored in the Config database table.  
 
