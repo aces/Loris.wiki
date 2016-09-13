@@ -14,10 +14,10 @@
 #Developer Workflow
 ###Before getting started...
   1. Get the entire PDF or paper copy, including any “lookup” tables used for scoring/normalization.
-  1. Which sections of the questionnaire should be included or omitted?
+  1. Find out: Which sections of the questionnaire should be included or omitted?
       Typically, administrative details included on the original form can be ignored, but instructions that will be helpful for the examiner might be included. 
-  1. How will all your fields map to the element types allowed by [Loris form](https://github.com/aces/Loris/wiki/LORIS-Form)
-  1. Does your instrument require certification? Are there certified [examiners](https://github.com/aces/Loris/wiki/Instrument-Insertion#populate-examiners)? Should users be certified as examiners for this instrument using the [[Training module]]?
+  1. Decide: How will all your fields map to the element types allowed by [Loris form](https://github.com/aces/Loris/wiki/LORIS-Form)
+  1. Find out: Does your instrument require certification? Are there certified [examiners](https://github.com/aces/Loris/wiki/Instrument-Insertion#populate-examiners)? Should users be certified as examiners for this instrument using the [[Training module]]?
 
 ###Get Started!
 2. Create a new git branch based off the up-to-date branch for your [project-specific repo](https://github.com/aces/Loris/wiki/Code-Customization#the-project-directory).
