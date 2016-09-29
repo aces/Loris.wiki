@@ -34,7 +34,7 @@ In order to enable this feature, go to the Configuration module under the “Stu
 
       Status options and sub-options can be modified and added in the participant_status_options table. Suboptions are linked to status options via the ParentID column.
 
-   5. **Consent Status** (14.10 Beta feature): Displays date of consent to study, date of withdrawal of consent, with metadata from last updates such as comments and data entry staff. To update/modify consent status, click on 'Update Consent Info' button. To enable this section, set <useConsent> tag to true in config file. Ensure there is set of tags for study_consent type (expected by default):
+   5. **Consent Status** : Displays date of consent to study, date of withdrawal of consent, with metadata from last updates such as comments and data entry staff. To update/modify consent status, click on 'Update Consent Info' button. To enable this section, set <useConsent> tag to true in config file. Ensure there is set of tags for study_consent type (expected by default):
 
       ```xml
       <ConsentModule>
@@ -74,5 +74,9 @@ ALTER TABLE consent_info_history ADD COLUMN draw_blood_consent enum('yes','no','
 ALTER TABLE consent_info_history ADD COLUMN draw_blood_consent_date date;
 ALTER TABLE consent_info_history ADD COLUMN draw_blood_consent_withdrawal date;
          ```
+
+``` 
+Note: column names added to participant_status and consent_info_history must match the consent type <name> values added to config.xml
+```
 
       3. Modify project/libraries/NDB_Form_candidate_parameter.class.inc to display, retrieve and update data from these new columns.
