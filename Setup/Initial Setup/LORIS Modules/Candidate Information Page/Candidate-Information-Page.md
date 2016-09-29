@@ -79,4 +79,4 @@ ALTER TABLE consent_info_history ADD COLUMN draw_blood_consent_withdrawal date;
 Note: column names added to participant_status and consent_info_history must match the consent type <name> values added to config.xml
 ```
 
-3. Modify project/libraries/NDB_Form_candidate_parameter.class.inc to display, retrieve and update data from these new columns.
+iii. Modify project/libraries/NDB_Form_candidate_parameter.class.inc to display, retrieve and update data from these new columns.
