@@ -2,6 +2,8 @@
 
 Candidate Parameter fields, displayed in the [[Candidate Information page|Candidate-Information-Page]], store data relevant to the candidate across all timepoints, such as race/ethnicity, comorbidities, blood type, and IDs from other studies. To add new candidate parameters, define each field in the parameter_type table and then populate values in parameter_candidate table.
 
+> Note: To add a **consent** field, please see [[Candidate Information Wiki page|Candidate-Information-Page]]
+
    1. Create a new Candidate Parameter in the parameter_type table:
 
       For example, a new field to record each candidate’s assigned Visit plan can be added as follows:
