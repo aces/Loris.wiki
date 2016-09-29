@@ -34,7 +34,7 @@ INSERT INTO test_names (Test_name, Full_name, Sub_group) VALUES ('$TABLE_NAME$',
 INSERT INTO instrument_subtests (Test_name, Subtest_name, Description, Order_number) VALUES ('$TABLE_NAME$', '$TABLE_NAME$_page1', "Page 1", 1);
 ```
 
-## Populate instrument_battery
+## Populate test_battery
 ```php
 /**
 * A battery is the list of instruments and their order during a visit
