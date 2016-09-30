@@ -36,7 +36,6 @@ Instruments commonly rate the severity of the symptoms they test through scoring
 
 The Instrument Builder (Tools menu) enables admin-level users to create simple instrument forms through the LORIS front-end. If your instrument contains one of the following, please follow the [[Developer's Instrument Guide]] for complex forms:
    * Dependencies or rules between fields 
-   * [Double Data Entry](#7-double-data-entry) not mandatory on all or some fields
 
 Please note the Instrument Builder works best with Chrome or Firefox.  (Safari and Explorer not recommended.)
 
