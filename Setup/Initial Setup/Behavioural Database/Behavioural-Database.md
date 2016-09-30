@@ -26,7 +26,7 @@
 
 The Behavioural Database is the part of LORIS that implements the battery of tests and questionnaires which are administered and used to collect data on participants in a given study. These behavioural, psychological, and clinical tests are known as **instruments** or instrument forms.  
 
-Instrument forms fall into three categories: basic forms, forms with scoring algorithms, and uploaded data.
+Instrument forms fall into three categories: basic forms, forms with scoring algorithms, and forms populated by uploading data.
 
 The **battery** is a list of which instruments are to be administered on each cohort of participants, and typically varies per timepoint and per study site.  For example, the battery of instruments administered at a participant's first visit (e.g. timepoint V01) may depend on which cohort and study site they belong to.  A participant may be tested on a certain set of instruments if they are in cohort A and from site X, but would be tested on different instruments if they are registered in cohort B at site Y. 
 
@@ -34,7 +34,9 @@ Instruments commonly rate the severity of the symptoms they test through scoring
 
 ### 1) Instrument Builder
 
-The Instrument Builder enables admin-level users to create simple Instrument forms through the LORIS front-end. This module is listed under the Tools menu. (For complex forms please follow the [[Developer's Instrument Guide]].)
+The Instrument Builder (Tools menu) enables admin-level users to create simple instrument forms through the LORIS front-end. If your instrument contains one of the following, please follow the [[Developer's Instrument Guide]] for complex forms:
+   * Dependencies or rules between fields 
+   * [Double Data Entry](#7-double-data-entry) not mandatory on all or some fields
 
 Please note the Instrument Builder works best with Chrome or Firefox.  (Safari and Explorer not recommended.)
 
