@@ -88,10 +88,10 @@ NOTE: Smarty 3 is installed by Composer. For Ubuntu the recommended smarty3 pack
 > apt-get install smarty3
 ```
 
-Once your install script has finished running, if your Loris does not load:
+Once your install script has finished running, **if your Loris does not load**:
 * Check your apache logs.  e.g. Ubuntu: /var/log/apache2/_$project_-error.log and _$project_-access.log
-* Verify your Loris Configuration settings in the database -- see [[Troubleshooting Configuration|Project-Customization#troubleshooting-configuration-settings]] notes
 * If you see a PHP Fatal error about DateTime -- set your timezone in your php.ini file.  The error usually looks like this:
 > PHP Fatal error:  Uncaught exception 'Exception' with message 'DateTime::__construct() ...
+* Verify your Loris Configuration settings in the database -- see [[Troubleshooting Configuration|Project-Customization#troubleshooting-configuration-settings]] notes
 
 **[[NEXT: (2) Project Customization|Project Customization]]**
