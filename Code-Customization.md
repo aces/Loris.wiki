@@ -5,7 +5,7 @@ See also:
 
 ## The project/ directory
 
-The project/ directory is designed to house project-specific code and some data such as documents.  This includes instrument forms , instrument table schemas, and any customizations to other pages or modules in the Loris codebase.  
+The project/ directory is designed to house project-specific code and some data such as documents.  This includes instrument forms, instrument table schemas, and any customizations to other pages or modules in the Loris codebase.  
 The project/ folder and its subdirectories are created by the install script, which also installs the _config.xml_ file there.
 
 [Instrument forms](https://github.com/aces/Loris/wiki/Behavioural-Database) (_.linst_ or php) should be stored under project/instruments/ and their table schemas (.sql) should be stored under project/tables_sql/ 
@@ -21,8 +21,8 @@ It is highly recommended to keep a Readme file under the project/ directory trac
 
 ## Modifying and overriding code under the project/ directory
 
-Code stored under project/modules/ and project/libraries/ and project/templates/ **will override** the file of the same name found in the same path under Loris root 
-* /var/www/loris/project/libraries/_filename.class.inc_ will override /var/www/loris/libraries/_filename.class.inc_)
+Code stored under project/modules/ and project/libraries/ and project/templates/ **will override** the file of the same name found in the same path under Loris root php/librariies/
+* /var/www/loris/project/libraries/_filename.class.inc_ will override /var/www/loris/php/libraries/_filename.class.inc_)
 
 ## Module override
 
