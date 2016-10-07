@@ -5,7 +5,7 @@
 * [Before Starting](#Before-Starting)
 * [Initial Setup and Configuration](#Initial-Setup-and-Configuration)
 * [Updating your LORIS](#Updating-your-LORIS)
-* [Useful-Resources](#Useful-Resources)
+* [Useful Resources](#Useful-Resources)
 
 ***
 ### Before starting
