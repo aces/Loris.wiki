@@ -6,7 +6,8 @@ They can be used to enforce dependencies between fields.
 > i.e. If  A1 is selected in question A and if A2 is selected in question B, then give examiner a break and skip question 3 and 4.
 
 For example: 
-> A. Do you smoke?  (Options:) A1: Yes  A2: No
+> A. Do you smoke?  (Options:) A1: Yes  A2: No 
+<br>
 > B: How often do you smoke?  #Skip question B if A2 "No" response was given for question A
 
 ##How to use XIN Rules
