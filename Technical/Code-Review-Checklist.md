@@ -1,5 +1,3 @@
-# Code Review Checklist
-
 We use the following checklist as a guideline for code review. Please make sure any pull request you send addresses the following issues.
 
 ## Checklist
