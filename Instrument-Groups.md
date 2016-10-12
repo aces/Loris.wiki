@@ -4,7 +4,7 @@
 
 Groups are mostly used in combination with tables - i.e. Use groups to display instrument data in a grid-table in the front-end of an instrument form (not MySQL tables).
 
-The following example table contains 6 rows and 3 columns. The first row is the headers and the remaining rows are the label and data field rows. 
+The following example table - taken from a medical history questionnaire - contains 6 rows and 3 columns. The first row is the headers and the remaining rows are the label and data field rows. 
 
 To recreate this table, we need to first create an array containing the created elements.  
 
