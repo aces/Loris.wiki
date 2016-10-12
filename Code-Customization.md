@@ -31,6 +31,7 @@ This will use the project/ override functionality of Loris.  These changes shoul
 
 ----
 See also:
+* [Coding Standards](https://github.com/aces/Loris/blob/master/docs/CodingStandards) from the last release
 * [[How to make a LORIS module]]
 * [[Working with React]]
 * [[Developer's Instrument Guide]]
