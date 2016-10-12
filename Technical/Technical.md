@@ -3,6 +3,7 @@
 _Under construction_
 
 * [How to contribute](https://github.com/aces/Loris/wiki/Development)
+* [Coding Standards](https://github.com/aces/Loris/blob/master/docs/CodingStandards)
 
 Documentation includes: 
 * Notes on [[Code Customization]]
