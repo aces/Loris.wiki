@@ -15,6 +15,8 @@
 
 > **Note:** If you are looking for information about how to **adapt** or **override a module**, please see [[Code Customization]]❗
 
+See also: [Coding Standards from the last release](https://github.com/aces/Loris/blob/master/docs/CodingStandards)
+
 ---
 
 ### 1) Overview 📝
