@@ -31,6 +31,7 @@
 
 ----
 See also:
+* [Coding Standards](https://github.com/aces/Loris/blob/master/docs/CodingStandards)
 * [[XIN Rules]]
 * [[Instrument Groups]]
 * [[Instrument Scoring]]
