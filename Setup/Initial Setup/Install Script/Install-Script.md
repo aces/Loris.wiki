@@ -17,7 +17,7 @@ This page provides more information on the Loris install script and installation
 ### Ubuntu 
 * The main [[Loris Readme|https://github.com/aces/Loris/blob/master/README.md]] will cover most Ubuntu installations.
 * The install script should install Composer and dependencies including smarty3.  There is no need to install these dependencies before running the install script.  
-* Note that PHP *5.6* is the recommended version for Loris 16.0, and MySQL *5.6* is the maximum supported version.  
+* Note that PHP 7 and MySQL 5.7 are recommended for LORIS 17.0 (Fall 2016);  for Loris 16.* (Spring 2016) PHP *5.6* and MySQL *5.6* are the highest supported versions.
 
 ### CentOS 
 For CentOS 6 systems a separate [[CentOS Readme|https://github.com/aces/Loris/blob/master/README.CentOS6.md]] is available.
@@ -81,6 +81,13 @@ To manually install [[Composer|https://getcomposer.org/doc/00-intro.md#installat
   curl -sS https://getcomposer.org/installer | php;
   sudo mv composer.phar /usr/local/bin/composer
   composer install
+```
+
+Running _composer install_ may fail if you do not have a project/libraries directory created: 
+```
+   cd /var/www/loris/
+   mkdir -p project/libraries
+   composer install # try again
 ```
 
 ``` 
