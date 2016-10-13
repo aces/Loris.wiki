@@ -3,14 +3,15 @@ For Loris-MRI **16.0**, several of these steps have been automated/included in t
 
 This transcript is offered as a helpful guide but by no means an exhaustive roadmap to installing every dependency for the MINC and DICOM toolkit. 
 
-1) Checking if some needed dependencies (needed by the MINC toolkit and/or DICOM toolkit) are installed:
+## 1 Check dependencies 
+Checking if some needed dependencies (needed by the MINC toolkit and/or DICOM toolkit) are installed:
 ```
 a) [lorisadmin@PROJ mri]$ yum list installed 'libstdc*'
 b) [lorisadmin@PROJ mri]$ yum list installed 'glibc'
 c) [lorisadmin@PROJ ~]$ yum list installed 'gcc*'
 d) [lorisadmin@PROJ mri]$ yum list installed 'perl*'
 ```
-2) Creating directories:
+## 2 Create directories
 ```
 [lorisadmin@PROJ data]$ sudo mkdir /data/PROJ/
 [lorisadmin@PROJ data]$ cd
@@ -33,7 +34,7 @@ d) [lorisadmin@PROJ mri]$ yum list installed 'perl*'
 [lorisadmin@PROJ ~]$ sudo mkdir /data/incoming
 [lorisadmin@PROJ ~]$ sudo chown -R lorisadmin:lorisadmin /data/incoming
 ```
-3) Cloning LORIS-MRI repo
+## 3 Clone LORIS-MRI repo
 ```
 [lorisadmin@PROJ ~]$ cd /data/PROJ/bin
 ```
@@ -44,23 +45,26 @@ CAVEAT: no longer relevant for Loris-MRI 16.* -- see Loris-MRI Readme for your R
 [lorisadmin@PROJ mri]$ git submodule sync
 [lorisadmin@PROJ mri]$ git submodule update
 ```
-4) Installing ImageMagick needed by the MINC toolkit:
+## 4 Install ImageMagick 
+ImageMagick is required by the MINC toolkit:
 ```
 [lorisadmin@PROJ mri]$ sudo yum install ImageMagick
 [sudo] password for lorisadmin:
 ```
-5) Installing MINC toolkit:
+## 5 Install MINC toolkit
 ```
 [lorisadmin@PROJ mri]$ cd
 [lorisadmin@PROJ ~]$ wget http://packages.bic.mni.mcgill.ca/minc-toolkit/RPM/minc-toolkit-1.0.08-20160205-CentOS_6.7-x86_64.rpm
 [lorisadmin@PROJ opt]$ sudo rpm -Uvh ~/minc-toolkit-1.0.08-20160205-CentOS_6.7-x86_64.rpm
 [sudo] password for lorisadmin:
 ```
-6) Ensure the .bashrc files contains the following line, to source the MINC toolkit:
+## 6 Ensure bashrc will source MINC toolkit
+Ensure your .bashrc file contains the following line, to source the MINC toolkit:
 ```
 source /opt/minc/minc-toolkit-config.sh
 ```
-7) Install DICOM toolkit (CharLS was needed first as a dependency)
+## 7 Install DICOM toolkit
+CharLS was needed first as a dependency:
 ```
 [lorisadmin@PROJ minc]$ cd
 [lorisadmin@PROJ ~]$ wget http://tissuestack.org/downloads/CentOS/dcmtk-3.6.0-0.el6.x86_64.rpm
@@ -75,7 +79,8 @@ If CharLS is not already installed and is not easily findable, try:
 sudo yum --enablerepo=epel install CharLS
 ```
 
-8) Cpan to install needed Perl libraries
+## 8 Install Perl libraries
+Use Cpan to install required Perl libraries
 ```
 [lorisadmin@PROJ ~]$ sudo cpan
 cpan1> install Math::Round
@@ -92,7 +97,8 @@ cpan5> install Archive::Extract
 cpan6> install Archive::Zip
 cpan7> quit
 ```
-9) Install the failed Path library as follows:
+## 9 Install Perl Path Library
+Install the failed Path library as follows:
 ```
 [lorisadmin@PROJ ~]$ sudo yum install perl-Path-Class
 ```
@@ -101,15 +107,17 @@ If this doesn't work for your system, try:
 sudo yum --enablerepo=epel install perl-Path-Class
 ```
 
-10) Source the .bashrc file
+## 10 Source bashrc
+Source the .bashrc file
 ```
 [lorisadmin@PROJ mri]$ source ~/.bashrc
 ```
 
-11) Use the imaging_install.sh script to do the remaining steps (lines were commented out from the installation script as they were done manually in the steps above; the attached .txt file has the detailed lines that were commented out)
+## 11) Steps from Imaging_install.sh script
+Use the imaging_install.sh script to do the remaining steps (lines were commented out from the installation script as they were done manually in the steps above)
 ```
 CAVEAT again: THIS TRANSCRIPT refers to the **15.10** imaging_install.sh script.
-SOME STEPS manually executed in this transcript are no longer necessary for Loris 16.*
+SOME STEPS manually executed in this transcript are no longer necessary for Loris 16+
 ```
 
 ```
@@ -132,7 +140,7 @@ config file is located at /data/PROJ/bin/mri/dicom-archive/.loris_mri/prod
 ```
 (End of imaging_install.sh output)
 
-### Further notes / modifications:
+## Further notes / modifications:
 
 b) Adding to the nginx conf tnl.conf (limits of 2000M), otherwise, Imaging Uploader might issue a "413 Request Entity Too Large" error when uploading a file
 
