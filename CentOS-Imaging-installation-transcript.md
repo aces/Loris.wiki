@@ -113,7 +113,7 @@ Source the .bashrc file
 [lorisadmin@PROJ mri]$ source ~/.bashrc
 ```
 
-## 11) Steps from Imaging_install.sh script
+## 11 Steps from Imaging_install.sh script
 Use the imaging_install.sh script to do the remaining steps (lines were commented out from the installation script as they were done manually in the steps above)
 ```
 CAVEAT again: THIS TRANSCRIPT refers to the **15.10** imaging_install.sh script.
@@ -140,7 +140,7 @@ config file is located at /data/PROJ/bin/mri/dicom-archive/.loris_mri/prod
 ```
 (End of imaging_install.sh output)
 
-## Further notes / modifications:
+## Further notes / modifications
 
 b) Adding to the nginx conf tnl.conf (limits of 2000M), otherwise, Imaging Uploader might issue a "413 Request Entity Too Large" error when uploading a file
 
