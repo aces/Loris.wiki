@@ -85,6 +85,7 @@ Next, download and install the DICOM toolkit package (dcmtk)
 Next, add your Dicom Dictionary Path to the environment file: 
 ```
 [lorisadmin@PROJ ~]$ sudo find / | grep "dicom.dic"
+```
 Add _ONLY ONE OF_ the two lines below to environment file depending on output you get: 
 ```
 export DCMDICTPATH=/usr/share/libdcmtk2/dicom.dic
