@@ -64,19 +64,31 @@ Ensure your .bashrc file contains the following line, to source the MINC toolkit
 source /opt/minc/minc-toolkit-config.sh
 ```
 ## 7 Install DICOM toolkit
-CharLS was needed first as a dependency:
+First, ensure CharLS is installed -- this is a required dependency for the DICOM toolkit: 
 ```
 [lorisadmin@PROJ minc]$ cd
-[lorisadmin@PROJ ~]$ wget http://tissuestack.org/downloads/CentOS/dcmtk-3.6.0-0.el6.x86_64.rpm
 [lorisadmin@PROJ ~]$ sudo yum -y install CharLS
 [sudo] password for lorisadmin:
-
-[lorisadmin@PROJ ~]$ sudo rpm -i -v dcmtk-3.6.0-0.el6.x86_64.rpm
 ```
-
 If CharLS is not already installed and is not easily findable, try:
 ```
 sudo yum --enablerepo=epel install CharLS
+```
+
+Next, download and install the DICOM toolkit package (dcmtk)
+```
+[lorisadmin@PROJ minc]$ cd
+[lorisadmin@PROJ ~]$ wget http://tissuestack.org/downloads/CentOS/dcmtk-3.6.0-0.el6.x86_64.rpm
+[lorisadmin@PROJ ~]$ sudo rpm -i -v dcmtk-3.6.0-0.el6.x86_64.rpm
+```
+
+Next, add your Dicom Dictionary Path to the environment file: 
+```
+[lorisadmin@PROJ ~]$ sudo find / | grep "dicom.dic"
+Add _ONLY ONE OF_ the two lines below to environment file depending on output you get: 
+```
+export DCMDICTPATH=/usr/share/libdcmtk2/dicom.dic
+export DCMDICTPATH=/usr/share/dcmtk/dicom.dic
 ```
 
 ## 8 Install Perl libraries
