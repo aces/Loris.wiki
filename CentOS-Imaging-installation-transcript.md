@@ -82,7 +82,7 @@ Next, download and install the DICOM toolkit package (dcmtk)
 [lorisadmin@PROJ ~]$ sudo rpm -i -v dcmtk-3.6.0-0.el6.x86_64.rpm
 ```
 
-Next, add your Dicom Dictionary Path to the environment file: 
+Next, find your Dicom Dictionary path and add it to the environment file: 
 ```
 [lorisadmin@PROJ ~]$ sudo find / | grep "dicom.dic"
 ```
