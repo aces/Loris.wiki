@@ -174,11 +174,14 @@ Provide the upload_id value and uploaded dataset name (e.g. 608, AAA0001_513067_
 See also: [Logs](#log-files)
 
 #### Troubleshooting Insertion of uploaded datasets
-If upload was successful but issues were encountered with the imaging insertion pipeline scripts, manually re-run the entire pipeline sequence using _[imaging_upload_file.pl](#post-upload-pre-processing-and-insertion-into-loris)_, or step-by-step using [_dicomTar_ and _tarchiveLoader_](#3-executing-and-troubleshooting-the-imaging-insertion-scripts) scripts. 
-For example, if one of the final steps such as the MINC conversion is failing, you may wish to just re-run the tarchiveLoader script. 
-See also: [re-running the Imaging pipeline](#re-running-the-imaging-pipeline) section for troubleshooting information.   
+If upload was successful but issues were encountered with the imaging insertion pipeline scripts:
+* CentOS: check for additional dependencies/configurations (e.g. Dicom Dictionary path) in the detailed [CentOS Imaging Installation transcript],
+* Manually re-run the entire pipeline sequence using _[imaging_upload_file.pl](#post-upload-pre-processing-and-insertion-into-loris)_ 
+* For further information on the scripts also see [Imaging Insertion Pipeline Troubleshooting](#3-executing-and-troubleshooting-the-imaging-insertion-scripts) steps. 
+* If one of the final steps such as the MINC conversion is failing, you may wish to just re-run the tarchiveLoader script. 
+* See also [re-running the Imaging pipeline](#re-running-the-imaging-pipeline) section for troubleshooting information.   
 
-#### Setting up Imaging AutoLaunch
+### Setting up Imaging AutoLaunch
 
 _Note: This feature is in Beta_
 
