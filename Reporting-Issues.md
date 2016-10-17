@@ -1,4 +1,4 @@
-Our [GitHub Issues page is our designated forum for feedback and issues specific to the codebase](https://github.com/aces/Loris/issues).
+Our [GitHub Issues page](https://github.com/aces/Loris/issues) is our designated forum for feedback and issues specific to the codebase.
 
 > For general support and questions for the community, please use our LORIS Developers mailing list: [loris-dev@bic.mni.mcgill.ca](http://www.bic.mni.mcgill.ca/mailman/listinfo/loris-dev)
 
