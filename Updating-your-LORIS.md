@@ -1,5 +1,7 @@
 We recommend upgrading to the **most recent [LORIS release](https://github.com/aces/Loris/releases)**.  
 
+See additional notes at bottom for [Imaging projects](imaging-projects)
+
 > If you are a developer used to working on the development branch, note that the master branch reflects the last [stable release](https://github.com/aces/Loris/releases).  
 
 > We do not support the unstable pre-release development branch. e.g. 17.1-dev is the next development branch after the 17.0.* release
@@ -17,14 +19,15 @@ Update your LORIS in a few steps:
 INSERT IGNORE INTO `user_perm_rel` (userID, permID) SELECT DISTINCT 1, permID FROM permissions;
 ```
 
-### Imaging projects:
-
-Update your Loris-MRI code, carefully note changes to the imaging pipeline script and tables, and all recommended steps in the Release notes for Existing Projects.  
-Pull requests marked Caveat for Existing Projects mean that there may be changes to your data after upgrading.  
-
 Upgrade Tip: It may help to update tables to utf8 character set:
 
 ```sql
 ALTER TABLE users CONVERT TO CHARACTER SET utf8;
 ```
+
+### Imaging projects
+
+Update your Loris-MRI code to the latest [Loris-MRI release](https://github.com/aces/Loris-MRI/releases) (to accompany your Loris release) carefully note changes to the imaging pipeline scripts, config files and tables, and follow all recommended steps in the Release notes for Existing Projects.  Ensure you have also updated to the most recent version of the [dicom-archive-tools](https://github.com/aces/dicom-archive-tools) repo. 
+Loris-MRI Pull requests marked [Caveat for Existing Projects](https://github.com/aces/Loris-MRI/pulls?q=is%3Amerged+is%3Apr+label%3A%22Caveat+for+Existing+Projects%22) mean that there may be changes to your data after upgrading.  
+
 
