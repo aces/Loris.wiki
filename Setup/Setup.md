@@ -2,10 +2,10 @@
 
 ***
 
-* [Before Starting](#Before-Starting)
-* [Initial Setup and Configuration](#Initial-Setup-and-Configuration)
-* [Updating your LORIS](#Updating-your-LORIS)
-* [Useful Resources](#Useful-Resources)
+* [Before Starting](#before-starting)
+* [Initial Setup and Configuration](#initial-setup-and-configuration)
+* [Updating your LORIS](#updating-your-loris)
+* [Useful Resources](#useful-resources)
 
 ***
 ### Before starting
@@ -17,7 +17,6 @@ If you are installing LORIS, please see the [README](https://github.com/aces/Lor
 [Mac Install Readme](https://github.com/aces/Loris/blob/master/README.Mac.md) - Note **Mac OS X is no longer supported as of 15.10**
 
 > Note for developers: We do not support the unstable pre-release development branch.
-
 
 ### Initial Setup and Configuration
 
@@ -33,9 +32,12 @@ Follow these steps to setup and customize your LORIS
 8. [[Security: Enabling SSL|Security: Enabling SSL]]
 9. [[Enable Mail Server|Enable-mail-server]]
 
+### Updating your LORIS
+
+To upgrade your Loris release codebase to a newer [release](https://github.com/aces/Loris/releases), see : [Updating your Loris](https://github.com/aces/Loris/wiki/updating-your-loris)
+
 ### Useful Resources
 
-- [Updating your Loris](https://github.com/aces/Loris/wiki/updating-your-loris)
 - [Code customization](https://github.com/aces/Loris/wiki/code-customization)
 - [[LORIS scripts in the tools/ directory|LORIS scripts in the tools/ directory]]
 - [[Instrument Coding Guide|Instrument Coding Guide]]
