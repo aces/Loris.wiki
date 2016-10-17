@@ -1,4 +1,5 @@
 See also:
+* [[Updating your LORIS]]
 * [[How to make a LORIS module]]
 * [[Working with React]]
 * [[Developer's Instrument Guide]]
