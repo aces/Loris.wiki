@@ -4,8 +4,8 @@
 
 # Code an Instrument in PHP
 1. Make a copy of the template instrument (from docs/instruments/ directory) in your project/instruments/ directory, and ensure it is apache-readable.  
-1. Rename it to  “NDB_BVL_$TABLE_NAME$.class.inc”
-1. Edit the contents of the file to replace all template placeholders such `TEST_NAME`, `<TEST_NAME>`, `<INSTRUMENT TITLE>` and `<FIRST QUESTION OF EACH PAGE>`.  Note that `TEST_NAME` within the file must match the `TEST_NAME` in the file name. 
+1. Rename it to  “NDB_BVL_$TEST_NAME$.class.inc”
+1. Edit the contents of the file to replace all template placeholders such `TEST_NAME`, `<TEST_NAME>`, `<INSTRUMENT TITLE>` and `<FIRST QUESTION OF EACH PAGE>`.  Note that `TEST_NAME` within the file must match the `TEST_NAME` in the file name; this will also be the name of the MySQL table for this instrument. 
 1. Add pages (if necessary). For a single-page instrument, include all questions in main() and delete functions _page[1-9]{}. If the instrument has multiple pages, add QuickForm elements inside functions _page[1-9].
 1. Add questions to each page using `$this->addType()` wrappers or use `$this->createType()` wrappers (in case of table/groups).  Wrappers are included in NDB_BVL_Instrument.class.inc e.g. `addTextElement()`, `addYesNoElement()`, `addTextAreaElement()`. See <http://pear.php.net/> for Quickform documentation. Many wrappers also use XinRegisterRule.
   * Element names must be lowercase and fewer than 64 characters (e.g. `q07_mother_maiden_name`). Never use hyphens, as it is confused with the MySQL minus sign. Element names `*_status` are reserved for select boxes accompanying text fields.
