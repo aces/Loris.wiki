@@ -8,8 +8,8 @@ See additional notes at bottom for [Imaging projects](#imaging-projects)
 
 Update your LORIS in a few steps: 
 * Download the new [release codebase](https://github.com/aces/Loris/releases). Be careful of overwriting any [custom code modifications](Code-Customization) that you may have added - you'll want to merge these with the code updates. 
-* Run _composer install --no-dev_ to update dependencies and re-generate the autoload.php file
-* Apply the MySQL release-upgrade patch found in the SQL/ directory.  Carefully note modifications to data columns and data type definitions
+* Run `composer install --no-dev` and then `composer dump-autoload` to update dependencies and re-generate the autoload.php file
+* Apply the MySQL release-upgrade patch found in the [SQL/Release_patches](https://github.com/aces/Loris/tree/master/SQL/Release_patches) directory.  Carefully note modifications to data columns and data type definitions
 * Check your [project/ directory for code that may be overriding](Code-Customization) the main Loris codebase - these files may need updating to work with the release codebase.  Note that as of 16.0 release, custom module support has changed.
 * Review _all_ [Release Notes](https://github.com/aces/Loris/releases) for every release since your last version, including minor releases -- especially those in the section specifically for Existing Projects.  Follow carefully the recommended steps for existing projects
 * Pull requests tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Amerged).
