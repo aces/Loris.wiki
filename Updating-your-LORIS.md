@@ -1,5 +1,3 @@
-### Updating your LORIS
-
 We recommend upgrading to the **most recent [LORIS release](https://github.com/aces/Loris/releases)**.  
 
 > If you are a developer used to working on the development branch, note that the master branch reflects the last [stable release](https://github.com/aces/Loris/releases).  e.g. 17.1-dev is the next development branch after 17.0.*   
