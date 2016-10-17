@@ -5,10 +5,11 @@ _Under construction_
 * [How to contribute](https://github.com/aces/Loris/wiki/Development)
 * [Coding Standards](https://github.com/aces/Loris/blob/master/docs/CodingStandards)
 * [Code Review Checklist](https://github.com/aces/Loris/wiki/Code-Review-Checklist)
-* [[LORIS Dictionary/Glossary|LORIS-Dictionary]]
+* [Updating your Loris](https://github.com/aces/Loris/wiki/updating-your-loris)
+* Notes on [[Code Customization]]
 
 Documentation includes: 
-* Notes on [[Code Customization]]
+* [[LORIS Dictionary/Glossary|LORIS-Dictionary]]
 * [[How to make a LORIS module]]
 * [[How LORIS URLs work]]
 * [[LORIS module testing]]
