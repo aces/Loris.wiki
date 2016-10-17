@@ -1,8 +1,11 @@
 **[[HOME|Home]]** > **[[COMMUNITY|Community]]**
 
+* [[Get in touch|get-in-touch]]
+
+* [[Feedback and Issues|reporting-issues]]
+
 Contributing
-- [[Issue Tracker|issue-Tracker]]
+- [[Technical]]
 - [[Development]]
 - [[Documentation]]
 
-[[Get in touch|get-in-touch]]
