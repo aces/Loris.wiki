@@ -19,7 +19,10 @@ Update your LORIS in a few steps:
 INSERT IGNORE INTO `user_perm_rel` (userID, permID) SELECT DISTINCT 1, permID FROM permissions;
 ```
 
+### Imaging projects:
 
+Update your Loris-MRI code, carefully note changes to the imaging pipeline script and tables, and all recommended steps in the Release notes for Existing Projects.  
+Pull requests marked Caveat for Existing Projects mean that there may be changes to your data after upgrading.  
 
 Upgrade Tip: It may help to update tables to utf8 character set:
 
