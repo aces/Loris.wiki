@@ -4,7 +4,7 @@
 
 - [Document Repository](#document-repository)
 - [Statistics](#statistics)
-- [Bug Tracker for LORIS and Imaging QC](#bug-tracker-for-loris-and-imaging-qc)
+- [Issue Tracker](#issue-tracker)
 - [Double Data Entry (DDE) and Conflict Resolver module](#double-data-entry-dde-and-conflict-resolver-module)
 - [Data Integrity Flag and Data Team Helper](#data-integrity-flag-and-data-team-helper-beta-in-1410)
 - [Feedback module](#feedback-module)
@@ -41,9 +41,12 @@ A mail server will be required for sending out email notifications about Documen
 
 Includes tab delineated customizable Summary data, Demographics, Behavioural & Imaging data and Reliability rate. MySQL queries can be customized for project-specific batteries by editing php code. For example, to configure list of instruments for Behavioural statistics, copy NDB_Menu_statistics_site.class.inc from modules/statistics/php/libraries to project/libraries, and populate "var $instruments = array(...)" with instrument names.
 
-### Bug Tracker for LORIS and Imaging QC
+### Issue Tracker 
 
-LORIS installations are typically accompanied by the installation of bug tracker software such as Mantis, to facilitate discussion and resolution of instrument development and data entry issues, as well as Imaging QC. 
+The Issue Tracker module (new for [17.0](https://github.com/aces/Loris/releases)) lets users report bugs and flag data concerns within each Loris installation, for communication to the project coordinators and developers.  
+The module is typically used to facilitate discussion, follow-up and resolution of instrument development, data entry, and cross-scan quality control of imaging data.   
+
+Issue tracker features include comment history, watching (email notifications) and various flags. As a beta feature, PSCID and also visit label can be attached to an issue, to pinpoint data corrections to be made.
 
 ### Double Data Entry (DDE) and Conflict Resolver module
 
