@@ -12,7 +12,7 @@ As of LORIS **17.0** (future release late 2016), LorisForm will replace [[HTML Q
 
 Since LorisForm is designed to match HTML QuickForm, switching your instruments to LorisForm couldn't be easier: 
 
-Find this line in your PHP Quickform instrument: 
+Find this line in each PHP Quickform instrument: 
 ```php
    $this->form = new HTML_Quickform('test_form');
 ```
