@@ -3,13 +3,14 @@ See also:
 * [[How to make a LORIS module]]
 * [[Working with React]]
 * [[Developer's Instrument Guide]]
+* [[About superuser]]
 
 ## The project/ directory
 
 The project/ directory is designed to house project-specific code and some data such as documents.  This includes instrument forms, instrument table schemas, and any customizations to other pages or modules in the Loris codebase.  
 The project/ folder and its subdirectories are created by the install script, which also installs the _config.xml_ file there.
 
-[Instrument forms](https://github.com/aces/Loris/wiki/Behavioural-Database) (_.linst_ or php) should be stored under project/instruments/ and their table schemas (.sql) should be stored under project/tables_sql/ 
+[[Instrument forms|Behavioural-Database]] (_.linst_ or php) should be stored under project/instruments/ and their table schemas (.sql) should be stored under project/tables_sql/ 
 
 ## Backing up project/
 
