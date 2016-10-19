@@ -87,11 +87,8 @@ Next, find your Dicom Dictionary path and add it to the environment file:
 ```
 [lorisadmin@PROJ ~]$ sudo find / | grep "dicom.dic"
 ```
-Add _ONLY ONE OF_ the two lines below to environment file depending on output you get: 
-```
-export DCMDICTPATH=/usr/share/libdcmtk2/dicom.dic
-export DCMDICTPATH=/usr/share/dcmtk/dicom.dic
-```
+Finally, add this path to your environment file. 
+Depending on the output of the previous command, you might add (e.g.) `export DCMDICTPATH=/usr/share/libdcmtk2/dicom.dic` or `export DCMDICTPATH=/usr/share/dcmtk/dicom.dic` to your environment file (just two examples).
 
 ## 8 Install Perl libraries
 Use Cpan to install required Perl libraries
