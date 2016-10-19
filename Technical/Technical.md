@@ -2,10 +2,10 @@
 
 _Under construction_
 
-* [How to contribute](https://github.com/aces/Loris/wiki/Development)
+* [[How to contribute|Development]]
 * [Coding Standards](https://github.com/aces/Loris/blob/master/docs/CodingStandards)
-* [Code Review Checklist](https://github.com/aces/Loris/wiki/Code-Review-Checklist)
-* [Updating your Loris](https://github.com/aces/Loris/wiki/updating-your-loris)
+* [[Code Review Checklist]]
+* [[Updating your Loris]]
 * Notes on [[Code Customization]]
 
 Documentation includes: 
