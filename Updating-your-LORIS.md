@@ -12,17 +12,18 @@ Update your LORIS in a few steps:
 * Apply the MySQL release-upgrade patch found in the [SQL/Release_patches](https://github.com/aces/Loris/tree/master/SQL/Release_patches) directory.  Carefully note modifications to data columns and data type definitions
 * Check your [project/ directory for code that may be overriding](Code-Customization) the main Loris codebase - these files may need updating to work with the release codebase.  Note that as of 16.0 release, custom module support has changed.
 * Review _all_ [Release Notes](https://github.com/aces/Loris/releases) for every release since your last version, including minor releases -- especially those in the section specifically for Existing Projects.  Follow carefully the recommended steps for existing projects
-* Pull requests tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Amerged).
-* If old template code continues to be sourced, clear your _smarty/templates_c_ directory where templates are cached (NB: clear smarty/templates_c/ but do _not_ clear smarty/templates/)
-* Finally, re-grant your _admin_ user all available permissions:
+* **Important:** Upgrading to LORIS **17.0 (fall 2016)** will require a [[one-line change to all PHP Quickform instruments|LORIS-Form#how-to-update-php-quickform-instruments-to-lorisform]], as HTML Quickform is replace by [[LorisForm|Loris form]].  No other code, configurations, templates, tables or data will be affected or require adjustment 
+
+#### Upgrade tips
+* Ensure your _admin_ user has all available permissions:
 ```sql
 INSERT IGNORE INTO `user_perm_rel` (userID, permID) SELECT DISTINCT 1, permID FROM permissions;
 ```
-
-Upgrade Tip: It may help to update tables to utf8 character set:
-
+* If old template code continues to be sourced, clear your _smarty/templates_c_ directory where templates are cached (NB: clear smarty/templates_c/ but do _not_ clear smarty/templates/)
+* Good to note: Pull requests tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Amerged).
+* It may help to update tables to utf8 character set:
 ```sql
-ALTER TABLE users CONVERT TO CHARACTER SET utf8;
+    ALTER TABLE users CONVERT TO CHARACTER SET utf8;
 ```
 
 ### Imaging projects
