@@ -22,23 +22,24 @@ If you are installing LORIS, please see the [README](https://github.com/aces/Lor
 
 Follow these steps to setup and customize your LORIS
 
-1. [[Install Script|Install Script]]
-2. [[Project Customization|Project Customization]]
-3. [[Behavioural Database|Behavioural Database]]
-4. [[Imaging Database|Imaging Database]]
-5. [[LORIS Modules|LORIS Modules]]
-6. [[Data Querying Tool|Data Querying Tool]]
-7. [[Backups|Backups]]
-8. [[Security: Enabling SSL|Security: Enabling SSL]]
-9. [[Enable Mail Server|Enable-mail-server]]
+1. [[Install Script]]
+2. [[Project Customization]]
+3. [[Behavioural Database]]
+4. [[Imaging Database]]
+5. [[LORIS Modules]]
+6. [[Data Querying Tool]]
+7. [[Backups]]
+8. [[Security: Enabling SSL]]
+9. [[Enable Mail Server]]
 
 ### Updating your LORIS
 
-To upgrade your Loris release codebase to a newer [release](https://github.com/aces/Loris/releases), see : [Updating your Loris](https://github.com/aces/Loris/wiki/updating-your-loris)
+To upgrade your Loris release codebase to a newer [release](https://github.com/aces/Loris/releases), see : [[Updating your Loris]]
 
 ### Useful Resources
 
-- [Code customization](https://github.com/aces/Loris/wiki/code-customization)
-- [[LORIS scripts in the tools/ directory|LORIS scripts in the tools/ directory]]
-- [[Instrument Coding Guide|Instrument Coding Guide]]
-- [[Upgrading from Ubuntu 12.04 to 14.04|Upgrading from Ubuntu 12.04 to 14.04]]
+- [[Code customization]]
+- [[About superuser]]
+- [[LORIS scripts in the tools/ directory]]
+- [[Instrument Coding Guide]]
+- [[Upgrading from Ubuntu 12.04 to 14.04]]
