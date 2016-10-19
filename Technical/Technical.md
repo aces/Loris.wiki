@@ -12,8 +12,9 @@ Documentation includes:
 * [[LORIS Dictionary/Glossary|LORIS-Dictionary]]
 * [[How to make a LORIS module]]
 * [[How LORIS URLs work]]
-* [[LORIS module testing]]
+* [[About superuser]]
 * [[Developer's Instrument Guide]]
+* [[LORIS module testing]]
 * [Schema UML diagram](https://github.com/aces/Loris/wiki/LORIS-database-schema)
 * Schema files (MySQL): from the [Latest Release: SQL/0000*.sql files](https://github.com/aces/Loris/tree/master/SQL)
 * Some [Developer Workshops](https://github.com/aces/Loris/wiki/Developer-Workshops) given in 2015
