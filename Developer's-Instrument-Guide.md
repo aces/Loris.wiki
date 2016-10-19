@@ -35,4 +35,5 @@ See also:
 * [[XIN Rules]]
 * [[Instrument Groups]]
 * [[Instrument Scoring]]
+* [[About superuser]]
 * [[Loris Dictionary]]
