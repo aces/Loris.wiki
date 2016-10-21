@@ -90,6 +90,8 @@ _lorisadmin_ is the Loris administrator Unix account.  Developers may wish to ha
 
    Note that **[[Visit labels|Project-Customization#iii-visit-labels]]** must be defined separately for each subproject in the file _project/config.xml_
 
+> Do Not use underscore in any Visit label - the Imaging insertion pipeline will not be able to process your scans.
+
    If subjects are **pre-natal**, use the **Estimated Date of Confinement** (EDC) features (i.e. due date) instead of Date of Birth.  This should enabled within the Configuration module in two places: first under the Study variables section set "Use EDC" to true for the entire Loris database, and second, "Use EDC" should be enabled in the subproject settings for each applicable subproject.
 
 #### ii. If multiple Projects are involved in a study
