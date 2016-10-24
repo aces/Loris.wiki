@@ -20,7 +20,7 @@ _Note for Developers:_ Modifying Loris code and overriding modules? See [[Code C
    Most configuration settings are managed via LORIS' front-end [Configuration Module](https://github.com/aces/Loris/wiki/Configuration-module-14.10) (Admin menu).  
 Additional configuration settings are also found in the file _project/config.xml_  
 
-  > Note: As of 15.04, settings found in config.xml take precedence over the Configuration Module.  For existing projects it is highly recommended to remove any duplicate/overlapping settings from the config.xml file. 
+  > Note: Settings found in _config.xml_ take precedence over the Configuration Module.  Older projects should ensure there is no overlap in settings between this file and the ConfigSettings table. 
 
 #### Troubleshooting Configuration settings
 
@@ -44,9 +44,10 @@ Additional configuration settings are also found in the file _project/config.xml
       UPDATE Config SET Value='$yourHostName' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='host');
    ```
 
-Note the 'host' value should not terminate in a slash.  E.g. "http://localhost" not "http://localhost/"
-
-_Note: if your CSS fails to load, verify the paths of the resources which were not found by inspecting their DOM element. If the path looks like this http://$ip/$ip/resource.png, set your url to the empty string ''._
+Tips: 
+* The 'host' value should not terminate in a slash.  E.g. "http://localhost" not "http://localhost/". To fix, run: (for http) `UPDATE Config SET Value='http://localhost' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='host');`
+* If your CSS fails to load, try setting your _url_ Config setting to the empty string ''.  (This should resolve cases where resource path looks like (e.g.) http://_$ip/$ip/resource_.png, as seen when inspecting your DOM element) Run: `UPDATE Config SET Value='' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='url');`
+* If your re-write rules are not working (dashboard loads, but no other module loads), ensure that your `/var/apache2/apache2.conf` file is set to `AllowOverride All` in the section `<Directory /var/www/>`
 
 ### 2. Create front-end Users
 
