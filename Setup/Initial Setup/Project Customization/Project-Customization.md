@@ -47,7 +47,7 @@ Additional configuration settings are also found in the file _project/config.xml
 Tips: 
 * The 'host' value should not terminate in a slash.  E.g. "http://localhost" not "http://localhost/". To fix, run: (for http) `UPDATE Config SET Value='http://localhost' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='host');`
 * If your CSS fails to load, try setting your _url_ Config setting to the empty string ''.  (This should resolve cases where resource path looks like (e.g.) http://_$ip/$ip/resource_.png, as seen when inspecting your DOM element) Run: `UPDATE Config SET Value='' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='url');`
-* If your re-write rules are not working (dashboard loads, but no other module loads), ensure that your `/var/apache2/apache2.conf` file is set to `AllowOverride All` in the section `<Directory /var/www/>`
+* If your dashboard loads but no other modules load, ensure that your `/var/apache2/apache2.conf` file is set to `AllowOverride All` in the section `<Directory /var/www/>` to enable re-write rules (based on `htdocs/.htaccess`)
 
 ### 2. Create front-end Users
 
