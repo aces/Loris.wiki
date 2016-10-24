@@ -3,7 +3,7 @@
 _Under construction_
 
 * [[How to contribute|Development]]
-* [Coding Standards](https://github.com/aces/Loris/blob/master/docs/CodingStandards)
+* [Coding Standards (docs/)](https://github.com/aces/Loris/blob/master/docs/CodingStandards)
 * [[Code Review Checklist]]
 * [[Updating your Loris]]
 * Notes on [[Code Customization]]
@@ -12,12 +12,16 @@ Documentation includes:
 * [[LORIS Dictionary/Glossary|LORIS-Dictionary]]
 * [[How to make a LORIS module]]
 * [[How LORIS URLs work]]
+* [Working with React (Readme)](https://github.com/aces/Loris/blob/master/LORIS_react.README.md)
 * [[About superuser]]
 * [[Developer's Instrument Guide]]
 * [[LORIS module testing]]
 * [Schema UML diagram](https://github.com/aces/Loris/wiki/LORIS-database-schema)
 * Schema files (MySQL): from the [Latest Release: SQL/0000*.sql files](https://github.com/aces/Loris/tree/master/SQL)
 * Some [Developer Workshops](https://github.com/aces/Loris/wiki/Developer-Workshops) given in 2015
+
+Other Readmes are available in the codebase.
+> Note: Module-specific set-up instructions (if any have been written) are typically included in a Readme under the modules/_$modulename_/ directory.
 
 Please also see the [LORIS website](http://www.loris.ca) for more information.
 
