@@ -1,7 +1,13 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[LORIS MODULES|LORIS Modules]]**
 
+This page contains descriptions of some core modules among LORIS' many modules.  
+
 ***
 
+- [About Modules](#about-modules)
+- [Customizing Loris modules](#customizing-loris-modules)
+
+Modules featured here: 
 - [Document Repository](#document-repository)
 - [Statistics](#statistics)
 - [Issue Tracker](#issue-tracker)
@@ -16,7 +22,13 @@
 
 ***
 
-Modules are added and activated via the LorisMenu table. User permissions for viewing and accessing menus and menu items are stored in the LorisMenuPermissions table. For example, the Configuration module is visible under the Admin menu only to users who have config permission.
+## About Modules 
+
+* [[How to make a LORIS module]]
+
+Modules are added and activated via the LorisMenu MySQL table. User permissions for viewing and accessing menus and menu items are stored in the LorisMenuPermissions table. For example, the Configuration module is visible under the Admin menu only to users who have config permission.
+
+Module-specific setup instructions (if any have been written) are typically included in a Readme under the modules/_$modulename_/ directory.
 
 ## Customizing Loris modules
 
