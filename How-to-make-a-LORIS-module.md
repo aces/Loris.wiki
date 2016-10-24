@@ -82,10 +82,11 @@ The most basic version of a module will require a single `php` file to retrieve 
 >
 >*Example*: Going to `$LORIS$/dashboard/` looks in `dashboard` module, finds `NDB_Form_dashboard.class.inc` class and executes `dashboard()` function.
 
->For an example of this implementation module, see [Dashboard](https://github.com/aces/Loris/tree/16.1-dev/modules/dashboard)
+>For an example of this implementation module, see [Dashboard](https://github.com/aces/Loris/tree/master/modules/dashboard)
 
 Tips: 
 * Selection Filters: Don't forget to include code to handle the UseProjects config mode in Loris
+* [Working with React (Readme)](https://github.com/aces/Loris/blob/master/LORIS_react.README.md)
 
 ### 4) Access module in Loris
 
