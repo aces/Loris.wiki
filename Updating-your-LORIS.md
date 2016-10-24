@@ -6,13 +6,16 @@ See additional notes at bottom for [Imaging projects](#imaging-projects)
 
 > We do not support the unstable pre-release development branch. e.g. 17.1-dev is the next development branch after the 17.0.* release
 
-Update your LORIS in a few steps: 
+## Important: Upgrading to LORIS 17.0 (fall 2016)
+* Update [[all PHP Quickform instruments|LORIS-Form#how-to-update-php-quickform-instruments-to-lorisform]], since HTML Quickform is now replaced by [[LorisForm|Loris form]].  No other code, configurations, templates, tables or data will be affected or require adjustment.
+* If your dashboard loads but no other modules load, ensure that your `/var/apache2/apache2.conf` file is set to `AllowOverride All` in the section `<Directory /var/www/>` to enable re-write rules (based on `htdocs/.htaccess` file)
+
+## Update your LORIS in a few steps: 
 * Download the new [release codebase](https://github.com/aces/Loris/releases). Be careful of overwriting any [custom code modifications](Code-Customization) that you may have added - you'll want to merge these with the code updates. 
 * Run `composer install --no-dev` and then `composer dump-autoload` to update dependencies and re-generate the autoload.php file
 * Apply the MySQL release-upgrade patch found in the [SQL/Release_patches](https://github.com/aces/Loris/tree/master/SQL/Release_patches) directory.  Carefully note modifications to data columns and data type definitions
 * Check your [project/ directory for code that may be overriding](Code-Customization) the main Loris codebase - these files may need updating to work with the release codebase.  Note that as of 16.0 release, custom module support has changed
 * Review _all_ [Release Notes](https://github.com/aces/Loris/releases) for every release since your last version, including minor releases -- especially those in the section specifically for Existing Projects.  Follow carefully the recommended steps for existing projects
-* **Important:** Upgrading to LORIS **17.0 (fall 2016)** will require a [[one-line change to all PHP Quickform instruments|LORIS-Form#how-to-update-php-quickform-instruments-to-lorisform]], as HTML Quickform is replace by [[LorisForm|Loris form]].  No other code, configurations, templates, tables or data will be affected or require adjustment 
 
 #### Upgrade tips
 * Ensure your _admin_ user has all available permissions:
@@ -25,7 +28,6 @@ INSERT IGNORE INTO `user_perm_rel` (userID, permID) SELECT DISTINCT 1, permID FR
 ```sql
     ALTER TABLE users CONVERT TO CHARACTER SET utf8;
 ```
-
 ### Imaging projects
 
 Update your Loris-MRI code to the latest [Loris-MRI release](https://github.com/aces/Loris-MRI/releases) (to accompany your Loris release) carefully note changes to the imaging pipeline scripts, config files and tables, and follow all recommended steps in the Release notes for Existing Projects.  Ensure you have also updated to the most recent version of the [dicom-archive-tools](https://github.com/aces/dicom-archive-tools) repo. 
