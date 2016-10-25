@@ -187,7 +187,7 @@ Depending on the use case, either of these scripts will add the instrument to an
 
 > A front-end user can only create candidates and visits for the site they belong to.  Superusers can change a user's site (including their own) under the User Accounts module. 
 
-   For sandbox debugging purposes, ensure the following section appears in config.xml, and toggle <showDatabaseQueries> to show (1) or hide (0) MySQL queries in the browser.  This feature may interfere with JavaScript running in the page, and is not recommended for use in production instances.  
+   _For Loris 16.0 and prior:_ For sandbox debugging purposes, ensure the following section appears in config.xml, and toggle <showDatabaseQueries> to show (1) or hide (0) MySQL queries in the browser.  This feature may interfere with JavaScript running in the page, and is not recommended for use in production instances.  
 
    ```xml
    <gui>
