@@ -10,9 +10,15 @@ As of LORIS **17.0** (late 2016), LorisForm will replace [[HTML QuickForm|https:
 
 > This section is ONLY for existing projects [[updating to Loris 17.0|Updating-your-LORIS]]
 
-Since LorisForm is designed to match HTML QuickForm, switching your instruments to LorisForm couldn't be easier: 
+Since LorisForm is designed to match HTML QuickForm, updating each of your instruments to LorisForm is simple: 
 
-Find this line in each PHP Quickform instrument: 
+Remove any references to QuickForm such as: 
+```php 
+    require_once 'HTML/QuickForm.php';
+    require_once 'HTML/QuickForm/Renderer/Array.php';
+```
+
+Replace function calls/constructors: 
 ```php
    $this->form = new HTML_Quickform('test_form');
 ```
@@ -21,7 +27,9 @@ and replace it with this line:
     $this->form = new LorisForm('test_form');
 ```
 
-You're done! There's no need to modify any other code or configurations or tables -- just don't forget to run `composer install --no-dev` and then `composer dump-autoload` to update dependencies and re-generate the autoload.php file.  
+* Timestamp fields may require updating to MySQL 5.7 standards (this is not a LorisForm issue)
+
+There's no need to modify any other code or configurations or tables -- just don't forget to run `composer install --no-dev` and then `composer dump-autoload` to update dependencies and re-generate the autoload.php file.  
 Database tables and data are unaffected by the switch to LorisForm. 
 
 For a few examples, see our [LorisForm updates to the sample instruments](https://github.com/aces/Loris/pull/2315/files) provided in the docs/ directory
