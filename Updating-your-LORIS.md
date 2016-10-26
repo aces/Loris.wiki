@@ -6,7 +6,7 @@ See additional notes at bottom for [Imaging projects](#imaging-projects)
 
 > We do not support the unstable pre-release development branch. e.g. 17.1-dev is the next development branch after the 17.0.* release
 
-## Important: Upgrading to LORIS 17.0 (fall 2016)
+## Important: Upgrading to 17.0 (fall 2016)
 * Update [[all PHP Quickform instruments|LORIS-Form#how-to-update-php-quickform-instruments-to-lorisform]], since HTML Quickform is now replaced by [[LorisForm|Loris form]].  No other code, configurations, templates, tables or data will be affected or require adjustment.
 * If your dashboard loads but no other modules load, ensure that your `/var/apache2/apache2.conf` file is set to `AllowOverride All` in the section `<Directory /var/www/>` to enable re-write rules (based on `htdocs/.htaccess` file)
 
