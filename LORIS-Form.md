@@ -12,20 +12,20 @@ As of LORIS **17.0** (late 2016), LorisForm will replace [[HTML QuickForm|https:
 
 Since LorisForm is designed to match HTML QuickForm, updating each of your instruments to LorisForm is simple: 
 
-Remove any references to QuickForm such as: 
+Find :  
+```php
+   $this->form = new HTML_Quickform('_test_name_');
+```
+and replace with this line: 
+```php
+    $this->form = new LorisForm('_test_name_');
+```
+Remove any further references to QuickForm such as: 
 ```php 
     require_once 'HTML/QuickForm.php';
     require_once 'HTML/QuickForm/Renderer/Array.php';
 ```
 
-Replace function calls/constructors: 
-```php
-   $this->form = new HTML_Quickform('test_form');
-```
-and replace it with this line: 
-```php
-    $this->form = new LorisForm('test_form');
-```
 
 * Timestamp fields may require updating to MySQL 5.7 standards (this is not a LorisForm issue)
 
