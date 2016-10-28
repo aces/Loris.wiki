@@ -14,11 +14,11 @@ Since LorisForm is designed to match HTML QuickForm, update each of your instrum
 
 * Find and replace :  
 ```php
-   $this->form = new HTML_Quickform('_test_name_');
+   $this->form = new HTML_Quickform('test_name');
 ```
 and replace with this line: 
 ```php
-    $this->form = new LorisForm('_test_name_');
+    $this->form = new LorisForm('test_name');
 ```
 * Remove any further references to QuickForm such as: 
 ```php 
