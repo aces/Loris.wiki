@@ -26,6 +26,7 @@ Remove any further references to QuickForm such as:
     require_once 'HTML/QuickForm/Renderer/Array.php';
 ```
 
+* addGroupRule has new restrictions...
 
 * Timestamp fields may require updating to MySQL 5.7 standards (this is not a LorisForm issue)
 
