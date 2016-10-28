@@ -108,7 +108,7 @@ uploadNeuroDB/tarchiveLoader -globLocation -profile prod  /data/$PROJ/data/tarch
    ```
 
 #### Verify loaded images
-Once an MRI scan session has been inserted, you should see a link in the Imaging Browser main page to the dataset, as well as a link from the Dicom Archive module "View Images".  
+Once an MRI scan session has been inserted, you should see a link in the Imaging Browser main page to the dataset, as well as a link from the Dicom Archive module "View Images". If you cannot download Mincs or Dicoms, ensure that the /data/_$project_/data/assembly directory and subdirectories are executable. 
 
 Verify in the Imaging Browser's View Session page that a jpg showing 3 slice orientations displays properly; if not, verify your permissions and restart apache:
 
