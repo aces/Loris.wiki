@@ -28,7 +28,9 @@ and replace with this line:
 
 * addGroupRule has new restrictions...
 
+Other updates unrelated to LorisForm:
 * Timestamp fields may require updating to MySQL 5.7 standards (this is not a LorisForm issue)
+* Multi-page PHP instruments: [call_user_method](http://php.net/manual/en/function.call-user-method.php) has been been deprecated in PHP7 (To update: use call_user_func instead, and [swap your arguments](https://github.com/aces/Loris/pull/2370/files))
 
 There's no need to modify any other code or configurations or tables -- just don't forget to run `composer install --no-dev` and then `composer dump-autoload` to update dependencies and re-generate the autoload.php file.  
 Database tables and data are unaffected by the switch to LorisForm. 
