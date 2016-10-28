@@ -2,7 +2,7 @@ This page provides a little more documentation on scripts not covered in the [re
 
 ### batch_uploads_tarchive
 
-As an alternative to the [tarchiveLoader script](Imaging-Database#multi-step-pipeline-execution) on one scanset, the **batch_uploads_tarchive** script may be used to process multiple dicom tarchives at a time, managed serially or by a queue manager such as qsub.  
+As an alternative to the [tarchiveLoader script](Imaging-Database#multi-step-pipeline-execution) on one scanset, the **batch_uploads_tarchive** script may be used to process and load multiple dicom tarchives at a time, managed serially or by a queue manager such as qsub.  
 
 Note the batch_uploads_tarchive script requires an input file stream containing a list of just tarchive names (DCM*.tar) : 
 
