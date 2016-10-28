@@ -80,6 +80,14 @@ Troubleshooting: Note the configuration details described in the [Loris-MRI Read
    ./batch_uploads_imageuploader -profile prod < imageuploader_list >log_batch_imageuploader.txt 2>&1 
    ```
 
+The input file ```imageuploader_list``` is a text file and must be structured as one line per dataset (example for 2 entries shown below).  Each line (for each scan) consists of space delimited 1) the full path to the DICOM zipped scan, 2) _Y_ or _N_ depending on whether the scan is for a phantom or not, and 3) patient name following the PSCID_CandID_VisitLabel Loris convention for real candidates and left BLANK for phantoms.
+
+An example of uploading 2 entries/scans to be uploaded (one human subject and one phantom):
+```
+    /data/incoming/PSC0001_123457_V1.tar.gz N PSC0000_123456_V1
+    /data/incoming/Lego_Phantom_MNI_20140101.zip Y
+```
+
 #### Multi-step pipeline execution
 Projects wishing to customize the execution of pipeline steps can run the following scripts in sequence:  
    > See also **[2015 Imaging Pipeline Flow Schematic](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)** and [older UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
