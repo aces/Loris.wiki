@@ -5,6 +5,7 @@ _Under construction_
 * [[How to contribute|Development]]
 * [Coding Standards (docs/)](https://github.com/aces/Loris/blob/master/docs/CodingStandards)
 * [[Code Review Checklist]]
+* [Pull Request template (available after 17.0 release)](https://github.com/aces/Loris/blob/master/PULL_REQUEST_TEMPLATE.md)
 * [[Updating your Loris]]
 * Notes on [[Code Customization]]
 
