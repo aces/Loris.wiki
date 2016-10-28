@@ -139,6 +139,9 @@ When the need arises to re-load imaging data in LORIS, it is not sufficient to j
 
 It is also recommended to remove from the tarchive directory the last generated *.tar package for this dataset. 
 
+If any Quality Control flags or comments exist for these scans, you may also wish to delete specific records from files_qcstatus and the mri_feedback_* tables.
+
+
 For backing up, re-labelling and re-loading MRI datasets with QC information, see [Beta Tutorial](https://github.com/aces/Loris/wiki/Reloading-MRI-data-for-mislabelled-session)
 
 #### Multiple scanner datasets per session 
