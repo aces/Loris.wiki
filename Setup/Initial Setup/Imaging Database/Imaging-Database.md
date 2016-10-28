@@ -107,7 +107,10 @@ cd /data/$PROJ/bin/mri
 uploadNeuroDB/tarchiveLoader -globLocation -profile prod  /data/$PROJ/data/tarchive/DCM_2009-03-19_DCC0001_513066_V01.tar > _yourLogFile2.txt_  2>&1
    ```
 
-Once a scan session has been inserted, verify in the Imaging Browser's View Session page that a jpg showing 3 slice orientations displays properly; if not, verify your permissions and restart apache:
+#### Verify loaded images
+Once an MRI scan session has been inserted, you should see a link in the Imaging Browser main page to the dataset, as well as a link from the Dicom Archive module "View Images".  
+
+Verify in the Imaging Browser's View Session page that a jpg showing 3 slice orientations displays properly; if not, verify your permissions and restart apache:
 
    ```bash
 sudo chmod o+r /data/$PROJ/bin
