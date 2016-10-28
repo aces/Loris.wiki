@@ -100,21 +100,14 @@ E.g. Sample command to load a pre-registered subject visit from site DCC, given 
 cd /data/$PROJ/bin/mri
 dicom-archive/dicomTar.pl /data/$PROJ/data/incoming/DCC0001_513066_V01 /data/$PROJ/data/tarchive -verbose -clobber -database -profile prod -centerName DCC -mri_upload_update  > yourLogFile1.txt 2>&1 
    ```
-   - **tarchive_loader** script (or batch_uploads_tarchive): loads imaging datasets, runs minc conversion and stores header information into the files and parameter_file tables; Creates candidate sessions if none exists.  
+   - **tarchive_loader** script (or [batch_uploads_tarchive](other-imaging-scripts)): loads imaging datasets, runs minc conversion and stores header information into the files and parameter_file tables; Creates candidate sessions if none exists.  
 
    ```bash
 cd /data/$PROJ/bin/mri
 uploadNeuroDB/tarchiveLoader -globLocation -profile prod  /data/$PROJ/data/tarchive/DCM_2009-03-19_DCC0001_513066_V01.tar > _yourLogFile2.txt_  2>&1
    ```
 
-Alternatively, the **batch_uploads_tarchive** script may be used to process multiple dicom tarchives at a time, managed serially or by a queue manager such as qsub.  Note the batch_uploads_tarchive script requires an input file stream containing a list of just tarchive names (DCM*.tar) : 
-
-   ```bash
-cd /data/$PROJ/bin/mri
-./batch_uploads_tarchive < $file_of_tar_names.txt
-   ```
-
-Once a scan session has been uploaded, verify in the Imaging Browser's View Session page that a jpg showing 3 slice orientations displays properly; if not, verify your permissions and restart apache:
+Once a scan session has been inserted, verify in the Imaging Browser's View Session page that a jpg showing 3 slice orientations displays properly; if not, verify your permissions and restart apache:
 
    ```bash
 sudo chmod o+r /data/$PROJ/bin
