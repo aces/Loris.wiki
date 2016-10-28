@@ -10,9 +10,9 @@ As of LORIS **17.0** (late 2016), LorisForm will replace [[HTML QuickForm|https:
 
 > This section is ONLY for existing projects [[updating to Loris 17.0|Updating-your-LORIS]]
 
-Since LorisForm is designed to match HTML QuickForm, updating each of your instruments to LorisForm is simple: 
+Since LorisForm is designed to match HTML QuickForm, update each of your instruments to LorisForm: 
 
-Find :  
+* Find and replace :  
 ```php
    $this->form = new HTML_Quickform('_test_name_');
 ```
@@ -20,7 +20,7 @@ and replace with this line:
 ```php
     $this->form = new LorisForm('_test_name_');
 ```
-Remove any further references to QuickForm such as: 
+* Remove any further references to QuickForm such as: 
 ```php 
     require_once 'HTML/QuickForm.php';
     require_once 'HTML/QuickForm/Renderer/Array.php';
