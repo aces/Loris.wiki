@@ -25,6 +25,10 @@ and replace with this line:
     require_once 'HTML/QuickForm.php';
     require_once 'HTML/QuickForm/Renderer/Array.php';
 ```
+* If your _setupForm() function uses `$this->_page($matches[1])`, replace with this line:
+```php
+    call_user_func(array($this, $matches[1]));
+```
 
 * addGroupRule has new restrictions...
 
