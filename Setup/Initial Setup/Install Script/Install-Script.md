@@ -2,7 +2,8 @@
 
 ***
 
-This page provides more information on the Loris install script and installation process.  
+This page provides more information on the Loris install script and installation process. 
+This documentation reflects the Loris 17.0 release (fall 2016)
 
 ***
 
@@ -28,7 +29,7 @@ For CentOS 6 systems a separate [[CentOS Readme|https://github.com/aces/Loris/bl
 For Mac OSX installations, a [[Mac Readme|https://raw.githubusercontent.com/aces/Loris/master/README.Mac.md]] was developed for release 15.04. It has not been updated for subsequent releases, e.g. for newer dependencies such as Composer.  Users attempting Mac install may also find Apache setup changes for El Capitan. 
 
 ## Running the Install Script 
-The Install script is designed to be run on Ubuntu (12.04 or 14.04) or CentOS systems. 
+The Install script and web-based installer is designed to be run on Ubuntu (14+) or CentOS systems. 
 
 **_Before continuing further --_**  
 Please ensure you have already completed the preceding steps 1 and 2 in the [Readme](https://github.com/aces/Loris). 
@@ -97,6 +98,7 @@ NOTE: Smarty 3 is installed by Composer. For Ubuntu the recommended smarty3 pack
 
 Once your install script has finished running, **if your Loris does not load**:
 * Check your apache logs.  e.g. Ubuntu: /var/log/apache2/_$project_-error.log and _$project_-access.log
+
 * If you see a PHP Fatal error about DateTime -- set your timezone in your php.ini file.  The error usually looks like this:
 
 > PHP Fatal error:  Uncaught exception 'Exception' with message 'DateTime::__construct() ...
