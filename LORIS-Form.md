@@ -10,9 +10,9 @@ As of LORIS **17.0** (late 2016), LorisForm will replace [[HTML QuickForm|https:
 
 > This section is ONLY for existing projects [[updating to Loris 17.0|Updating-your-LORIS]]
 
-Since LorisForm is designed to match HTML QuickForm, update each of your instruments to LorisForm: 
+Since LorisForm is designed to match HTML QuickForm, to update each of your instruments to LorisForm, remove/replace the following: 
 
-* Find and replace :  
+* Replace Quickform references:  
 ```php
    $this->form = new HTML_Quickform('test_name');
 ```
@@ -25,19 +25,22 @@ and replace with this line:
     require_once 'HTML/QuickForm.php';
     require_once 'HTML/QuickForm/Renderer/Array.php';
 ```
-* If your _setupForm() function uses `$this->_page($matches[1])`, replace with this line:
+
+* Date fields: replace `addGroupRule()` with `addRule()` ([example](https://github.com/aces/Loris/pull/2392/files)), since date fields are now strings instead of arrays
+
+For multi-page instruments:
+* if your _setupForm() function uses `$this->_page($matches[1])`, replace with this line:
 ```php
     call_user_func(array($this, $matches[1]));
 ```
-
-* addGroupRule has new restrictions...
+* Replace `call_user_method` ([deprecated in PHP7](http://php.net/manual/en/function.call-user-method.php)) - note this may involve [swapping your arguments](https://github.com/aces/Loris/pull/2370/files)
 
 Other updates unrelated to LorisForm:
 * Timestamp fields may require updating to MySQL 5.7 standards (this is not a LorisForm issue)
-* Multi-page PHP instruments: [call_user_method](http://php.net/manual/en/function.call-user-method.php) has been been deprecated in PHP7 (To update: use call_user_func instead, and [swap your arguments](https://github.com/aces/Loris/pull/2370/files))
 
-There's no need to modify any other code or configurations or tables -- just don't forget to run `composer install --no-dev` and then `composer dump-autoload` to update dependencies and re-generate the autoload.php file.  
-Database tables and data are unaffected by the switch to LorisForm. 
+
+Don't forget to run `composer install --no-dev` and then `composer dump-autoload` to update dependencies and re-generate the autoload.php file.  
+Database tables and data are otherwise unaffected by the switch to LorisForm. 
 
 For a few examples, see our [LorisForm updates to the sample instruments](https://github.com/aces/Loris/pull/2315/files) provided in the docs/ directory
 
