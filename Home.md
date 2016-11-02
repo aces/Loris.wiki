@@ -1,18 +1,9 @@
-
+***
+> _**New:** Search this wiki!_  -- Use the search box at top -- then click **Wikis** (in the list of results at Left) 
 ***
 
-> _**New:** Search this wiki!_
-
-> Enter a keyword (e.g. '_data dictionary_') at the top of the page, then click **Wikis** in the left sidebar to see the results.
-
-***
-
-
-Welcome to the LORIS Wiki.  
-
-[LORIS](http://loris.ca) is a web-accessible database solution for neuroimaging, providing a secure infrastructure to automate the flow of clinical data for complex multi-site neuroimaging studies.
-
-Please visit the **[LORIS website](http://loris.ca)** for an overview of LORIS' features and highlights, including publications and global collaborations.
+Welcome to the LORIS Wiki. [LORIS](http://loris.ca) is a web-accessible database solution for neuroimaging, providing a secure infrastructure to automate the flow of clinical data for complex multi-site neuroimaging studies.
+The **[LORIS website](http://loris.ca)** provides a comprehensive overview of LORIS' features and highlights, including publications and global collaborations.
 
 This wiki contains documentation targeted to user-administrators and developers who are interested in installing, customizing and maintaining an instance of LORIS.
 
