@@ -27,13 +27,14 @@ and replace with this line:
 ```
 
 * Date fields: replace `addGroupRule()` with `addRule()` ([example](https://github.com/aces/Loris/pull/2392/files)), since date fields are now strings instead of arrays
+* Remove calls to registerRule() - this function is deprecated in LorisForm
 
 For multi-page instruments:
 * if your _setupForm() function uses `$this->_page($matches[1])`, replace with this line:
 ```php
     call_user_func(array($this, $matches[1]));
 ```
-* Replace `call_user_method` ([deprecated in PHP7](http://php.net/manual/en/function.call-user-method.php)) - note this may involve [swapping your arguments](https://github.com/aces/Loris/pull/2370/files)
+* Also replace any instances of `call_user_method` ([deprecated in PHP7](http://php.net/manual/en/function.call-user-method.php)) - note this may involve [swapping your arguments](https://github.com/aces/Loris/pull/2370/files)
 
 Other updates unrelated to LorisForm:
 * Timestamp fields may require updating to MySQL 5.7 standards (this is not a LorisForm issue)
