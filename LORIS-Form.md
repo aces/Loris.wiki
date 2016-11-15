@@ -26,8 +26,10 @@ and replace with this line:
     require_once 'HTML/QuickForm/Renderer/Array.php';
 ```
 
-* Date fields: replace `addGroupRule()` with `addRule()` ([example](https://github.com/aces/Loris/pull/2392/files)), since date fields are now strings instead of arrays
 * Remove calls to `registerRule()` - this function is deprecated in LorisForm
+
+#### Date fields are now strings instead of arrays: 
+* Replace `addGroupRule()` with `addRule()` ([example](https://github.com/aces/Loris/pull/2392/files)), since date fields are now strings instead of arrays
 * Remove calls to `addRule()` using `checkdate`
 
  ```{r_tidy=false}
