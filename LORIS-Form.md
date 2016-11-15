@@ -6,7 +6,7 @@ _**under construction**_
 
 As of LORIS **17.0** (late 2016), LorisForm will replace [[HTML QuickForm|https://pear.php.net/package/HTML_QuickForm]] 
 
-### How to update PHP QuickForm instruments to LorisForm
+## How to update PHP QuickForm instruments to LorisForm
 
 > This section is ONLY for existing projects [[updating to Loris 17.0|Updating-your-LORIS]]
 
@@ -33,14 +33,14 @@ and replace with this line:
 * Remove calls to `addRule()` using `checkdate`
 
  ```{r_tidy=false}
--        $this->addRule(		
- -            'Date_taken',		
- -            'Date of Administration is invalid',		
- -            'checkdate'		
- -        );
+        $this->addRule(		
+            'Date_taken',		
+            'Date of Administration is invalid',		
+            'checkdate'		
+        );
 ```
 
-* For multi-page instruments: check your `_setupForm()` function for this:  
+#### Multi-page instruments: check your `_setupForm()` function for this:  
 ```php 
     $this->_page($matches[1])
 ```
@@ -49,7 +49,7 @@ and replace with this line:
     call_user_func(array($this, $matches[1]));
 ```
 
-#### Other updates unrelated to LorisForm
+### Other updates unrelated to LorisForm
 * Timestamp fields may require updating to MySQL 5.7 standards (this is not a LorisForm issue)
 * Replace `call_user_method` ([deprecated in PHP7](http://php.net/manual/en/function.call-user-method.php)) with `call_user_func` - note this involves [swapping your arguments (example here)](https://github.com/aces/Loris/pull/2370/files)
 
