@@ -28,6 +28,15 @@ and replace with this line:
 
 * Date fields: replace `addGroupRule()` with `addRule()` ([example](https://github.com/aces/Loris/pull/2392/files)), since date fields are now strings instead of arrays
 * Remove calls to `registerRule()` - this function is deprecated in LorisForm
+* Remove calls to `addRule()` using `checkdate`
+
+ ```{r_tidy=false}
+-        $this->addRule(		
+ -            'Date_taken',		
+ -            'Date of Administration is invalid',		
+ -            'checkdate'		
+ -        );
+```
 
 * For multi-page instruments: check your `_setupForm()` function for this:  
 ```php 
