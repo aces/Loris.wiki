@@ -50,7 +50,7 @@ and replace with this line:
 ```
 
 #### Element names need to be unique
- - Elements including groups and labels are required to have **unique** names in order to be displayed on the front end.
+ - Elements including groups and labels are required to have **unique** names in order to be displayed on the front end. Uniqueness is required within a single page of an instrument.
 
 ### Other updates unrelated to LorisForm
 * Timestamp fields may require updating to MySQL 5.7 standards (this is not a LorisForm issue)
