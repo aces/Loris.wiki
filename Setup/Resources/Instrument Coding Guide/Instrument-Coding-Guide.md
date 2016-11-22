@@ -49,6 +49,8 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
    
    9. Any multiple select elements should be added to the _selectMultipleElements array.  This way they will be transferred between the database and the QuickForm smoothly.
 
+   10. Note: elements on a single page are required to have unique names. This applies to all elements including groups and labels. 
+
 2. ### Populate instrument metadata tables
 
    1. **Test names:**
