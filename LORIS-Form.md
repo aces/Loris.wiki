@@ -49,8 +49,8 @@ and replace with this line:
     call_user_func(array($this, $matches[1]));
 ```
 
-#### Element names should be unique
- - Elements including groups and labels should have **unique** names in order to be displayed on the front end.
+#### Element names need to be unique
+ - Elements including groups and labels are required to have **unique** names in order to be displayed on the front end.
 
 ### Other updates unrelated to LorisForm
 * Timestamp fields may require updating to MySQL 5.7 standards (this is not a LorisForm issue)
