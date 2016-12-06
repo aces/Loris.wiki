@@ -65,7 +65,7 @@ INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Active, Stage, Subp
 // Run scripts to parse PHP and generate SQL file with table identifying your instrument
 cd /var/www/loris/tools
 ls ../project/instruments/NDB_BVL_Instrument_$TEST_NAME$.class.inc | php quickform_parser.php
-ls ../project/instruments/NDB_BVL_Instrument_$TEST_NAME$.class.inc | php generate_tables_sql_and_testNames.php
+cat ip_output.txt | php generate_tables_sql_and_testNames.php
 ```
 
 ## Source SQL
