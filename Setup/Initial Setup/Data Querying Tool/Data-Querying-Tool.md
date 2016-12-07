@@ -7,9 +7,9 @@ _Note: SSL is not fully supported for the Data Querying Tool_.  Individual Loris
 ### Installing the Data Query Tool
 
 Quick setup: 
-
 * Ubuntu:  apt-get install couchdb (needs sudo)
-* replicate our public couchbase using curl [Data Query Tool Readme](http://github.com/aces/Data-Query-Tool)
+* in CouchDB: set up an admin credential and create a new database  
+* replicate our public couchbase using curl - see [Data Query Tool Readme](http://github.com/aces/Data-Query-Tool)
 * run the data loading scripts (below) 
 
 Please see the [Data Query Tool Readme](http://github.com/aces/Data-Query-Tool) (in beta) for more complete installation instructions.  Detailed instructions for some systems are available in the [DQT repository wiki](https://github.com/aces/Data-Query-Tool/wiki) 
