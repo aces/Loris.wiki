@@ -55,6 +55,7 @@ Tips:
 * If your CSS fails to load, try setting your _url_ Config setting to the empty string ''.  (This should resolve cases where resource path looks like (e.g.) http://_$ip/$ip/resource_.png, as seen when inspecting your DOM element) Run: `UPDATE Config SET Value='' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='url');`
 * If your dashboard loads but no other modules load, ensure that your `/var/apache2/apache2.conf` file is set to `AllowOverride All` in the section `<Directory /var/www/>` to enable re-write rules (based on `htdocs/.htaccess`)
 * ensure your `smarty/templates_c` directory is writable by apache
+* running `composer update` 
 
 ### 2. Create front-end Users
 
