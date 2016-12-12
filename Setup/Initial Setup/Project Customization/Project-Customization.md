@@ -26,21 +26,27 @@ Additional configuration settings are also found in the file _project/config.xml
 
    If Loris is having trouble with critical path settings impacting the front-end (e.g. finding the main codebase or the css), it may be difficult to use the front-end Configuration module to correct these path settings.  These path variables can also be accessed and updated via the back-end, where they are stored in the Config database table.  
 
-   To list all configuration settings from the back-end, the following query can be run in the MySQL command line: 
+   To view all configuration settings from the back-end, the following query can be run in the MySQL command line: 
    ```sql
     SELECT c.ConfigID, cs.Name, cs.Label, c.Value, cs.Description FROM Config c, ConfigSettings cs WHERE cs.ID=c.ConfigID;
    ```
 
-   To list all path settings (subset of configuration settings), the following query can be run in the MySQL command line: 
+> For setup troubleshooting, ConfigSettings under the `Paths` and `WWW` sections are important
+
+View **path** settings (subset of configuration settings), the following query can be run in the MySQL command line: 
+
    ```sql
       SELECT c.ConfigID, cs.Name, cs.Label, c.Value, cs.Description FROM Config c, ConfigSettings cs WHERE cs.ID=c.ConfigID AND cs.Parent IN (SELECT ID FROM ConfigSettings WHERE Label ='Paths') ;
    ```
 
-   You may also need to change your URL and HOST settings, which you can do with these commands.
+View all **www** settings (subset of configuration settings), using the following query: 
+   ```sql
+      SELECT c.ConfigID, cs.Name, cs.Label, c.Value, cs.Description FROM Config c, ConfigSettings cs WHERE cs.ID=c.ConfigID AND cs.Parent IN (SELECT ID FROM ConfigSettings WHERE Label ='WWW') ;
+   ```
+
+   You may also need to change your URL and HOST settings, which you can do with these commands:
    ```sql
       UPDATE Config SET Value='$yourURL' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='url');
-   ```
-   ```sql
       UPDATE Config SET Value='$yourHostName' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='host');
    ```
 
