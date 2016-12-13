@@ -51,11 +51,11 @@ View all **www** settings (subset of configuration settings), using the followin
    ```
 
 Tips: 
-* The 'host' value should not terminate in a slash.  E.g. "http://localhost" not "http://localhost/". To fix, run: (for http) `UPDATE Config SET Value='http://localhost' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='host');`
-* If your CSS fails to load, try setting your _url_ Config setting to the empty string ''.  (This should resolve cases where resource path looks like (e.g.) http://_$ip/$ip/resource_.png, as seen when inspecting your DOM element) Run: `UPDATE Config SET Value='' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='url');`
+* ConfigSetting ***host*** value should not terminate in a slash.  E.g. "http://localhost" not "http://localhost/". To fix, run: (for http) `UPDATE Config SET Value='http://localhost' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='host');`
+* If you get an error after clicking "Submit" or "Save data" on a form, check that ***url*** Config setting is set to your host's early.  (Previous iterations of LORIS recommended setting this to the empty string)  Run: `UPDATE Config SET Value='_$yourhost_' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='url');`
 * If your dashboard loads but no other modules load, ensure that your `/var/apache2/apache2.conf` file is set to `AllowOverride All` in the section `<Directory /var/www/>` to enable re-write rules (based on `htdocs/.htaccess`)
 * ensure your `smarty/templates_c` directory is writable by apache
-* running `composer update` 
+* run `composer update` to ensure your dependencies (including smarty) are up-to-date
 
 ### 2. Create front-end Users
 
