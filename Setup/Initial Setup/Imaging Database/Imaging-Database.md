@@ -124,9 +124,30 @@ Error and output messages from the imaging insertion scripts are logged in files
 
 ***Caveat*** When the imaging insertion pipeline is auto-launched by the Imaging Uploader module, the pipeline scripts' log files are output to /tmp/ and deleted. To avoid deletion, edit the Server Processes Manager function [deleteProcessFiles()](https://github.com/aces/Loris/blob/master/modules/server_processes_manager/php/AbstractServerProcess.class.inc#L521) to return false instead of true.
 
+#### Protocol Violations
+
+Scans whose parameters can't be matched against the `mri_protocol` table during the imaging insertion process, will be flagged as protocol violations and will not have their minc/nifti volumes loaded in the database.  Review these in the front-end _Mri Violations_ module (Imaging menu). The type of error (scan identification, protocol violation) will be listed.
+
+##### Bypassing protocol violation checks
+
+For cases when a scan has triggered a protocol violation, the minc volume can be force-loaded into LORIS by running: 
+
+```bash
+uploadNeuroDB/minc_insertion.pl -acquisition_protocol t2w -bypass_extra_file_checks -create_minc_pics -profile prod -globLocation -force  -tarchivePath _/data/project/dataTransfer/library/2009/DCM_2009-09-25_project_20110214_185904581.tar_ -mincPath _/data/project/data/trashbin/TarLoad-3-34-pVzGC5/xxx0067_703739_v12_20090925_222403_18e1_mri.mnc_
+```
+
+Note carefully the following arguments: 
+* _acquisition_protocol_ : must be a known scan type according to the `mri_scan_type` table
+* _tarchive_Path_ : the DICOM tarball
+* _mincPath_ : note this file may haven placed in the trashbin directory
+
+See also: [MRI-PR#141](https://github.com/aces/Loris-MRI/pull/141) for more examples.
+
 #### Re-running the Imaging pipeline
 
-When the need arises to re-load imaging data in LORIS, it is not sufficient to just re-run batch_uploads_tarchive.  The pipeline must be re-run from dicomTar.pl.  Ensure entries from the previous attempt to load the dataset have been removed from the following database tables: 
+> When the need arises to re-load imaging data in LORIS, it is generally not sufficient to just re-run the minc/nifti loading step (tarchiveLoader or batch_uploads_tarchive). [The pipeline steps](#multi-step-pipeline-execution) must be re-run starting with dicomTar.pl. 
+
+In general, to re-load an imaging dataset through the pipeline from start (from dicomTar.pl) -- Ensure entries from the previous attempt to load the dataset have been removed from the following database tables: 
 * parameter_file
 * tarchive
 * mri_acquisition_dates
