@@ -3,7 +3,10 @@
 ***
 
 This page provides more information on the Loris install script and installation process. 
-This documentation reflects the Loris 17.0 release (fall 2016)
+
+For ***Loris 17.0*** a new web-based install script has been added.  Please see the [Readme](https://github.com/aces/Loris/tree/master) for more details. 
+
+> The following notes reflect the ***Loris 16.0*** release (spring 2016)
 
 ***
 
