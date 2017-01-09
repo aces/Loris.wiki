@@ -5,7 +5,7 @@ The **[LORIS website](http://loris.ca)** provides a comprehensive overview of LO
 
 This wiki contains documentation targeted to user-administrators and developers who are interested in installing, customizing and maintaining an instance of LORIS.
 
-* **New to LORIS?** Follow our [Setup Guide](https://github.com/aces/Loris/wiki/Setup). We recommend downloading the most recent [LORIS release](https://github.com/aces/Loris/releases). Also check out the [Technical pages](Technical) in this wiki
+* **New to LORIS?** Follow our [Setup Guide](https://github.com/aces/Loris/wiki/Setup) to install the most recent [LORIS release](https://github.com/aces/Loris/releases). Also check out the [Technical pages](Technical) in this wiki
 
 * **Updating your LORIS?**  [Guidelines for Existing Projects here.](Updating-your-LORIS)
 
