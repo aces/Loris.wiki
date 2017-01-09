@@ -10,8 +10,8 @@ of the session.
 
    Date      | Presenter       | Topics | Room
 -------------|-----------------|--------------------------------------------------------------------------------------------------------|----------
-2015-02-13   | Dave MacFarlane | [[Overall structure of Loris and file system layout|Developer-Workshop-2015-02-13]] (video: coming soon) | Bell Room
-2015-03-03   | Dave MacFarlane | Core PHP libraries and database tables (Video and transcript: coming soon)                                                   | BT-100
+2015-02-13   | Dave MacFarlane | [[Overall structure of Loris and file system layout|Developer-Workshop-2015-02-13]]  | Bell Room
+2015-03-03   | Dave MacFarlane | Core PHP libraries and database tables                                                    | BT-100
 2015-03-17   | Rathi Gnanasekaran | Instrument Writing (Part 1?)  | Bell Room
-TBD          | Dave MacFarlane | (Upcoming) Hands on: Module writing                                                                    | TBD
+2015 spring          | Dave MacFarlane | Hands on: Module writing                                                                    | TBD
 TBD          | TBD             | (Upcoming) TBD based on participant interest                                                           | TBD
