@@ -8,7 +8,7 @@ This script adds any missing instruments from the expected battery for all candi
 // prints instruments detected missing from candidate timepoints for all instruments
 php assign_missing_instruments.php
 // adds the  instruments detected missing from candidate timepoints for all instruments
-php assig_missing_instruments.php confirm
+php assign_missing_instruments.php confirm
 ```
 
 ##fix_timepoint_date_problems.php
