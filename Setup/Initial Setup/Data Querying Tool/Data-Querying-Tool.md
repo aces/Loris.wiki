@@ -33,11 +33,20 @@ php CouchDB_Import_MRI.php
 php CouchDB_Import_RadiologicalReview.php
    ```
 
-The MRI import script may require some editing or configuration to find the exact path for all imaging data.  Selected mincs may should be populated for the appropriate session under the field "Selected_$SCANTYPE" e.g. Selected_t1.  Files should then be available for download under the "View Data" tab either by clicking the link after running the query, or clicking on "Download all as zip" button.
-
 CouchDB_Import_*.php scripts are provided in the tools/ directory to push Demographic, Instrument, MRI and Radiological Review data from LORIS into the DQT. Note that CouchDB_Import_Demographics.php must be run first. 
 
-Upon initial import of data, it may take between a few minutes and a few hours to build the initial indexes, depending on the size of your dataset
+Upon initial import of data, it may take between a few minutes and a few hours to build the initial indexes, depending on the size of your dataset.
+
+#### Imaging files in the Data Query Tool 
+The MRI import script may require some editing or configuration to find the exact path for all imaging data.  Note that only QC'd ("Selected") minc files (i.e. Selected as the best acquisition for a given scan type e.g. t1) for valid timepoints are automatically loaded in the DQT by this script.  
+
+MRI file data is loaded in the DQT under the category _mri_data_, fieldname "Selected_$SCANTYPE" e.g. Selected_t1. Imaging files should then be available for download under the "View Data" tab either by clicking the link after running the query, or clicking on "Download all as Zip" button.
+
+### Downloading data
+
+In the View Data tab, click the "Run Query" button.  Then scroll down and click "Download as CSV" to retrieve the data table of results you see on the screen.  
+
+Note that the "Download all as Zip" button works only if Imaging files have been loaded and selected.  
 
 ### Troubleshooting
 
