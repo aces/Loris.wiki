@@ -92,7 +92,7 @@ _lorisadmin_ is the Loris administrator Unix account.  Developers may wish to ha
    ```
 
 * The first study site will have its CenterID = **2**
-* There can not be more than one site with the same name
+* There cannot be more than one site with the same name
 
 ### 5. Configure study Variables
 
