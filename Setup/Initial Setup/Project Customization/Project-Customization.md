@@ -85,11 +85,14 @@ _lorisadmin_ is the Loris administrator Unix account.  Developers may wish to ha
    Study sites or centres are defined in the **psc** table, with one row per Project Study Centre (PSC). 
    LORIS' default schema defines the first psc (CenterID=1) as the Data Coordinating Center or #DCC#.  This site is used for testing database features using dummy data and is assumed by the codebase to store non-study data, and so it not recommended to modify or use this site for registering real study data. 
 
-   Populate additional sites via the MySQL command-line, starting with CenterID = **2** :
+   Populate additional sites using the following MySQL command-line :
 
    ```sql
-   INSERT INTO psc (CenterID, Name, Alias, MRI_alias, Study_site) VALUES ('2','Montreal','MTL','MTL','Y');
+   INSERT INTO psc (Name, Alias, MRI_alias, Study_site) VALUES ('Montreal','MTL','MTL','Y');
    ```
+
+* The first study site will have its CenterID = **2**
+* There can not be more than one site with the same name
 
 ### 5. Configure study Variables
 
