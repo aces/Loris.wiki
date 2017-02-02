@@ -28,7 +28,7 @@ Additional configuration settings are also found in the file _project/config.xml
 
    To view all configuration settings from the back-end, the following query can be run in the MySQL command line: 
    ```sql
-    SELECT c.ConfigID, cs.Name, cs.Label, c.Value, cs.Description FROM Config c, ConfigSettings cs WHERE cs.ID=c.ConfigID;
+    SELECT c.ConfigID, cs.Name, cs.Label, c.Value, cs.Description FROM Config c LEFT JOIN ConfigSettings cs ON (cs.ID=c.ConfigID);
    ```
 
 > For setup troubleshooting, ConfigSettings under the `Paths` and `WWW` sections are important
@@ -36,12 +36,12 @@ Additional configuration settings are also found in the file _project/config.xml
 View **path** settings (subset of configuration settings), the following query can be run in the MySQL command line: 
 
    ```sql
-      SELECT c.ConfigID, cs.Name, cs.Label, c.Value, cs.Description FROM Config c, ConfigSettings cs WHERE cs.ID=c.ConfigID AND cs.Parent IN (SELECT ID FROM ConfigSettings WHERE Label ='Paths') ;
+      SELECT c.ConfigID, cs.Name, cs.Label, c.Value, cs.Description FROM Config c LEFT JOIN ConfigSettings cs ON (c.ConfigID = cs.ID) JOIN ConfigSettings csp ON (cs.Parent = csp.ID) WHERE csp.Name = 'paths';
    ```
 
 View all **www** settings (subset of configuration settings), using the following query: 
    ```sql
-      SELECT c.ConfigID, cs.Name, cs.Label, c.Value, cs.Description FROM Config c, ConfigSettings cs WHERE cs.ID=c.ConfigID AND cs.Parent IN (SELECT ID FROM ConfigSettings WHERE Label ='WWW') ;
+      SELECT c.ConfigID, cs.Name, cs.Label, c.Value, cs.Description FROM Config c LEFT JOIN ConfigSettings cs ON (c.ConfigID = cs.ID) JOIN ConfigSettings csp ON (cs.Parent = csp.ID) WHERE csp.Name = 'www';
    ```
 
    You may also need to change your URL and HOST settings, which you can do with these commands:
