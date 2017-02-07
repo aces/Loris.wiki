@@ -113,7 +113,7 @@ Running ```firefox``` command should open a new firefox window in local instance
 
 ```bash
 cd ~ # Home folder can be changed to folder of preference
-sudo wget http://selenium-release.storage.googleapis.com/2.53/selenium-server-stan dalone-2.53.1.jar
+sudo wget http://selenium-release.storage.googleapis.com/2.53/selenium-server-standalone-2.53.1.jar
 ```
 
 **Step 2: Launch Selenium Server**
