@@ -81,7 +81,7 @@ $this->XINRegisterRule(
 ```
 
 ## Validating multi-selects
-Currently, multi-selects do not work well within XINRules. To validate that a multi-select has been filled, an additional validation function is usually required. 
+Currently, multi-selects do not work well within XINRules. To validate that a multi-select has been filled, an additional validation function is a best practice, to ensure that an informative error message is displayed for the user, if the multi-select fails validation and the form is not saved. 
 ```php
     function _page1() {
         ...
