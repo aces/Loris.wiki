@@ -79,3 +79,31 @@ $this->XINRegisterRule(
     "group1" 
 );
 ```
+
+## Validating multi-selects
+Currently, multi-selects do not work well within XINRules. To validate that a multi-select has been filled, an additional validation function is usually required. 
+```php
+    function _page1() {
+        ...
+        $this->addSelect(
+            "multiselect_ex",
+            "Multi-Select Example",
+            $options,
+            ["multiple"]
+        );
+        ...
+        $this->form->addFormRule(array(&$this,'validateMultiSelects'));
+    }
+
+    function validateMultiSelects($values)
+    {
+        $errors = array();
+
+        if(empty($values['multiselect_ex'])){
+            $errors['multiselect_ex'] = "Required.";
+        }
+        
+        return $errors;
+    }
+```
+For more on validation functions, see (validation function section under construction)
