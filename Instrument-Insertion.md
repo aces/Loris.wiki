@@ -1,5 +1,12 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[DEVELOPER'S INSTRUMENT GUIDE|Developer's Instrument Guide]]** > **[[INSTRUMENT INSERTION|Instrument Insertion]]**
 
+***
+
+> This page covers how to create and install PHP instrument forms in LORIS.
+> For linst forms, please refer to the [[Behavioural Database]].
+
+***
+
 > NOTE: $TABLE_NAME$: table name as appears in DB (e.g General_Health_Physical_Activity)
 
 > $TABLE_FULL_NAME$: readable version of table name to display on the site (e.g Physical Activity) 
