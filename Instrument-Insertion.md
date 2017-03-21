@@ -55,12 +55,13 @@ INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Stage, SubprojectID
 INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Active, Stage, SubprojectID, Visit_label, CenterID, firstVisit, instr_order) VALUES ('$test', '1', '99999', 'Y', 'Visit', '1', 'V1', NULL, NULL, 1);
 ```
 
-* CenterID should be set to NULL if administered across all sites
-* VisitLabel should be set to NULL if administered across all visits
-* firstVisit should be set to ‘Y’ if a particular instrument should always be part of all candidates’ first registered visit or ‘N’ if it should never be part of any candidate’s first visit
-* This column overrides the visit_label entry, even if the latter is not null
-* Instr_order allows for ordering instruments within a battery
-* If any value is NULL, the remaining values will not be taken into consideration and the order of the tests will be as shown in the table
+* If minimum and maximum days do not matter, setting `AgeMinDays` and `AgeMaxDays` to `0` is recommended
+* `CenterID` should be set to `NULL` if administered across all sites
+* `VisitLabel` should be set to `NULL` if administered across all visits
+* `firstVisit` should be set to ‘`Y`’ if a particular instrument should always be part of all candidates’ first registered visit or ‘`N`’ if it should never be part of any candidate’s first visit
+* This column overrides the `visit_label` entry, even if the latter is not `NULL`
+* `Instr_order` allows for ordering instruments within a battery
+* If any value is `NULL`, the remaining values will not be taken into consideration and the order of the tests will be as shown in the table
 * Survey instruments should not be inserted into this table as they are created manually
 
 
