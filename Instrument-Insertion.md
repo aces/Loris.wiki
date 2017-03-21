@@ -15,7 +15,6 @@
 ```php
 /**
 * All instruments must appear in this table
-* This table is populated by the generate_tables_sql_and_testNames.php
 * Survey instruments should set IsDirectEntry to 1
 */
 INSERT INTO test_names (Test_name, Full_name, Sub_group) VALUES ('$TABLE_NAME$', '$TABLE_FULL_NAME$', '1');
