@@ -24,7 +24,6 @@ INSERT INTO test_names (Test_name, Full_name, Sub_group) VALUES ('$TABLE_NAME$',
 ```php
 /**
 * Test subgroups are used to group or categorize instruments within a timepoint’s list of instruments.
-* If using the generate_tables_sql_and_testNames.php script, the default subgroup is set to 1
 * This must be updated manually. 
 */
 ```
@@ -35,7 +34,6 @@ INSERT INTO test_names (Test_name, Full_name, Sub_group) VALUES ('$TABLE_NAME$',
 * Represents all pages associated with the instrument
 * One page instruments do not need records in this table
 * Each additional page requires one insertion
-* This table is populated by the generate_tables_sql_and_testNames.php
 */
 INSERT INTO instrument_subtests (Test_name, Subtest_name, Description, Order_number) VALUES ('$TABLE_NAME$', '$TABLE_NAME$_page1', "Page 1", 1);
 ```
@@ -71,7 +69,7 @@ INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Active, Stage, Subp
 // Run scripts to parse PHP and generate SQL file with table identifying your instrument
 cd /var/www/loris/tools
 ls ../project/instruments/NDB_BVL_Instrument_$TEST_NAME$.class.inc | php lorisform_parser.php
-cat ip_output.txt | php generate_tables_sql_and_testNames.php
+cat ip_output.txt | php generate_tables_sql.php
 ```
 
 ## Source SQL
