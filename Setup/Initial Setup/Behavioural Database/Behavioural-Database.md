@@ -1,8 +1,6 @@
-# INSTRUMENTS: How to create and install them
+# Creating and installing clinical instruments
 
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[BEHAVIOURAL DATABASE|Behavioural Database]]**
-
-***
 
 1. [Instrument Builder](#1-instrument-builder)
 2. [Scoring algorithms](#2-scoring-algorithms)
@@ -18,9 +16,8 @@
 ***
 
 This page covers how to create and install simple linst instrument forms in LORIS.
-For PHP forms, please refer to the [[Developer's Instrument Guide]].
 
-***
+For **PHP forms**, please refer to the [[Developer's Instrument Guide]].
 
 ## Introduction to Instruments
 
@@ -39,7 +36,7 @@ The Instrument Builder (Tools menu) enables admin-level users to create simple i
 
 Please note the Instrument Builder works best with Chrome or Firefox.  (Safari and Explorer not recommended.)
 
-###   i. Create Instrument form (`*.linst` file)
+###   i. Create the instrument file (`*.linst` format)
 
 To *start a new form*, navigate to the Instrument Builder module and click the Build tab. 
 
