@@ -17,8 +17,8 @@
 
 ***
 
-> This page covers how to create and install simple linst instrument forms in LORIS.
-> For PHP forms, please refer to the [[Developer's Instrument Guide]].
+This page covers how to create and install simple linst instrument forms in LORIS.
+For PHP forms, please refer to the [[Developer's Instrument Guide]].
 
 ***
 
@@ -39,11 +39,11 @@ The Instrument Builder (Tools menu) enables admin-level users to create simple i
 
 Please note the Instrument Builder works best with Chrome or Firefox.  (Safari and Explorer not recommended.)
 
-###   i. Create Instrument form (**_*.linst_** file)
+###   i. Create Instrument form (`*.linst` file)
 
 To *start a new form*, navigate to the Instrument Builder module and click the Build tab. 
 
-To *load an existing form* for editing, click the Load tab and select a *.linst file on your computer.
+To *load an existing form* for editing, click the Load tab and select a `*.linst` file on your computer.
 
 Each question requires the following fields:
 * Question Name (e.g. `handedness_q01_writing`)
@@ -73,7 +73,7 @@ The various data types are explained in the table below:
 
 Click the Add Row button once all field information has been completed. In the preview panel underneath, click to edit any Question Name (in column Database Name (DB)). 
 
-Click on the Save tab to Validate, then Save to complete your instrument, which will download the $TESTNAME.linst file to your computer.  
+Click on the Save tab to Validate, then Save to complete your instrument, which will download the `$TESTNAME.linst` file to your computer.  
 
 ###   ii. Create and add Instrument tables to database
 
