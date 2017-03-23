@@ -39,7 +39,7 @@ The Instrument Builder (Tools menu) enables admin-level users to create simple i
 
 Please note the Instrument Builder works best with Chrome or Firefox.  (Safari and Explorer not recommended.)
 
-   i. Create Instrument form (**_*.linst_** file)
+#   i. Create Instrument form (**_*.linst_** file)
 
 * To start a new form, click the Build tab
 * To upload and resume work on a previously created form, click the Load tab
@@ -69,7 +69,7 @@ Click the Add Row button once all field information has been completed. In the p
 
 Click on the Save tab to Validate, then Save to complete your instrument, which will download the $TESTNAME.linst file to your computer.  
 
-   ii. Create and add Instrument tables to database
+#   ii. Create and add Instrument tables to database
 
       > Note: scripts may generate PHP Notice messages, which is normal and should not affect output.
 
@@ -92,7 +92,7 @@ If you get an error message "CREATE command denied", you have logged into MySQL 
 
 NOTE: Instrument files (*.linst, *sql) should be committed to a [project-specific git repository](Code-Customization#the-project-directory).
 
-   iii. Updating or modifying Instruments - Caveat
+#   iii. Updating or modifying Instruments - Caveat
 
 In case of any changes to instrument field types, number of fields (add or delete), or field names, repeat steps above, keeping a safe copy of the original *.sql file, then run _tools/generate_tables_sql.php_ instead of the php script run in step (ii). 
 
