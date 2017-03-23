@@ -50,7 +50,15 @@ Each question requires the following fields:
 * Question Text (e.g "Which hand is used for writing?")
 ...and may require other elements as required. 
 
-The various data types are explained in the table below:
+**Notes for using the Instrument Builder:**
+* Do not use apostrophes (') or quotation marks in any field.  Additionally Field Names should never include a space. 
+* **Instrument Name**, **Date of Administration**, and **Age at administration** will be added automatically at the top of the instrument form.
+* **Question Name** must be unique, brief (shorter than 64 characters) and lowercase with no spaces (e.g. primary_language); this value becomes the MySQL field name in the instrument table (Database Name (DB). Question names should not end in "_status", as this is reserved for select boxes accompanying text fields.
+* **Question Text** describes the item for data entry purposes, and often reflects the source questionnaire directly (e.g. "What is the child’s primary language?")
+
+***
+
+**Data types In the Instrument Builder**
 
 | Data Type | Description |
 | :--- | --- |
@@ -65,11 +73,6 @@ The various data types are explained in the table below:
 | **Numeric** | Used for creating a numeric field (height, weight, ...) |
 | **Blank Line** | "Question Name" and "Question Text" can be left blank to separate page sections. |
 | **Page Break** | Used to add a new page. The value entered for "Question Text" will be the name of the new page. |
-
-* Do not use apostrophes (') or quotation marks in any field.  Additionally Field Names should never include a space. 
-* **Instrument Name**, **Date of Administration**, and **Age at administration** will be added automatically at the top of the instrument form.
-* **Question Name** must be unique, brief (shorter than 64 characters) and lowercase with no spaces (e.g. primary_language); this value becomes the MySQL field name in the instrument table (Database Name (DB). Question names should not end in "_status", as this is reserved for select boxes accompanying text fields.
-* **Question Text** describes the item for data entry purposes, and often reflects the source questionnaire directly (e.g. "What is the child’s primary language?")
 
 Click the Add Row button once all field information has been completed. In the preview panel underneath, click to edit any Question Name (in column Database Name (DB)). 
 
