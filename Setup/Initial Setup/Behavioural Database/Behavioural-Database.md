@@ -164,11 +164,12 @@ For multi-page instruments requiring entries in the instrument_subtests table, o
 
 ### 4) Populate test_battery table
 
-   Insert a record to add the instrument to the test battery for any given cohort, study site, and/or visit:
+Insert a record to add the instrument to the test battery for any given cohort, study site, and/or visit:
 
-   ```
-   INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Active, Stage, SubprojectID, Visit_label, CenterID, firstVisit, instr_order) VALUES ('$test', '1', '99999', 'Y', 'Visit', '1', 'V1', NULL, NULL, 1);
-   ```
+```sql
+INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Active, Stage, SubprojectID, Visit_label, CenterID, firstVisit, instr_order) 
+VALUES ('$test', '1', '99999', 'Y', 'Visit', '1', 'V1', NULL, NULL, 1);
+```
 
 * Each instrument must have (minimum) one entry for every relevant subproject (cohort).
 * `CenterID` should be set to NULL if a test is administered across all sites.  
@@ -198,11 +199,13 @@ A front-end user can only create candidates and visits for the site they belong 
 
    _For **Loris 16.0 and prior**: For sandbox debugging purposes, ensure the following section appears in `config.xml`, and toggle `<showDatabaseQueries>` to show (1) or hide (0) MySQL queries in the browser. This feature may interfere with JavaScript running in the page, and should not be used in production instances._
 
-   ```xml
-   <gui>
-       <showDatabaseQueries>0</showDatabaseQueries>
-   </gui>
-   ```
+```xml
+...
+<gui>
+    <showDatabaseQueries>0</showDatabaseQueries>
+</gui>
+...
+```
 
 ## 7) Double Data Entry
 
