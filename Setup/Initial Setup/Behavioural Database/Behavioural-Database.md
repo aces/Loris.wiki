@@ -1,4 +1,4 @@
-## INSTRUMENTS: How to create and install them
+# INSTRUMENTS: How to create and install them
 
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[BEHAVIOURAL DATABASE|Behavioural Database]]**
 
@@ -22,7 +22,7 @@
 
 ***
 
-### Introduction to Instruments
+## Introduction to Instruments
 
 The Behavioural Database is the part of LORIS that implements the battery of tests and questionnaires which are administered and used to collect data on participants in a given study. These behavioural, psychological, and clinical tests are known as **instruments** or instrument forms.  
 
@@ -32,33 +32,39 @@ The **battery** is a list of which instruments are to be administered on each co
 
 Instruments commonly rate the severity of the symptoms they test through scoring functions. 
 
-### 1) Instrument Builder
+## 1) Instrument Builder
 
 The Instrument Builder (Tools menu) enables admin-level users to create simple instrument forms through the LORIS front-end. If your instrument contains one of the following, please follow the [[Developer's Instrument Guide]] for complex forms:
    * Dependencies or rules between fields 
 
 Please note the Instrument Builder works best with Chrome or Firefox.  (Safari and Explorer not recommended.)
 
-#   i. Create Instrument form (**_*.linst_** file)
+###   i. Create Instrument form (**_*.linst_** file)
 
-* To start a new form, click the Build tab
-* To upload and resume work on a previously created form, click the Load tab
+To *start a new form*, navigate to the Instrument Builder module and click the Build tab. 
 
-For each field, select a type, provide the Question Name (e.g. handedness_q01_writing), Question Text (e.g Which hand is used for writing?), and other elements as required. Usable data types include:
+To *load an existing form* for editing, click the Load tab and select a *.linst file on your computer.
 
-      Field Type | Description
-      --- | ---
-      Header | Specifies page title or section header. Text appears boldface at page centre. Note: Instrument Name automatically becomes the header at the top of form.
-      Label | Functions as a subtitle to introduce a subset of questions
-      Score Field | Specifies data entry fields. Scored field type must be indicated in "data entry" section.
-      Textbox | Used for fields with free text, preferably short answers
-      Textarea | Used for free text fields with longer inputs such as general comments, etc.
-      Dropdown | 'Dropdown option' row appears where option set entered. Once completed, click 'add row'. To create new dropdown menu, click 'reset'. 'not_answered' automatically added
-      Multiselect | Used for fields that have a select box where multiple options can be chosen.
-      Date | Used for creating a date field such as Date of Birth. Note: Date of Administration is automatically added at the top of form. 
-      Numeric | Used for creating a numeric field such as Height, Weight, etc.
-      Blank Line | "Question Name" and "Question Text" can be left blank to separate page sections.
-      Page Break | Used to add a new page. "Question Text" can be the name of the new page.
+Each question requires the following fields:
+* Question Name (e.g. `handedness_q01_writing`)
+* Question Text (e.g "Which hand is used for writing?")
+...and may require other elements as required. 
+
+The various data types are explained in the table below:
+
+| Data Type | Description |
+| :--- | --- |
+| **Header** | Specifies page title or section header. Text appears boldface at page centre. _Note: Instrument Name automatically becomes the header at the top of form._ |
+| **Label** | A formatting option to introduce a subset of questions. |
+| **Score Field** | Specifies data entry fields. Scored field type must be indicated in "data entry" section. |
+| **Textbox** | Used for shorter miscellaneous text answers not covered by other options. |
+| **Textarea** | Used for longer inputs such as general comments, etc. |
+| **Dropdown** | Dropdown options are added individually by clicking 'Add Row' and cleared by clicking 'Reset'. A `not_answered` option is added automatically. |
+| **Multiselect** | A select box allowing multiple options to be chosen. |
+| **Date** | Used for creating a date field such as Date of Birth. _(Date of Administration is automatically added for each form -- see above.)_ |
+| **Numeric** | Used for creating a numeric field (height, weight, ...) |
+| **Blank Line** | "Question Name" and "Question Text" can be left blank to separate page sections. |
+| **Page Break** | Used to add a new page. The value entered for "Question Text" will be the name of the new page. |
 
 * Do not use apostrophes (') or quotation marks in any field.  Additionally Field Names should never include a space. 
 * **Instrument Name**, **Date of Administration**, and **Age at administration** will be added automatically at the top of the instrument form.
@@ -69,40 +75,40 @@ Click the Add Row button once all field information has been completed. In the p
 
 Click on the Save tab to Validate, then Save to complete your instrument, which will download the $TESTNAME.linst file to your computer.  
 
-#   ii. Create and add Instrument tables to database
+###   ii. Create and add Instrument tables to database
 
-      > Note: scripts may generate PHP Notice messages, which is normal and should not affect output.
+_Note: scripts may generate PHP Notice messages, which is normal and should not affect output._
 
-Copy the downloaded $TESTNAME.linst file from your local machine into /var/www/loris/project/instruments/ on the LORIS server, and ensure the file is apache-readable (e.g. chmod a+r). 
+Copy the downloaded `$TESTNAME.linst` file from your local machine into `/var/www/loris/project/instruments/` on the LORIS server, and ensure the file is apache-readable (e.g. `chmod a+r`). 
 
-Then generate its MySQL table schema file ($TESTNAME.sql) by running the following php script:
+Then generate its MySQL table schema file (`$TESTNAME.sql`):
 
    ```bash
    cd /var/www/loris/tools
    cat ../project/instruments/$TESTNAME.linst | php generate_tables_sql_and_testNames.php
    ```
 
-In MySQL, source the *.sql (or *.super_sql) file that was generated above:  
+In MySQL, source the `*.sql` (or `*.super_sql`) file that was generated above:  
 
    ```bash
-   > source ../project/tables_sql/$TESTNAME.sql
+   source ../project/tables_sql/$TESTNAME.sql
    ```
 
-If you get an error message "CREATE command denied", you have logged into MySQL as a user (e.g. _lorisuser_) with an insufficient privileges to administer this database. Switch to your admin-level credential (see #8 [Install Script Inputs](Install-Script#running-the-install-script)). 
+If you get the error message `CREATE command denied`, ensure you have admin privileges. (see #8 [Install Script Inputs](Install-Script#running-the-install-script)). 
 
-NOTE: Instrument files (*.linst, *sql) should be committed to a [project-specific git repository](Code-Customization#the-project-directory).
+_NOTE: Instrument files (`*.linst`, `*sql`) should be committed to a [project-specific git repository](Code-Customization#the-project-directory)._
 
-#   iii. Updating or modifying Instruments - Caveat
+###   iii. Updating or modifying Instruments - Caveat
 
-In case of any changes to instrument field types, number of fields (add or delete), or field names, repeat steps above, keeping a safe copy of the original *.sql file, then run _tools/generate_tables_sql.php_ instead of the php script run in step (ii). 
+In case of any changes to instrument field types, number of fields (add or delete), or field names, repeat steps above, keeping a safe copy of the original `*.sql` file, then run `tools/generate_tables_sql.php`.
 
-Caveat: sourcing the *.sql file output by this script will _delete_ all previously entered data for this instrument. To avoid losing data, we recommend instead diffing the original *.sql file against the new file, and using MySQL "alter table" statements to implement the specific instrument field changes.
+**Caveat**: sourcing the `*.sql` file output by this script will _delete_ all previously entered data for this instrument. To avoid losing data, `diff` the original `*.sql` file against the new file and use `ALTER table` statements to implement the desired changes.
 
 If your instrument battery has been modified, please also see [[Re-populating instrument forms after battery changes|https://github.com/aces/Loris/wiki/Behavioural-Database#re-populating-instrument-forms-after-battery-changes]] 
 
-### 2) Scoring algorithms
+## 2) Scoring algorithms
 
-If an instrument form should include a scoring algorithm, a scoring script can be coded manually to accompany the form.  This scoring script will be executed by Loris automatically when a user saves data entered in the instrument form via their browser.  The script should be stored as an executable file in the _project/instruments/_ directory, and the filename must be called _Instrument_name.score_. 
+If an instrument form should include a scoring algorithm, a scoring script can be coded manually to accompany the form.  This scoring script will be executed by Loris automatically when a user saves data entered in the instrument form via their browser.  The script should be stored as an executable file in the `project/instruments/` directory, and the filename must be called `$INSTRUMENT_NAME.score`. 
 
 It can be coded in any scripting language but we suggest using our PHP example below. CommentID is passed as the first argument, after which it selects from Instrument_table, performs calculations and updates using the CommentID. To test your scoring script, run it from the tools directory and provide CommentID. Below is a sample scoring script for BMI calculation - this file can be copied from the [_docs/instruments/_ directory](https://github.com/aces/Loris/blob/master/docs/instruments/bmi.score):
 
@@ -146,15 +152,15 @@ else if ($bmi_value >= 30) {$scores['bmi_category'] = 'Obesity';}
 $result = $db->update('test_name', $scores, $WhereCriteria);
 
 ?>
-   ```
+```
 
-### 3) Populate test_names and test_subgroups tables 
+## 3) Populate test_names and test_subgroups tables 
 
-For all _*.linst_ instruments created via the Instrument Builder, sourcing the *.sql file takes care of this step.
+For all `*.linst` instruments created via the Instrument Builder, sourcing the `*.sql` file takes care of this step.
 
-All instruments _must_ appear in the test_names and test_subgroups tables. Test Subgroups are used to group/categorize instruments within a timepoint's list of instruments. 
+All instruments _must_ appear in the test_names and test_subgroups tables. Test subgroups are used to group/categorize instruments within a timepoint's list of instruments. 
  
-For multi-page instruments requiring entries in the instrument_subtests table, or complex instruments that require manual PHP coding, please consult the Loris [[Instrument Coding Guide|Instrument Coding Guide]] for this step. 
+For multi-page instruments requiring entries in the instrument_subtests table, or complex instruments that require manual PHP coding, please consult the Loris [[Instrument Coding Guide|Instrument Coding Guide]]. 
 
 ### 4) Populate test_battery table
 
@@ -164,12 +170,12 @@ For multi-page instruments requiring entries in the instrument_subtests table, o
    INSERT INTO test_battery (Test_name, AgeMinDays, AgeMaxDays, Active, Stage, SubprojectID, Visit_label, CenterID, firstVisit, instr_order) VALUES ('$test', '1', '99999', 'Y', 'Visit', '1', 'V1', NULL, NULL, 1);
    ```
 
-* Each instrument must have (minimum) one entry for every relevant Subproject (cohort) 
-* CenterID should be set to NULL if a test is administered across all sites.  
-** Note that the DCC (Data Coordinating Centre) has CenterID=1 and can thus be used to define a 'dummy'
+* Each instrument must have (minimum) one entry for every relevant subproject (cohort).
+* `CenterID` should be set to NULL if a test is administered across all sites.  
+* Note that the DCC (Data Coordinating Centre) has `CenterID=1` and can thus be used to define a 'dummy'
  battery for testing out instrument forms on dummy candidate/session records. 
-* VisitLabel should likewise be NULL if an instrument is administered at all visits
-* firstVisit is NULL by default; Specify firstVisit='Y' if a particular instrument should always be part of all candidates' first registered visit, or firstVisit='N' if this form should never be part of any candidate's first visit. Note that this column overrides the visit_label entry even if the latter is not null.
+* `VisitLabel` should likewise be NULL if an instrument is administered at all visits
+* `firstVisit` is NULL by default; Specify `firstVisit='Y'` if a particular instrument should always be part of all candidates' first registered visit, or `firstVisit='N'` if this form should never be part of any candidate's first visit. Note that this column overrides the visit_label entry even if the latter is not null.
 * The instr_order column allows for an ordering of the instruments within a battery. Note that, if any value of that column is NULL in the database, the remaining values will no longer be taken into consideration and the ordering of the tests will be as it shows in the table.
    
 #### Re-populating instrument forms after battery changes 
@@ -177,17 +183,20 @@ If you are modifying your test battery or an instrument form, you may wish to po
 To add an instrument form to a timepoint whose visit stage has _already been started_, run either [[assign_missing_instruments.php or fix_timepoint_date.php|https://github.com/aces/Loris/wiki/LORIS-scripts-in-the-tools--directory]] -- located in the tools/ directory.  
 Depending on the use case, either of these scripts will add the instrument to any relevant timepoints according to the contents of the test_battery table. 
 
-### 5) Populate Examiners table
+## 5) Populate Examiners table
 
-   Populate examiners table with all personnel likely to administer any questionnaires/tests for each study site. This is a pre-requisite to beginning instrument data entry, as data forms will not save without selecting an examiner.
+   Populate examiners table with all personnel likely to administer any questionnaires or tests for each study site. This is a pre-requisite to beginning instrument data entry, as data forms will not save without selecting an examiner.
 
-### 6) Testing and Troubleshooting Instruments
+## 6) Testing and Troubleshooting Instruments
+Follow these steps to test an instrument:
+1. Register a DCC candidate
+2. Create a timepoint for this candidate
+3. Start its visit stage (date must be within test_battery-defined age range)
+4. Enter sample data, testing each field's type and logic constraints. 
 
-   Register a DCC candidate, then create a timepoint, then start its visit stage (date must be within test_battery-defined age range), then enter sample data, testing each field's type and logic constraints. 
+A front-end user can only create candidates and visits for the site they belong to. Superusers can change a user's site (including their own) under the User Accounts module. 
 
-> A front-end user can only create candidates and visits for the site they belong to.  Superusers can change a user's site (including their own) under the User Accounts module. 
-
-   _For Loris 16.0 and prior:_ For sandbox debugging purposes, ensure the following section appears in config.xml, and toggle <showDatabaseQueries> to show (1) or hide (0) MySQL queries in the browser.  This feature may interfere with JavaScript running in the page, and is not recommended for use in production instances.  
+   _For **Loris 16.0 and prior**: For sandbox debugging purposes, ensure the following section appears in `config.xml`, and toggle `<showDatabaseQueries>` to show (1) or hide (0) MySQL queries in the browser. This feature may interfere with JavaScript running in the page, and should not be used in production instances._
 
    ```xml
    <gui>
@@ -195,23 +204,23 @@ Depending on the use case, either of these scripts will add the instrument to an
    </gui>
    ```
 
-### 7) Double Data Entry
+## 7) Double Data Entry
 
 Double Data Entry (DDE) is the practice of requiring users to manually input the same dataset twice in order to reduce the risk of error in data entry. For DDE-designated instruments, a participant's instrument data collection at a given visit cannot be finalized in LORIS unless both the first data entry form and second (double) data entry form are completed.
 
 To enable an instrument for double data entry, in the Configuration module inside the Study panel, use the "Double data entry instruments" section to add instrument names. Be very careful when removing an instrument name from this list, regarding the impact on the integrity of the entire dataset.
 
-> Note: by default, all forms will have a Double Data Entry (DDE) duplicate form created in the back end (flag table and instrument table) when the instrument is populated for a session. However the DDE form link does not appear in the front end and Double Data Entry completion is not enforced unless the instrument is specified as a Double Data Entry instrument via the Configuration module.
+Note: by default, all forms will have a Double Data Entry (DDE) duplicate form created in the back end (flag table and instrument table) when the instrument is populated for a session. However, the DDE form link does not appear in the front end and Double Data Entry completion is not enforced unless the instrument is specified as a Double Data Entry instrument via the Configuration module.
 
 Data entry conflicts detected through between the first and second (double) data entry forms are resolved through the [[Conflict Resolver|LORIS-Modules#double-data-entry-dde-and-conflict-resolver-module]]
 
-### 8) Excluding Instruments
+## 8) Excluding Instruments
 
    To exclude instruments from the Data Dictionary and Data Query Tool, go to the Configuration module under the "Study" section under "Excluded instruments" and add/select a valid Test Name (e.g. MRI Parameter Form).
 
-### 9) Instrument Permissions
+## 9) Instrument Permissions
 
-   Access to specific instruments can be controlled by custom permissions, via the back-end file _project/config.xml_
+   Access to specific instruments can be controlled by custom permissions, via the back-end file `project/config.xml`
 
    ```xml
    <instrumentPermissions>
@@ -236,13 +245,13 @@ Data entry conflicts detected through between the first and second (double) data
     </instrumentPermissions>
    ```
 
-### 10) Instrument Manager
+## 10) Instrument Manager
 
-The Instrument Manager module is designed allow the Loris database Admin superuser to upload and install instrument forms (*.linst files), and to monitor instrument status in LORIS.  
+The Instrument Manager module is designed allow the Loris database Admin superuser to upload and install instrument forms (`*.linst` files), and to monitor instrument status in LORIS.  
 
-To enable upload and installation of *.linst instrument files created using the Instrument Builder: 
+To enable upload and installation of `*.linst` instrument files created using the Instrument Builder: 
 
-i. Create a separate MySQL user account with CREATE_TABLE as well as Select,Insert,Update and Delete privileges on the database.  This credential should be stored in _project/config.xml_ within the <database> tag section as _quatUser_ and _quatPassword_ : 
+### i. Create a separate MySQL user account with CREATE, SELECT, INSERT, UPDATE and DELETE privileges on the database. This credential should be stored in `project/config.xml` within the `<database>` tag section as `<quatUser>` and `<quatPassword>` : 
    ```xml
    <database>
         ...
@@ -252,6 +261,6 @@ i. Create a separate MySQL user account with CREATE_TABLE as well as Select,Inse
     </database>
    ```
 
-ii.  Ensure that both project/instruments/ and project/tables_sql/ directories are writable by Apache
+### ii.  Ensure that both `project/instruments/` and `project/tables_sql/` directories are writable by Apache
 
 **[[NEXT: (4) Imaging Database|Imaging-Database]]**
