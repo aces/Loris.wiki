@@ -1,9 +1,3 @@
----
-
-_**under construction**_
-
----
-
 As of LORIS **17.0** (late 2016), LorisForm will replace [[HTML QuickForm|https://pear.php.net/package/HTML_QuickForm]] 
 
 ## How to update PHP QuickForm instruments to LorisForm
