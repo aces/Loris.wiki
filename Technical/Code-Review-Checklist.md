@@ -17,7 +17,8 @@ Done? | Item
       | 11. Is there any copy/pasted code or are things in functions where possible?
       | 12. Are functions short (ideally within one page unless there's a good reason not to be?)
       | 13. Are the commit messages meaningful, atomic, and rebased/squashed into a clean tree?
-      | 14. Is the comment on the pull request meaningful and does it have all the information someone external would need to understand it? Is the pull request appropriately named (starting with Module name) and appropriately tagged? (Milestone, tags...)
-      | 15. Are there any other implications for existing projects that need to be documented or addressed? (E.g. tags in config.xml. Pull request comments should reflect instructions to go into Release notes.)
-      | 16. Is there any potential impact on critical scripts in the tools/ directory?
-      | 17. Are things done in a backwards compatible manner where possible?
+      | 14. Is the pull request appropriately named (starting with Module name) and appropriately tagged? (Milestone, tags...)
+      | 15. Is the comment on the pull request meaningful and does it have all the information someone external would need to understand it? 
+      | 16. Are there any other implications for existing projects that need to be documented or addressed? (E.g. tags in config.xml. Pull request comments should reflect instructions to go into Release notes.)
+      | 17. Is there any potential impact on critical scripts in the tools/ directory?
+      | 18. Are things done in a backwards compatible manner where possible?
