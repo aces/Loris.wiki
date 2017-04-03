@@ -1,6 +1,6 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[DEVELOPER'S INSTRUMENT GUIDE|Developer's Instrument Guide]]** > **[[HOW TO CODE AN INSTRUMENT|How to Code an Instrument]]**  > **[[XIN RULES|XIN Rules]]**
 
-#What are XIN Rules?
+# What are XIN Rules?
 XIN Rules validate your input and prevent you from moving forward if you forget to fill in a required field.
 They can be used to enforce dependencies between fields. 
 > i.e. If  A1 is selected in question A and if A2 is selected in question B, then give examiner a break and skip question 3 and 4.
@@ -10,7 +10,7 @@ For example:
 <br>
 > B: How often do you smoke?  #Skip question B if A2 "No" response was given for question A
 
-##How to use XIN Rules
+## How to use XIN Rules
 All elements are required if no rule is specified, unless it is part of a group.
 ```php
 $this->XINRegisterRule(
