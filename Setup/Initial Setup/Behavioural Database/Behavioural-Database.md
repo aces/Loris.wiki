@@ -98,6 +98,10 @@ If you get the error message `CREATE command denied`, ensure you have admin priv
 
 _NOTE: Instrument files (`*.linst`, `*sql`) should be committed to a [project-specific git repository](Code-Customization#the-project-directory)._
 
+#### Survey Questionnaires
+
+If your instrument is designed for direct data entry by a participant in your study, identify it as a Survey by setting the _isDirectEntry_ field to _true_ within the _test_names_ table via the MySQL back-end. Study coordinators will then be able to use the front-end Survey module will then be able to create a unique survey key and email the survey to a participant.  This instrument will also appear shaded green in a candidate's Instrument list within each timepoint. 
+
 ###   iii. Updating or modifying Instruments - Caveat
 
 In case of any changes to instrument field types, number of fields (add or delete), or field names, repeat steps above, keeping a safe copy of the original `*.sql` file, then run `tools/generate_tables_sql.php`.
