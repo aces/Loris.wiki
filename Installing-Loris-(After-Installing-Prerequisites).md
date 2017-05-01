@@ -8,7 +8,7 @@
 PHP extensions list populated with:
 `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | tr '\n' ',' | awk '{print $1"\n"}'`
 
-The following details steps for **Ubuntu**. _Your mileage may vary_.
+The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 
 # Terminology
 + `<unix-user>` = The unix user you ssh with
