@@ -1,4 +1,4 @@
-###Assumptions
+### Assumptions
 1. You have a LAMP (Linux, Apache, MySQL, PHP) stack; Apache2, MySQL 5.7, PHP 7
 1. You have [composer](https://getcomposer.org/)
 1. You'll be ssh'ing into a remote machine
