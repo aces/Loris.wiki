@@ -177,6 +177,8 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 [[img/Installing-Loris-After-Installing-Prerequisites/install-db-user-zoomed.png]]
 
+[[img/Installing-Loris-After-Installing-Prerequisites/install-db-done-zoomed.png]]
+
 # Logging In to the Loris Admin Panel
 
 1. Open your internet browser
