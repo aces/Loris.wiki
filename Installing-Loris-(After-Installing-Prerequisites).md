@@ -57,8 +57,19 @@ Make sure you're ssh'd as `<unix-user>`
 In this example, `LorisInstall` is the `<loris-directory>`
 [[img/Installing-Loris-After-Installing-Prerequisites/create-dir-create.png]]
 
-# Instructions For Developers
-Do everything [here](Setting-Up-Git) first
+# Instructions for non-developers
+
+Developers, ignore this. Move on to [this](#instructions-for-developers).
+
+If you're a non-developer that wants to use Git, ignore this. Move on to [this](#instructions-for-developers).
+
+1. `TO-DO`
+
+# Instructions for developers
+
+Non-developers may ignore this. It involves using Git.
+
+1. Do everything [here](Setting-Up-Git) first
 
 # Running the Install Script
 
