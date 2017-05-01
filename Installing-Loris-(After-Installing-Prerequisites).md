@@ -92,6 +92,9 @@ What it looks like while waiting:
 1. Click it
 1. You now have the clone link
 
+In this example, I navigated to `https://github.com/loris-install/Loris`
+[[img/Installing-Loris-After-Installing-Prerequisites/clone-location-zoomed.png]]
+
 # Cloning
 
 Make sure you're logged in as `<unix-user>`
