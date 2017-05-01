@@ -1,9 +1,9 @@
-### Assumptions
+# Assumptions
 1. You have a LAMP (Linux, Apache, MySQL, PHP) stack; Apache2, MySQL 5.7, PHP 7
 1. You have [composer](https://getcomposer.org/)
 1. You'll be ssh'ing into a remote machine
 
-### Terminology
+# Terminology
 + `<unix-user>` = The unix user you ssh with
 + `<project-name>` = The name of your project
 + `<loris-directory>` = The name of the Loris install  directory
@@ -17,7 +17,7 @@
 + `<git-clone-url>` = The URL you clone with `git clone`
 + `<git-name>` = The `user.name` you configure git with (Maybe your real name or a cool online profile name?)
 
-### For ones used to `$terminology`
+# For ones used to `$terminology`
 + `<unix-user>` = `lorisadmin` <-- A literal string
 + `<project-name>` = `$projectname`
 + `<loris-directory>` = `$projectname`
@@ -31,7 +31,7 @@
 + `<git-clone-url>` = No equivalent
 + `<git-name>` = No equivalent
 
-### Creating a user for Loris
+# Creating a user for Loris
 
 You may choose to run everything on `root` but that is not necessarily desirable...
 
@@ -41,9 +41,10 @@ You may choose to run everything on `root` but that is not necessarily desirable
 1. Run `su - <unix-user>`
 1. You should now be logged in as `<unix-user>`
 
+In this example, `loris-install-dude` is the `<unix-user>`
 [[img/Installing-Loris-After-Installing-Prerequisites/creating-user-create.png]]
 
-### Creating a directory for Loris
+# Creating a directory for Loris
 
 Make sure you're logged in as `<unix-user>`
 
@@ -51,12 +52,12 @@ Make sure you're logged in as `<unix-user>`
 1. Run `sudo mkdir -m 775 -p <loris-directory>`
 1. Run `sudo chown <unix-user>.<unix-user> <loris-directory>`
 
-### Registering
+# Registering
 
 1. [Register](https://github.com/) a Github account
 1. Verify your email address
 
-### Forking
+# Forking
 1. Log in
 1. Go to the [Loris repository](https://github.com/aces/Loris)
 1. Look for the "Fork" button
@@ -64,14 +65,14 @@ Make sure you're logged in as `<unix-user>`
 1. Wait while it forks
 1. Fork complete
 
-### Getting the Clone Link
+# Getting the Clone Link
 1. Look for the "Clone or download" button
 1. Click it
 1. Look for the "Copy to clipboard" button
 1. Click it
 1. You now have the clone link
 
-### Cloning
+# Cloning
 
 Make sure you're logged in as `<unix-user>`
 
@@ -81,7 +82,7 @@ Make sure you're logged in as `<unix-user>`
 1. Wait while it clones
 1. Clone complete
 
-### Installing
+# Installing
 
 Make sure you're logged in as `<unix-user>`
 
@@ -95,23 +96,23 @@ Make sure you're logged in as `<unix-user>`
 1. Wait
 1. Installation complete
 
-### Configuring Apache2
+# Configuring Apache2
 
 1. Run `sudo a2enmod rewrite`
 1. Run `sudo a2ensite <project-name>`
 1. Run `sudo service apache2 restart`
 
-### MySQL Administrator Account
+# MySQL Administrator Account
 
 1. Create a database for Loris (Optional)
 1. The MySQL account administering the database should have **ALL** privileges granted
 1. Figure out the MySQL host name (maybe `localhost`?)
 
-### MySQL User Account
+# MySQL User Account
 
 1. The MySQL account using the database should have `SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, REFERENCES, CREATE TEMPORARY TABLES, LOCK TABLES` granted on `<mysql-database>.*`
 
-### Installing the Database #1
+# Installing the Database #1
 
 1. Figure out what the host name of your remote machine is
 1. Open your internet browser
@@ -123,7 +124,7 @@ Make sure you're logged in as `<unix-user>`
 1. If you're a summer student, chances are, your database will have already been created for you. So, check the **Use Existing Database** checkbox.
  1. Submit
 
-### Installing the Database #2
+# Installing the Database #2
 
 1. Fill in `<mysql-user-username>`
 1. Fill in `<mysql-user-password>`
@@ -135,7 +136,7 @@ Make sure you're logged in as `<unix-user>`
 1. A `config.xml` file will have been created at `<loris-directory>/Loris/project`
 1. The `project` folder is where your *custom* files go, all files in the folder are ignored by git
 
-### Logging In to the Loris Admin Panel
+# Logging In to the Loris Admin Panel
 
 1. Open your internet browser
 1. Navigate to `<loris-host-name>`
@@ -144,7 +145,7 @@ Make sure you're logged in as `<unix-user>`
 1. Log in
 1. Maybe add your username and password to a password manager?
 
-### Configuring Git Information
+# Configuring Git Information
 
 Make sure you're logged in as `<unix-user>`
 
@@ -152,7 +153,7 @@ Make sure you're logged in as `<unix-user>`
 1. Run `cd <loris-directory>/Loris`
 1. Run `git config --global user.name "<git-name>"`
 
-### Adding `aces/Loris`
+# Adding `aces/Loris`
 
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
 1. Run `cd <loris-directory>/Loris`
