@@ -14,6 +14,7 @@
 + `<mysql-admin-password>` = The password of your MySQL admin account
 + `<mysql-user-username>` = The username of your MySQL user account (Should have `SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, REFERENCES, CREATE TEMPORARY TABLES, LOCK TABLES` granted on `<mysql-database>.*`)
 + `<mysql-user-password>` = The password of your MySQL user account
++ `<git-username>` = The username you registered for Github with
 + `<git-clone-url>` = The URL you clone with `git clone`
 + `<git-name>` = The `user.name` you configure git with (Maybe your real name or a cool online profile name?)
 
@@ -28,6 +29,7 @@
 + `<mysql-admin-password>` = `$newpassword`
 + `<mysql-user-username>` = `lorisuser` <-- A literal string
 + `<mysql-user-password>` = No equivalent
++ `<git-username>` = No equivalent
 + `<git-clone-url>` = No equivalent
 + `<git-name>` = No equivalent
 
@@ -59,6 +61,7 @@ In this example, `LorisInstall` is the `<loris-directory>`
 
 1. [Register](https://github.com/) a Github account
 1. Verify your email address
+1. Remember your `<git-username>`!
 
 In this example, `loris-install` is my Github username
 [[img/Installing-Loris-After-Installing-Prerequisites/register.png]]
@@ -80,6 +83,8 @@ What it looks like while waiting:
 [[img/Installing-Loris-After-Installing-Prerequisites/fork-wait.png]]
 
 # Getting the Clone Link
+1. Remember your `<git-username>`!
+1. Go to `https://github.com/<git-username>/Loris`
 1. Look for the "Clone or download" button
 1. Click it
 1. Look for the "Copy to clipboard" button
