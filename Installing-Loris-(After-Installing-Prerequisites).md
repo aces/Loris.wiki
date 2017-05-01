@@ -196,7 +196,7 @@ Done!
 1. Log in
 1. Maybe add your username and password to a password manager?
 
-[[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed.png]]
+[[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-2.png]]
 
 # Configuring Git Information
 
