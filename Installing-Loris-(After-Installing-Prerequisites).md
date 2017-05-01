@@ -39,6 +39,12 @@ The following details steps for Ubuntu. Your mileage may vary.
 + `<git-clone-url>` = No equivalent
 + `<git-name>` = No equivalent
 
+# Instructions for those that just want to use Loris *Now*
+<#Creating-a-user-for-Loris>
+
+# Instructions For Developers
+Do everything below, from start to finish.
+
 # Creating a user for Loris
 
 You may choose to run everything on `root` but that is not necessarily desirable...
@@ -114,6 +120,24 @@ Make sure you're ssh'd as `<unix-user>`
 You should see something like this:
 
 [[img/Installing-Loris-After-Installing-Prerequisites/clone.png]]
+
+
+# Configuring Git Information
+
+Make sure you're ssh'd as `<unix-user>`
+
+1. Run `cd /var/www` (Or where your `apache2` is serving files from)
+1. Run `cd <loris-directory>/Loris`
+1. Run `git config --global user.name "<git-name>"`
+
+# Adding `aces/Loris`
+
+1. Run `cd /var/www` (Or where your `apache2` is serving files from)
+1. Run `cd <loris-directory>/Loris`
+1. Run `git remote add aces https://github.com/aces/Loris.git`
+1. Run `git fetch aces`
+
+[[img/Installing-Loris-After-Installing-Prerequisites/add-aces.png]]
 
 # Running the Install Script
 
@@ -199,20 +223,3 @@ Done!
 1. Maybe add your username and password to a password manager?
 
 [[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-2.png]]
-
-# Configuring Git Information
-
-Make sure you're ssh'd as `<unix-user>`
-
-1. Run `cd /var/www` (Or where your `apache2` is serving files from)
-1. Run `cd <loris-directory>/Loris`
-1. Run `git config --global user.name "<git-name>"`
-
-# Adding `aces/Loris`
-
-1. Run `cd /var/www` (Or where your `apache2` is serving files from)
-1. Run `cd <loris-directory>/Loris`
-1. Run `git remote add aces https://github.com/aces/Loris.git`
-1. Run `git fetch aces`
-
-[[img/Installing-Loris-After-Installing-Prerequisites/add-aces.png]]
