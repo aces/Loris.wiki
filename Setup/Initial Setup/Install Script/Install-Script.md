@@ -14,15 +14,7 @@
 
 ### Ubuntu 
 * The install script should install Composer and dependencies including smarty3.  There is no need to install these dependencies before running the install script.  
-* Note that PHP 7 and MySQL 5.7 are recommended for LORIS 17.0 (Fall 2016);  for Loris 16.* (Spring 2016) PHP *5.6* and MySQL *5.6* are the highest supported versions.
-
-### CentOS 
-For CentOS 6 systems a separate [[CentOS Readme|https://github.com/aces/Loris/blob/master/README.CentOS6.md]] is available.
-
-### Mac OSX
-* _Mac is not actively supported as of release 15.10_
-
-For Mac OSX installations, a [[Mac Readme|https://raw.githubusercontent.com/aces/Loris/master/README.Mac.md]] was developed for release 15.04. It has not been updated for subsequent releases, e.g. for newer dependencies such as Composer.  Users attempting Mac install may also find Apache setup changes for El Capitan. 
+* Note that PHP 7 and MySQL 5.7 are recommended for LORIS 17.0 (Fall 2016)
 
 ## Running the Install Script and Web-based Database Installer
 The Install script and web-based database installer is designed to be run on Ubuntu (14+) or CentOS systems. 
