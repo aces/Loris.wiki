@@ -41,14 +41,14 @@ You may choose to run everything on `root` but that is not necessarily desirable
 1. Run `sudo useradd -U -m -G sudo -s /bin/bash <unix-user>`
 1. Run `sudo passwd <unix-user>`
 1. Run `su - <unix-user>`
-1. You should now be logged in as `<unix-user>`
+1. You should now be ssh'd  as `<unix-user>`
 
 In this example, `loris-install-dude` is the `<unix-user>`
 [[img/Installing-Loris-After-Installing-Prerequisites/creating-user-create.png]]
 
 # Creating a directory for Loris
 
-Make sure you're logged in as `<unix-user>`
+Make sure you're ssh'd as `<unix-user>`
 
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
 1. Run `sudo mkdir -m 775 -p <loris-directory>`
@@ -90,14 +90,14 @@ What it looks like while waiting:
 1. Click it
 1. Look for the "Copy to clipboard" button
 1. Click it
-1. You now have the clone link
+1. You now have the `<git-clone-url>`
 
 In this example, I navigated to `https://github.com/loris-install/Loris`
 [[img/Installing-Loris-After-Installing-Prerequisites/clone-location-zoomed.png]]
 
 # Cloning
 
-Make sure you're logged in as `<unix-user>`
+Make sure you're ssh'd as `<unix-user>`
 
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
 1. Run `cd <loris-directory>`
@@ -105,9 +105,13 @@ Make sure you're logged in as `<unix-user>`
 1. Wait while it clones
 1. Clone complete
 
+You should see something like this.
+
+[[img/Installing-Loris-After-Installing-Prerequisites/clone.png]]
+
 # Installing
 
-Make sure you're logged in as `<unix-user>`
+Make sure you're ssh'd as `<unix-user>`
 
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
 1. Run `cd <loris-directory>`
@@ -170,7 +174,7 @@ Make sure you're logged in as `<unix-user>`
 
 # Configuring Git Information
 
-Make sure you're logged in as `<unix-user>`
+Make sure you're ssh'd as `<unix-user>`
 
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
 1. Run `cd <loris-directory>/Loris`
