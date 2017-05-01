@@ -6,8 +6,6 @@ This page provides more information on the Loris install script and installation
 
 For ***Loris 17.0*** a new web-based install script has been added.  Please see the [Readme](https://github.com/aces/Loris/tree/master) for more details. 
 
-> The following notes reflect the ***Loris 16.0*** release (spring 2016)
-
 ***
 
 1. [Notes on Operating systems and Dependencies](#notes-on-operating-systems-and-dependencies)
@@ -30,8 +28,8 @@ For CentOS 6 systems a separate [[CentOS Readme|https://github.com/aces/Loris/bl
 
 For Mac OSX installations, a [[Mac Readme|https://raw.githubusercontent.com/aces/Loris/master/README.Mac.md]] was developed for release 15.04. It has not been updated for subsequent releases, e.g. for newer dependencies such as Composer.  Users attempting Mac install may also find Apache setup changes for El Capitan. 
 
-## Running the Install Script 
-The Install script and web-based installer is designed to be run on Ubuntu (14+) or CentOS systems. 
+## Running the Install Script and Web-based Database Installer
+The Install script and web-based database installer is designed to be run on Ubuntu (14+) or CentOS systems. 
 
 The new instructions may be found [here](https://github.com/aces/Loris/wiki/Installing-Loris-(After-Installing-Prerequisites))
 
