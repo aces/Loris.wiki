@@ -10,8 +10,8 @@ For ***Loris 17.0*** a new web-based install script has been added.  Please see 
 
 ***
 
-1. [Notes on Operating systems and Dependencies](#Notes-on-Operating-systems-and-Dependencies)
-2. [Running the Install Script](#Running-the-InstallScript)
+1. [Notes on Operating systems and Dependencies](#notes-on-operating-systems-and-dependencies)
+2. [Running the Install Script](#running-the-install-script)
 3. [Troubleshooting](#troubleshooting)
 
 ***
