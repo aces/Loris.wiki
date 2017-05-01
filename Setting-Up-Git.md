@@ -14,7 +14,8 @@
 1. Verify your email address
 1. Remember your `<git-username>`!
 
-In this example, `loris-install` is the `<git-username>`
+*In this example, `loris-install` is the `<git-username>`*
+
 [[img/Installing-Loris-After-Installing-Prerequisites/register.png]]
 
 # Forking
@@ -25,11 +26,11 @@ In this example, `loris-install` is the `<git-username>`
 1. Wait while it forks
 1. Fork complete
 
-The location of the "Fork" button:
+*The location of the "Fork" button:*
 
 [[img/Installing-Loris-After-Installing-Prerequisites/fork-location-zoomed.png]]
 
-What it looks like while waiting:
+*What it looks like while waiting:*
 
 [[img/Installing-Loris-After-Installing-Prerequisites/fork-wait.png]]
 
@@ -43,7 +44,8 @@ What it looks like while waiting:
 1. Click it
 1. You now have the `<git-clone-url>`
 
-In this example, I navigated to `https://github.com/loris-install/Loris`
+*In this example, I navigated to `https://github.com/loris-install/Loris`*
+
 [[img/Installing-Loris-After-Installing-Prerequisites/clone-location-zoomed.png]]
 
 # Cloning
@@ -56,7 +58,7 @@ Make sure you're ssh'd as `<unix-user>`
 1. Wait while it clones
 1. Clone complete
 
-You should see something like this:
+*You should see something like this:*
 
 [[img/Installing-Loris-After-Installing-Prerequisites/clone.png]]
 
