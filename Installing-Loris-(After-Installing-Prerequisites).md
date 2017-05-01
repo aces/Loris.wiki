@@ -59,9 +59,9 @@ In this example, `LorisInstall` is the `<loris-directory>`
 
 # Instructions for non-developers
 
-Developers, ignore this. Move on to [this](#instructions-for-developers).
+Developers, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
 
-If you're a non-developer that wants to use Git, ignore this. Move on to [this](#instructions-for-developers).
+If you're a non-developer that wants to use Git, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
 
 1. `TO-DO`
 
