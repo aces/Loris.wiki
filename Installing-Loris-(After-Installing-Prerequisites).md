@@ -39,12 +39,6 @@ The following details steps for Ubuntu. Your mileage may vary.
 + `<git-clone-url>` = No equivalent
 + `<git-name>` = No equivalent
 
-# Instructions for those that just want to use Loris *Now*
-1. [Creating a user for Loris](#Creating-a-user-for-Loris)
-1. [Creating a directory for Loris](#Creating-a-directory-for-Loris)
-# Instructions For Developers
-Do everything below, from start to finish.
-
 # Creating a user for Loris
 
 You may choose to run everything on `root` but that is not necessarily desirable...
@@ -68,6 +62,9 @@ Make sure you're ssh'd as `<unix-user>`
 
 In this example, `LorisInstall` is the `<loris-directory>`
 [[img/Installing-Loris-After-Installing-Prerequisites/create-dir-create.png]]
+
+# Instructions For Developers
+Do everything [here](Setting-Up-Git) first
 
 # Registering
 
