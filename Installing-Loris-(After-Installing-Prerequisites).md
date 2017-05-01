@@ -161,8 +161,7 @@ Assuming you let the install script configure apache2 for you but it didn't work
 1. If you're a summer student, chances are, your database will have already been created for you. So, check the **Use Existing Database** checkbox.
  1. Submit
 
-?
-[[img/Installing-Loris-After-Installing-Prerequisites/install-db-admin-zoomed.png]]
+[[img/Installing-Loris-After-Installing-Prerequisites/install-db-admin-zoomed-2.png]]
 
 # Installing the Database #2
 
