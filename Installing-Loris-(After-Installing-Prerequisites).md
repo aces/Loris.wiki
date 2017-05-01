@@ -123,7 +123,7 @@ Make sure you're ssh'd as `<unix-user>`
 1. Wait
 1. Installation complete
 
-You should see something like this:
+In this example, `LorisInstall` is also the `<project-name>` for consistency. Your project name shouldn't differ too much from your `<loris-directory>`
 
 [[img/Installing-Loris-After-Installing-Prerequisites/install.png]]
 
