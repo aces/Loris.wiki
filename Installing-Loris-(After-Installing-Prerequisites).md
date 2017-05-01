@@ -175,6 +175,8 @@ Assuming you let the install script configure apache2 for you but it didn't work
 1. A `config.xml` file will have been created at `<loris-directory>/Loris/project`
 1. The `project` folder is where your *custom* files go, all files in the folder are ignored by git
 
+[[img/Installing-Loris-After-Installing-Prerequisites/install-db-user-zoomed.png]]
+
 # Logging In to the Loris Admin Panel
 
 1. Open your internet browser
