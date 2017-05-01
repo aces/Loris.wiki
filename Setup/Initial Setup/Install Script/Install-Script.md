@@ -9,7 +9,7 @@ For ***Loris 17.0*** a new web-based install script has been added.  Please see 
 ***
 
 1. [Notes on Operating systems and Dependencies](#notes-on-operating-systems-and-dependencies)
-2. [Running the Install Script](#running-the-install-script-and-web-based-database-installer)
+2. [Running the Install Script and Web-based Database Installer](#running-the-install-script-and-web-based-database-installer)
 3. [Troubleshooting](#troubleshooting)
 
 ***
