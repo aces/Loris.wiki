@@ -117,7 +117,7 @@ Make sure you're ssh'd as `<unix-user>`
 1. Run `cd <loris-directory>`
 1. Run `cd Loris/tools`
 1. Run `./install.sh`
-1. Fill in your `project name`
+1. Fill in your `<project-name>`
 1. Determine if you want `install.sh` to configure apache2 for you
 1. Key in `<unix-user>`'s password
 1. Wait
