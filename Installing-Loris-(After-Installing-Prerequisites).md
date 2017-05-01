@@ -139,13 +139,15 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 # MySQL Administrator Account
 
-1. Create a database for Loris (Optional)
-1. The MySQL account administering the database should have **ALL** privileges granted
-1. Figure out the MySQL host name (maybe `localhost`?)
+1. Figure out the `<mysql-host-name>` (maybe `localhost`?)
+1. Create a `<mysql-database>` for Loris (Optional)
+1. The `<mysql-admin-username>` should have **ALL** privileges granted on `<mysql-database>` (Or all privileges on the entire MySQL server, like `root`)
+1. Don't forget your `<mysql-admin-password>`!
 
 # MySQL User Account
 
-1. The MySQL account using the database should have `SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, REFERENCES, CREATE TEMPORARY TABLES, LOCK TABLES` granted on `<mysql-database>.*`
+1. The `<mysql-user-username>` should have `SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, REFERENCES, CREATE TEMPORARY TABLES, LOCK TABLES` granted on `<mysql-database>.*`
+1. Don't forget your `<mysql-user-password>`!
 
 # Installing the Database #1
 
@@ -158,6 +160,8 @@ Assuming you let the install script configure apache2 for you but it didn't work
 1. Fill in `<mysql-database>`
 1. If you're a summer student, chances are, your database will have already been created for you. So, check the **Use Existing Database** checkbox.
  1. Submit
+
+[[img/Installing-Loris-After-Installing-Prerequisites/install-db-admin-zoomed.png]]
 
 # Installing the Database #2
 
