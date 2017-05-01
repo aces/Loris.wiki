@@ -105,11 +105,11 @@ Make sure you're ssh'd as `<unix-user>`
 1. Wait while it clones
 1. Clone complete
 
-You should see something like this.
+You should see something like this:
 
 [[img/Installing-Loris-After-Installing-Prerequisites/clone.png]]
 
-# Installing
+# Running the Install Script
 
 Make sure you're ssh'd as `<unix-user>`
 
@@ -122,6 +122,10 @@ Make sure you're ssh'd as `<unix-user>`
 1. Key in `<unix-user>`'s password
 1. Wait
 1. Installation complete
+
+You should see something like this:
+
+[[img/Installing-Loris-After-Installing-Prerequisites/install.png]]
 
 # Configuring Apache2
 
