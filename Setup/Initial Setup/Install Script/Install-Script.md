@@ -4,8 +4,6 @@
 
 This page provides more information on the Loris install script and installation process. 
 
-For ***Loris 17.0*** a new web-based install script has been added.  Please see the [Readme](https://github.com/aces/Loris/tree/master) for more details. 
-
 ***
 
 1. [Notes on Operating systems and Dependencies](#notes-on-operating-systems-and-dependencies)
