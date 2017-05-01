@@ -7,6 +7,8 @@
 PHP extensions list populated with:
 `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | tr '\n' ',' | awk '{print $1"\n"}'`
 
+The following details steps for Ubuntu. Your mileage may vary.
+
 # Terminology
 + `<unix-user>` = The unix user you ssh with
 + `<project-name>` = The name of your project
