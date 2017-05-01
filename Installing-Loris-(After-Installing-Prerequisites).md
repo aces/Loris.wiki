@@ -181,7 +181,7 @@ Filling in information:
 
 Done!
 
-[[img/Installing-Loris-After-Installing-Prerequisites/install-db-done-zoomed.png]]
+[[img/Installing-Loris-After-Installing-Prerequisites/install-db-done-zoomed-2.png]]
 
 # Logging In to the Loris Admin Panel
 
