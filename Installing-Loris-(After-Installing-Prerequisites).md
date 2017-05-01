@@ -40,12 +40,12 @@ The following details steps for Ubuntu. Your mileage may vary.
 + `<git-name>` = No equivalent
 
 # Instructions for those that just want to use Loris *Now*
-[Creating a user for Loris](#Creating-a-user-for-Loris)
-
+1. [Creating a user for Loris](#Creating-a-user-for-Loris)
+1. [Creating a directory for Loris](#Creating-a-directory-for-Loris)
 # Instructions For Developers
 Do everything below, from start to finish.
 
-## Creating a user for Loris
+# Creating a user for Loris
 
 You may choose to run everything on `root` but that is not necessarily desirable...
 
