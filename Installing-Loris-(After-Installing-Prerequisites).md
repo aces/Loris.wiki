@@ -2,6 +2,8 @@
 1. You have a LAMP (Linux, Apache, MySQL, PHP) stack; Apache2, MySQL 5.7, PHP 7
 1. You have [composer](https://getcomposer.org/)
 1. You'll be ssh'ing into a remote machine
+1. You have the following PHP extensions: `ext-dom,ext-json,ext-pcre,ext-pdo,ext-reflection,ext-simplexml,ext-spl,ext-tokenizer,ext-xml,ext-xmlwriter`
+(list populated with `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | tr '\n' ', ' | awk '{print $1"\n"}'`)
 
 # Terminology
 + `<unix-user>` = The unix user you ssh with
