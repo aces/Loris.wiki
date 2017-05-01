@@ -1,6 +1,9 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[INSTALL SCRIPT|Install Script]]**
 
+> Information here is for 17.0
 > If you're looking for 16.X instructions, click [here](Install-Script-for-16.X).
+
+
 
 ***
 
