@@ -41,7 +41,7 @@ You may choose to run everything on `root` but that is not necessarily desirable
 1. Run `su - <unix-user>`
 1. You should now be logged in as `<unix-user>`
 
-[[https://www.dropbox.com/s/bmdod6mh7nm6s9f/creating-user-create.png]]
+[[img/Installing-Loris-After-Installing-Prerequisites/creating-user-create.png]]
 
 ### Creating a directory for Loris
 
