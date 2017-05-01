@@ -41,6 +41,7 @@ You may choose to run everything on `root` but that is not necessarily desirable
 1. Run `su - <unix-user>`
 1. You should now be logged in as `<unix-user>`
 
+In this example, `loris-install-dude` is the `<unix-user>`
 [[img/Installing-Loris-After-Installing-Prerequisites/creating-user-create.png]]
 
 ### Creating a directory for Loris
