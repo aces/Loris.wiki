@@ -11,6 +11,7 @@ The following details steps for Ubuntu. Your mileage may vary.
 
 # Terminology
 + `<unix-user>` = The unix user you ssh with
++ `<loris-release-url>` = The latest Loris release URL
 + `<project-name>` = The name of your project
 + `<loris-directory>` = The name of the Loris install  directory
 + `<loris-host-name>` = The host name of your Loris install (eg. https://www.example.com)
@@ -23,6 +24,7 @@ The following details steps for Ubuntu. Your mileage may vary.
 
 # For ones used to `$terminology`
 + `<unix-user>` = `lorisadmin` <-- A literal string
++ `<loris-release-url>` = No equivalent
 + `<project-name>` = `$projectname`
 + `<loris-directory>` = `$projectname`
 + `<loris-host-name>` = `$yourHostName/_$yourhost_`
@@ -57,13 +59,20 @@ Make sure you're ssh'd as `<unix-user>`
 In this example, `LorisInstall` is the `<loris-directory>`
 [[img/Installing-Loris-After-Installing-Prerequisites/create-dir-create.png]]
 
-# Instructions for non-developers
+# Getting the Release URL _(Instructions for non-developers)_
 
 Developers, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
 
 If you're a non-developer that wants to use Git, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
 
-1. `TO-DO`
+1. Go to the [Loris repository](https://github.com/aces/Loris)
+1. Look for "releases"
+1. Click it
+1. Look for the "Latest release" label
+1. Look for the "Source code" URL(s)
+1. *Right-click* either the `.zip` or `.tar.gz` URL
+1. Copy the URL (AKA "link address")
+1. You now have the `<loris-release-url>`
 
 # Instructions for developers
 
