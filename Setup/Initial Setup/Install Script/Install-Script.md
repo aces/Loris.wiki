@@ -1,8 +1,6 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[INSTALL SCRIPT|Install Script]]**
 
-***
-
-This page provides more information on the Loris install script and installation process. 
+> If you're looking for 16.X instructions, click [here](Install-Script-for-16.X).
 
 ***
 
