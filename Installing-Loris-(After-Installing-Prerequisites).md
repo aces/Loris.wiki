@@ -52,10 +52,16 @@ Make sure you're logged in as `<unix-user>`
 1. Run `sudo mkdir -m 775 -p <loris-directory>`
 1. Run `sudo chown <unix-user>.<unix-user> <loris-directory>`
 
+In this example, `LorisInstall` is the `<loris-directory>`
+[[img/Installing-Loris-After-Installing-Prerequisites/create-dir-create.png]]
+
 # Registering
 
 1. [Register](https://github.com/) a Github account
 1. Verify your email address
+
+In this example, `loris-install` is my Github username
+[[img/Installing-Loris-After-Installing-Prerequisites/register.png]]
 
 # Forking
 1. Log in
