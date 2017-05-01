@@ -3,6 +3,7 @@
 1. You have [composer](https://getcomposer.org/)
 1. You'll be ssh'ing into a remote machine
 1. You have the following PHP extensions: `ext-dom,ext-json,ext-pcre,ext-pdo,ext-reflection,ext-simplexml,ext-spl,ext-tokenizer,ext-xml,ext-xmlwriter`
+1. If you're a non-developer, you have `wget` and `unzip`
 
 PHP extensions list populated with:
 `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | tr '\n' ',' | awk '{print $1"\n"}'`
@@ -59,20 +60,39 @@ Make sure you're ssh'd as `<unix-user>`
 In this example, `LorisInstall` is the `<loris-directory>`
 [[img/Installing-Loris-After-Installing-Prerequisites/create-dir-create.png]]
 
-# Getting the Release URL _(Instructions for non-developers)_
+# Getting the Release URL
 
-Developers, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
-
-If you're a non-developer that wants to use Git, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
+> Developers, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
+> 
+> If you're a non-developer that wants to use Git, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
 
 1. Go to the [Loris repository](https://github.com/aces/Loris)
 1. Look for "releases"
 1. Click it
 1. Look for the "Latest release" label
 1. Look for the "Source code" URL(s)
-1. *Right-click* either the `.zip` or `.tar.gz` URL
+1. *Right-click* the `.zip` URL
 1. Copy the URL (AKA "link address")
 1. You now have the `<loris-release-url>`
+
+# Downloading Loris
+
+> Developers, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
+> 
+> If you're a non-developer that wants to use Git, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
+
+Make sure you're ssh'd as `<unix-user>`
+
+1. Run `cd /var/www` (Or where your `apache2` is serving files from)
+1. Run `cd <loris-directory>`
+1. Run `sudo wget <loris-release-url> -O release.zip`
+1. Run `sudo unzip release.zip`
+1. Run `ls`
+1. You'll see a directory name that looks like `Loris-XX.X.X`, we'll call it `<loris-release-directory>`
+1. Run `sudo mv <loris-release-directory> Loris`
+1. Run `ls`
+1. You should see that `<loris-release-directory>` has been renamed to `Loris`
+1. Run `sudo rm release.zip`
 
 # Instructions for developers
 
