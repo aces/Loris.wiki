@@ -72,9 +72,11 @@ In this example, `loris-install` is my Github username
 1. Fork complete
 
 The location of the "Fork" button:
+
 [[img/Installing-Loris-After-Installing-Prerequisites/fork-location-zoomed.png]]
 
 What it looks like while waiting:
+
 [[img/Installing-Loris-After-Installing-Prerequisites/fork-wait.png]]
 
 # Getting the Clone Link
