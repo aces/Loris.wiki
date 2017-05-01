@@ -20,6 +20,10 @@
 * The install script should install Composer and dependencies including smarty3.  There is no need to install these dependencies before running the install script.  
 * Note that PHP 7 and MySQL 5.7 are recommended for LORIS 17.0 (Fall 2016)
 
+### CentOS
+
+* There aren't exact 17.0 instructions for CentOS but most of the next section will work with CentOS. The information [here](https://github.com/aces/Loris/blob/master/README.CentOS6.md) may help with your install process until instructions are written.
+
 ## Running the Install Script and Web-based Database Installer
 The Install script and web-based database installer is designed to be run on Ubuntu (14+) or CentOS systems. 
 
