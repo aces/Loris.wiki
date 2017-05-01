@@ -45,7 +45,7 @@ The following details steps for Ubuntu. Your mileage may vary.
 # Instructions For Developers
 Do everything below, from start to finish.
 
-# Creating a user for Loris
+## Creating a user for Loris
 
 You may choose to run everything on `root` but that is not necessarily desirable...
 
