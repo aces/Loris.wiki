@@ -63,7 +63,7 @@ In this example, `LorisInstall` is the `<loris-directory>`
 1. Verify your email address
 1. Remember your `<git-username>`!
 
-In this example, `loris-install` is my Github username
+In this example, `loris-install` is the `<git-username>`
 [[img/Installing-Loris-After-Installing-Prerequisites/register.png]]
 
 # Forking
