@@ -67,7 +67,7 @@ In this example, `loris-install` is the `<git-username>`
 [[img/Installing-Loris-After-Installing-Prerequisites/register.png]]
 
 # Forking
-1. Log in
+1. [Log in](https://github.com/) to Github
 1. Go to the [Loris repository](https://github.com/aces/Loris)
 1. Look for the "Fork" button
 1. Click it
