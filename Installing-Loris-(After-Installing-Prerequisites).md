@@ -3,7 +3,7 @@
 1. You have [composer](https://getcomposer.org/)
 1. You'll be ssh'ing into a remote machine
 
-###Terminology
+### Terminology
 `<unix-user>` = The unix user you ssh with
 `<project-name>` = The name of your project
 `<loris-directory>` = The name of the Loris install  directory
