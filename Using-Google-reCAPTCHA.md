@@ -25,7 +25,7 @@ Follow [set up](#set-up) instruction below to set the keys.
   <img src="https://cloud.githubusercontent.com/assets/6627543/25593258/d8371710-2e89-11e7-8e41-e72e5e687743.png" alt="Google reCAPTCHA Screenshot 2"/>
 </p>
 
-4. Open Loris `Configuration` module and copy the `Site Key` and the `Secret Key` in the appropriate section as shown in the screenshot.
+4. Open Loris `Configuration` module and copy the `Site Key` (Public Key) and the `Secret Key` (Private Key) in the appropriate section as shown in the screenshot.
 <p align="center">
   <img src="https://cloud.githubusercontent.com/assets/6627543/25593293/fa667da8-2e89-11e7-95ff-5c4b9b98b808.png" alt="Loris Configuration Module"/>
 </p>
