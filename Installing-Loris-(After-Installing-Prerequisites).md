@@ -102,6 +102,14 @@ Make sure you're ssh'd as `<unix-user>`
 1. You should see that `<loris-release-directory>` has been renamed to `Loris`
 1. Run `sudo rm release.zip`
 
+*Downloading and unzipping:*
+
+[[img/Installing-Loris-After-Installing-Prerequisites/download-unzip.png]]
+
+*Renaming and cleaning up:*
+
+[[img/Installing-Loris-After-Installing-Prerequisites/rename-clean-up.png]]
+
 # Instructions for developers
 
 Non-developers may ignore this. It involves using Git.
