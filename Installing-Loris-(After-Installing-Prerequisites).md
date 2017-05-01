@@ -46,7 +46,8 @@ You may choose to run everything on `root` but that is not necessarily desirable
 1. Run `su - <unix-user>`
 1. You should now be ssh'd  as `<unix-user>`
 
-In this example, `loris-install-dude` is the `<unix-user>`
+*In this example, `loris-install-dude` is the `<unix-user>`*
+
 [[img/Installing-Loris-After-Installing-Prerequisites/creating-user-create.png]]
 
 # Creating a directory for Loris
@@ -57,7 +58,8 @@ Make sure you're ssh'd as `<unix-user>`
 1. Run `sudo mkdir -m 775 -p <loris-directory>`
 1. Run `sudo chown <unix-user>.<unix-user> <loris-directory>`
 
-In this example, `LorisInstall` is the `<loris-directory>`
+*In this example, `LorisInstall` is the `<loris-directory>`*
+
 [[img/Installing-Loris-After-Installing-Prerequisites/create-dir-create.png]]
 
 # Getting the Release URL
@@ -75,11 +77,11 @@ In this example, `LorisInstall` is the `<loris-directory>`
 1. Copy the URL (AKA "link address")
 1. You now have the `<loris-release-url>`
 
-The "releases" location:
+*The "releases" location:*
 
 [[img/Installing-Loris-After-Installing-Prerequisites/release-location-zoomed.png]]
 
-The "Latest release" and "Source code" locations:
+*The "Latest release" and "Source code" locations:*
 
 [[img/Installing-Loris-After-Installing-Prerequisites/release-latest-zoomed.png]]
 
@@ -130,7 +132,7 @@ Make sure you're ssh'd as `<unix-user>`
 1. Wait
 1. Installation complete
 
-In this example, `LorisInstall` is also the `<project-name>` for consistency. Your project name shouldn't differ too much from your `<loris-directory>`.
+*In this example, `LorisInstall` is also the `<project-name>` for consistency. Your project name shouldn't differ too much from your `<loris-directory>`.*
 
 [[img/Installing-Loris-After-Installing-Prerequisites/install.png]]
 
@@ -182,11 +184,11 @@ Assuming you let the install script configure apache2 for you but it didn't work
 1. A `config.xml` file will have been created at `<loris-directory>/Loris/project`
 1. The `project` folder is where your *custom* files go, all files in the folder are ignored by git
 
-Filling in information:
+*Filling in information:*
 
 [[img/Installing-Loris-After-Installing-Prerequisites/install-db-user-zoomed-2.png]]
 
-Done!
+*Done!*
 
 [[img/Installing-Loris-After-Installing-Prerequisites/install-db-done-zoomed-2.png]]
 
