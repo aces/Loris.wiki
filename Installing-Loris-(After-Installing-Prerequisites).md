@@ -123,15 +123,19 @@ Make sure you're ssh'd as `<unix-user>`
 1. Wait
 1. Installation complete
 
-In this example, `LorisInstall` is also the `<project-name>` for consistency. Your project name shouldn't differ too much from your `<loris-directory>`
+In this example, `LorisInstall` is also the `<project-name>` for consistency. Your project name shouldn't differ too much from your `<loris-directory>`.
 
 [[img/Installing-Loris-After-Installing-Prerequisites/install.png]]
 
 # Configuring Apache2
 
+Assuming you let the install script configure apache2 for you but it didn't work out for some reason.
+
 1. Run `sudo a2enmod rewrite`
 1. Run `sudo a2ensite <project-name>`
 1. Run `sudo service apache2 restart`
+
+[[img/Installing-Loris-After-Installing-Prerequisites/install-a2.png]]
 
 # MySQL Administrator Account
 
