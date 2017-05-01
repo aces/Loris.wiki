@@ -192,6 +192,8 @@ Done!
 1. Log in
 1. Maybe add your username and password to a password manager?
 
+[[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed.png]]
+
 # Configuring Git Information
 
 Make sure you're ssh'd as `<unix-user>`
@@ -206,3 +208,5 @@ Make sure you're ssh'd as `<unix-user>`
 1. Run `cd <loris-directory>/Loris`
 1. Run `git remote add aces https://github.com/aces/Loris.git`
 1. Run `git fetch aces`
+
+[[img/Installing-Loris-After-Installing-Prerequisites/add-aces.png]]
