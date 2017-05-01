@@ -84,6 +84,7 @@ What it looks like while waiting:
 
 # Getting the Clone Link
 1. Remember your `<git-username>`!
+1. [Log in](https://github.com/) to Github
 1. Go to `https://github.com/<git-username>/Loris`
 1. Look for the "Clone or download" button
 1. Click it
