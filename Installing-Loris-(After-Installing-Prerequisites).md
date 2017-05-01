@@ -75,6 +75,14 @@ In this example, `LorisInstall` is the `<loris-directory>`
 1. Copy the URL (AKA "link address")
 1. You now have the `<loris-release-url>`
 
+The "releases" location:
+
+[[img/Installing-Loris-After-Installing-Prerequisites/release-location-zoomed.png]]
+
+The "Latest release" and "Source code" locations:
+
+[[img/Installing-Loris-After-Installing-Prerequisites/release-latest-zoomed.png]]
+
 # Downloading Loris
 
 > Developers, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
