@@ -4,7 +4,8 @@
 1. You'll be ssh'ing into a remote machine
 1. You have the following PHP extensions: `ext-dom,ext-json,ext-pcre,ext-pdo,ext-reflection,ext-simplexml,ext-spl,ext-tokenizer,ext-xml,ext-xmlwriter`
 
-(PHP extensions list populated with `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | tr '\n' ', ' | awk '{print $1"\n"}'`)
+PHP extensions list populated with:
+`composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | tr '\n' ',' | awk '{print $1"\n"}'`
 
 # Terminology
 + `<unix-user>` = The unix user you ssh with
