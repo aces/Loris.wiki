@@ -23,7 +23,7 @@ The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 + `<mysql-user-username>` = The username of your MySQL user account (Should have `SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, REFERENCES, CREATE TEMPORARY TABLES, LOCK TABLES` granted on `<mysql-database>.*`)
 + `<mysql-user-password>` = The password of your MySQL user account
 
-# For ones used to `$terminology`
+# terminology - Glossary for credentials referenced elsewhere in this Wiki
 + `<unix-user>` = `lorisadmin` <-- A literal string
 + `<loris-release-url>` = No equivalent
 + `<project-name>` = `$projectname`
