@@ -1,8 +1,8 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[INSTALL SCRIPT|Install Script]]**
 
-> Information here is for 17.0
+> Information here is for LORIS 17.0
 
-> If you're looking for 16.X instructions, click [here](Install-Script-for-16.X).
+> If you're looking for LORIS 16.X instructions, click [here](Install-Script-for-16.X).
 
 
 
