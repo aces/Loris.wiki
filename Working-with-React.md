@@ -1,6 +1,7 @@
 ---
-
-### ⚠️ ⚠️ ⚠️ ⚠️ ⚠️  This wiki is deprecated, see [[Guide to Loris React components]] instead ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ 
+⚠️ ⚠️ ⚠️ ⚠️ ⚠️  
+### This wiki is deprecated, see [[Guide to Loris React components]] instead 
+⚠️ ⚠️ ⚠️ ⚠️ ⚠️ 
 
 ---
 
