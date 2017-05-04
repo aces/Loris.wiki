@@ -42,6 +42,8 @@ The list is continuously expanding, so watch out for updates.
 Static Data Table displays a set of data that is receives via props.  
 Optional props are in `[]` brackets.
 
+**API**
+
 | Props                | Type       | Description                              |
 | :------------------- | ---------- | ---------------------------------------- |
 | `Headers`            | `array`    | Headers of the given table               |
@@ -53,8 +55,7 @@ Optional props are in `[]` brackets.
 | `[Filter]`           | `object`   | Object used to filter displayed data     |
 
 
-
-**Common usage**
+**Usage**
 
 ```js
 <StaticDataTable
@@ -75,6 +76,8 @@ Optional props are in `[]` brackets.
 
 Instead of raw `Data` and `Headers`, it expects a URL pointing to JSON data which it retrieves and passes down to `StaticDataTable`. All other properties are the same as in `StaticDataTable` as they are passed down to it.
 
+**Usage**
+
 ```js
 <DynamicDataTable
   DataURL="https://loris.ca/media/?format=json",
@@ -93,6 +96,8 @@ Instead of raw `Data` and `Headers`, it expects a URL pointing to JSON data whic
 
 FormElement is a React wrapper around HTML `<form>` element, adding dynamic functionality, such as:
 
+**API**
+
 | Props            | Type       | Description                              |
 | ---------------- | ---------- | ---------------------------------------- |
 | `name`           | `string`   | Form name                                |
@@ -107,6 +112,8 @@ FormElement is a React wrapper around HTML `<form>` element, adding dynamic func
 ### SelectElement
 
 SelectElement is a react wrapper around HTML `<select>`, adding dynamic functionality, such as:
+
+**API**
 
 | Props            | Type                | Description                              |
 | ---------------- | ------------------- | ---------------------------------------- |
@@ -128,6 +135,8 @@ SelectElement is a react wrapper around HTML `<select>`, adding dynamic function
 
 TextboxElement is a react wrapper around HTML `<input type="text">`, adding dynamic functionality, such as: ..., ...
 
+**API**
+
 | Props           | Type       | Description                              |
 | --------------- | ---------- | ---------------------------------------- |
 | `name`          | `string`   | Element name. Must be consistent with values used on the backend. |
@@ -141,6 +150,8 @@ TextboxElement is a react wrapper around HTML `<input type="text">`, adding dyna
 ### TextareaElement
 
 TextareaElement element is a react wrapper around HTML `<textarea>`, adding dynamic functionality, such as: ..., ...
+
+**API**
 
 | Props           | Type       | Description                              |
 | --------------- | ---------- | ---------------------------------------- |
@@ -156,6 +167,8 @@ TextareaElement element is a react wrapper around HTML `<textarea>`, adding dyna
 
 DateElement is a react wrapper around HTML `<input type="date">`, adding dynamic functionality, such as: ..., ...
 
+**API**
+
 | Props           | Type       | Description                              |
 | --------------- | ---------- | ---------------------------------------- |
 | `name`          | `string`   | Element name. Must be consistent with values used on the backend. |
@@ -167,6 +180,8 @@ DateElement is a react wrapper around HTML `<input type="date">`, adding dynamic
 | `[onUserInput]` | `function` | Callback function triggered on input change |
 
 ### NumericElement
+
+**API**
 
 NumericElement is a react wrapper around HTML `<input type="number">`, adding dynamic functionality, such as: ..., ...
 
@@ -184,6 +199,8 @@ NumericElement is a react wrapper around HTML `<input type="number">`, adding dy
 
 ### FileElement
 
+**API**
+
 FileElement renders custom HTML used to upload files
 
 | Props            | Type       | Description                              |
@@ -200,6 +217,8 @@ FileElement renders custom HTML used to upload files
 
 ### StaticElement
 
+**API**
+
 StaticElement is a react wrapper around HTML `<label>`...
 
 | Props     | Type                 | Description                              |
@@ -208,6 +227,8 @@ StaticElement is a react wrapper around HTML `<label>`...
 | `[text]`  | `string` or `object` | Selected value(s). **Default**: `undefined` |
 
 ### ButtonElement
+
+**API**
 
 ButtonElement  is a react wrapper around HTML `<button>`, adding dynamic functionality, such as: ..., ...
 
@@ -219,7 +240,25 @@ ButtonElement  is a react wrapper around HTML `<button>`, adding dynamic functio
 
 ### LorisElement
 
-Loris element is a generic component that receives a type and renders an appropriate component from the list above.
+Loris element is a generic component that receives a JSON representation of the element and renders an appropriate component from the list above. It infers the type of the element to be rendered from `element.type` property.
+
+**Usage**
+```js
+
+// The element will typically be received in the PHP LorisForm format, 
+// but can also be defined as a Javascript object.
+
+const el = {
+  type: "select",
+  // other props
+}
+
+<LorisElement
+  element={element}          // JSON representation of a form element
+  onUserInput={function(){}} // Optional callback function
+  value={"123"}              // Optional props supported by the target element.
+/>
+```
 
 ---
 
