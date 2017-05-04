@@ -347,7 +347,56 @@ FilterForm component renders a 'Selection Filter' panel with form elements, as s
 
 ### Tabs
 
-Wrapper around bootstrap tabs
+`Tabs.js` consist of two React components `<Tabs/>` and `<TabPane/>` that are used together to render a Bootstrap tab UI with dynamic content. The screenshot below demonstrates an example of React tabs as used in `media` module.
+
+![image](https://cloud.githubusercontent.com/assets/6627543/25721486/a094d35e-30de-11e7-999d-11ea96146a0e.png)
+
+**API**
+
+<u>Tabs</u>
+
+| Props           | Type       | Description                              |
+| --------------- | ---------- | ---------------------------------------- |
+| `tabs`          | `array`    | Array of tab objects consisting of and ID and a label |
+| `[defaultTab]`  | `string`   | ID of the tab to display on page load. Overridden by tab ID from `updateURL` if any. **Default**: the first tab from tabs array. |
+| `[updateURL]`   | `bool`     | If set to `true`, the component will look for `#tab-id` in the browser query string in order to open appropriate tab on page load. **Default**: `false` |
+| `[onTabChange]` | `function` | Callback function invoked on tab change  |
+
+
+
+<u>TabPane</u>
+
+| Props       | Type     | Description                              |
+| ----------- | -------- | ---------------------------------------- |
+| `TabID`     | `string` | Binds tab content pane, to the appropriate tab "button" |
+| `[Title]`   | `string` | Optional title to display on top of the tab content |
+| `activeTab` | `string` | Passed automatically by `<Tabs/>` to determine wether the tab content should be displayed based on the currently active tab value. |
+
+
+
+**Usage**
+
+1. Define an array of tabs with unique IDs and labels
+
+```js
+const tabList = [{id: "tab1", label: "This is tab title"}];`
+```
+
+2. Pass tabList as `<Tab>` prop and `<TabPane>` as a child
+
+```js
+<Tabs tabs={tabList} defaultTab="tab1">
+  
+  <TabPane TabId={tabList[0].id}>
+  // Tab content goes here
+  </TabPane>
+  
+  // Add a <TabPane/> component per tab
+  
+</Tabs>
+```
+
+**Note**: when a large number of tabs is required, the creation of tab panes can be automated in a loop. See [CandidateParameters](https://github.com/aces/Loris/blob/17.1-dev/modules/candidate_parameters/jsx/CandidateParameters.js) for an example of such usage. 
 
 ---
 
@@ -364,7 +413,7 @@ Wrapper around bootstrap panel. Can be used as a standalone component or nested 
 | `[id]`            | `string`  | Panel id. Needs to be unique if multiple panels are used on the same page. **Default**: 'default-panel' |
 | `[height]`        | `string`  | Height of the panel component. **Default**: '100%' |
 | `[title]`         | `string`  | Text shown in the title bar of the panel. **Default**: If not specified, the title bar is not shown. |
-| `[initCollapsed]` | `boolean` | Initial state of the panel (collapsed = closed). **Default**: false |
+| `[initCollapsed]` | `bool` | Initial state of the panel (collapsed = closed). **Default**: false |
 
 **Usage**
 
