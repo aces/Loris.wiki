@@ -2,8 +2,6 @@
 
 _Under construction_
 
-## Guide to Loris React components
-
 >**Note**: this guide assumes a basic understanding of React concepts and lifecycle.  
 >For React documentation **[click here](https://facebook.github.io/react/docs/hello-world.html)**.
 
