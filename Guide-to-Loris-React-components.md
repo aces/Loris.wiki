@@ -225,7 +225,83 @@ Loris element is a generic component that receives a type and renders an appropr
 
 ### FilterForm
 
-Wrapper around Form wrapper
+**Overview**
+
+FilterForm component renders a 'Selection Filter' panel with form elements, as seen in the screenshot below. 
+
+![image](https://cloud.githubusercontent.com/assets/6627543/25719192/9507fa6e-30d6-11e7-8e74-d1649c3da3ea.png)
+
+**Main functionality**
+
+- Adds `onUpdate` callbacks to all children elements and passes them to `FormElement` for proper form rendering. 
+- Updates `filter` object values to correspond to formElement values and propagates changes to parent component on every update. (This is particularly useful to filter `StaticDataTable` by filter values).
+- Updates browser query string using `QueryString` utility class in order to have persistent data in form fields across page updates
+
+**API**
+
+| Props          | Type       | Description                              |
+| -------------- | ---------- | ---------------------------------------- |
+| `Module`       | `string`   | Module name                              |
+| `filter`       | `object`   | An object containing the current values of form elements inside the filter |
+| `formElements` | `object`   | List of form elements in `json` format   |
+| `[id]`         | `string`   | Unique FilterForm id. **Default**: 'selection-filter' |
+| `[height]`     | `string`   | The height of the selection filter panel. **Default**: 100% |
+| `[title]`      | `string`   | Text displayed in the title bar of the panel. **Default**: 'Selection Filter' |
+| `[onUpdate]`   | `function` | Callback function triggered on input change in one of the form elements |
+
+
+
+**Usage**
+
+1. Passing form elements as a `prop`. 
+   - Particularly useful when converting existing Loris selection filters from PHP to React. 
+   - In the example below, `this.state.Data.form` contains `JSON` encoded value of `$this->form->form` returned from PHP backend.
+
+```js
+// Renders a Selection Filter (as seen on the screenshot above)
+// Form elements are passed to <FilterForm /> as a formElements prop.
+<FilterForm
+  Module="media"
+  name="media_filter"
+  id="media_filter"
+  columns={3}
+  formElements={this.state.Data.form}
+  onUpdate={this.updateFilter}    // Update filter on FilterForm update
+  filter={this.state.filter}	  // Keep track of filter in the parent class
+>
+  <br/>
+  <ButtonElement type="reset" label="Clear Filters" />
+</FilterForm>
+```
+
+2. Passing form elements as `children` of `<FilterForm />`
+
+```js
+// Renders a Selection Filter 
+// Form elements are passed as children element of the <FilterForm />
+<FilterForm
+  Module="dicom_archive"
+  name="dicom_filter"
+  id="dicom_filter"
+  columns={2}
+  onUpdate={this.updateFilter}  // Update filter on FilterForm update
+  filter={this.state.filter}    // Keep track of filter in the parent class
+>
+  <TextboxElement
+    name={patientName}
+    label="Patient Name"
+  />
+  <SelectElement
+    name={site}
+    label="Sites"
+    options={siteList}
+  />
+  <ButtonElement
+    label="Clear Filters"
+    type="reset"
+  />
+</FilterForm>
+```
 
 ---
 
