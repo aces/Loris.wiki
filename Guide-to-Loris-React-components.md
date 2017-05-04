@@ -367,10 +367,29 @@ Component used by StaticDataTable to add pagination to table results
 ---
 
 ### Markdown
-Used to render markdown text
+
+Markdown component is used to render markdown text into HTML by way of JSX.
+
+Only very basic markdown is supported. In particular:
+
+1. Paragraphs can be delineated with an empty line.
+2. `**text**` or `__text__` will bold the text. `*text*` or `_text_` will italicize it.
+3. Up to six header levels can be supported by starting a paragraph with (up to 6) `#` characters.
+4. Links can be added with `[text](url)`
+
+This should be enough to write help documents in Markdown, even without the more complicated features that markdown should support.
+
+**API**
+
+| Props          | Type       | Description                              |
+| -------------- | ---------- | ---------------------------------------- |
+| `content`      | `string`   | A string containing text in markdown format |
+
 
 ---
 
 ### MultiSelectDropdown
-Used by DQT for ...some reason
+Used uniquely by Data Query Tool. 
+- For generic `<select/>` and multiselect dropdown, use `SelectElement` from `Form.js`
+- To investigate functionality of `MultiSelectDropdown`, see [Jordan](https://github.com/jstirling91)
 
