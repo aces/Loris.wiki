@@ -1,7 +1,7 @@
 See also:
 * [[Updating your LORIS]]
 * [[How to make a LORIS module]]
-* [[Working with React]]
+* [[Guide to Loris React components]]
 * [[Developer's Instrument Guide]]
 * [[About superuser]]
 
@@ -35,5 +35,5 @@ This will use the project/ override functionality of Loris.  These changes shoul
 See also:
 * [Coding Standards](https://github.com/aces/Loris/blob/master/docs/CodingStandards) from the last release
 * [[How to make a LORIS module]]
-* [[Working with React]]
+* [[Guide to Loris React components]]
 * [[Developer's Instrument Guide]]
