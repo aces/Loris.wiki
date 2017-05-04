@@ -1,3 +1,10 @@
+---
+
+### ⚠️ ⚠️ ⚠️ ⚠️ ⚠️  This wiki is deprecated, see [[Guide to Loris React components]] instead ⚠️ ⚠️ ⚠️ ⚠️ ⚠️ 
+
+---
+
+
 As of [[16.0|https://github.com/aces/Loris/releases]], elements of LORIS modules are handled using [[React|https://facebook.github.io/react/]] for better rendering.  Selection Filters and Pagination in Menu Filter pages are key examples.  
 
 This page contains tips on working with React for new or existing custom modules, particularly when upgrading custom code to LORIS 16.0
