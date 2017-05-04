@@ -40,9 +40,10 @@ The list is continuously expanding, so watch out for updates.
 ### StaticDataTable
 
 Static Data Table displays a set of data that is receives via props.  
-Optional props are in `[]` brackets.
 
 **API**
+
+Optional props are in `[]` brackets.
 
 | Props                | Type       | Description                              |
 | :------------------- | ---------- | ---------------------------------------- |
@@ -94,7 +95,7 @@ Instead of raw `Data` and `Headers`, it expects a URL pointing to JSON data whic
 
 ### FormElement
 
-FormElement is a React wrapper around HTML `<form>` element, adding dynamic functionality, such as:
+FormElement is a React wrapper around HTML `<form>` element.
 
 **API**
 
@@ -111,7 +112,7 @@ FormElement is a React wrapper around HTML `<form>` element, adding dynamic func
 
 ### SelectElement
 
-SelectElement is a react wrapper around HTML `<select>`, adding dynamic functionality, such as:
+SelectElement is a react wrapper around HTML `<select>`.
 
 **API**
 
@@ -133,7 +134,7 @@ SelectElement is a react wrapper around HTML `<select>`, adding dynamic function
 
 ### TextboxElement
 
-TextboxElement is a react wrapper around HTML `<input type="text">`, adding dynamic functionality, such as: ..., ...
+TextboxElement is a react wrapper around HTML `<input type="text">`.
 
 **API**
 
@@ -149,7 +150,7 @@ TextboxElement is a react wrapper around HTML `<input type="text">`, adding dyna
 
 ### TextareaElement
 
-TextareaElement element is a react wrapper around HTML `<textarea>`, adding dynamic functionality, such as: ..., ...
+TextareaElement element is a react wrapper around HTML `<textarea>`.
 
 **API**
 
@@ -165,7 +166,7 @@ TextareaElement element is a react wrapper around HTML `<textarea>`, adding dyna
 
 ### DateElement
 
-DateElement is a react wrapper around HTML `<input type="date">`, adding dynamic functionality, such as: ..., ...
+DateElement is a react wrapper around HTML `<input type="date">`.
 
 **API**
 
@@ -181,9 +182,9 @@ DateElement is a react wrapper around HTML `<input type="date">`, adding dynamic
 
 ### NumericElement
 
-**API**
+NumericElement is a react wrapper around HTML `<input type="number">`.
 
-NumericElement is a react wrapper around HTML `<input type="number">`, adding dynamic functionality, such as: ..., ...
+**API**
 
 | Props           | Type       | Description                              |
 | --------------- | ---------- | ---------------------------------------- |
@@ -199,9 +200,9 @@ NumericElement is a react wrapper around HTML `<input type="number">`, adding dy
 
 ### FileElement
 
-**API**
+FileElement renders custom HTML used to upload files.
 
-FileElement renders custom HTML used to upload files
+**API**
 
 | Props            | Type       | Description                              |
 | ---------------- | ---------- | ---------------------------------------- |
@@ -217,9 +218,9 @@ FileElement renders custom HTML used to upload files
 
 ### StaticElement
 
-**API**
+StaticElement is a react wrapper around HTML `<label>`.
 
-StaticElement is a react wrapper around HTML `<label>`...
+**API**
 
 | Props     | Type                 | Description                              |
 | --------- | -------------------- | ---------------------------------------- |
@@ -228,9 +229,9 @@ StaticElement is a react wrapper around HTML `<label>`...
 
 ### ButtonElement
 
-**API**
+ButtonElement  is a react wrapper around HTML `<button>`.
 
-ButtonElement  is a react wrapper around HTML `<button>`, adding dynamic functionality, such as: ..., ...
+**API**
 
 | Props           | Type       | Description                              |
 | --------------- | ---------- | ---------------------------------------- |
