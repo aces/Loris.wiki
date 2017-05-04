@@ -1,5 +1,7 @@
 <!-- Last updated: 2017/02/05 // Loris 17.1 -->
 
+_Under construction_
+
 ## Guide to Loris React components
 
 >**Note**: this guide assumes a basic understanding of React concepts and lifecycle.  
