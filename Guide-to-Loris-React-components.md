@@ -352,17 +352,60 @@ Wrapper around bootstrap tabs
 ---
 
 ### Panel
-Wrapper around bootstrap panel
+
+Wrapper around bootstrap panel. Can be used as a standalone component or nested inside a parent (example FilterForm)
+
+![image](https://cloud.githubusercontent.com/assets/6627543/25724859/748d6084-30eb-11e7-86c8-f4c1840c8114.png)
+
+**API**
+
+| Props             | Type      | Description                              |
+| ----------------- | --------- | ---------------------------------------- |
+| `[id]`            | `string`  | Panel id. Needs to be unique if multiple panels are used on the same page. **Default**: 'default-panel' |
+| `[height]`        | `string`  | Height of the panel component. **Default**: '100%' |
+| `[title]`         | `string`  | Text shown in the title bar of the panel. **Default**: If not specified, the title bar is not shown. |
+| `[initCollapsed]` | `boolean` | Initial state of the panel (collapsed = closed). **Default**: false |
+
+**Usage**
+
+```javascript
+<Panel id="log_panel" title="Log Viewer">
+  // Children components shown inside the panel
+</Panel>
+```
 
 ---
 
 ### Breadcrumbs
-Wrapper around bootstrap breadcrumbs used for Loris navigation
+
+Wrapper around bootstrap breadcrumbs used for uniquely navigation on Loris website. 
+For usage see `htdocs/main.tpl`
 
 ---
 
 ### PaginationLinks
-Component used by StaticDataTable to add pagination to table results 
+
+Component used by `StaticDataTable` to add pagination to table results.
+
+**API**
+
+| Props          | Type       | Description                              |
+| -------------- | ---------- | ---------------------------------------- |
+| `Total`        | `number`   | Total number of table rows in the table  |
+| `RowsPerPage`  | `number`   | Number of table rows per page            |
+| `Active`       | `number`   | Index of the currently displayed page    |
+| `onChangePage` | `function` | Callback function invoked on page change |
+
+**Usage**
+
+```js
+<PaginationLinks
+  Total={100}
+  RowsPerPage={20}
+  Active={1}
+  onChangePage={this.changePage} // Defined within parent
+/>
+```
 
 ---
 
