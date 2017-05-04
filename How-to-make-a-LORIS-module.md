@@ -86,7 +86,7 @@ The most basic version of a module will require a single `php` file to retrieve 
 
 Tips: 
 * Selection Filters: Don't forget to include code to handle the UseProjects config mode in Loris
-* [Working with React (Readme)](https://github.com/aces/Loris/blob/master/LORIS_react.README.md)
+* [[Guide to Loris React components]]
 
 ### 4) Access module in Loris
 
