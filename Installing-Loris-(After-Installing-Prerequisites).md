@@ -1,5 +1,5 @@
 # Assumptions
-1. You have a LAMP stack (Linux, Apache, MySQL, PHP); Apache2, MySQL 5.7.9 minimally, PHP 7.0 minimally (as of this writing)
+1. You have a LAMP stack (Linux, Apache, MySQL, PHP); Apache2, **MySQL 5.7.9 minimally**, **PHP 7.0 minimally** (as of this writing)
 1. You have [composer](https://getcomposer.org/)
 1. You'll be ssh'ing into a remote machine
 1. You have the following PHP extensions: `ext-dom,ext-json,ext-pcre,ext-pdo,ext-reflection,ext-simplexml,ext-spl,ext-tokenizer,ext-xml,ext-xmlwriter`
