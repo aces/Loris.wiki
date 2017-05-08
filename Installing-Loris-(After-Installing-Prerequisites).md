@@ -58,6 +58,8 @@ Make sure you're ssh'd as `<unix-user>`
 1. Run `sudo mkdir -m 775 -p <loris-directory>`
 1. Run `sudo chown <unix-user>.<unix-user> <loris-directory>`
 
+> If `cd /var/www` fails, saying the directory does not exist, make sure you have apache2 installed and that the directory `/var/www` is readable (and, later, writable) by the current unix user (which should be the case)
+
 *In this example, `LorisInstall` is the `<loris-directory>`*
 
 [[img/Installing-Loris-After-Installing-Prerequisites/create-dir-create.png]]
