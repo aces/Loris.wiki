@@ -130,11 +130,13 @@ Make sure you're ssh'd as `<unix-user>`
 1. Run `cd <loris-directory>`
 1. Run `cd Loris/tools`
 1. Run `./install.sh`
-1. Fill in your `<project-name>`
+1. Fill in your `<project-name>` (You get to choose what it is)
 1. Determine if you want `install.sh` to configure apache2 for you
 1. Key in `<unix-user>`'s password
 1. Wait
 1. Installation complete
+
+> If you get an error in the install step, you might be missing `ext-xml`. The prerequisites are listed at the top of this page and `ext-xml` is one of them. To resolve this, run `sudo apt-get install php<version>-xml`. If you're running PHP 7.0, it will be `sudo apt-get install php7.0-xml`. If you're running PHP 7.1, it will be `sudo apt-get install php7.1-xml`.
 
 *In this example, `LorisInstall` is also the `<project-name>` for consistency. Your project name shouldn't differ too much from your `<loris-directory>`.*
 
