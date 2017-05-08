@@ -4,9 +4,21 @@
 1. You'll be ssh'ing into a remote machine
 1. You have the following PHP extensions: `ext-dom,ext-json,ext-pcre,ext-pdo,ext-reflection,ext-simplexml,ext-spl,ext-tokenizer,ext-xml,ext-xmlwriter`
 1. If you're a non-developer, you have `wget` and `unzip`
+1. You have `libapache2-mod-php<version>` installed and enabled
+1. You have `php<version>-mysql`
 
 PHP extensions list populated with:
 `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | tr '\n' ',' | awk '{print $1"\n"}'`
+
+-----
+
+If you need to know the exact names of the PHP extensions to install, run the following command,
+
+`sudo apt-cache pkgnames | grep php7`
+
+For example, `ext-xml` will have the package name `php7.0-xml`, which should be found on the output.
+
+-----
 
 The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 
