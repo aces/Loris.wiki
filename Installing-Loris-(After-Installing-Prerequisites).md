@@ -60,6 +60,8 @@ Make sure you're ssh'd as `<unix-user>`
 
 > If `cd /var/www` fails, saying the directory does not exist, make sure you have apache2 installed and that the directory `/var/www` is readable (and, later, writable) by the current unix user (which should be the case)
 
+> To check if you have apache2 installed, run `apache2 -v`. If you get an error, you do not have apache2 installed and should go install it with `sudo apt-get install apache2`
+
 *In this example, `LorisInstall` is the `<loris-directory>`*
 
 [[img/Installing-Loris-After-Installing-Prerequisites/create-dir-create.png]]
