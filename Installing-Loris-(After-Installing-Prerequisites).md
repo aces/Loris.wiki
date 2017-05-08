@@ -24,9 +24,9 @@ To figure out if you have a specific package installed,
 
 `sudo dpkg -l | grep <partial-or-whole-package-name>`
 
-So, to figure out if you have `php7.0-xml`, run `dpkg -l | grep php7.0-xml`
+So, to figure out if you have `php7.0-xml`, run `sudo dpkg -l | grep php7.0-xml`
 
-So, to figure out if you have `libapache2-mod-php<version>`, run `dpkg -l | grep libapache2-mod` (remember that partial package names work)
+So, to figure out if you have `libapache2-mod-php<version>`, run `sudo dpkg -l | grep libapache2-mod` (remember that partial package names work)
 
 -----
 
