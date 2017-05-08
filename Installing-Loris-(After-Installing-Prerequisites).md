@@ -22,7 +22,7 @@ For example, `ext-xml` will have the package name `php7.0-xml`, which should be 
 
 To figure out if you have a specific package installed,
 
-`dpkg -l | grep <partial-or-whole-package-name>`
+`sudo dpkg -l | grep <partial-or-whole-package-name>`
 
 So, to figure out if you have `php7.0-xml`, run `dpkg -l | grep php7.0-xml`
 
