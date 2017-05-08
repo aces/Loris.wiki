@@ -20,6 +20,16 @@ For example, `ext-xml` will have the package name `php7.0-xml`, which should be 
 
 -----
 
+To figure out if you have a specific package installed,
+
+`dpkg -l | grep <partial-or-whole-package-name>`
+
+So, to figure out if you have `php7.0-xml`, run `dpkg -l | grep php7.0-xml`
+
+So, to figure out if you have `libapache2-mod-php<version>`, run `dpkg -l | grep libapache2-mod` (remember that partial package names work)
+
+-----
+
 The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 
 # Terminology
