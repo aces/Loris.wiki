@@ -190,6 +190,8 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 > If you are installing "Raisinbread", **DO NOT PROCEED**. If you don't know what "Raisinbread" is or are not installing it, please proceed.
 
+> Instructions for Raisinbread are [here](https://github.com/aces/loris-developer-kit/wiki/Installing-the-Raisinbread-Sample-Data-Set)
+
 1. Figure out what the host name of your remote machine is
 1. Open your internet browser
 1. Navigate to `<loris-host-name>/installdb.php`
