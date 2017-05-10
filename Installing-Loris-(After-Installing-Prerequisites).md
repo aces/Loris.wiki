@@ -147,6 +147,8 @@ Non-developers may ignore this. It involves using Git.
 
 # Running the Install Script
 
+> If the install script installs **`composer`** for you, **delete** it immediately. You should install `composer` **separately** using `sudo apt-get install composer` or an equivalent command.
+
 Make sure you're ssh'd as `<unix-user>`
 
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
