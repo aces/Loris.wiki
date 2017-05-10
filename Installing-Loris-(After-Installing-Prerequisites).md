@@ -236,3 +236,12 @@ Assuming you let the install script configure apache2 for you but it didn't work
 1. Maybe add your username and password to a password manager?
 
 [[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-2.png]]
+
+# Help! `<loris-url>` is loading a blank white page!
+
+Check two things,
+
+1. The `'base'` path is configured correctly (this should be the case if done automatically).
+The path has to end with a forward slash `/` and should look like, `/var/www/<loris-directory>/Loris/`.
+1. That `<loris-directory>/Loris/smarty/templates_c` exists
+1. That `<loris-directory>/Loris/smarty/templates_c` is owned by `www-data` (Run `ls -al` to check) or has `777` permissions (Not ideal but `install.sh` does this)
