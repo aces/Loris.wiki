@@ -37,7 +37,8 @@ The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 + `<loris-release-url>` = The latest Loris release URL
 + `<project-name>` = The name of your project
 + `<loris-directory>` = The name of the Loris install  directory
-+ `<loris-host-name>` = The host name of your Loris install (eg. https://www.example.com)
++ `<loris-host-name>` = The host name of your Loris install (eg. www.example.com)
++ `<loris-url>` = `<loris-host-name>` with a scheme; typically `http://` or `https://` (eg. http://www.example.com)
 + `<mysql-host-name>` = The host name of your MySQL server (You usually append `:3306` to it. Maybe `localhost`?)
 + `<mysql-database>`  = The database of your Loris install hosted on your MySQL server (Or, if you're not familiar with MySQL, the "schema")
 + `<mysql-admin-username>` = The username of your MySQL admin account (Should have all privileges or all privileges for `<mysql-database>`)
@@ -192,9 +193,9 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 > Instructions for Raisinbread are [here](https://github.com/aces/loris-developer-kit/wiki/Installing-the-Raisinbread-Sample-Data-Set)
 
-1. Figure out what the host name of your remote machine is
+1. Figure out your `<loris-url>`
 1. Open your internet browser
-1. Navigate to `<loris-host-name>/installdb.php`
+1. Navigate to `<loris-url>/installdb.php`
 1. Fill in `<mysql-host-name>` (maybe `localhost`?)
 1. Fill in `<mysql-admin-username>`
 1. Fill in `<mysql-admin-password>`
@@ -228,7 +229,7 @@ Assuming you let the install script configure apache2 for you but it didn't work
 # Logging In to the Loris Admin Panel
 
 1. Open your internet browser
-1. Navigate to `<loris-host-name>`
+1. Navigate to `<loris-url>`
 1. Fill in `<loris-admin-username>`
 1. Fill in `<loris-admin-password>`
 1. Log in
