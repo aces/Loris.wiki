@@ -42,4 +42,5 @@ To upgrade your Loris release codebase to a newer [release](https://github.com/a
 - [[About superuser]]
 - [[LORIS scripts in the tools/ directory]]
 - [[Instrument Coding Guide]]
+- [Notification System Setup](https://github.com/aces/Loris/wiki/Notification-system)
 - [[Upgrading from Ubuntu 12.04 to 14.04]]
