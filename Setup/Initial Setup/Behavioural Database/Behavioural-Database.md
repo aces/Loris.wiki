@@ -4,7 +4,7 @@
 
 1. [Instrument Builder](#1-instrument-builder)
 2. [Scoring algorithms](#2-scoring-algorithms)
-3. [Populate test_names and test_subgroups tables](#3-populate-test_names-and-test_subgroups_tables)
+3. [Populate test_names and test_subgroups tables](#3-populate-test_names-and-test_subgroups-tables)
 4. [Populate test_battery table](#4-populate-test_battery-table)
 5. [Populate Examiners table](#5-populate-examiners-table)
 6. [Testing and Troubleshooting Instruments](#6-testing-and-troubleshooting-instruments)
@@ -160,10 +160,24 @@ $result = $db->update('test_name', $scores, $WhereCriteria);
 
 ## 3) Populate test_names and test_subgroups tables 
 
-For all `*.linst` instruments created via the Instrument Builder, sourcing the `*.sql` file takes care of this step.
+All instruments _must_ appear in the test_names and test_subgroups tables. 
+For all `*.linst` instruments created via the Instrument Builder, sourcing the `*.sql` file takes care of insertion to the `test_names` table.
 
-All instruments _must_ appear in the test_names and test_subgroups tables. Test subgroups are used to group/categorize instruments within a timepoint's list of instruments. 
- 
+Test subgroups are used to group/categorize instruments within a timepoint's list of instruments. 
+To add a test subgroup and specify its display order: 
+   ```bash
+   INSERT INTO test_subgroups (Subgroup_name, group_order) VALUES ('Developmental', '1');
+   INSERT INTO test_subgroups (Subgroup_name, group_order) VALUES ('Communication', '2');
+   INSERT INTO test_subgroups (Subgroup_name, group_order) VALUES ('Medical', '3');
+   ```
+Next, associate each instrument to a subgroup via the test_names table, Sub_group field. 
+E.g. for the Vineland 
+   ```bash
+   UPDATE test_names SET Sub_group = 
+            (SELECT ID FROM test_subgroups WHERE Subgroup_name = 'Developmental')
+       WHERE Test_name = 'vabs2' ;
+   ```
+
 For multi-page instruments requiring entries in the instrument_subtests table, or complex instruments that require manual PHP coding, please consult the Loris [[Instrument Coding Guide|Instrument Coding Guide]]. 
 
 ### 4) Populate test_battery table
