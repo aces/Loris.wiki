@@ -28,6 +28,8 @@ INSERT INTO test_names (Test_name, Full_name, Sub_group) VALUES ('$TABLE_NAME$',
 */
 ```
 
+See example: [[How to populate test_subgroups|Behavioural-Database#3-populate-test_names-and-test_subgroups-tables]]
+
 ## Populate instrument_subtests
 ```php
 /**
