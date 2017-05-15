@@ -155,7 +155,7 @@ Make sure you're ssh'd as `<unix-user>`
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
 1. Run `cd <loris-directory>`
 1. Run `cd Loris/tools`
-1. Run `./install.sh`
+1. Run `sudo ./install.sh`
 1. Fill in your `<project-name>` (You get to choose what it is)
 1. Determine if you want `install.sh` to configure apache2 for you
 1. Key in `<unix-user>`'s password
@@ -241,10 +241,14 @@ Assuming you let the install script configure apache2 for you but it didn't work
 [[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-2.png]]
 
 # Help! `<loris-url>` is loading a blank white page!
+# Help! `<loris-url>` is saying it cannot read/write `templates_c`!
 
-Check two things,
+Check the following
 
 1. The `'base'` path is configured correctly (this should be the case if done automatically).
 The path has to end with a forward slash `/` and should look like, `/var/www/<loris-directory>/Loris/`.
-1. That `<loris-directory>/Loris/smarty/templates_c` exists
+1. That `<loris-directory>/Loris/smarty/templates_c` exists; if it doesn't,
+ 1. `cd <loris-directory>/Loris/smarty`
+ 1. `sudo mkdir templates_c`
+ 1. `sudo chmod 777 templates_c`
 1. That `<loris-directory>/Loris/smarty/templates_c` is owned by `www-data` (Run `ls -al` to check) or has `777` permissions (Not ideal but `install.sh` does this, Run `sudo chmod 777 <loris-directory>/Loris/smarty/templates_c`)
