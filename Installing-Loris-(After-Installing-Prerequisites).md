@@ -15,7 +15,7 @@ PHP extensions list populated with:
 
 If you need to know the exact names of the PHP extensions to install, run the following command,
 
-`sudo apt-cache pkgnames | grep php7`
+`sudo apt-cache pkgnames | grep php7 | sort`
 
 For example, `ext-xml` will have the package name `php7.0-xml`, which should be found on the output.
 
