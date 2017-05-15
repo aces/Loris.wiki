@@ -248,7 +248,7 @@ Check the following
 1. The `'base'` path is configured correctly (this should be the case if done automatically).
 The path has to end with a forward slash `/` and should look like, `/var/www/<loris-directory>/Loris/`.
 1. That `<loris-directory>/Loris/smarty/templates_c` exists; if it doesn't,
- 1. `cd <loris-directory>/Loris/smarty`
- 1. `sudo mkdir templates_c`
- 1. `sudo chmod 777 templates_c`
+  1. `cd <loris-directory>/Loris/smarty`
+  1. `sudo mkdir templates_c`
+  1. `sudo chmod 777 templates_c`
 1. That `<loris-directory>/Loris/smarty/templates_c` is owned by `www-data` (Run `ls -al` to check) or has `777` permissions (Not ideal but `install.sh` does this, Run `sudo chmod 777 <loris-directory>/Loris/smarty/templates_c`)
