@@ -11,6 +11,13 @@ For example:
 > B: How often do you smoke?  #Skip question B if A2 "No" response was given for question A
 
 ## How to use XIN Rules
+
+### Enable XIN Rules for your instrument
+
+See [Sample Instrument Template](https://github.com/aces/Loris/blob/master/docs/instruments/NDB_BVL_Instrument_TEMPLATE.class.inc) for code to invoke XIN rules from the `setup()` and `setupForm()` functions
+
+### Add XIN Rules to form elements
+
 All elements are required if no rule is specified, unless it is part of a group.
 ```php
 $this->XINRegisterRule(
