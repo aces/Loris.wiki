@@ -1,6 +1,6 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[DEVELOPER'S INSTRUMENT GUIDE|Developer's Instrument Guide]]** > **[[HOW TO CODE AN INSTRUMENT|How to Code an Instrument]]**
 
-> As an example: follow along with `NDB_BVL_Instrument_TEMPLATE.class.inc` or `NDB_BVL_Instrument_mri_parameter_form.class.inc` from docs/instruments/ directory. 
+> As an example: follow along with [`NDB_BVL_Instrument_TEMPLATE.class.inc`](https://github.com/aces/Loris/blob/master/docs/instruments/NDB_BVL_Instrument_TEMPLATE.class.inc) or [`NDB_BVL_Instrument_mri_parameter_form.class.inc`](https://github.com/aces/Loris/blob/master/docs/instruments/NDB_BVL_Instrument_mri_parameter_form.class.inc) from [docs/instruments/](https://github.com/aces/Loris/tree/master/docs/instruments) directory. 
 
 # Code an Instrument in PHP
 1. Make a copy of the template instrument (from docs/instruments/ directory) in your project/instruments/ directory, and ensure it is apache-readable.  
