@@ -50,7 +50,7 @@ Each question requires the following fields:
 **Notes for using the Instrument Builder:**
 * Do not use apostrophes (') or quotation marks in any field.  Additionally Field Names should never include a space. 
 * **Instrument Name**, **Date of Administration**, and **Age at administration** will be added automatically at the top of the instrument form.
-* **Question Name** must be unique, brief (shorter than 64 characters) and lowercase with no spaces (e.g. primary_language); this value becomes the MySQL field name in the instrument table (Database Name (DB). Question names should not end in "_status", as this is reserved for select boxes accompanying text fields.
+* **Question Name** must be unique, brief (shorter than 64 characters) and lowercase with no spaces (e.g. primary_language); this value becomes the MySQL field name in the instrument table (Database Name (DB). **Question names should not end in "_status" or "_date"**, as these are reserved by select boxes and date fields, respectively.
 * **Question Text** describes the item for data entry purposes, and often reflects the source questionnaire directly (e.g. "What is the child’s primary language?")
 
 ***
