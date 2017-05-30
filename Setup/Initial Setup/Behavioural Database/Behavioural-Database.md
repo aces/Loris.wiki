@@ -202,9 +202,9 @@ If you are modifying your test battery or an instrument form, you may wish to po
 To add an instrument form to a timepoint whose visit stage has _already been started_, run either [[assign_missing_instruments.php or fix_timepoint_date.php|https://github.com/aces/Loris/wiki/LORIS-scripts-in-the-tools--directory]] -- located in the tools/ directory.  
 Depending on the use case, either of these scripts will add the instrument to any relevant timepoints according to the contents of the test_battery table. 
 
-## 5) Populate Examiners table
+## 5) Populate Examiners 
 
-   Populate examiners table with all personnel likely to administer any questionnaires or tests for each study site. This is a pre-requisite to beginning instrument data entry, as data forms will not save without selecting an examiner.
+Add examiners via the Examiners module, to specify all personnel likely to administer any questionnaires or tests for each study site. Edit each examiner to add certifications to administer specific instruments. This is a pre-requisite to beginning instrument data entry, as instrument data forms will not save without selecting a valid examiner.  
 
 ## 6) Testing and Troubleshooting Instruments
 Follow these steps to test an instrument:
