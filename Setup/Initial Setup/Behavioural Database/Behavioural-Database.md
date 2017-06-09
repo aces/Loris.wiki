@@ -43,14 +43,16 @@ To *start a new form*, navigate to the Instrument Builder module and click the B
 To *load an existing form* for editing, click the Load tab and select a `*.linst` file on your computer.
 
 Each question requires the following fields:
-* Question Name (e.g. `handedness_q01_writing`)
+* Question Name (e.g. `handedness_q01_writing`) : this will be the MySQL database field name
 * Question Text (e.g "Which hand is used for writing?")
 ...and may require other elements as required. 
 
 **Notes for using the Instrument Builder:**
-* Do not use apostrophes (') or quotation marks in any field.  Additionally Field Names should never include a space. 
+* Do not use apostrophes (') or quotation marks in any field.  
 * **Instrument Name**, **Date of Administration**, and **Age at administration** will be added automatically at the top of the instrument form.
-* **Question Name** must be unique, brief (shorter than 64 characters) and lowercase with no spaces (e.g. primary_language); this value becomes the MySQL field name in the instrument table (Database Name (DB). **Question names should not end in "_status" or "_date"**, as these are reserved by select boxes and date fields, respectively.
+* **Question Name** must be unique within the instrument, brief (shorter than 64 characters) and lowercase alphanumeric
+    * No spaces or special characters are allowed. Lowercase alphanumeric and underscores are best (e.g. primary_language)   
+    * Should not end in "_status" or "_date" : these are reserved by select boxes and date fields, respectively.
 * **Question Text** describes the item for data entry purposes, and often reflects the source questionnaire directly (e.g. "What is the child’s primary language?")
 
 ***
