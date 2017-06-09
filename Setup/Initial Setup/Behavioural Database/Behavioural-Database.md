@@ -3,6 +3,7 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[BEHAVIOURAL DATABASE|Behavioural Database]]**
 
 1. [Instrument Builder](#1-instrument-builder)
+    * [Data types](data-types-in-the-instrument-builder)
 2. [Scoring algorithms](#2-scoring-algorithms)
 3. [Populate test_names and test_subgroups tables](#3-populate-test_names-and-test_subgroups-tables)
 4. [Populate test_battery table](#4-populate-test_battery-table)
@@ -55,9 +56,7 @@ Each question requires the following fields:
     * Should not end in "_status" or "_date" : these are reserved by select boxes and date fields, respectively.
 * **Question Text** describes the item for data entry purposes, and often reflects the source questionnaire directly (e.g. "What is the child’s primary language?")
 
-***
-
-**Data types In the Instrument Builder**
+#### Data types in the Instrument Builder
 
 | Data Type | Description |
 | :--- | --- |
