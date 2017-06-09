@@ -3,7 +3,6 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[BEHAVIOURAL DATABASE|Behavioural Database]]**
 
 1. [Instrument Builder](#1-instrument-builder)
-    * [Data types](data-types-in-the-instrument-builder)
 2. [Scoring algorithms](#2-scoring-algorithms)
 3. [Populate test_names and test_subgroups tables](#3-populate-test_names-and-test_subgroups-tables)
 4. [Populate test_battery table](#4-populate-test_battery-table)
