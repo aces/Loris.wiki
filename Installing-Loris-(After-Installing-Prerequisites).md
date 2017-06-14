@@ -8,8 +8,9 @@
 1. You have `php<version>-mysql`
 1. You have `php<version>-mbstring`
 
-PHP extensions list populated with:
-`composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | tr '\n' ',' | awk '{print $1"\n"}'`
+> To future maintainers of this documentation,
+> PHP extensions list populated with:
+> `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | tr '\n' ',' | awk '{print $1"\n"}'`
 
 -----
 
