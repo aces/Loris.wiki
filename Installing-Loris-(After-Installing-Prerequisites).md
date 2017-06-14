@@ -207,7 +207,7 @@ Assuming you let the install script configure apache2 for you but it didn't work
 1. If you're a summer student, chances are, you installed a sample data set. So, check the **Do Not Install** checkbox.
 1. Submit
 
-[[img/Installing-Loris-After-Installing-Prerequisites/install-db-admin-zoomed-2.png]]
+[[img/Installing-Loris-After-Installing-Prerequisites/install-db-admin-zoomed-3.png]]
 
 # Installing the Database #2
 
