@@ -4,7 +4,7 @@ The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 1. You are on Ubuntu 16.04; `lsb_release -a` should say Ubuntu 16.04
 1. You'll be ssh'ing into a remote machine. If you are not, just ignore the steps that tell you to `ssh`
 
-#Getting Prerequisites
+# Getting Prerequisites
 1. `ssh` into your remote machine as a user in the `sudo` group (like `root`)
 1. Run the following commands in sequence. If you get an error at any of the steps, troubleshoot them before continuing.
 1. `sudo apt-get update`
@@ -57,7 +57,7 @@ So, to figure out if you have `libapache2-mod-php<version>`, run `sudo dpkg -l |
 + `<mysql-user-username>` = The username of your MySQL user account (Should have `SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, REFERENCES, CREATE TEMPORARY TABLES, LOCK TABLES` granted on `<mysql-database>.*`)
 + `<mysql-user-password>` = The password of your MySQL user account
 
-# terminology - Glossary for credentials referenced elsewhere in this Wiki
+# Terminology - Glossary for credentials referenced elsewhere in this Wiki
 + `<unix-user>` = `lorisadmin` <-- A literal string
 + `<loris-release-url>` = No equivalent
 + `<project-name>` = `$projectname`
