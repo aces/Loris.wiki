@@ -16,15 +16,15 @@ Make sure you're ssh'd as `<unix-user>`
 
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
 1. Run `cd <loris-directory>`
-1. Run `sudo wget <loris-release-url> -O release.zip`
+1. Run `sudo wget <loris-release-url> -O release.zip`, this will download the `zip` file and rename it to `release.zip`
 1. Run `sudo unzip release.zip`
+1. Run `ls`, you will see a directory named `Loris-XX-X-X`
+1. Run `sudo mv Loris* Loris`, this will rename that directory to just `Loris`, to make our lives easier
 1. Run `ls`
-1. You'll see a directory name that looks like `Loris-XX.X.X`, we'll call it `<loris-release-directory>`
-1. Run `sudo mv <loris-release-directory> Loris`
-1. Run `ls`
-1. You should see that `<loris-release-directory>` has been renamed to `Loris`
-1. Run `sudo rm release.zip`
+1. You should see a `Loris` directory
+1. Run `sudo rm release.zip`, to delete the `zip` file that we no longer need
 
+<!--
 *Downloading and unzipping:*
 
 [[img/Installing-Loris-After-Installing-Prerequisites/download-unzip.png]]
@@ -32,6 +32,6 @@ Make sure you're ssh'd as `<unix-user>`
 *Renaming and cleaning up:*
 
 [[img/Installing-Loris-After-Installing-Prerequisites/rename-clean-up.png]]
-
+-->
 # Return to Installing Loris
 [Click here to continue](https://github.com/aces/Loris/wiki/Installing-Loris#running-the-install-script)
