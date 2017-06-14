@@ -1,17 +1,10 @@
 # Getting the Release URL
 
-1. Go to the [Loris repository](https://github.com/aces/Loris)
-1. Look for "releases"
-1. Click it
-1. Look for the "Latest release" label
+1. Go to the [Loris latest release page](https://github.com/aces/Loris/releases/latest)
 1. Look for the "Source code" URL(s)
 1. *Right-click* the `.zip` URL
 1. Copy the URL (AKA "link address")
 1. You now have the `<loris-release-url>`
-
-*The "releases" location:*
-
-[[img/Installing-Loris-After-Installing-Prerequisites/release-location-zoomed-2.png]]
 
 *The "Latest release" and "Source code" locations:*
 
