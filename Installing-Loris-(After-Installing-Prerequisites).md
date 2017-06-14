@@ -23,7 +23,7 @@ The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 >
 > PHP extensions list populated with:
 >
->    ``for e in `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | sed 's/ext-//g'`; do sudo dpkg -l | grep -wo php7.0-$e; done;``
+> ````for e in `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | sed 's/ext-//g'`; do sudo dpkg -l | grep -wo php7.0-$e; done;```
 >
 > `php7.0-json` and `php7.0-mbstring` are just needed by the Loris code base for `json_encode()/json_decode()`, and for the user account module, respectively.
 
