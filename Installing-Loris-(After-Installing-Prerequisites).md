@@ -238,7 +238,7 @@ Assuming you let the install script configure apache2 for you but it didn't work
 1. Log in
 1. Maybe add your username and password to a password manager?
 
-[[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-2.png]]
+[[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-3.png]]
 
 # Help! `<loris-url>` is loading a blank white page!
 # Help! `<loris-url>` is saying it cannot read/write `templates_c`!
