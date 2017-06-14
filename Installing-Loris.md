@@ -115,6 +115,8 @@ If you want to get the files via a `zip` file, [go here](https://github.com/aces
 # Running the Install Script
 
 > If the install script installs **`composer`** for you, **delete** it immediately. You should install `composer` **separately** using `sudo apt-get install composer` or an equivalent command.
+>
+> Installing `composer` locally has been known to cause issues for developers.
 
 Make sure you're ssh'd as `<unix-user>`
 
