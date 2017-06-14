@@ -1,0 +1,19 @@
+# Installing the Database - 1 of 2
+
+1. Figure out your `<loris-url>`
+1. Open your internet browser
+1. Navigate to `<loris-url>/installdb.php`
+1. Fill in `<mysql-host-name>`; if the MySQL server is on the same machine that is hosting Loris, it will be `localhost`
+1. Fill in `<mysql-admin-username>`; it is easiest to just use `root`
+1. Fill in `<mysql-admin-password>`
+1. Fill in `<mysql-database>`; this database must not exist yet as the installer will try to create it
+
+[[img/Installing-Loris-After-Installing-Prerequisites/install-db-admin-zoomed-4.png]]
+
+# Installing the Database - 2 of 2
+
+#`TODO`
+
+
+# Return to Installing Loris
+[Click here to continue](https://github.com/aces/Loris/wiki/Installing-Loris#logging-in-to-the-loris-admin-panel)

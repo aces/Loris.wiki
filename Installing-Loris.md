@@ -148,17 +148,14 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 # MySQL Information
 
-If you are hosting the database locally, [go here](https://github.com/aces/Loris/wiki/Hosting-the-Database-Locally)
+If you are hosting the database yourself (locally or externally), [go here](https://github.com/aces/Loris/wiki/Hosting-the-Database-Myself)
 
-If you are hosting the database externally, [go here](https://github.com/aces/Loris/wiki/Hosting-the-Database-Externally)
+If you are a summer student installing "Raisin Bread", [go here](https://github.com/aces/loris-developer-kit/wiki/Installing-the-Raisinbread-Sample-Data-Set)
 
-# Installing the Database - 1 of 2
+<!--
+Commented out until https://github.com/aces/Loris/pull/2723 gets merged
 
-#`TODO`
-
-# Installing the Database - 2 of 2
-
-#`TODO`
+If someone else is hosting the database for you, [go here](https://github.com/aces/Loris/wiki/Hosting-the-Database-by-Others)-->
 
 <!-- Commented out until this gets merged; https://github.com/aces/Loris/pull/2723
 # Installing the Database #1
