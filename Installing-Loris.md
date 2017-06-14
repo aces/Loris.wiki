@@ -146,18 +146,21 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 [[img/Installing-Loris-After-Installing-Prerequisites/install-a2.png]]
 
-# MySQL Administrator Account
+# MySQL Information
 
-1. Figure out the `<mysql-host-name>` (maybe `localhost`?)
-1. Create a `<mysql-database>` for Loris (Optional)
-1. The `<mysql-admin-username>` should have **ALL** privileges granted on `<mysql-database>` (Or all privileges on the entire MySQL server, like `root`)
-1. Don't forget your `<mysql-admin-password>`!
+If you are hosting the database locally, [go here](https://github.com/aces/Loris/wiki/Hosting-the-Database-Locally)
 
-# MySQL User Account
+If you are hosting the database externally, [go here](https://github.com/aces/Loris/wiki/Hosting-the-Database-Externally)
 
-1. The `<mysql-user-username>` should have `SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, REFERENCES, CREATE TEMPORARY TABLES, LOCK TABLES` granted on `<mysql-database>.*`
-1. Don't forget your `<mysql-user-password>`!
+# Installing the Database - 1 of 2
 
+#`TODO`
+
+# Installing the Database - 2 of 2
+
+#`TODO`
+
+<!-- Commented out until this gets merged; https://github.com/aces/Loris/pull/2723
 # Installing the Database #1
 
 > If you are installing "Raisinbread", **DO NOT PROCEED**. If you don't know what "Raisinbread" is or are not installing it, please proceed.
@@ -196,7 +199,7 @@ Assuming you let the install script configure apache2 for you but it didn't work
 *Done!*
 
 [[img/Installing-Loris-After-Installing-Prerequisites/install-db-done-zoomed-2.png]]
-
+-->
 # Logging In to the Loris Admin Panel
 
 1. Open your internet browser
