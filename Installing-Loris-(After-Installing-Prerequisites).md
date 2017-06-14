@@ -1,24 +1,35 @@
+The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
+
 # Assumptions
-1. You have a LAMP stack (Linux, Apache, MySQL, PHP); Apache2, **MySQL 5.7.9 minimally**, **PHP 7.0 minimally** (as of this writing)
-1. You have [composer](https://getcomposer.org/)
-1. You'll be ssh'ing into a remote machine
-1. You have the following PHP extensions: `ext-dom,ext-json,ext-pcre,ext-pdo,ext-reflection,ext-simplexml,ext-spl,ext-tokenizer,ext-xml,ext-xmlwriter`
-1. If you're a non-developer, you have `wget` and `unzip`
-1. You have `libapache2-mod-php<version>` installed and enabled
-1. You have `php<version>-mysql`
-1. You have `php<version>-mbstring`
+1. You are on Ubuntu 16.04; `lsb_release -a` should say Ubuntu 16.04
+1. You'll be ssh'ing into a remote machine. If you are not, just ignore the steps that tell you to `ssh`
+
+#Getting Prerequisites
+1. `ssh` into your remote machine as a user in the `sudo` group (like `root`)
+1. Run the following commands in sequence. If you get an error at any of the steps, troubleshoot them before continuing.
+1. `sudo apt-get update`
+1. If you'll be hosting the database locally, `sudo apt-get install mysql-server`
+1. If you'll be hosting the database externally, `sudo apt-get install mysql-client`
+1. `sudo apt-get install -y git zip apache2 sudo curl wget python-software-properties software-properties-common`
+1. `sudo add-apt-repository ppa:ondrej/php`
+1. `sudo apt-get update`
+1. `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring`
+1. `sudo apt-get install -y composer`
+1. `sudo apt-get install -y libapache2-mod-php7.0`
+1. `sudo a2enmod php7.0`
+1. `sudo service apache2 restart`
 
 > To future maintainers of this documentation,
 > PHP extensions list populated with:
-> `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | tr '\n' ',' | awk '{print $1"\n"}'`
+> `for e in ``composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | sed 's/ext-//g'``; do sudo dpkg -l | grep -wo php7.0-$e; done;`
+> `php7.0-json` and `php7.0-mbstring` are just needed by the Loris code base for `json_encode()/json_decode()`, and for the user account module, respectively.
 
 -----
 
-If you need to know the exact names of the PHP extensions to install, run the following command,
-
-`sudo apt-cache pkgnames | grep php7 | sort`
-
-For example, `ext-xml` will have the package name `php7.0-xml`, which should be found on the output.
+> To future maintainers of this documentation,
+> If you need to know the exact names of the PHP extensions to install, run the following command,
+> `sudo apt-cache pkgnames | grep php7 | sort`
+> For example, `ext-xml` will have the package name `php7.0-xml`, which should be found on the output.
 
 -----
 
@@ -31,8 +42,6 @@ So, to figure out if you have `php7.0-xml`, run `sudo dpkg -l | grep php7.0-xml`
 So, to figure out if you have `libapache2-mod-php<version>`, run `sudo dpkg -l | grep libapache2-mod` (remember that partial package names work)
 
 -----
-
-The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 
 # Terminology
 + `<unix-user>` = The unix user you ssh with
