@@ -93,7 +93,7 @@ Make sure you're ssh'd as `<unix-user>`
 # Getting the Release URL
 
 > Developers, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
-> 
+>
 > If you're a non-developer that wants to use Git, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
 
 1. Go to the [Loris repository](https://github.com/aces/Loris)
@@ -107,7 +107,7 @@ Make sure you're ssh'd as `<unix-user>`
 
 *The "releases" location:*
 
-[[img/Installing-Loris-After-Installing-Prerequisites/release-location-zoomed.png]]
+[[img/Installing-Loris-After-Installing-Prerequisites/release-location-zoomed-2.png]]
 
 *The "Latest release" and "Source code" locations:*
 
@@ -116,7 +116,7 @@ Make sure you're ssh'd as `<unix-user>`
 # Downloading Loris
 
 > Developers, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
-> 
+>
 > If you're a non-developer that wants to use Git, ignore this. Move on to [Instructions for developers](#instructions-for-developers).
 
 Make sure you're ssh'd as `<unix-user>`
