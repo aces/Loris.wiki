@@ -223,7 +223,7 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 *Filling in information:*
 
-[[img/Installing-Loris-After-Installing-Prerequisites/install-db-user-zoomed-2.png]]
+[[img/Installing-Loris-After-Installing-Prerequisites/install-db-user-zoomed-3.png]]
 
 *Done!*
 
