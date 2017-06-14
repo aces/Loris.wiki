@@ -111,7 +111,7 @@ Make sure you're ssh'd as `<unix-user>`
 
 *The "Latest release" and "Source code" locations:*
 
-[[img/Installing-Loris-After-Installing-Prerequisites/release-latest-zoomed.png]]
+[[img/Installing-Loris-After-Installing-Prerequisites/release-latest-zoomed-2.png]]
 
 # Downloading Loris
 
