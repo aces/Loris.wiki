@@ -20,10 +20,6 @@ The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 1. `sudo a2enmod php7.0`, this enables the module for apache2, in case it wasn't enabled before
 1. `sudo service apache2 restart`, this restarts the web server, allowing changes (like modules being enabled) to take effect
 
-1. test text
-testing with new line
-1. test text 2
-    testing with new line and indentation
 
 > To future maintainers of this documentation,
 >
