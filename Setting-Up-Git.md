@@ -46,7 +46,7 @@
 
 *In this example, I navigated to `https://github.com/loris-install/Loris`*
 
-[[img/Installing-Loris-After-Installing-Prerequisites/clone-location-zoomed.png]]
+[[img/Installing-Loris-After-Installing-Prerequisites/clone-location-zoomed-2.png]]
 
 # Cloning
 
