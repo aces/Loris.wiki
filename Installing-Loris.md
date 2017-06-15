@@ -11,14 +11,14 @@ The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 1. If you'll be hosting the database locally, `sudo apt-get install mysql-server`
 1. If you'll be hosting the database externally, `sudo apt-get install mysql-client`
 1. Run `sudo apt-get install -y zip curl wget python-software-properties software-properties-common`, this will install some utilities that will help the install process
-1. `sudo add-apt-repository ppa:ondrej/php`
-1. `sudo apt-get update`
-1. `sudo apt-get install -y apache2`
-1. `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring`
-1. `sudo apt-get install -y composer`
-1. `sudo apt-get install -y libapache2-mod-php7.0`
-1. `sudo a2enmod php7.0`
-1. `sudo service apache2 restart`
+1. Run `sudo add-apt-repository ppa:ondrej/php`, this is a personal package archive (PPA) that will allow you to install more recent versions of PHP on Ubuntu
+1. Run `sudo apt-get update`
+1. Run `sudo apt-get install -y apache2`, this installs the web server we need (apache2)
+1. Run `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring`, this installs PHP and the necessary extensions for Loris to work
+1. Run `sudo apt-get install -y composer`, this is a package manager that Loris uses for its PHP dependencies
+1. Run `sudo apt-get install -y libapache2-mod-php7.0`, this installs a module for apache2 that allows it to use PHP
+1. Run `sudo a2enmod php7.0`, this enables the module for apache2, in case it wasn't enabled before
+1. Run `sudo service apache2 restart`, this restarts the web server, allowing changes (like modules being enabled) to take effect
 
 > To future maintainers of this documentation,
 >
@@ -82,9 +82,9 @@ So, to figure out if you have `libapache2-mod-php<version>`, run `sudo dpkg -l |
 You may choose to run everything on `root` but that is not necessarily desirable...
 
 1. `ssh` into your remote machine as a user in the `sudo` group (like `root`)
-1. Run `sudo useradd -U -m -G sudo -s /bin/bash <unix-user>`
-1. Run `sudo passwd <unix-user>`
-1. Run `su - <unix-user>`
+1. Run `sudo useradd -U -m -G sudo -s /bin/bash <unix-user>`, this creates a user and makes some changes to the user; like adding it to the `sudo` group.
+1. Run `sudo passwd <unix-user>`, this changes the password of the newly created user
+1. Run `su - <unix-user>`, `su` is the command for "switching users".
 1. You should now be ssh'd  as `<unix-user>`
 
 *In this example, `loris-install-dude` is the `<unix-user>`*
