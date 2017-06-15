@@ -10,7 +10,7 @@ The following will just list a step of instructions that must be executed in seq
 
 1. `ssh` into your remote machine as a user in the `sudo` group (like `root`)
 1. `sudo apt-get update`
-1. `sudo apt-get install mysql-server mysql-client`
+1. `sudo apt-get install -y mysql-server mysql-client`
 1. `sudo apt-get install -y zip curl wget python-software-properties software-properties-common`
 1. `sudo add-apt-repository ppa:ondrej/php`
 1. `sudo apt-get update`
