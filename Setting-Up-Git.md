@@ -52,6 +52,7 @@
 
 Make sure you're ssh'd as `<unix-user>`
 
+1. Run `sudo apt-get install -y git`, if you don't have `git` yet
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
 1. Run `cd <loris-directory>`
 1. Run `git clone <git-clone-url>`

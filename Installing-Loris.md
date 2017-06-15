@@ -10,9 +10,10 @@ The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 1. `sudo apt-get update`
 1. If you'll be hosting the database locally, `sudo apt-get install mysql-server`
 1. If you'll be hosting the database externally, `sudo apt-get install mysql-client`
-1. `sudo apt-get install -y git zip apache2 sudo curl wget python-software-properties software-properties-common`
+1. Run `sudo apt-get install -y zip curl wget python-software-properties software-properties-common`, this will install some utilities that will help the install process
 1. `sudo add-apt-repository ppa:ondrej/php`
 1. `sudo apt-get update`
+1. `sudo apt-get install -y apache2`
 1. `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring`
 1. `sudo apt-get install -y composer`
 1. `sudo apt-get install -y libapache2-mod-php7.0`
