@@ -1,0 +1,116 @@
+The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
+
+The following will just list a step of instructions that must be executed in sequence. If you get an error at any of the steps, troubleshoot them before continuing.
+
+# Assumptions
+1. You are on Ubuntu 16.04; `lsb_release -a` should say Ubuntu 16.04
+1. You'll be ssh'ing into a remote machine. If you are not, just ignore the steps that tell you to `ssh`
+
+# Getting Prerequisites
+
+1. `ssh` into your remote machine as a user in the `sudo` group (like `root`)
+1. `sudo apt-get update`
+1. `sudo apt-get install mysql-server mysql-client`
+1. `sudo apt-get install -y zip curl wget python-software-properties software-properties-common`
+1. `sudo add-apt-repository ppa:ondrej/php`
+1. `sudo apt-get update`
+1. `sudo apt-get install -y apache2`
+1. `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring`
+1. `sudo apt-get install -y composer`
+1. `sudo apt-get install -y libapache2-mod-php7.0`
+1. `sudo a2enmod php7.0`
+1. `sudo service apache2 restart`
+
+# Creating a user for Loris
+
+1. `ssh` into your remote machine as a user in the `sudo` group (like `root`)
+1. `sudo useradd -U -m -G sudo -s /bin/bash lorisadmin`
+1. `sudo passwd lorisadmin`
+1. `su - lorisadmin`
+1. `whoami`, you should see `lorisadmin`
+
+# Creating a directory for Loris
+
+Make sure you're ssh'd as `lorisadmin`
+
+1. `cd /var/www`
+1. `sudo mkdir -m 775 -p loris`
+1. `sudo chown lorisadmin.lorisadmin loris`
+
+# Downloading Loris
+
+> To future maintainers of this document, please update the latest release ZIP file link by getting the link from here: https://github.com/aces/Loris/releases/latest
+
+Make sure you're ssh'd as `lorisadmin`
+
+1. `cd /var/www/loris`
+1. `sudo wget https://github.com/aces/Loris/archive/v17.0.4.zip -O release.zip`
+1. `sudo unzip release.zip`
+1. `ls`, you should see a directory named `Loris-XX-X-X`
+1. `sudo mv Loris* Loris`
+1. `ls`, you should see a `Loris` directory
+1. `sudo rm release.zip`
+
+# Running the Install Script
+
+Make sure you're ssh'd as `lorisadmin`
+
+1. `cd /var/www/loris/Loris/tools`
+1. `sudo ./install.sh`
+1. Fill in your `<project-name>` (You get to choose what it is)
+1. When `install.sh` asks to configure apache2 for you, accept
+1. Key in `lorisadmin`'s password
+1. Wait
+1. Installation complete
+
+# Configuring Apache2
+
+Assuming you let the install script configure apache2 for you but it didn't work out for some reason.
+
+1. `sudo a2enmod rewrite`
+1. `sudo a2ensite <project-name>`
+1. `sudo service apache2 restart`
+
+# Installing the Database - 1 of 2
+
+1. Figure out your `<loris-url>` (It's probably the IP address of your remote machine)
+1. Open your internet browser
+1. Navigate to `<loris-url>/installdb.php`
+1. Fill in `<mysql-host-name>`; if the MySQL server is on the same machine that is hosting Loris, it will be `localhost`
+1. Fill in `<mysql-admin-username>`; it is easiest to just use `root`
+1. Fill in `<mysql-admin-password>`
+1. Fill in `<mysql-database>`; this database must not exist yet as the installer will try to create it
+1. Submit
+
+[[img/Installing-Loris-After-Installing-Prerequisites/install-db-admin-zoomed-4.png]]
+
+# Installing the Database - 2 of 2
+
+1. Fill in `<mysql-user-username>`, `<mysql-user-password>`; they can be anything you want, really
+1. Fill in `<loris-admin-username>`, `<loris-admin-passwrd>`; they can be anything you want, really
+1. Submit
+
+[[img/Installing-Loris-After-Installing-Prerequisites/install-db-user-zoomed-4.png]]
+
+# Logging In to the Loris Admin Panel
+
+1. Open your internet browser
+1. Navigate to `<loris-url>`
+1. Fill in `<loris-admin-username>`
+1. Fill in `<loris-admin-password>`
+1. Log in
+1. Maybe add your username and password to a password manager?
+
+[[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-3.png]]
+
+# Help! `<loris-url>` is loading a blank white page!
+# Help! `<loris-url>` is saying it cannot read/write `templates_c`!
+
+Check the following
+
+1. That `/var/www/loris/Loris/smarty/templates_c` exists; if it doesn't,
+    1. `cd /var/www/loris/Loris/smarty`
+    1. `sudo mkdir templates_c`
+    1. `sudo chmod 777 templates_c`
+
+1. That `/var/www/loris/Loris/smarty/templates_c` is owned by `www-data` (Run `ls -al /var/www/loris/Loris/smarty` to check) or has `777` permissions (Not ideal but `install.sh` does something similar, Run `sudo chmod 777 /var/www/loris/Loris/smarty/templates_c`)
