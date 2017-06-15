@@ -1,6 +1,6 @@
 # Installing the Database - 1 of 2
 
-1. Figure out your `<loris-url>`
+1. Figure out your `<loris-url>` (It's probably the IP address of your remote machine)
 1. Open your internet browser
 1. Navigate to `<loris-url>/installdb.php`
 1. Fill in `<mysql-host-name>`; if the MySQL server is on the same machine that is hosting Loris, it will be `localhost`
