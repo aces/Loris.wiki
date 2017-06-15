@@ -7,7 +7,7 @@ The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 # Getting Prerequisites
 1. `ssh` into your remote machine as a user in the `sudo` group (like `root`)
 1. Run the following commands in sequence. If you get an error at any of the steps, troubleshoot them before continuing.
-1. `sudo apt-get update`
+1. Run `sudo apt-get update`
 1. If you'll be hosting the database locally, `sudo apt-get install mysql-server`
 1. If you'll be hosting the database externally, `sudo apt-get install mysql-client`
 1. Run `sudo apt-get install -y zip curl wget python-software-properties software-properties-common`, this will install some utilities that will help the install process
