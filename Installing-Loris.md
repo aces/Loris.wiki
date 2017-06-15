@@ -1,6 +1,8 @@
 # IF YOU WANT TO INSTALL LORIS WITHOUT READING TOO MUCH
 [CLICK THIS IF YOU WANT TO INSTALL LORIS WITHOUT READING TOO MUCH](https://github.com/aces/Loris/wiki/Installing-Loris-in-Brief)
 
+-----
+
 The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 
 # Assumptions
