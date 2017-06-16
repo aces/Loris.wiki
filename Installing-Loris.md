@@ -1,5 +1,5 @@
-# IF YOU WANT TO INSTALL LORIS WITHOUT READING TOO MUCH
-[CLICK THIS IF YOU WANT TO INSTALL LORIS WITHOUT READING TOO MUCH](https://github.com/aces/Loris/wiki/Installing-Loris-in-Brief)
+# Quick installation of the latest Loris release
+[Click here for quick installation steps](https://github.com/aces/Loris/wiki/Installing-Loris-in-Brief)
 
 -----
 
