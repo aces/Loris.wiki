@@ -95,7 +95,7 @@ You may choose to run everything on `root` but that is not necessarily desirable
 
 *In this example, `loris-install-dude` is the `<unix-user>`*
 
-[[img/Installing-Loris-After-Installing-Prerequisites/creating-user-create.png]]
+<!-- [[img/Installing-Loris-After-Installing-Prerequisites/creating-user-create.png]] -->
 
 # Creating a directory for Loris
 
@@ -111,7 +111,7 @@ Make sure you're ssh'd as `<unix-user>`
 
 *In this example, `LorisInstall` is the `<loris-directory>`*
 
-[[img/Installing-Loris-After-Installing-Prerequisites/create-dir-create.png]]
+<!-- [[img/Installing-Loris-After-Installing-Prerequisites/create-dir-create.png]] -->
 
 # Getting the Loris Files
 
@@ -141,7 +141,7 @@ Make sure you're ssh'd as `<unix-user>`
 
 *In this example, `LorisInstall` is also the `<project-name>` for consistency. Your project name shouldn't differ too much from your `<loris-directory>`.*
 
-[[img/Installing-Loris-After-Installing-Prerequisites/install.png]]
+<!-- [[img/Installing-Loris-After-Installing-Prerequisites/install.png]] -->
 
 # Configuring Apache2
 
@@ -151,7 +151,7 @@ Assuming you let the install script configure apache2 for you but it didn't work
 1. Run `sudo a2ensite <project-name>`
 1. Run `sudo service apache2 restart`
 
-[[img/Installing-Loris-After-Installing-Prerequisites/install-a2.png]]
+<!-- [[img/Installing-Loris-After-Installing-Prerequisites/install-a2.png]] -->
 
 # MySQL Information
 
@@ -213,7 +213,7 @@ If someone else is hosting the database for you, [go here](https://github.com/ac
 1. Log in
 1. Maybe add your username and password to a password manager?
 
-[[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-3.png]]
+<!-- [[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-3.png]] -->
 
 # Help! `<loris-url>` is loading a blank white page!
 # Help! `<loris-url>` is saying it cannot read/write `templates_c`!
