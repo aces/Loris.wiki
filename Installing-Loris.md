@@ -93,7 +93,7 @@ You may choose to run everything on `root` but that is not necessarily desirable
 1. Run `su - <unix-user>`, `su` is the command for "switching users".
 1. You should now be ssh'd  as `<unix-user>`
 
-*In this example, `loris-install-dude` is the `<unix-user>`*
+<!-- *In this example, `loris-install-dude` is the `<unix-user>`* -->
 
 <!-- [[img/Installing-Loris-After-Installing-Prerequisites/creating-user-create.png]] -->
 
@@ -109,7 +109,7 @@ Make sure you're ssh'd as `<unix-user>`
 
 > To check if you have apache2 installed, run `apache2 -v`. If you get an error, you do not have apache2 installed and should go install it with `sudo apt-get install apache2`
 
-*In this example, `LorisInstall` is the `<loris-directory>`*
+<!-- *In this example, `LorisInstall` is the `<loris-directory>`* -->
 
 <!-- [[img/Installing-Loris-After-Installing-Prerequisites/create-dir-create.png]] -->
 
@@ -139,7 +139,7 @@ Make sure you're ssh'd as `<unix-user>`
 
 > If you get an error in the install step, you might be missing `ext-xml`. The prerequisites are listed at the top of this page and `ext-xml` is one of them. To resolve this, run `sudo apt-get install php<version>-xml`. If you're running PHP 7.0, it will be `sudo apt-get install php7.0-xml`. If you're running PHP 7.1, it will be `sudo apt-get install php7.1-xml`.
 
-*In this example, `LorisInstall` is also the `<project-name>` for consistency. Your project name shouldn't differ too much from your `<loris-directory>`.*
+<!-- *In this example, `LorisInstall` is also the `<project-name>` for consistency. Your project name shouldn't differ too much from your `<loris-directory>`.* -->
 
 <!-- [[img/Installing-Loris-After-Installing-Prerequisites/install.png]] -->
 
