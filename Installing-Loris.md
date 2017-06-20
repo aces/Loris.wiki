@@ -1,4 +1,19 @@
-# Ubuntu
+# Ubuntu 14.04
+
+At the time of this writing, June 20' 2017, there aren't updated instructions for Ubuntu 14.04. You may do the following for Ubuntu 14.04:
+
++ View Ubuntu 16.04 instructions and adapt for Ubuntu 14.04 (recommended)
+
+### Caveat for 14.04
+
+Apache config files will be installed as `*.conf`, per Ubuntu 14.04. If running an earlier version of Ubuntu, rename these files, then run the following commands. After, restart Apache.
+
+```
+sudo a2dissite default
+sudo a2ensite $projectname
+```
+
+# Ubuntu 16.04
 
 Quick installation steps may be found [here](https://github.com/aces/Loris/wiki/Installing-Loris-in-Brief) for Ubuntu 16.04.
 
@@ -8,14 +23,14 @@ In-depth installation steps may be found [here](https://github.com/aces/Loris/wi
 
 At the time of this writing, June 20' 2017, there aren't updated instructions for CentOS. You may do the following for CentOS:
 
-+ View Ubuntu instructions and adapt for CentOS (recommended)
++ View Ubuntu 16.04 instructions and adapt for CentOS (recommended)
 + View the [older instructions](https://github.com/aces/Loris/wiki/CentOS-install-guide) for CentOS and adapt it for newer releases
 
 # Mac OS X
 
 Mac OS X is no longer supported as of Loris 15.10. You may do the following for Mac OS X
 
-+ View Ubuntu instructions and adapt for Max OS X (recommended)
++ View Ubuntu 16.04 instructions and adapt for Max OS X (recommended)
 + View the [older instructions](https://github.com/aces/Loris/blob/master/README.Mac.md) for Mac OS X and adapt it for newer releases
 
 -----
