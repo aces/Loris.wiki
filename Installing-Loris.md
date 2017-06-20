@@ -43,7 +43,7 @@ Mac OS X is no longer supported as of LORIS 15.10. You may do the following for 
 Name the brief version `Installing-Loris-in-Brief-<os-version-here>`
 Name the in-depth version `Installing-Loris-in-Depth-<os-version-here>`
 
-I didn't do it right for Ubuntu 16.04. It would not mind if someone else fixed that mistake. I preserved the naming because I didn't want to delete a URL that someone else might have bookmarked.
+I didn't do it right for Ubuntu 16.04. I would not mind if someone else fixed that mistake. I preserved the naming because I didn't want to delete a URL that someone else might have bookmarked.
 
 So, for CentOS 5, please name it something like,
 `Installing-Loris-in-Brief-CentOS-5`
