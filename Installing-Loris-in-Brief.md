@@ -103,6 +103,10 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 [[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-3.png]]
 
+# Misc. Set Up instructions
+
+You now have the basic Loris features and are now ready to [browse instructions to set up other things in Loris](https://github.com/aces/Loris/wiki/Setup)
+
 # Help! `<loris-url>` is loading a blank white page!
 # Help! `<loris-url>` is saying it cannot read/write `templates_c`!
 
