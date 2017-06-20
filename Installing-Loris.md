@@ -12,6 +12,8 @@ At the time of this writing, June 20' 2017, there aren't updated instructions fo
 
 ### Caveat for 14.04
 
+<!-- Copied from README.md on June 20' 2017 -->
+
 Apache config files will be installed as `*.conf`, per Ubuntu 14.04. If running an earlier version of Ubuntu, rename these files, then run the following commands. After, restart Apache.
 
 ```
@@ -36,3 +38,14 @@ Mac OS X is no longer supported as of LORIS 15.10. You may do the following for 
 -----
 
 > To future maintainers of this documentation, please add CentOS installation instructions. It would be nice to have both the long ([here](https://github.com/aces/Loris/wiki/Installing-Loris-in-Depth)) and short ([here](https://github.com/aces/Loris/wiki/Installing-Loris-in-Brief)) versions.
+
+<!--
+Name the brief version `Installing-Loris-in-Brief-<os-version-here>`
+Name the in-depth version `Installing-Loris-in-Depth-<os-version-here>`
+
+I didn't do it right for Ubuntu 16.04. It would not mind if someone else fixed that mistake. I preserved the naming because I didn't want to delete a URL that someone else might have bookmarked.
+
+So, for CentOS 5, please name it something like,
+`Installing-Loris-in-Brief-CentOS-5`
+
+-->
