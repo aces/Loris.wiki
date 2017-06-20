@@ -10,11 +10,13 @@
 ***
 ### Before starting
 
-If you are installing LORIS, please see the [README](https://github.com/aces/Loris) and follow all Installation steps for the most recent [Release](https://github.com/aces/Loris/releases), as well as additional notes in this Wiki on [[how to run the install script|Install Script]] and set up Loris for different operating systems.  Then continue following the Setup and Configuration instructions below in this wiki to complete the setup of your Loris. 
+If you are installing Loris, please read the [README](https://github.com/aces/Loris) first.
 
-[CentOS Install Readme](https://github.com/aces/Loris/wiki/CentOS-install-guide) 
+The most recent release may be found [here](https://github.com/aces/Loris/releases/latest).
 
-[Mac Install Readme](https://github.com/aces/Loris/blob/master/README.Mac.md) - Note **Mac OS X is no longer supported as of 15.10**
+Installation instructions for basic Loris functionality may be found [here](https://github.com/aces/Loris/wiki/Installing-Loris).
+
+Additional setup and configuration instructions may be found below.
 
 > Note for developers: We do not support the unstable pre-release development branch.
 
@@ -22,7 +24,7 @@ If you are installing LORIS, please see the [README](https://github.com/aces/Lor
 
 Follow these steps to setup and customize your LORIS
 
-1. [[Install Script]]
+1. [[Installing Loris]]
 2. [[Project Customization]]
 3. [[Behavioural Database]]
 4. [[Imaging Database]]
@@ -34,7 +36,7 @@ Follow these steps to setup and customize your LORIS
 
 ### Updating your LORIS
 
-To upgrade your Loris release codebase to a newer [release](https://github.com/aces/Loris/releases), see : [[Updating your Loris]]
+To upgrade your Loris release codebase to a [newer release](https://github.com/aces/Loris/releases/latest), see : [[Updating your Loris]]
 
 ### Useful Resources
 

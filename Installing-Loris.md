@@ -217,7 +217,7 @@ If someone else is hosting the database for you, [go here](https://github.com/ac
 
 # Misc. Set Up instructions
 
-You now have the basic Loris features and are now ready to [browse instructions to set up other things in Loris](https://github.com/aces/Loris/wiki/Setup)
+You now have the basic Loris features and are ready to [browse instructions to set up other things in Loris](https://github.com/aces/Loris/wiki/Setup)
 
 # Help! `<loris-url>` is loading a blank white page!
 # Help! `<loris-url>` is saying it cannot read/write `templates_c`!
