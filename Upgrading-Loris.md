@@ -17,3 +17,5 @@ Instructions may be found [here](https://github.com/aces/Loris/wiki/Updating-you
 # 17.0 to 17.1
 
 Instructions may be found [here](https://github.com/aces/Loris/wiki/Upgrading-17.0-to-17.1)
+
+> To future maintainers of this documentation, please add a new section and page for each set of upgrade instructions. This is to keep this page as clean as possible. The only real change that might be necessary is if the "high-level" upgrade instructions need changing.
