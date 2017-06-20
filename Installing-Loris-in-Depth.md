@@ -14,8 +14,8 @@ The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 1. `sudo add-apt-repository ppa:ondrej/php`, this is a personal package archive (PPA) that will allow you to install more recent versions of PHP on Ubuntu
 1. `sudo apt-get update`
 1. `sudo apt-get install -y apache2`, this installs the web server we need (apache2)
-1. `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring`, this installs PHP and the necessary extensions for Loris to work
-1. `sudo apt-get install -y composer`, this is a package manager that Loris uses for its PHP dependencies
+1. `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring`, this installs PHP and the necessary extensions for LORIS to work
+1. `sudo apt-get install -y composer`, this is a package manager that LORIS uses for its PHP dependencies
 1. `sudo apt-get install -y libapache2-mod-php7.0`, this installs a module for apache2 that allows it to use PHP
 1. `sudo a2enmod php7.0`, this enables the module for apache2, in case it wasn't enabled before
 1. `sudo service apache2 restart`, this restarts the web server, allowing changes (like modules being enabled) to take effect
@@ -27,7 +27,7 @@ The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 >
 > ```` for e in `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | sed 's/ext-//g'`; do sudo dpkg -l | grep -wo php7.0-$e; done; ````
 >
-> `php7.0-json` and `php7.0-mbstring` are just needed by the Loris code base for `json_encode()/json_decode()`, and for the user account module, respectively.
+> `php7.0-json` and `php7.0-mbstring` are just needed by the LORIS code base for `json_encode()/json_decode()`, and for the user account module, respectively.
 
 -----
 
@@ -53,13 +53,13 @@ So, to figure out if you have `libapache2-mod-php<version>`, run `sudo dpkg -l |
 
 # Terminology
 + `<unix-user>` = The unix user you ssh with
-+ `<loris-release-url>` = The latest Loris release URL
++ `<loris-release-url>` = The latest LORIS release URL
 + `<project-name>` = The name of your project
-+ `<loris-directory>` = The name of the Loris install  directory
-+ `<loris-host-name>` = The host name of your Loris install (eg. www.example.com)
++ `<loris-directory>` = The name of the LORIS install  directory
++ `<loris-host-name>` = The host name of your LORIS install (eg. www.example.com)
 + `<loris-url>` = `<loris-host-name>` with a scheme; typically `http://` or `https://` (eg. http://www.example.com)
 + `<mysql-host-name>` = The host name of your MySQL server (You usually append `:3306` to it. Maybe `localhost`?)
-+ `<mysql-database>`  = The database of your Loris install hosted on your MySQL server (Or, if you're not familiar with MySQL, the "schema")
++ `<mysql-database>`  = The database of your LORIS install hosted on your MySQL server (Or, if you're not familiar with MySQL, the "schema")
 + `<mysql-admin-username>` = The username of your MySQL admin account (Should have all privileges or all privileges for `<mysql-database>`)
 + `<mysql-admin-password>` = The password of your MySQL admin account
 + `<mysql-user-username>` = The username of your MySQL user account (Should have `SELECT, INSERT, UPDATE, DELETE, CREATE, DROP, REFERENCES, CREATE TEMPORARY TABLES, LOCK TABLES` granted on `<mysql-database>.*`)
@@ -78,7 +78,7 @@ So, to figure out if you have `libapache2-mod-php<version>`, run `sudo dpkg -l |
 + `<mysql-user-username>` = `lorisuser` <-- A literal string
 + `<mysql-user-password>` = No equivalent
 
-# Creating a user for Loris
+# Creating a user for LORIS
 
 You may choose to run everything on `root` but that is not necessarily desirable...
 
@@ -92,7 +92,7 @@ You may choose to run everything on `root` but that is not necessarily desirable
 
 <!-- [[img/Installing-Loris-After-Installing-Prerequisites/creating-user-create.png]] -->
 
-# Creating a directory for Loris
+# Creating a directory for LORIS
 
 Make sure you're ssh'd as `<unix-user>`
 
@@ -108,7 +108,7 @@ Make sure you're ssh'd as `<unix-user>`
 
 <!-- [[img/Installing-Loris-After-Installing-Prerequisites/create-dir-create.png]] -->
 
-# Getting the Loris Files
+# Getting the LORIS Files
 
 If you want to get the files with Git, [go here](https://github.com/aces/Loris/wiki/Setting-Up-Git)
 
@@ -199,7 +199,7 @@ If someone else is hosting the database for you, [go here](https://github.com/ac
 
 [[img/Installing-Loris-After-Installing-Prerequisites/install-db-done-zoomed-2.png]]
 -->
-# Logging In to the Loris Admin Panel
+# Logging In to the LORIS Admin Panel
 
 1. Open your internet browser
 1. Navigate to `<loris-url>`
@@ -212,7 +212,7 @@ If someone else is hosting the database for you, [go here](https://github.com/ac
 
 # Misc. Set Up instructions
 
-You now have the basic Loris features and are ready to [browse instructions to set up other things in Loris](https://github.com/aces/Loris/wiki/Setup)
+You now have the basic LORIS features and are ready to [browse instructions to set up other things in LORIS](https://github.com/aces/Loris/wiki/Setup)
 
 # Help! `<loris-url>` is loading a blank white page!
 # Help! `<loris-url>` is saying it cannot read/write `templates_c`!

@@ -21,7 +21,7 @@ The following will just list a step of instructions that must be executed in seq
 1. `sudo a2enmod php7.0`
 1. `sudo service apache2 restart`
 
-# Creating a user for Loris
+# Creating a user for LORIS
 
 1. `ssh` into your remote machine as a user in the `sudo` group (like `root`)
 1. `sudo useradd -U -m -G sudo -s /bin/bash lorisadmin`
@@ -29,7 +29,7 @@ The following will just list a step of instructions that must be executed in seq
 1. `su - lorisadmin`
 1. `whoami`, you should see `lorisadmin`
 
-# Creating a directory for Loris
+# Creating a directory for LORIS
 
 Make sure you're ssh'd as `lorisadmin`
 
@@ -37,7 +37,7 @@ Make sure you're ssh'd as `lorisadmin`
 1. `sudo mkdir -m 775 -p loris`
 1. `sudo chown lorisadmin.lorisadmin loris`
 
-# Downloading Loris
+# Downloading LORIS
 
 > To future maintainers of this document, please update the latest release ZIP file link by getting the link from here: https://github.com/aces/Loris/releases/latest
 
@@ -92,7 +92,7 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 [[img/Installing-Loris-After-Installing-Prerequisites/install-db-user-zoomed-4.png]]
 
-# Logging In to the Loris Admin Panel
+# Logging In to the LORIS Admin Panel
 
 1. Open your internet browser
 1. Navigate to `<loris-url>`
@@ -105,7 +105,7 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 # Misc. Set Up instructions
 
-You now have the basic Loris features and are ready to [browse instructions to set up other things in Loris](https://github.com/aces/Loris/wiki/Setup)
+You now have the basic LORIS features and are ready to [browse instructions to set up other things in LORIS](https://github.com/aces/Loris/wiki/Setup)
 
 # Help! `<loris-url>` is loading a blank white page!
 # Help! `<loris-url>` is saying it cannot read/write `templates_c`!
