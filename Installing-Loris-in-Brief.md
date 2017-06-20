@@ -15,7 +15,7 @@ The following will just list a step of instructions that must be executed in seq
 1. `sudo add-apt-repository ppa:ondrej/php`
 1. `sudo apt-get update`
 1. `sudo apt-get install -y apache2`
-1. `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring`
+1. `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring php7.0-gd`
 1. `sudo apt-get install -y composer`
 1. `sudo apt-get install -y libapache2-mod-php7.0`
 1. `sudo a2enmod php7.0`

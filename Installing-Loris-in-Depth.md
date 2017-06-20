@@ -14,7 +14,7 @@ The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 1. `sudo add-apt-repository ppa:ondrej/php`, this is a personal package archive (PPA) that will allow you to install more recent versions of PHP on Ubuntu
 1. `sudo apt-get update`
 1. `sudo apt-get install -y apache2`, this installs the web server we need (apache2)
-1. `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring`, this installs PHP and the necessary extensions for LORIS to work
+1. `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring php7.0-gd`, this installs PHP and the necessary extensions for LORIS to work
 1. `sudo apt-get install -y composer`, this is a package manager that LORIS uses for its PHP dependencies
 1. `sudo apt-get install -y libapache2-mod-php7.0`, this installs a module for apache2 that allows it to use PHP
 1. `sudo a2enmod php7.0`, this enables the module for apache2, in case it wasn't enabled before
@@ -27,7 +27,7 @@ The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 >
 > ```` for e in `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | sed 's/ext-//g'`; do sudo dpkg -l | grep -wo php7.0-$e; done; ````
 >
-> `php7.0-json` and `php7.0-mbstring` are just needed by the LORIS code base for `json_encode()/json_decode()`, and for the user account module, respectively.
+> `php7.0-json`, `php7.0-mbstring`, `php7.0-gd` are just needed by the LORIS code base for `json_encode()/json_decode()`, for the user account module, and for image processing, respectively.
 
 -----
 
