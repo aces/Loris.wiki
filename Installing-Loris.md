@@ -1,3 +1,9 @@
+# Ubuntu 16.04
+
+Quick installation steps may be found [here](https://github.com/aces/Loris/wiki/Installing-Loris-in-Brief) for Ubuntu 16.04.
+
+In-depth installation steps may be found [here](https://github.com/aces/Loris/wiki/Installing-Loris-in-Depth) for Ubuntu 16.04.
+
 # Ubuntu 14.04
 
 At the time of this writing, June 20' 2017, there aren't updated instructions for Ubuntu 14.04. You may do the following for Ubuntu 14.04:
@@ -12,12 +18,6 @@ Apache config files will be installed as `*.conf`, per Ubuntu 14.04. If running 
 sudo a2dissite default
 sudo a2ensite $projectname
 ```
-
-# Ubuntu 16.04
-
-Quick installation steps may be found [here](https://github.com/aces/Loris/wiki/Installing-Loris-in-Brief) for Ubuntu 16.04.
-
-In-depth installation steps may be found [here](https://github.com/aces/Loris/wiki/Installing-Loris-in-Depth) for Ubuntu 16.04.
 
 # CentOS
 
