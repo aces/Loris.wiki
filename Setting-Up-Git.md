@@ -20,7 +20,7 @@
 
 # Forking
 1. [Log in](https://github.com/) to Github
-1. Go to the [Loris repository](https://github.com/aces/Loris)
+1. Go to the [LORIS repository](https://github.com/aces/Loris)
 1. Look for the "Fork" button
 1. Click it
 1. Wait while it forks
@@ -81,5 +81,5 @@ Make sure you're ssh'd as `<unix-user>`
 
 <!-- [[img/Installing-Loris-After-Installing-Prerequisites/add-aces.png]] -->
 
-# Return to Installing Loris
+# Return to Installing LORIS
 [Click here to continue](https://github.com/aces/Loris/wiki/Installing-Loris#running-the-install-script)

@@ -1,6 +1,6 @@
 # Getting the Release URL
 
-1. Go to the [Loris latest release page](https://github.com/aces/Loris/releases/latest)
+1. Go to the [LORIS latest release page](https://github.com/aces/Loris/releases/latest)
 1. Look for the "Source code" URL(s)
 1. *Right-click* the `.zip` URL
 1. Copy the URL (AKA "link address")
@@ -10,7 +10,7 @@
 
 [[img/Installing-Loris-After-Installing-Prerequisites/release-latest-zoomed-2.png]]
 
-# Downloading Loris
+# Downloading LORIS
 
 Make sure you're ssh'd as `<unix-user>`
 
@@ -33,5 +33,5 @@ Make sure you're ssh'd as `<unix-user>`
 
 [[img/Installing-Loris-After-Installing-Prerequisites/rename-clean-up.png]]
 -->
-# Return to Installing Loris
+# Return to Installing LORIS
 [Click here to continue](https://github.com/aces/Loris/wiki/Installing-Loris#running-the-install-script)
