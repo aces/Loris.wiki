@@ -20,5 +20,4 @@ Mac OS X is no longer supported as of Loris 15.10. You may do the following for 
 
 -----
 
-> To future maintainers of this documentation,
-> Please add CentOS installation instructions. It would be nice to have both the long ([here](https://github.com/aces/Loris/wiki/Installing-Loris-in-Depth)) and short ([here](https://github.com/aces/Loris/wiki/Installing-Loris-in-Brief)) versions.
+> To future maintainers of this documentation, please add CentOS installation instructions. It would be nice to have both the long ([here](https://github.com/aces/Loris/wiki/Installing-Loris-in-Depth)) and short ([here](https://github.com/aces/Loris/wiki/Installing-Loris-in-Brief)) versions.

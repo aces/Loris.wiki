@@ -2,7 +2,7 @@
 
 Initial Setup
 
-1. [[Install Script|Install Script]]
+1. [[Installing Loris|Installing Loris]]
 1. [[Project Customization|Project Customization]]
 1. [[Behavioural Database|Behavioural Database]]
 1. [[Imaging Database|Imaging Database]]
