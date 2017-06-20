@@ -39,7 +39,9 @@ Make sure you're ssh'd as `lorisadmin`
 
 # Downloading LORIS
 
+<!--
 > To future maintainers of this document, please update the latest release ZIP file link by getting the link from here: https://github.com/aces/Loris/releases/latest
+-->
 
 Make sure you're ssh'd as `lorisadmin`
 
