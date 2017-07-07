@@ -1,10 +1,10 @@
 **[[HOME|Home]]** > **[[SETUP|Setup]]** > **[[INSTALL SCRIPT|Install Script]]**
 
-> Information here is for LORIS 17.0
+> As of Loris 17.0.3 **this page is archived.**
+
+**Please see [Installing LORIS](https://github.com/aces/Loris/wiki/Installing-Loris)** wiki page for up-to-date installation steps. 
 
 > If you're looking for LORIS 16.X instructions, click [here](Install-Script-for-16.X).
-
-
 
 ***
 
