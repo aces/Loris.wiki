@@ -1,4 +1,4 @@
-The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
+The following details steps for **Ubuntu 16.04**, for Loris 17.*
 
 The following will just list a step of instructions that must be executed in sequence. If you get an error at any of the steps, troubleshoot them before continuing.
 
