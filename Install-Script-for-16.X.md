@@ -2,11 +2,9 @@
 
 ***
 
-This page provides more information on the Loris install script and installation process. 
+For ***Loris 17+*** please see the [Readme](https://github.com/aces/Loris/tree/master) and new [Wiki Install](https://github.com/aces/Loris/wiki/Installing-Loris) page for more details. 
 
-For ***Loris 17.0*** a new web-based install script has been added.  Please see the [Readme](https://github.com/aces/Loris/tree/master) for more details. 
-
-> The following notes reflect the ***Loris 16.0*** release (spring 2016)
+> ***Caveat:*** The following notes reflect the ***Loris 16.0*** release (spring 2016)
 
 ***
 
