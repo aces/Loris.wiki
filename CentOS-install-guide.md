@@ -1,12 +1,11 @@
-This page contains details not covered by the CentOS README. 
-If you have not looked at the [CentOS Readme](https://raw.githubusercontent.com/aces/Loris/master/README.CentOS6.md), please read it first. 
+LORIS 17.0.* : Follow the [CentOS Readme](https://raw.githubusercontent.com/aces/Loris/master/README.CentOS6.md).
+
+> Ensure you are looking at the branch that matches your release.  Note that the _master_ GitHub branch may not be synced to your release. 
 
 For the purpose of following LORIS conventions and easy understanding of all LORIS documentation, we recommend the following account names: 
 * lorisadmin : Linux user with sudo permission who will setup and manage Loris
 * lorisuser : MySQL user with limited (insert, delete, update, select...) permissions on the Loris database, for database transactions requested by the Loris front end
 * admin : default username for Loris front-end admin account (browser login)
-
-For a full description of directory locations and user accounts and password you will be asked to set up, please also see the [numbered list of install script inputs](Install-Script#running-the-install-script).
 
 ***
 _**Caveat:  Below are older notes on the CentOS installation process.  Not recommended.**_
