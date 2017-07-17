@@ -8,7 +8,7 @@
 
 ## Ubuntu 14.04
 
-At the time of this writing (June 2017) there aren't updated instructions for Ubuntu 14.04. We recommend following Ubuntu 16.04 instructions and adapting them for Ubuntu 14.04
+We recommend following Ubuntu 16.04 instructions and adapting them for Ubuntu 14.04
 
 ### Caveat for older Ubuntu installs
 
@@ -23,10 +23,10 @@ sudo a2ensite $projectname
 
 ## CentOS
 
-At the time of this writing (June 2017) there aren't updated instructions for CentOS. You may do the following for CentOS:
-
-+ View Ubuntu 16.04 instructions and adapt for CentOS (recommended)
-+ View the [older instructions](https://github.com/aces/Loris/wiki/CentOS-install-guide) for CentOS and adapt it for newer releases
+Installation options include:
++ View the [CentOS Readme](https://github.com/aces/Loris/blob/master/README.CentOS6.md), last tested for 17.0
++ View Ubuntu 16.04 instructions and adapt for CentOS
++ [Additional CentOS notes](https://github.com/aces/Loris/wiki/CentOS-install-guide)
 
 ## Mac OS X
 
