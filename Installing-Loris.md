@@ -50,3 +50,5 @@ So, for Loris 17.1, CentOS 5, please name it something like,
 `Installing-Loris-in-Brief-17.1-CentOS-5`
 
 -->
+
+**[[NEXT: (2) Project Customization|Project-Customization]]**
