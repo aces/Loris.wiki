@@ -3,28 +3,25 @@
 ***
 
 * [Before Starting](#before-starting)
-* [Initial Setup and Configuration](#initial-setup-and-configuration)
+* [Installation, Setup and Configuration](#installation-setup-and-configuration)
 * [Updating your LORIS](#updating-your-loris)
 * [Useful Resources](#useful-resources)
 
 ***
 ### Before starting
 
-If you are installing Loris, please read the [README](https://github.com/aces/Loris) first.
+Please start by reading the [README](https://github.com/aces/Loris).
 
-The most recent release may be found [here](https://github.com/aces/Loris/releases/latest).
+Imaging support requires installation of both core [Loris](https://github.com/aces/Loris) and [Loris-MRI](https://github.com/aces/Loris) codebases (see below, and [[Imaging Database]] Setup page).
 
-Installation instructions for basic Loris functionality may be found [here](https://github.com/aces/Loris/wiki/Installing-Loris).
-
-Additional setup and configuration instructions may be found below.
-
+The most recent release may be found on our [Releases GitHub page](https://github.com/aces/Loris/releases/latest).
 > Note for developers: We do not support the unstable pre-release development branch.
 
-### Initial Setup and Configuration
+### Installation, Setup and Configuration
 
-Follow these steps to setup and customize your LORIS
+Follow these steps to install and set up your LORIS:
 
-1. [[Installing Loris]]
+1. [[Installing Loris]] (basic functionality)
 2. [[Project Customization]]
 3. [[Behavioural Database]]
 4. [[Imaging Database]]
