@@ -1,3 +1,7 @@
+This page provides OS-specific links for installation of the basic LORIS codebase. 
+
+After completing this installation, please continue following the [[Setup Guide|Setup]] for configuration, Behavioural customization and Imaging Setup.  
+
 # LORIS 17.*
 
 ## Ubuntu 16.04
