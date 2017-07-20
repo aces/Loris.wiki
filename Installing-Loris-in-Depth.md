@@ -213,12 +213,13 @@ If someone else is hosting the database for you, [go here](https://github.com/ac
 
 <!-- [[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-3.png]] -->
 
-# Misc. Set Up instructions
+***
+You now have the basic LORIS features installed and are [ready to set up](https://github.com/aces/Loris/wiki/Setup) configurations, Behavioural instruments and Imaging support.
 
-You now have the basic LORIS features and are ready to [browse instructions to set up other things in LORIS](https://github.com/aces/Loris/wiki/Setup)
+# Troubleshooting the basic installation
 
-# Help! `<loris-url>` is loading a blank white page!
-# Help! `<loris-url>` is saying it cannot read/write `templates_c`!
+#### Help! `<loris-url>` is loading a blank white page!
+#### Help! `<loris-url>` is saying it cannot read/write `templates_c`!
 
 Check the following
 
