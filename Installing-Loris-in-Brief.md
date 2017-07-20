@@ -105,14 +105,14 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 [[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-3.png]]
 
-# Misc. Set Up instructions
+You now have the basic LORIS features installed and are [ready to set up](https://github.com/aces/Loris/wiki/Setup) configurations, Behavioural instruments and Imaging support.
 
-You now have the basic LORIS features and are ready to [browse instructions to set up other things in LORIS](https://github.com/aces/Loris/wiki/Setup)
+# Troubleshooting the basic installation
 
-# Help! `<loris-url>` is loading a blank white page!
-# Help! `<loris-url>` is saying it cannot read/write `templates_c`!
+#### Help! `<loris-url>` is loading a blank white page!
+#### Help! `<loris-url>` is saying it cannot read/write `templates_c`!
 
-Check the following
+Check the following:
 
 1. That `/var/www/loris/Loris/smarty/templates_c` exists; if it doesn't,
     1. `cd /var/www/loris/Loris/smarty`
