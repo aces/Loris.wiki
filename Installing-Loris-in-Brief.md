@@ -107,6 +107,7 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 [[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-3.png]]
 
+***
 You now have the basic LORIS features installed and are [ready to set up](https://github.com/aces/Loris/wiki/Setup) configurations, Behavioural instruments and Imaging support.
 
 # Troubleshooting the basic installation
