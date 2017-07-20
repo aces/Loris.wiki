@@ -1,6 +1,7 @@
 This page provides OS-specific links for installation of the basic LORIS codebase. 
 
-After completing this installation, please continue following the [[Setup Guide|Setup]] for configuration, Behavioural customization and Imaging Setup.  
+***Important:*** After completing this installation, please continue following the [[Setup Guide|Setup]] <br>
+for [[configuration|project-customization]], [[behavioural|Behavioural Database]] and [[imaging setup|Imaging Database]], and more.  
 
 # LORIS 17.*
 
@@ -56,3 +57,8 @@ So, for Loris 17.1, CentOS 5, please name it something like,
 -->
 
 **[[NEXT: (2) Project Customization|Project-Customization]]**
+
+**[[NEXT: (3) Behavioural Setup|Behavioural-Database]]**
+
+**[[NEXT: (4) Imaging Setup|Imaging-Database]]**
+
