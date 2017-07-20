@@ -1,5 +1,9 @@
 The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 
+The following instructions must be executed in sequence. If you get an error at any of the steps, troubleshoot them before continuing.
+
+When you're done, don't forget to continue following the rest of the [[Setup Guide|Setup]] including imaging setup.
+
 # Assumptions
 1. You are on Ubuntu 16.04; `lsb_release -a` should say Ubuntu 16.04
 1. You'll be ssh'ing into a remote machine. If you are not, just ignore the steps that tell you to `ssh`
