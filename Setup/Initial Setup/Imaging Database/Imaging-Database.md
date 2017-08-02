@@ -51,7 +51,7 @@ Troubleshooting: Note the configuration details described in the [Loris-MRI Read
 
       3. ##### Visit_Windows table
 
-         Since the MINC insertion script checks the visit label against the Visit_Windows table, please ensure this table is fully populated.  Please see [Loris Setup: Study Variables](https://github.com/aces/Loris/wiki/Project-Customization#5-configure-study-variables)
+         Since the MINC insertion script checks the visit label against the Visit_Windows table, please ensure this table is fully populated.  Please see [Loris Setup: Visit Windows](https://github.com/aces/Loris/wiki/Project-Customization#iv-visit-windows)
  
    2. #### Identifying scan types
 
