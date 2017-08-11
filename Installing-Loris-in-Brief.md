@@ -31,14 +31,6 @@ When you're done, don't forget to continue following the rest of the [[Setup Gui
 1. `su - lorisadmin`
 1. `whoami`, you should see `lorisadmin`
 
-# Creating a directory for LORIS
-
-Make sure you're ssh'd as `lorisadmin`
-
-1. `cd /var/www`
-1. `sudo mkdir -m 775 -p loris`
-1. `sudo chown lorisadmin.lorisadmin loris`
-
 # Downloading LORIS
 
 <!--
@@ -47,19 +39,21 @@ Make sure you're ssh'd as `lorisadmin`
 
 Make sure you're ssh'd as `lorisadmin`
 
-1. `cd /var/www/loris`
-1. [[Get the latest release URL|https://github.com/aces/Loris/wiki/Getting-the-Release]] and then (e.g.) `sudo wget https://github.com/aces/Loris/archive/v17.0.4.zip -O release.zip`
-1. `sudo unzip release.zip`
+1. `cd /var/www`
+1. [[Get the latest release URL|https://github.com/aces/Loris/wiki/Getting-the-Release]] and then (e.g.) `sudo wget https://github.com/aces/Loris/archive/v17.0.6.zip`
+1. `sudo unzip v17.0.6.zip`
 1. `ls`, you should see a directory named `Loris-_XX-X-X_`
-1. `sudo mv Loris* Loris`
-1. `ls`, you should see a `Loris` directory
-1. `sudo rm release.zip`
+1. `sudo mv Loris* loris`
+1. `ls`, you should see a `loris` directory
+1. `sudo rm v17.0.6.zip`
+1. `cd ..`
+1. `sudo chown lorisadmin.lorisadmin loris`
 
 # Running the Install Script
 
 Make sure you're ssh'd as `lorisadmin`
 
-1. `cd /var/www/loris/Loris/tools`
+1. `cd /var/www/loris/tools`
 1. `sudo ./install.sh`
 1. Fill in your `<project-name>` (You get to choose what it is)
 1. When `install.sh` asks to configure apache2 for you, accept
@@ -117,9 +111,9 @@ You now have the basic LORIS features installed and are [ready to set up](https:
 
 Check the following:
 
-1. That `/var/www/loris/Loris/smarty/templates_c` exists; if it doesn't,
-    1. `cd /var/www/loris/Loris/smarty`
+1. That `/var/www/loris/smarty/templates_c` exists; if it doesn't,
+    1. `cd /var/www/loris/smarty`
     1. `sudo mkdir templates_c`
     1. `sudo chmod 777 templates_c`
 
-1. That `/var/www/loris/Loris/smarty/templates_c` is owned by `www-data` (Run `ls -al /var/www/loris/Loris/smarty` to check) or has `777` permissions (Not ideal but `install.sh` does something similar, Run `sudo chmod 777 /var/www/loris/Loris/smarty/templates_c`)
+1. That `/var/www/loris/smarty/templates_c` is owned by `www-data` (Run `ls -al /var/www/loris/smarty` to check) or has `777` permissions (Not ideal but `install.sh` does something similar, Run `sudo chmod 777 /var/www/loris/smarty/templates_c`)
