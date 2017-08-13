@@ -15,13 +15,12 @@
 Make sure you're ssh'd as `<unix-user>`
 
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
-1. Run `cd <loris-directory>`
 1. Run `sudo wget <loris-release-url> -O release.zip`, this will download the `zip` file and rename it to `release.zip`
 1. Run `sudo unzip release.zip`
 1. Run `ls`, you will see a directory named `Loris-XX-X-X`
-1. Run `sudo mv Loris* Loris`, this will rename that directory to just `Loris`, to make our lives easier
+1. Run `sudo mv Loris* loris`, this will rename that directory to just `loris`
 1. Run `ls`
-1. You should see a `Loris` directory
+1. You should see a `loris` directory
 1. Run `sudo rm release.zip`, to delete the `zip` file that we no longer need
 
 <!--
