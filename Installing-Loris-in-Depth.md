@@ -128,8 +128,7 @@ If you want to get the files via a `zip` file, [go here](https://github.com/aces
 Make sure you're ssh'd as `<unix-user>`
 
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
-1. Run `cd <loris-directory>`
-1. Run `cd Loris/tools`
+1. Run `cd loris/tools`
 1. Run `sudo ./install.sh`
 1. Fill in your `<project-name>` (You get to choose what it is)
 1. Determine if you want `install.sh` to configure apache2 for you
@@ -226,10 +225,10 @@ You now have the basic LORIS features installed and are [ready to set up](https:
 Check the following
 
 1. The `'base'` path is configured correctly (this should be the case if done automatically).
-The path has to end with a forward slash `/` and should look like, `/var/www/<loris-directory>/Loris/`.
-1. That `<loris-directory>/Loris/smarty/templates_c` exists; if it doesn't,
-    1. `cd <loris-directory>/Loris/smarty`
+The path has to end with a forward slash `/` and should look like, `/var/www/loris/`.
+1. That `loris/smarty/templates_c` exists; if it doesn't,
+    1. `cd loris/smarty`
     1. `sudo mkdir templates_c`
     1. `sudo chmod 777 templates_c`
 
-1. That `<loris-directory>/Loris/smarty/templates_c` is owned by `www-data` (Run `ls -al` to check) or has `777` permissions (Not ideal but `install.sh` does something similar, Run `sudo chmod 777 <loris-directory>/Loris/smarty/templates_c`)
+1. That `loris/smarty/templates_c` is owned by `www-data` (Run `ls -al` to check) or has `777` permissions (Not ideal but `install.sh` does something similar, Run `sudo chmod 777 loris/smarty/templates_c`)
