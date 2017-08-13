@@ -46,7 +46,6 @@ Make sure you're ssh'd as `lorisadmin`
 1. `sudo mv Loris-17.0.6 loris`
 1. `ls`, you should see a `loris` directory
 1. `sudo rm v17.0.6.zip`
-1. `cd ..`
 1. `sudo chown lorisadmin.lorisadmin loris`
 
 # Running the Install Script
