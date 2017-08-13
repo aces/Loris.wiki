@@ -40,12 +40,12 @@ When you're done, don't forget to continue following the rest of the [[Setup Gui
 Make sure you're ssh'd as `lorisadmin`
 
 1. `cd /var/www`
-1. [[Get the latest release URL|https://github.com/aces/Loris/wiki/Getting-the-Release]] and then (e.g.) `sudo wget https://github.com/aces/Loris/archive/v17.0.6.zip`
-1. `sudo unzip v17.0.6.zip`
+1. [[Get the latest release URL|https://github.com/aces/Loris/wiki/Getting-the-Release]] and then (e.g.) `sudo wget https://github.com/aces/Loris/archive/v17.0.6.zip -O release.zip`
+1. `sudo unzip release.zip`
 1. `ls`, you should see a directory named `Loris-_XX-X-X_`
-1. `sudo mv Loris-17.0.6 loris`
+1. `sudo mv Loris* loris`
 1. `ls`, you should see a `loris` directory
-1. `sudo rm v17.0.6.zip`
+1. `sudo rm release.zip`
 1. `sudo chown lorisadmin.lorisadmin loris`
 
 # Running the Install Script
