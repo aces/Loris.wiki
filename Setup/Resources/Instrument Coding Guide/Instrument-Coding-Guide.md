@@ -88,10 +88,12 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
 
    > **Caveat:** this will overwrite the staging file tools/ip_output.txt - this file is also typically used to generate the Data Dictionary.
 
+> Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
+
    Your php instrument file should be placed in the project/instruments/ directory.  Ensure the file is apache-readable (e.g. chmod a+r).
 
    ```bash
-   cd /var/www/<project-name>/tools
+   cd /var/www/loris/tools
    find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php quickform_parser.php 
 
    find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php generate_tables_sql.php
@@ -100,7 +102,7 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
    In MySQL, source the file that was generated above in project/tables_sql:
 
    ```bash
-   cd /var/www/<project-name>/project/tables_sql/ 
+   cd /var/www/loris/project/tables_sql/ 
    log into the mysql database back-end, then:
    > source tables_sql/$TESTNAME.sql
    ```
