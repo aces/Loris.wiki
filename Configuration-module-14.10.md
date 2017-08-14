@@ -11,7 +11,7 @@ Name|Label|Description|Value
 ----|-----|-----------|-----
 additional_user_info|Display additional user fields in User Accounts page|Additional fields can be added to the user accounts page, such as Academic Position, Institution, etc. To enable these extra fields, set this value to 1. |0/1
 title|Descriptive study title|The study title will appear on multiple pages, including the login page|string
-studylogo|Logo of the study|The logo file should be located under the /var/www/<project-name>/htdocs/images/ folder. The value for this field should be images/$logofile|filename
+studylogo|Logo of the study|The logo file should be located under the /var/www/'<project-name>'/htdocs/images/ folder. The value for this field should be images/$logofile|filename
 columnThreshold|Number of columns the quat table will contain|For existing projects using quat-based DQG|integer
 useEDC|Use EDC (Expected Date of Confinement) - false unless the study focuses on neonatals for birthdate estimations.|This must also be set for each subproject in the config.xml file|false/true
 ageMin|Minimum candidate age in years (0+)||integer
