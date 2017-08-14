@@ -54,6 +54,8 @@ Make sure you're ssh'd as `lorisadmin`
 
 Make sure you're ssh'd as `lorisadmin`
 
+> Note that the path is assumed to be var/www/loris however your own path may be var/www/$projectname, depending on your setup. 
+
 1. `cd /var/www/loris/tools`
 1. `sudo ./install.sh`
 1. Fill in your `<project-name>` (You get to choose what it is)
@@ -109,6 +111,8 @@ You now have the basic LORIS features installed and are [ready to set up](https:
 
 #### Help! `<loris-url>` is loading a blank white page!
 #### Help! `<loris-url>` is saying it cannot read/write `templates_c`!
+
+> Note that the path is assumed to be var/www/loris however your own path may be var/www/$projectname, depending on your setup. 
 
 Check the following:
 
