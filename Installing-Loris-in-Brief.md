@@ -39,7 +39,7 @@ When you're done, don't forget to continue following the rest of the [[Setup Gui
 
 Make sure you're ssh'd as `lorisadmin`
 
-> Note that the path is assumed to be var/www/loris, however your own path may be var/www/$projectname depending on your setup. 
+> Note that the path is assumed to be var/www/loris however your own path may be var/www/$projectname, depending on your setup. 
 
 1. `cd /var/www`
 1. [[Get the latest release URL|https://github.com/aces/Loris/wiki/Getting-the-Release]] and then (e.g.) `sudo wget https://github.com/aces/Loris/archive/v17.0.6.zip -O release.zip`
