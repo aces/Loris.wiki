@@ -88,7 +88,7 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
 
    > **Caveat:** this will overwrite the staging file tools/ip_output.txt - this file is also typically used to generate the Data Dictionary.
 
-> Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
+   > Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
 
    Your php instrument file should be placed in the project/instruments/ directory.  Ensure the file is apache-readable (e.g. chmod a+r).
 
