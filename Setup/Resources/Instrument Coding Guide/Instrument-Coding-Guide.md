@@ -91,7 +91,7 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
    Your php instrument file should be placed in the project/instruments/ directory.  Ensure the file is apache-readable (e.g. chmod a+r).
 
    ```bash
-   cd /var/www/$projectname/tools
+   cd /var/www/`<project-name>`/tools
    find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php quickform_parser.php 
 
    find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php generate_tables_sql.php
@@ -100,7 +100,7 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
    In MySQL, source the file that was generated above in project/tables_sql:
 
    ```bash
-   cd /var/www/$projectname/project/tables_sql/ 
+   cd /var/www/`<project-name>`/project/tables_sql/ 
    log into the mysql database back-end, then:
    > source tables_sql/$TESTNAME.sql
    ```
