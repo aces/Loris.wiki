@@ -23,7 +23,7 @@ Apache config files will be installed as `*.conf`, per Ubuntu 14.04. If running 
 
 ```
 sudo a2dissite default
-sudo a2ensite $projectname
+sudo a2ensite <project-name>
 ```
 
 ## CentOS
