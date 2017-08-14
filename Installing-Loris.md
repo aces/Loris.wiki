@@ -26,7 +26,7 @@ sudo a2dissite default
 sudo a2ensite loris
 ```
 
-> Note that the path is assumed to be var/www/loris however your own path may be var/www/<project-name>, depending on your setup. 
+> Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
 
 ## CentOS
 
