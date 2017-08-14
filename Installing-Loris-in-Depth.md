@@ -62,7 +62,6 @@ So, to figure out if you have `libapache2-mod-php<version>`, run `sudo dpkg -l |
 + `<unix-user>` = The unix user you ssh with
 + `<loris-release-url>` = The latest LORIS release URL
 + `<project-name>` = The name of your project
-+ `<loris-directory>` = The name of the LORIS install  directory
 + `<loris-host-name>` = The host name of your LORIS install (eg. www.example.com)
 + `<loris-url>` = `<loris-host-name>` with a scheme; typically `http://` or `https://` (eg. http://www.example.com)
 + `<mysql-host-name>` = The host name of your MySQL server (You usually append `:3306` to it. Maybe `localhost`?)
@@ -76,7 +75,7 @@ So, to figure out if you have `libapache2-mod-php<version>`, run `sudo dpkg -l |
 + `<unix-user>` = `lorisadmin` <-- A literal string
 + `<loris-release-url>` = No equivalent
 + `<project-name>` = `$projectname`
-+ `<loris-directory>` = `$projectname`
++ `$projectname` = `loris` (can be something else depending on your setup)
 + `<loris-host-name>` = `$yourHostName/_$yourhost_`
 + `<mysql-host-name>` = `$dbhost`
 + `<mysql-database>`  = `$dbname`
@@ -109,7 +108,7 @@ If you want to get the files with Git, [go here](https://github.com/aces/Loris/w
 
 If you want to get the files via a `zip` file, [go here](https://github.com/aces/Loris/wiki/Getting-the-Release)
 
-2. Run `sudo chown <unix-user>.<unix-user> <loris-directory>`
+2. Run `sudo chown <unix-user>.<unix-user> <project-name>`
 
 > If `cd /var/www` fails, saying the directory does not exist, make sure you have apache2 installed and that the directory `/var/www` is readable (and, later, writable) by the current unix user (which should be the case)
 
@@ -128,7 +127,7 @@ If you want to get the files via a `zip` file, [go here](https://github.com/aces
 Make sure you're ssh'd as `<unix-user>`
 
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
-1. Run `cd loris/tools`
+1. Run `cd <project-name>/tools`
 1. Run `sudo ./install.sh`
 1. Fill in your `<project-name>` (You get to choose what it is)
 1. Determine if you want `install.sh` to configure apache2 for you
@@ -225,10 +224,10 @@ You now have the basic LORIS features installed and are [ready to set up](https:
 Check the following
 
 1. The `'base'` path is configured correctly (this should be the case if done automatically).
-The path has to end with a forward slash `/` and should look like, `/var/www/loris/`.
-1. That `loris/smarty/templates_c` exists; if it doesn't,
-    1. `cd loris/smarty`
+The path has to end with a forward slash `/` and should look like, `/var/www/<project-name>/`.
+1. That `<project-name>/smarty/templates_c` exists; if it doesn't,
+    1. `cd <project-name>/smarty`
     1. `sudo mkdir templates_c`
     1. `sudo chmod 777 templates_c`
 
-1. That `loris/smarty/templates_c` is owned by `www-data` (Run `ls -al` to check) or has `777` permissions (Not ideal but `install.sh` does something similar, Run `sudo chmod 777 loris/smarty/templates_c`)
+1. That `<project-name>/smarty/templates_c` is owned by `www-data` (Run `ls -al` to check) or has `777` permissions (Not ideal but `install.sh` does something similar, Run `sudo chmod 777 <project-name>/smarty/templates_c`)
