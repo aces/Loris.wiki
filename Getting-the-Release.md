@@ -14,6 +14,8 @@
 
 Make sure you're ssh'd as `<unix-user>`
 
+> Note that the path is assumed to be var/www/loris however your own path may be var/www/$projectname, depending on your setup. 
+
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
 1. Run `sudo wget <loris-release-url> -O release.zip`, this will download the `zip` file and rename it to `release.zip`
 1. Run `sudo unzip release.zip`
