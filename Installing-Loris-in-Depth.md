@@ -74,8 +74,7 @@ So, to figure out if you have `libapache2-mod-php<version>`, run `sudo dpkg -l |
 # Terminology - Glossary for credentials referenced elsewhere in this Wiki
 + `<unix-user>` = `lorisadmin` <-- A literal string
 + `<loris-release-url>` = No equivalent
-+ `<project-name>` = `$projectname`
-+ `$projectname` = `loris` (can be something else depending on your setup)
++ `<project-name>` = `loris` <-- A literal string (may be something else depending on your setup)
 + `<loris-host-name>` = `$yourHostName/_$yourhost_`
 + `<mysql-host-name>` = `$dbhost`
 + `<mysql-database>`  = `$dbname`
