@@ -78,17 +78,17 @@ Set the `projectname` variable and folder. Choose a name for your project, e.g. 
 
 ```
 export projectname=myloris
-sudo mkdir -m 775 -p /var/www/$projectname
-sudo chown lorisadmin.lorisadmin /var/www/$projectname
+sudo mkdir -m 775 -p /var/www/<project-name>
+sudo chown lorisadmin.lorisadmin /var/www/<project-name>
 ```
 
-Download the latest release from the [releases page](https://github.com/aces/Loris/releases) to the home directory (~/), unzip it, and copy the contents to  `/var/www/$projectname`. Note: Currently the CentOS installer script is only available to developers with access to the `centos-installer` branch. 
+Download the latest release from the [releases page](https://github.com/aces/Loris/releases) to the home directory (~/), unzip it, and copy the contents to  `/var/www/<project-name>`. Note: Currently the CentOS installer script is only available to developers with access to the `centos-installer` branch. 
 
 
 ```
 wget https://github.com/aces/Loris/archive/loris-14.12.zip
 unzip loris-14.12.zip
-cp -r Loris-loris-14.12/* /var/www/$projectname
+cp -r Loris-loris-14.12/* /var/www/<project-name>
 ```
 
 ### Installing LORIS
@@ -96,7 +96,7 @@ cp -r Loris-loris-14.12/* /var/www/$projectname
 Run installer script to install core code, libraries, and MySQL schema (see Loris Installation Schematic). The script will prompt for information, including usernames and folders which it will create automatically.
 
 ```
-cd /var/www/$projectname/tools
+cd /var/www/<project-name>/tools
 ./install_centos.sh   **# as of 15.04: ./install.sh** 
 sudo service httpd restart
 ```
