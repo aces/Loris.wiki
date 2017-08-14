@@ -47,7 +47,7 @@ viewable for users with appropriate permissions. Give full permissions to store 
 chmod 777 /var/www/loris/modules/document_repository/user_uploads
 ```
 
-> Note that the path is assumed to be var/www/loris however your own path may be var/www/<project-name>, depending on your setup. 
+> Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
 
 A mail server will be required for sending out email notifications about Document Repository updates. In addition, in the Configuration Module under the "WWW" settings section, "Main LORIS URL" must be set. Also see [[more information on configuring Apache|Project-Customization#useful-apache-configuration-options]]'s file upload size limit.
 
