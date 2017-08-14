@@ -43,22 +43,26 @@ Make sure you're ssh'd as `lorisadmin`
 1. [[Get the latest release URL|https://github.com/aces/Loris/wiki/Getting-the-Release]] and then (e.g.) `sudo wget https://github.com/aces/Loris/archive/v17.0.6.zip -O release.zip`
 1. `sudo unzip release.zip`
 1. `ls`, you should see a directory named `Loris-_XX-X-X_`
-1. `sudo mv Loris* loris`
-1. `ls`, you should see a `loris` directory
+1. `sudo mv Loris* $projectname`
+1. `ls`, you should see a `$projectname` directory
 1. `sudo rm release.zip`
-1. `sudo chown lorisadmin.lorisadmin loris`
+1. `sudo chown lorisadmin.lorisadmin $projectname`
+
+$projectname ⇾ "loris" or one-word project name
 
 # Running the Install Script
 
 Make sure you're ssh'd as `lorisadmin`
 
-1. `cd /var/www/loris/tools`
+1. `cd /var/www/$projectname/tools`
 1. `sudo ./install.sh`
 1. Fill in your `<project-name>` (You get to choose what it is)
 1. When `install.sh` asks to configure apache2 for you, accept
 1. Key in `lorisadmin`'s password
 1. Wait
 1. Installation complete
+
+$projectname ⇾ "loris" or one-word project name
 
 # Configuring Apache2
 
@@ -110,9 +114,11 @@ You now have the basic LORIS features installed and are [ready to set up](https:
 
 Check the following:
 
-1. That `/var/www/loris/smarty/templates_c` exists; if it doesn't,
-    1. `cd /var/www/loris/smarty`
+1. That `/var/www/$projectname/smarty/templates_c` exists; if it doesn't,
+    1. `cd /var/www/$projectname/smarty`
     1. `sudo mkdir templates_c`
     1. `sudo chmod 777 templates_c`
 
-1. That `/var/www/loris/smarty/templates_c` is owned by `www-data` (Run `ls -al /var/www/loris/smarty` to check) or has `777` permissions (Not ideal but `install.sh` does something similar, Run `sudo chmod 777 /var/www/loris/smarty/templates_c`)
+1. That `/var/www/$projectname/smarty/templates_c` is owned by `www-data` (Run `ls -al /var/www/$projectname/smarty` to check) or has `777` permissions (Not ideal but `install.sh` does something similar, Run `sudo chmod 777 /var/www/$projectname/smarty/templates_c`)
+
+$projectname ⇾ "loris" or one-word project name
