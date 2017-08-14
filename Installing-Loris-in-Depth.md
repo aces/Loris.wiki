@@ -113,7 +113,7 @@ If you want to get the files via a `zip` file, [go here](https://github.com/aces
 
 > To check if you have apache2 installed, run `apache2 -v`. If you get an error, you do not have apache2 installed and should go install it with `sudo apt-get install apache2`.
 
-> Note that the path is assumed to be var/www/loris however your own path may be var/www/<project-name>, depending on your setup.
+> Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
 
 
 
@@ -140,7 +140,7 @@ Make sure you're ssh'd as `<unix-user>`
 
 > If you get an error in the install step, you might be missing `ext-xml`. The prerequisites are listed at the top of this page and `ext-xml` is one of them. To resolve this, run `sudo apt-get install php<version>-xml`. If you're running PHP 7.0, it will be `sudo apt-get install php7.0-xml`. If you're running PHP 7.1, it will be `sudo apt-get install php7.1-xml`.
 
-> Note that the path is assumed to be var/www/loris however your own path may be var/www/<project-name>, depending on your setup. 
+> Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
 
 <!-- *In this example, `LorisInstall` is also the `<project-name>` for consistency. Your project name shouldn't differ too much from your `<loris-directory>`.* -->
 
@@ -154,7 +154,7 @@ Assuming you let the install script configure apache2 for you but it didn't work
 1. Run `sudo a2ensite loris`
 1. Run `sudo service apache2 restart`
 
-> Note that the path is assumed to be var/www/loris however your own path may be var/www/<project-name>, depending on your setup. 
+> Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
 
 <!-- [[img/Installing-Loris-After-Installing-Prerequisites/install-a2.png]] -->
 
@@ -239,4 +239,4 @@ The path has to end with a forward slash `/` and should look like, `/var/www/lor
 
 1. That `loris/smarty/templates_c` is owned by `www-data` (Run `ls -al` to check) or has `777` permissions (Not ideal but `install.sh` does something similar, Run `sudo chmod 777 loris/smarty/templates_c`)
 
-> Note that the path is assumed to be var/www/loris however your own path may be var/www/<project-name>, depending on your setup. 
+> Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
