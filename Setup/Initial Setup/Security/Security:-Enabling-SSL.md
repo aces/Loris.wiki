@@ -7,7 +7,7 @@ _Note: SSL is not fully supported for the Data Querying Tool.  Individual Loris 
 ```bash
 sudo a2enmod ssl
 ```
-### Edit /etc/apache2/sites-available/$projectname
+### Edit /etc/apache2/sites-available/<project-name>
 
 - VirtualHost port: change to *:443 (ssl) instead of *:80 (http)
 - Verify: SSL Engine On 
