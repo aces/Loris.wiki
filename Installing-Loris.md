@@ -23,8 +23,10 @@ Apache config files will be installed as `*.conf`, per Ubuntu 14.04. If running 
 
 ```
 sudo a2dissite default
-sudo a2ensite <project-name>
+sudo a2ensite loris
 ```
+
+> Note that the path is assumed to be var/www/loris however your own path may be var/www/<project-name>, depending on your setup. 
 
 ## CentOS
 
@@ -61,4 +63,3 @@ So, for Loris 17.1, CentOS 5, please name it something like,
 **[[NEXT: (3) Behavioural Setup|Behavioural-Database]]**
 
 **[[NEXT: (4) Imaging Setup|Imaging-Database]]**
-
