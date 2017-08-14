@@ -25,8 +25,10 @@ In your LORIS tools/ directory, run the CouchDB_Import_* scripts to import each 
 * Imaging (MRI) data : CouchDB_Import_MRI.php - omit if Imaging data not used
 * Radiological review module data : CouchDB_Import_RadiologicalReview.php - omit unless module in use
 
+> Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
+
    ```
-cd /var/www/`<project-name>`/tools
+cd /var/www/loris/tools
 php CouchDB_Import_Demographics.php
 php CouchDB_Import_Instruments.php
 php CouchDB_Import_MRI.php
