@@ -76,7 +76,7 @@ git clone https://github.com/aces/Loris.git /var/www/%PROJECTNAME%
 # Setup
 **Composer:**
 Composer will download LORIS's library requirements, assuming an active internet
-connection. There may be additional packages to install at this step for composer to exit successfully.
+connection. There may be additional packages to install at this step for composer to exit successfully, be sure to install the php 7 compatible versions of these packages, if necessary.
 ```
 # Must be run from /var/www/%PROJECTNAME%
 # It may be necessary to create the project/libraries/ directory before running  this command
