@@ -16,16 +16,14 @@ Before continuing to the subsequent sections ensure that the following tools are
  * PEAR
  * MySQL
  * PHP Composer
- * Smarty 3
 
+**Apache2:**
 ```
-# Apache2
-
 sudo yum install httpd 
 sudo service httpd start
-
-# PHP
-
+```
+**PHP:**
+```
 sudo yum install php php-pdo php-mysql 
 ```
 
@@ -39,8 +37,8 @@ sudo bash setup-ius.sh
 sudo yum remove php-cli mod_php php-common
 sudo yum install php70u-json php70-xml mod_php70u php70u-cli php70u-mysqlnd 
 ``` 
+**PHP Composer:**
 ```
-# PHP Composer
 sudo curl -sS https://getcomposer.org/installer | php
 sudo mv composer.phar /usr/local/bin/composer
 
