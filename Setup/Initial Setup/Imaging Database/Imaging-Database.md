@@ -27,11 +27,11 @@ Each new instance of LORIS will require some customization in these scripts in o
 
    Please follow [Readme in the Loris-MRI git repository](https://github.com/aces/Loris-MRI). 
 
-   Note: To enable Download and Visualization of imaging files, /data/$PROJ directory and subdirectories must be readable and executable by the Apache linux user.
+
 
    **CentOS** installations: please also see [[CentOS Imaging installation transcript]]
 
-#### Installation Troubleshooting Notes: 
+#### Installation Troubleshooting Notes 
 Configuration details are described in the [Loris-MRI Readme](https://github.com/aces/Loris-mri/tree/master). Key points to verify: 
 ```
 1. /data/* subdirectories were created by the imaging install script. 
@@ -39,7 +39,7 @@ If not, it may be due to root:root ownership of the /data/ mount on your system.
 Ensure these subdirectories are created manually, particularly:
 /data/$PROJ/data/* /data/$PROJ/bin/mri/ and /data/incoming/
 
-2. /data/ mount is executable  
+2. /data/$PROJ directory and subdirectories must be readable and executable by the Apache linux user.  It may also help to ensure the /data/ mount is executable.  
 ```
 * Depending on your operating system, some dependencies might be missing. During initial troubleshooting of the imaging pipeline, note any related error messages (e.g. `install_driver(mysql) failed: Can't locate DBD/mysql.pm`) and install missing packages as needed (e.g. `sudo apt-get install libdbi-perl`). 
 
@@ -84,6 +84,7 @@ Ensure these subdirectories are created manually, particularly:
 ### 3) Executing and troubleshooting the imaging insertion scripts 
 
    For projects using the Imaging Uploader front-end module, see [Imaging Uploader](#4-imaging-uploader) section on configuring and running the Imaging pipeline together with the Imaging Uploader.   Note the Imaging pre-processing and insertion pipeline has been designed by default for MRI, and assumes raw DICOM data insertion.  
+As a first troubleshooting step, please verify [imaging installation setup/configuration](https://github.com/aces/Loris/wiki/Imaging-Database#installation-troubleshooting-notes).  
 
 #### One-step pipeline execution
    As of _[Loris 16.1](https://github.com/aces/Loris-MRI/releases/)_, a single script is provided to run the imaging pre-processing and insertion pipeline sequence in one step ([details: MRI-PR#133](https://github.com/aces/Loris-MRI/pull/133)) 
