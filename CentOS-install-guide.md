@@ -40,13 +40,15 @@ sudo yum install php70u-json php70-xml mod_php70u php70u-cli php70u-mysqlnd
 (*Note:* Loris dev should skip steps relating to hosting mysql locally. Contact sysadmins for database credentials directly.)
 ``` 
 sudo yum install mysql mysql-server
+
 # depending on your centOS configuration either use:
 sudo service mysqld start 
-# or
+    # or
 sudo service mariadb start
-# and check with either 
+
+# and check with either: 
 sudo service mysql status
-# or 
+    # or 
 sudo service mariadb status
 ```
 Finalise the mysql/mariadb installation with (follow instructions to create a password the root user): 
