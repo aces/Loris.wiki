@@ -76,6 +76,7 @@ git clone https://github.com/aces/Loris.git /var/www/%PROJECTNAME%
 ```
 # Setup
 **Composer:**
+
 Composer will download LORIS's library requirements, assuming an active internet
 connection. There may be additional packages to install at this step for composer to exit successfully, be sure to install the php 7 compatible versions of these packages, if necessary.
 ```
@@ -84,6 +85,7 @@ connection. There may be additional packages to install at this step for compose
 composer install --no-dev
 ```
 **Apache2**:
+
 A sample apache configuration file is in `docs/config/apache2-site`. 
 The install script will ask if you want to automatically create/install apache config files.
 To perform this step manually, copy the sample file to the apache configuration directory (`/etc/httpd/conf.d/`), and add the `.conf` file extension:
