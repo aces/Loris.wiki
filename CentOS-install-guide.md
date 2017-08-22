@@ -37,6 +37,7 @@ sudo yum remove php-cli mod_php php-common
 sudo yum install php70u-json php70-xml mod_php70u php70u-cli php70u-mysqlnd 
 ``` 
 **MySQL:**
+
 (*Note:* Loris dev should skip steps relating to hosting mysql locally. Contact sysadmins for database credentials directly.)
 ``` 
 sudo yum install mysql mysql-server
