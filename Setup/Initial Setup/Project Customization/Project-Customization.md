@@ -66,7 +66,11 @@ Tips:
    UPDATE users SET Password_hash=NULL, Password_md5=concat('aa',MD5('aa$password')) WHERE UserID=$username;
    ```
    
-   For the user to be able to log in to the front-end, ensure that the Active='Y', Pending_approval='N', Password_expiry is later than today's date for this user.
+   #### Troubleshooting user login
+For any user to be able to log in to LORIS, their account record in the _users_ table must contain: 
+* _Active_ = 'Y'
+* _Pending_approval_ = 'N'
+* _Password_expiry_ column value is later than today's date
 
 ### 3. Create back-end accounts 
 
