@@ -133,7 +133,7 @@ Further configuration can be done using the LORIS configuration module.
 
 If there are any errors or you get a blank page, you'll have to troubleshoot
 based on the errors in your apache error log (by default
- `/var/log/httpd/error_log`) 
+ `/var/log/httpd/loris-error.log`) 
 
 ***
 _**Caveat:  Below are older notes on the CentOS installation process.  Not recommended.**_
