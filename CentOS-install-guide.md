@@ -13,7 +13,6 @@ Before continuing to the subsequent sections ensure that the following tools are
 
  * Apache2
  * PHP
- * PEAR
  * MySQL
  * PHP Composer
 
