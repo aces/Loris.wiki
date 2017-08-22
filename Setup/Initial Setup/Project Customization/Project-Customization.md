@@ -60,12 +60,13 @@ Tips:
 
 ### 2. Create front-end Users
 
-   The installation script adds admin user/password, associated with a dummy email address which should be changed. Additional users and permissions are added in the User Accounts page. For clarity and uniqueness, it is recommended to use an email address as username. To set/reset a user password via MySQL command line (ensure to keep the 'aa' in front of $password):
-
+   The installation script adds admin user/password, associated with a dummy email address which should be changed. Additional users and permissions are added in the User Accounts page. For clarity and uniqueness, it is recommended to use an email address as username. 
+* Loris 17.1+ : To set/reset a user password, use the script [tools/resetpassword.php](https://github.com/aces/Loris/blob/master/tools/resetpassword.php)
+* Loris 17.0 or earlier, it's possible to reset passwords via MySQL command line (note 'aa' in front of $password):
    ```sql
    UPDATE users SET Password_hash=NULL, Password_md5=concat('aa',MD5('aa$password')) WHERE UserID=$username;
    ```
-   
+
    #### Troubleshooting user login
 For any user to be able to log in to LORIS, their account record in the _users_ table must contain: 
 * _Active_ = 'Y'
