@@ -31,9 +31,9 @@ sudo a2ensite loris
 ## CentOS
 
 Installation options include:
-+ View the [CentOS Readme](https://github.com/aces/Loris/blob/master/README.CentOS6.md), last tested for 17.0
++ View the [CentOS Readme](https://github.com/aces/Loris/wiki/CentOS-install-guide), last tested for 18.0
 + View Ubuntu 16.04 instructions and adapt for CentOS
-+ [Additional CentOS notes](https://github.com/aces/Loris/wiki/CentOS-install-guide)
++ [Additional CentOS notes](https://github.com/aces/Loris/blob/master/README.CentOS6.md) (**Deprecated**)
 
 ## Mac OS X
 
