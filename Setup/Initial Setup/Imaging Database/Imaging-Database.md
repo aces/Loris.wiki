@@ -34,10 +34,16 @@ Each new instance of LORIS will require some customization in these scripts in o
 #### Installation Troubleshooting Notes: 
 * Configuration details are described in the [Loris-MRI Readme](https://github.com/aces/Loris-mri/tree/master).  Key points to verify: 
 ```
-1. /data/* subdirectories were created by the imaging install script.  If not, it may be due to _root:root_ ownership of the /data/ mount on your system.  Ensure these subdirectory structures are created manually (particularly subdirectories _/data/$PROJ/data/* /data/$PROJ/bin/mri/_ and _/data/incoming/_)
+1. /data/* subdirectories were created by the imaging install script. 
+If not, it may be due to _root:root_ ownership of the /data/ mount on your system.  
+Ensure these subdirectory structures are created manually,
+particularly subdirectories _/data/$PROJ/data/* /data/$PROJ/bin/mri/_ and _/data/incoming/_
+
 2. /data/ mount is executable  
 ```
-* Depending on your operating system, some dependencies might be missing. During initial troubleshooting of the imaging pipeline, note any related error messages and install missing packages as needed. 
+* Depending on your operating system, some dependencies might be missing. During initial troubleshooting of the imaging pipeline, note any related error messages (e.g. `install_driver(mysql) failed: Can't locate DBD/mysql.pm`) and install missing packages as needed (e.g. `sudo apt-get install libdbi-perl`). 
+
+* If your MINC toolkit is older than 1.9.14 and your scans have no Date of Birth value, you may see an _age unit error_ during DICOM to MINC conversion. Instructions for compiling a more recent version available on [MNI-BIC GitHub](https://github.com/BIC-MNI/minc-toolkit-v2).
 
 ### 2) Set up imaging insertion scripts
 
