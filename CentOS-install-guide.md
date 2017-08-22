@@ -118,7 +118,7 @@ The web page will prompt you for the following information:
 
  * `Admin Password`: whatever password you set when running the `mysql_secure_installation` step
 
- * `Database Name`: present to "LORIS", can be customized
+ * `Database Name`: already set to "LORIS", can be customised
 
 Click submit, and follow the instructions to enter the username and password of your backend user, and front end admin user. 
 
