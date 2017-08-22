@@ -34,7 +34,7 @@ sudo bash setup-ius.sh
 
 # update php7 specific packages
 sudo yum remove php-cli mod_php php-common
-sudo yum install php70u-json php70-xml mod_php70u php70u-cli php70u-mysqlnd 
+sudo yum install php70u-json php70-xml mod_php70u php70u-cli php70u-mysqlnd php70u-mbstring
 ``` 
 **MySQL:**
 
