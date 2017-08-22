@@ -107,11 +107,17 @@ cd /var/www/%project-name%/tools
 ./install.sh
 ```
 point your URL to: http://%IPADDRESS%/installdb.php
+
 (%IPADDRESS% will likely be the IP address of the VM you are ssh'ed into)
+
 The web page will prompt you for the following information: 
+
 `Server Hostname`: localhost if your database if hosted on your VM or the IP address of your database server
+
 `Admin Username`: should be "root" 
+
 `Admin Password`: whatever password you set when running the `mysql_secure_installation` step
+
 `Database Name`: present to "LORIS", can be customized
 
 Click submit, and follow the instructions to enter the username and password of your backend user, and front end admin user. 
