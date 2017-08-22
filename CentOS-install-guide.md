@@ -35,7 +35,7 @@ sudo yum install php70u-json php70-xml mod_php70u php70u-cli php70u-mysqlnd php7
 ``` 
 **MySQL:**
 
-(*Note:* Loris developers should skip steps relating to hosting mysql locally. Contact sysadmins for database credentials directly.)
+(*Note:* Loris developers (those NOT working with a .zip release codebase) should skip steps relating to hosting mysql locally. Contact sysadmins for database credentials directly.)
 ``` 
 sudo yum install mysql mysql-server
 ```
