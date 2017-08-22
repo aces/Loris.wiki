@@ -36,11 +36,27 @@ sudo bash setup-ius.sh
 sudo yum remove php-cli mod_php php-common
 sudo yum install php70u-json php70-xml mod_php70u php70u-cli php70u-mysqlnd 
 ``` 
+**MySQL:**
+(*Note:* Loris dev should skip steps relating to hosting mysql locally. Contact sysadmins for database credentials directly.)
+``` 
+sudo yum install mysql mysql-server
+# depending on your centOS configuration either use:
+sudo service mysqld start 
+# or
+sudo service mariadb start
+# and check with either 
+sudo service mysql status
+# or 
+sudo service mariadb status
+```
+Finalise the mysql/mariadb installation with (follow instructions to create a password the root user): 
+```
+mysql_secure_installation
+```
 **PHP Composer:**
 ```
 sudo curl -sS https://getcomposer.org/installer | php
 sudo mv composer.phar /usr/local/bin/composer
-
 ```
 # LORIS code base
 
@@ -88,6 +104,20 @@ service httpd status
 cd /var/www/%project-name%/tools
 ./install.sh
 ```
+point your URL to: http://%IPADDRESS%/installdb.php
+(%IPADDRESS% will likely be the IP address of the VM you are ssh'ed into)
+The web page will prompt you for the following information: 
+`Server Hostname`: localhost if your database if hosted on your VM or the IP address of your database server
+`Admin Username`: should be "root" 
+`Admin Password`: whatever password you set when running the `mysql_secure_installation` step
+`Database Name`: present to "LORIS", can be customized
+
+Click submit, and follow the instructions to enter the username and password of your backend user, and front end admin user. 
+
+You may have to manually paste the xml output to /var/www/%PROJECTNAME%/project/config.xml
+
+Your Loris instance should now be accessible by pointing your url to http://%IPADDRESS%
+
 Further configuration can be done using the LORIS configuration module.
 
 If there are any errors or you get a blank page, you'll have to troubleshoot
