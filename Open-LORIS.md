@@ -1,4 +1,4 @@
-LORIS is an open-source software that can be freely downloaded and installed anywhere for hosting datasets. 
+LORIS is an open-source software that can be freely downloaded and installed anywhere under GPL license for hosting datasets. 
 
 LORIS is also used by many consortia to host and share datasets.  
 
