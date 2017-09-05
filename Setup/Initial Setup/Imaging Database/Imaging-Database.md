@@ -55,21 +55,18 @@ Ensure these subdirectories are created manually, particularly:
 
          The MRI_alias field must be populated for each site contributing scans for its candidates
 
-      2. ##### mri_protocol table
+      2. ##### Visit_Windows table
+
+         Since the MINC insertion script checks the visit label against the Visit_Windows table, please ensure this table is fully populated.  Please see [Loris Setup: Visit Windows](https://github.com/aces/Loris/wiki/Project-Customization#iv-visit-windows)
+
+      3. ##### mri_protocol table
 
          Populate with one entry for every (type of) acquisition in the study protocol. Ranges of values (e.g. TE) are permitted. Scan_type column must match id from mri_scan_type table (e.g. t1=44), which was populated by default (fmri/bold entries should be added).   Note:  Do not include hyphens, spaces or periods in your mri_scan_type.Scan_type column values.
 
-        * Note as of [Loris 16.1](https://github.com/aces/Loris-MRI/releases), an option exists to force-load an MRI acquisition for a specified scan type, regardless of defined protocol checks.  See [Loris-MRI PR#141](https://github.com/aces/Loris-MRI/pull/141) for more information.
-
-      3. ##### Visit_Windows table
-
-         Since the MINC insertion script checks the visit label against the Visit_Windows table, please ensure this table is fully populated.  Please see [Loris Setup: Visit Windows](https://github.com/aces/Loris/wiki/Project-Customization#iv-visit-windows)
- 
-   2. #### Identifying scan types
-
-      Modify the imaging pipeline configuration file called /data/$PROJ/bin/mri/dicom-archive/.loris_mri/prod  : 
-
-      In the subroutine isFileToBeRegisteredGivenProtocol, modify the if statement to include all modalities. Labels must match Scan_type values in the mri_scan_type table:
+        ##### Notes on Scan type identification 
+        * By default, any scan will be inserted if it matches an _mri_protocol_ table entry.
+        * To force-load a specific MRI acquisition for a specified scan type, regardless of defined protocol checks, see [Loris-MRI PR#141](https://github.com/aces/Loris-MRI/pull/141) for details.
+        * To whitelist/blacklist specific scan types -- e.g. in case of protocol exclusion, case sensitivity or labelling variance -- modify _/data/$PROJ/bin/mri/dicom-archive/.loris_mri/prod_ subroutine: _isFileToBeRegisteredGivenProtocol()_, e.g.:
 
       ```
       if($acquisitionProtocol eq 't1' or $acquisitionProtocol eq 't2' or $acquisitionProtocol eq 'dti' or $acquisitionProtocol eq 'bold' or $acquisitionProtocol =~ /fmri/) { return 1; }
@@ -87,7 +84,7 @@ Ensure these subdirectories are created manually, particularly:
 As a first troubleshooting step, please verify [imaging installation setup/configuration](https://github.com/aces/Loris/wiki/Imaging-Database#installation-troubleshooting-notes).  
 
 #### One-step pipeline execution
-   As of _[Loris 16.1](https://github.com/aces/Loris-MRI/releases/)_, a single script is provided to run the imaging pre-processing and insertion pipeline sequence in one step ([details: MRI-PR#133](https://github.com/aces/Loris-MRI/pull/133)) 
+   The _batch_uploads_imageuploader_ script runs the imaging pre-processing and insertion pipeline sequence in a single step ([details: MRI-PR#133](https://github.com/aces/Loris-MRI/pull/133)) 
    ```bash 
    cd /data/$PROJ/bin/mri
    ./batch_uploads_imageuploader -profile prod < imageuploader_list >log_batch_imageuploader.txt 2>&1 
