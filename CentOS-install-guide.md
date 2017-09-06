@@ -1,4 +1,4 @@
-For the purpose of following LORIS conventions and easy understanding of all LORIS documentation, we recommend the following account names: 
+For easy understanding of LORIS conventions and documentation, we recommend using the following account names: 
 
 * lorisadmin : Linux user with sudo permission who will setup and manage Loris
 * lorisuser : MySQL user with limited (insert, delete, update, select...) permissions on the Loris database, for database transactions requested by the Loris front end
