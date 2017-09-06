@@ -41,7 +41,7 @@ Ensure these subdirectories are created manually, particularly:
 
 2. /data/$PROJ directory and subdirectories must be readable and executable by the Apache linux user.  It may also help to ensure the /data/ mount is executable.  
 ```
-* Depending on your operating system, some dependencies might be missing. During initial troubleshooting of the imaging pipeline, note any related error messages (e.g. `install_driver(mysql) failed: Can't locate DBD/mysql.pm`) and install missing packages as needed (e.g. `sudo apt-get install libdbi-perl`). 
+* Depending on your operating system, some dependencies might be missing. During initial troubleshooting of the imaging pipeline, note any related error messages (e.g. `install_driver(mysql) failed: Can't locate DBD/mysql.pm`) and install missing packages as needed (e.g. `sudo apt-get install libdbi-perl`, `sudo apt-get install libdbd-mysql-perl`). 
 
 * If your MINC toolkit is older than 1.9.14 and your scans have no Date of Birth value, you may see an _age unit error_ during DICOM to MINC conversion. Instructions for compiling a more recent version available on [MNI-BIC GitHub](https://github.com/BIC-MNI/minc-toolkit-v2).
 
