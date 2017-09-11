@@ -15,31 +15,29 @@
 
 ***
 
-   LORIS' Imaging insertion pipeline is composed of several Perl-based scripts and configuration files, which are housed in the [Loris-MRI git repo](https://github.com/aces/Loris-MRI).  With modifications, it can handle any modality of imaging data, and by default is designed for DICOM MRI data collected by a longitudinally-organized multisite study with a defined data acquisition protocol.  
+   LORIS' Imaging insertion pipeline is composed of several Perl-based scripts and configuration files, which are housed in the [Loris-MRI git repo](https://github.com/aces/Loris-MRI).  
 
    [View recent schematic for the **LORIS Imaging insertion pipeline flow**](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)
 
-Each new instance of LORIS will require some customization in these scripts in order to run the Imaging insertion pipeline, including the Imaging Uploader.  For projects with multiple modalities of imaging data, and/or heterogeneous data collection, further customization and development of these scripts will be required. 
+By default the pipeline is designed for **raw DICOM MRI** data, collected by a longitudinally-organized multisite study with a defined data acquisition protocol. 
+With modifications and further customization, it can handle any modality of imaging data.  
 
-**Formats:** By default, all DICOMS are converted both to [MINC](https://www.mcgill.ca/bic/software/minc) and NIfTI formats by LORIS' imaging insertion pipeline. After installation, conversion to NIfTI can be disabled (or re-enabled) in the _prod_ file via the variable _$no_nii_. (To disable, set $no_nii = 1;) 
+**Formats:** By default, all DICOMs are converted both to [MINC](https://www.mcgill.ca/bic/software/minc) and NIfTI formats by LORIS' imaging insertion pipeline. 
+> After installation, use the Config module to setting to enable/disable automatic conversion to NIfTI.
 
 ### 1) Install the [imaging pipeline codebase](https://github.com/aces/Loris-MRI)
 
-   Please follow [Readme in the Loris-MRI git repository](https://github.com/aces/Loris-MRI). 
-
-
-
-   **CentOS** installations: please also see [[CentOS Imaging installation transcript]]
+   Follow the [Loris-MRI Readme](https://github.com/aces/Loris-MRI).
 
 #### Installation Troubleshooting Notes 
-Configuration details are described in the [Loris-MRI Readme](https://github.com/aces/Loris-mri/tree/master). Key points to verify: 
+Key [configuration points](https://github.com/aces/Loris-mri/tree/master) to verify: 
 ```
 1. /data/* subdirectories were created by the imaging install script. 
 If not, it may be due to root:root ownership of the /data/ mount on your system.  
 Ensure these subdirectories are created manually, particularly:
 /data/$PROJ/data/* /data/$PROJ/bin/mri/ and /data/incoming/
 
-2. /data/$PROJ directory and subdirectories must be readable and executable by the Apache linux user.  It may also help to ensure the /data/ mount is executable.  
+2. /data/$PROJ directory and subdirectories must be readable and executable by the Apache linux user.  It may also help to ensure the /data/ mount is executable.  After any modifications, ensure you restart apache.  
 ```
 * Depending on your operating system, some dependencies might be missing. During initial troubleshooting of the imaging pipeline, note any related error messages (e.g. `install_driver(mysql) failed: Can't locate DBD/mysql.pm`) and install missing packages as needed (e.g. `sudo apt-get install libdbi-perl`, `sudo apt-get install libdbd-mysql-perl`). 
 
@@ -47,9 +45,7 @@ Ensure these subdirectories are created manually, particularly:
 
 ### 2) Set up imaging insertion scripts
 
-   Before attempting to run these Perl-based scripts on raw DICOM files, first configure LORIS for the imaging pipeline: 
-
-   1. #### Populate Loris database tables for MRI parameters
+   1. #### Populate Loris database tables 
 
       1. ##### psc table
 
@@ -57,42 +53,89 @@ Ensure these subdirectories are created manually, particularly:
 
       2. ##### Visit_Windows table
 
-         Since the MINC insertion script checks the visit label against the Visit_Windows table, please ensure this table is fully populated.  Please see [Loris Setup: Visit Windows](https://github.com/aces/Loris/wiki/Project-Customization#iv-visit-windows)
+Since the MINC insertion script checks the visit label against the Visit_Windows table, please ensure this table is fully populated.  Please see [Loris Setup: Visit Windows](https://github.com/aces/Loris/wiki/Project-Customization#iv-visit-windows)
 
       3. ##### mri_protocol table
 
-         Populate with one entry for every (type of) acquisition in the study protocol. Ranges of values (e.g. TE) are permitted. Scan_type column must match id from mri_scan_type table (e.g. t1=44), which was populated by default (fmri/bold entries should be added).   Note:  Do not include hyphens, spaces or periods in your mri_scan_type.Scan_type column values.
+Populate with one entry for every (type of) acquisition in the study protocol. Ranges of values (e.g. TE) are permitted. Scan_type column must match id from mri_scan_type table (e.g. t1=44), which was populated by default (fmri/bold entries should be added).   Note:  Do not include hyphens, spaces or periods in your mri_scan_type.Scan_type column values.
 
         ##### Notes on Scan type identification 
         * By default, any scan will be inserted if it matches an _mri_protocol_ table entry.
-        * To force-load a specific MRI acquisition for a specified scan type, regardless of defined protocol checks, see [Loris-MRI PR#141](https://github.com/aces/Loris-MRI/pull/141) for details.
+        * To force-load a specific MRI acquisition see (below) [bypassing protocol violation checks](Bypassing-protocol-violation-checks)
         * To whitelist/blacklist specific scan types -- e.g. in case of protocol exclusion, case sensitivity or labelling variance -- modify _/data/$PROJ/bin/mri/dicom-archive/.loris_mri/prod_ subroutine: _isFileToBeRegisteredGivenProtocol()_, e.g.:
 
       ```
       if($acquisitionProtocol eq 't1' or $acquisitionProtocol eq 't2' or $acquisitionProtocol eq 'dti' or $acquisitionProtocol eq 'bold' or $acquisitionProtocol =~ /fmri/) { return 1; }
       ```
 
-   3. #### DICOM header masking/anonymizing:
+     4. ##### Configuration module
 
-      In the Configuration module, section "DICOM Archive" settings, enter regex patterns which will detect and mask identifying information in the PatientID and PatientName DICOM header fields, when displayed in the DICOM Archive module.  Additional regex fields in this Configuration section enable identification of living and Lego phantom scans.
+* "DICOM Archive" section: Enter regex pattern to ensure identifying information in the PatientID or PatientHeader field is not displayed in the DICOM Archive module.  Living and Lego Phantom regex fields in this section enable identification of these special scans.
 
-      > Note: Host and main project URL fields in Configuration module (within the "WWW" settings section) may default to localhost, requiring modification.
+* "WWW" section: Verify your Host and main project URL config settings
 
-### 3) Executing and troubleshooting the imaging insertion scripts 
+* "Paths" section: Verify _LORIS-MRI code_, _MRI-Upload Directory_, _Images_ settings
 
-   For projects using the Imaging Uploader front-end module, see [Imaging Uploader](#4-imaging-uploader) section on configuring and running the Imaging pipeline together with the Imaging Uploader.   Note the Imaging pre-processing and insertion pipeline has been designed by default for MRI, and assumes raw DICOM data insertion.  
-As a first troubleshooting step, please verify [imaging installation setup/configuration](https://github.com/aces/Loris/wiki/Imaging-Database#installation-troubleshooting-notes).  
+* "Imaging Pipeline" section: Verify all paths
 
-#### One-step pipeline execution
-   The _batch_uploads_imageuploader_ script runs the imaging pre-processing and insertion pipeline sequence in a single step ([details: MRI-PR#133](https://github.com/aces/Loris-MRI/pull/133)) 
+*  "Study" section: Set _ImagingUploader Auto-Launch_ to "Yes" only if you want files to be automatically inserted after they are uploaded to the server. For initial upload troubleshooting, it is recommended to leave the default "No".
+
+### 3a) Imaging Uploader 
+The Imaging Uploader module provides a user-friendly interface for transferring an imaging dataset to the Loris server, before it is handled by the imaging pre-processing and insertion pipeline scripts.  
+
+#### Configuration
+   To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, first please follow the [Imaging Uploader Readme](https://github.com/aces/Loris/blob/master/modules/imaging_uploader/README.md). 
+Please note this file is stored under the modules/imaging_uploader directory in the Loris codebase.
+
+> **Missing visit label options?** The Imaging Uploader's Visit label options are drawn from the list of all timepoints registered in the database _where CenterID != 1_ (this CenterID [is reserved for DCC candidates](https://github.com/aces/Loris/wiki/Project-Customization#4-define-study-sites)).  If you do not see a particular visit label option in the Uploader's dropdown select, simply create a new timepoint for any (non-DCC) candidate with that visit label (via Candidate menu, Access Profiles). The visit label should then automatically appear in the Uploader's dropdown options. 
+
+### Post-Upload: Pre-processing and Insertion into Loris
+
+   After an imaging dataset is uploaded to the Loris server, run the script _imaging_upload_file.pl_ to run the pre-processing and insertion pipeline scripts that load the imaging data into the Loris database tables. 
+Provide the upload_id value and uploaded dataset name (e.g. 608, AAA0001_513067_V01.zip):
+``` bash
+    cd /data/$PROJ/bin/mri
+    uploadNeuroDB/imaging_upload_file.pl -profile prod -verbose -upload_id 608 /data/incoming/AAA0001_513067_V01.zip 
+```
+
+See also: [Logs](#log-files)
+
+#### Troubleshooting Insertion of uploaded datasets
+If upload was successful but issues were encountered with the imaging insertion pipeline scripts:
+* CentOS: check for additional dependencies/configurations (e.g. Dicom Dictionary path) in the detailed [CentOS Imaging Installation transcript],
+* Manually re-run the entire pipeline sequence: _[imaging_upload_file.pl](#post-upload-pre-processing-and-insertion-into-loris)_ 
+* If one of the final steps such as the MINC conversion is failing, you may wish to just re-run the tarchiveLoader script. 
+* See also [re-running the Imaging pipeline](#re-running-the-imaging-pipeline) section for troubleshooting information.   
+
+### Setting up Imaging AutoLaunch
+
+* To automatically preprocess, validate and insert all uploaded scans into the database, set _ImagingUploader Auto-Launch_ to "Yes" in the `Config` module, "Study" section. 
+* For initial setup and configuration, it is recommended to [manually run the imaging pipeline scripts](#3b-Running-the-insertion-pipeline) for each uploaded dataset.  
+* Note that your _lorisadmin_ user must also be part of the apache group (e.g. www-data). 
+
+#### Server Processes Manager
+
+The Server Processes Manager module (Admin menu) shows all server jobs launched by Imaging Uploader. The exact Output and Error file names for each upload/insertion are easily found in this module.  The Exit Code file describes the exit status of the job.  
+
+Caveat: By default these log files are output to /tmp/ and deleted. To avoid deletion, edit [deleteProcessFiles()](https://github.com/aces/Loris/blob/master/modules/server_processes_manager/php/AbstractServerProcess.class.inc#L521) to return false.  (See also: [Logs](#log-files)). 
+
+### 3b) Running the insertion pipeline
+
+An alternative to the front-end Imaging Uploader is to load scans in LORIS via the back-end pipeline scripts.  This is commonly used for automating the image insertion process.  The pipeline can be launched in a single command, or by calling the constituent scripts in sequence: 
+
+#### One-step insertion
+The _batch_uploads_imageuploader_ script runs in a single step the imaging pre-processing and insertion pipeline sequence  ([details: MRI-PR#133](https://github.com/aces/Loris-MRI/pull/133)).
    ```bash 
    cd /data/$PROJ/bin/mri
    ./batch_uploads_imageuploader -profile prod < imageuploader_list >log_batch_imageuploader.txt 2>&1 
    ```
 
-The input file ```imageuploader_list``` is a text file and must be structured as one line per dataset (example for 2 entries shown below).  Each line (for each scanset) consists of space delimited 1) the full path to the DICOM zipped scanset, 2) _Y_ or _N_ depending on whether the scan is for a phantom or not, and 3) patient name following the PSCID_CandID_VisitLabel Loris convention for real candidates and left BLANK for phantoms.
+The input file ```imageuploader_list``` must be a space-delimited text file, listing one line per dataset (see example below).  Each line gives:
+* 1) the full path to the DICOM zipped scanset, 
+* 2) _Y_ or _N_ depending on whether the scan is for a phantom or not
+* 3) PSCID_CandID_VisitLabel Loris convention for "patient name".  Leave blank for phantoms.
 
-An example of uploading 2 entries/scans to be uploaded (one human subject and one phantom):
+An example ```imageuploader_list``` file for 2 entries/scans to be uploaded (one human subject and one phantom):
 ```
     /data/incoming/PSC0001_123457_V1.tar.gz N PSC0000_123456_V1
     /data/incoming/Lego_Phantom_MNI_20140101.zip Y
@@ -102,22 +145,22 @@ An example of uploading 2 entries/scans to be uploaded (one human subject and on
 Projects wishing to customize the execution of pipeline steps can run the following scripts in sequence:  
    > See also **[2015 Imaging Pipeline Flow Schematic](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)** and [older UML diagrams of MRI and DICOM tar pipeline](https://github.com/aces/Loris-MRI/wiki/Loris-MRI-imaging-tables-schema-(ERD)) 
 
-   - **dicomTar.pl**: Tars DICOMs into /data/$PROJ/data/tarchive and loads the tarchive table with DICOM header data.  
+* 1)  **dicomTar.pl**: Tars DICOMs into /data/$PROJ/data/tarchive and loads the tarchive table with DICOM header data  
 
-E.g. Sample command to load a pre-registered subject visit from site DCC, given a DICOM dataset organized under $IncomingPath/PSCID_DCCID_VisitLabel :
+E.g. Sample command to load a pre-registered subject visit from site DCC, given a DICOM dataset organized under $IncomingPath/PSCID_DCCID_VisitLabel/ :
 
    ```bash
 cd /data/$PROJ/bin/mri
 dicom-archive/dicomTar.pl /data/$PROJ/data/incoming/DCC0001_513066_V01 /data/$PROJ/data/tarchive -verbose -clobber -database -profile prod -centerName DCC -mri_upload_update  > yourLogFile1.txt 2>&1 
    ```
-   - **tarchive_loader** script (or [batch_uploads_tarchive](other-imaging-scripts)): loads imaging datasets, runs minc conversion and stores header information into the files and parameter_file tables; Creates candidate sessions if none exists.  
+* 2) **tarchive_loader** script (or [batch_uploads_tarchive](other-imaging-scripts)): loads imaging datasets, runs minc conversion and stores header information into the files and parameter_file tables; Creates candidate sessions if none exists.  
 
    ```bash
 cd /data/$PROJ/bin/mri
 uploadNeuroDB/tarchiveLoader -globLocation -profile prod  /data/$PROJ/data/tarchive/DCM_2009-03-19_DCC0001_513066_V01.tar > _yourLogFile2.txt_  2>&1
    ```
 
-#### Verify loaded images
+### Verify loaded images and Troubleshooting
 Once an MRI scan session has been inserted, you should see a link in the Imaging Browser main page to the dataset, as well as a link from the Dicom Archive module "View Images". If you cannot download Mincs or Dicoms, ensure that the /data/_$project_/data/assembly directory and subdirectories are executable. 
 
 Verify in the Imaging Browser's View Session page that a jpg showing 3 slice orientations displays properly; if not, verify your permissions and restart apache:
@@ -175,65 +218,9 @@ For backing up, re-labelling and re-loading MRI datasets with QC information, se
 
 In cases where a subject was scanned in two scanner sessions within a single study Timepoint, both datasets should be loaded and associated to the same visit label / session table record. Create separate tarchives for each DICOM dataset upload each to the same visit.  
 
-### 4) Imaging Uploader
-
-   The Imaging Uploader provides a user-friendly interface for transferring an imaging dataset to the Loris server, before it is handled by the imaging pre-processing and insertion pipeline scripts.  
-
-Note that once the data is uploaded onto your Loris server, the Imaging Uploader will _not_ by default automatically launch the imaging pipeline scripts to preprocess, validate and insert the data into the database.  The Imaging AutoLaunch feature can be used to automatically run these imaging pipeline scripts, or a cronjob can be used to run the scripts.
-
-For initial setup and configuration, it is recommended to launch the imaging pipeline via the back-end for each uploaded dataset.  Note that your _lorisadmin_ user must also be part of the apache group (e.g. www-data). 
-
-#### Configuration
-   To use the Imaging Uploader (formerly MRI Upload) module for upload and insertion of scans via a browser, first please follow the [Imaging Uploader Readme](https://github.com/aces/Loris/blob/master/modules/imaging_uploader/README.md). 
-Please note this file is stored under the modules/imaging_uploader directory in the Loris codebase.
-
-   Second, in the Configuration module in the Loris front end: 
-
-   Study section:  Set _ImagingUploader Auto-Launch_ as desired.  For initial data upload troubleshooting, it is set to "No" by default.
-
-   Paths section: 
-* _LORIS-MRI code_ : /data/$PROJ/bin/mri/
-* _MRI-Upload Directory_ :  /data/incoming/
-* _Images_ /data/$PROJ/data/
-
-Third, note carefully the configuration settings for apache, unix user accounts, and directories described in [Loris-MRI Installation Readme](https://github.com/aces/Loris-mri/tree/master).  After any modifications, ensure you restart apache.  
-
-**Missing visit label options?** The Imaging Uploader's Visit label options are drawn from the list of all timepoints registered in the database _where CenterID != 1_ (this CenterID [is reserved for DCC candidates](https://github.com/aces/Loris/wiki/Project-Customization#4-define-study-sites)).  If you do not see a particular visit label option in the Uploader's dropdown select, simply create a new timepoint for any (non-DCC) candidate with that visit label (via Candidate menu, Access Profiles). The visit label should then automatically appear in the Uploader's dropdown options. 
-
-### Post-Upload: Pre-processing and Insertion into Loris
-
-   After an imaging dataset is uploaded to the Loris server, run the script _imaging_upload_file.pl_ to run the pre-processing and insertion pipeline scripts that load the imaging data into the Loris database tables. 
-Provide the upload_id value and uploaded dataset name (e.g. 608, AAA0001_513067_V01.zip):
-``` bash
-    cd /data/$PROJ/bin/mri
-    uploadNeuroDB/imaging_upload_file.pl -profile prod -verbose -upload_id 608 /data/incoming/AAA0001_513067_V01.zip 
-```
-
-See also: [Logs](#log-files)
-
-#### Troubleshooting Insertion of uploaded datasets
-If upload was successful but issues were encountered with the imaging insertion pipeline scripts:
-* CentOS: check for additional dependencies/configurations (e.g. Dicom Dictionary path) in the detailed [CentOS Imaging Installation transcript],
-* Manually re-run the entire pipeline sequence using _[imaging_upload_file.pl](#post-upload-pre-processing-and-insertion-into-loris)_ 
-* For further information on the scripts also see [Imaging Insertion Pipeline Troubleshooting](#3-executing-and-troubleshooting-the-imaging-insertion-scripts) steps. 
-* If one of the final steps such as the MINC conversion is failing, you may wish to just re-run the tarchiveLoader script. 
-* See also [re-running the Imaging pipeline](#re-running-the-imaging-pipeline) section for troubleshooting information.   
-
-### Setting up Imaging AutoLaunch
-
-_Note: This feature is in Beta_
-
-The Configuration module (Study section) features a "Imaging Uploader Autolaunch" setting which is set to No for new installation of Loris, so that initial pipeline setup and troubleshooting can be supervised manually.  Once the pipeline is configured and running smoothly, this setting may be used to run the Imaging Upload and insertion pipeline in one step, with a few additional modifications.
-
-#### Server Processes Manager
-
-The Server Processes Manager module (Admin menu) shows all server jobs launched by Imaging Uploader to run the imaging insertion pipeline on an uploaded MRI dataset. Paths to the Stdout and Stderr log files and Exit Code file generated by each job are indicated. The Exit Code file contains a descriptive message regarding the exit status of the job.  
-
-By default these log files are output to /tmp/ and deleted. To avoid deletion, edit [deleteProcessFiles()](https://github.com/aces/Loris/blob/master/modules/server_processes_manager/php/AbstractServerProcess.class.inc#L521) to return false.  (See also: [Logs](#log-files)). 
-
 ### 5) Queue Manager (optional/recommended)
 
-   Installing Sun GridEngine (SGE) is useful for managing the server processing load for all scripts. 
+   Installing Sun GridEngine (SGE) is useful for managing the server processing load for all scripts. Use the `Configuration` module setting `isqsub` to tell the pipeline whether a queue manager is installed. 
 
 ### 6) Email Notifications
 
