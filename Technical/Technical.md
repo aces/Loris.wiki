@@ -11,11 +11,10 @@ _Under construction_
 
 Documentation includes: 
 * Readmes in the repo including [Front-End Developer Guide to LORIS](https://github.com/aces/Loris/blob/master/LORIS_react.README.md)
+* [[Guide to Loris React components]]
 * [[LORIS Dictionary/Glossary|LORIS-Dictionary]]
 * [[How to make a LORIS module]]
 * [[How LORIS URLs work]]
-* [[Guide to Loris React components]]
-* [Working with React (Readme)](https://github.com/aces/Loris/blob/master/LORIS_react.README.md)
 * [[About superuser]]
 * [[Developer's Instrument Guide]]
 * [[LORIS module testing]]
