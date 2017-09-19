@@ -10,6 +10,7 @@ _Under construction_
 * Notes on [[Code Customization]]
 
 Documentation includes: 
+* Readmes in the repo including [Front-End Developer Guide to LORIS](https://github.com/aces/Loris/blob/master/LORIS_react.README.md)
 * [[LORIS Dictionary/Glossary|LORIS-Dictionary]]
 * [[How to make a LORIS module]]
 * [[How LORIS URLs work]]
