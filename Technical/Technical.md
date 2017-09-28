@@ -3,6 +3,7 @@
 _Under construction_
 
 * [[How to contribute|Development]]
+* Repo [Contributing.md](https://github.com/aces/Loris/blob/master/CONTRIBUTING.md)
 * [Coding Standards (docs/)](https://github.com/aces/Loris/blob/master/docs/CodingStandards)
 * [[Code Review Checklist]]
 * [Pull Request template (available after 17.0 release)](https://github.com/aces/Loris/blob/master/PULL_REQUEST_TEMPLATE.md)
