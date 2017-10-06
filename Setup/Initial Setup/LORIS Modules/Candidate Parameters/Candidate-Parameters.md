@@ -36,4 +36,5 @@ Candidate Parameter fields, displayed in the [[Candidate Information page|Candid
    4. Adding the parameter to config.xml:
 
       Locate your config.xml file (located under `Loris/project`), and add the following under `<HeaderTable>`
+
       `<parameter_candidate>$NAME_OF_PARAMETER</parameter_candidate>`
