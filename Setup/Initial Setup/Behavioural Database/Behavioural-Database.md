@@ -73,13 +73,18 @@ Each question requires the following fields:
 
 Click the Add Row button once all field information has been completed. In the preview panel underneath, click to edit any Question Name (in column Database Name (DB)). 
 
-Click on the Save tab to Validate, then Save to complete your instrument, which will download the `$TESTNAME.linst` file to your computer.  
+####   Name and Download the instrument
+
+Click on the Save tab -- provide a short name (Filename) for your instrument, and the full title of the instrument (Instrument Name).  
+_Important:_ The Filename (aka `$TESTNAME`) should not contain hyphens, apostrophes, spaces, accents or special characters. 
+
+Finally, click the `Save` button to download the `$TESTNAME.linst` file to your computer.  
 
 ###   ii. Create and add Instrument tables to database
 
 _Note: scripts may generate PHP Notice messages, which is normal and should not affect output._
 
-Copy the downloaded `$TESTNAME.linst` file from your local machine into `/var/www/loris/project/instruments/` on the LORIS server, and ensure the file is apache-readable (e.g. `chmod a+r`). 
+Copy the downloaded `$TESTNAME.linst` file from your local computer into `/var/www/loris/project/instruments/` on the LORIS server, and ensure the file is apache-readable (e.g. `chmod a+r`). 
 
 Then generate its MySQL table schema file (`$TESTNAME.sql`):
 
