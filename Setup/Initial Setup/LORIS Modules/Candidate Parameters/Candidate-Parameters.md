@@ -33,8 +33,6 @@ Candidate Parameter fields, displayed in the [[Candidate Information page|Candid
 
       Candidate parameter values are entered via the Candidate Information page.  In the back end, values can also be inserted or modified via the parameter_candidate table, using the ParameterTypeID value from the parameter_type table to identify each field. Note: values must conform to the field definition provided in the Type column of the parameter_type table, e.g. "enum('6month', '12month')".
 
-   4. Adding the parameter to config.xml:
-
-      Locate your config.xml file (located under `Loris/project`), and add the following under `<HeaderTable>`
+   4. To additionally display this parameter in the Header table at the top of the Timepoint list and Instrument list pages, add the parameter name to the <HeaderTable> section of `project/config.xml`, within a tag for parameter table name (e.g. `parameter_candidate`):
 
       `<parameter_candidate>$NAME_OF_PARAMETER</parameter_candidate>`
