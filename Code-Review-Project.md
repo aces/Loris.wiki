@@ -39,7 +39,7 @@ The content below serves as preliminary guidelines for using the ***Code Review*
    - **Author Needs To Incorporate Changes** if code changes are requested by reviewer.
    - **Needs Senior Developer Review** if code changes are approved and the *Passed Manual Tests* label has already been added to the PR.
  - Testers select a PR from either the **Needs Testing** or **Needs Review** sections and self-assign themselves as *Assignee* if not done so already.
- - After the testing is complete, testers have the mandate to append the *Passed Manual Tests* Label to the PR.
+ - After the testing is complete, testers have the mandate to append the *Passed Manual Tests* Label to the PR. Otherwise, testers need to move the PR in the **Author Needs To Incorporate Changes** section and describe the error or failure.
  - Authors are responsible of managing their own PRs categorised as **Author Needs To Incorporate Changes** and subsequently transfer them into the appropriate category:
    - **Needs Review** if review has not yet been done on PR.
    - **Needs Testing** if review was successfully completed and PR is still missing manual testing.
