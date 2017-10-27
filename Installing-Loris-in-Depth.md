@@ -25,6 +25,8 @@ When you're done, don't forget to continue following the rest of the [[Setup Gui
 1. `sudo a2enmod php7.0`, this enables the module for apache2, in case it wasn't enabled before
 1. `sudo service apache2 restart`, this restarts the web server, allowing changes (like modules being enabled) to take effect
 
+> Ensure you have set up your MySQL root credential before continuing further. 
+
 <!--
 
 > To future maintainers of this documentation,
@@ -98,7 +100,7 @@ You may choose to run everything on `root` but that is not necessarily desirable
 
 <!-- [[img/Installing-Loris-After-Installing-Prerequisites/creating-user-create.png]] -->
 
-# Getting the LORIS Files
+# Getting the LORIS codebase
 
 Make sure you're ssh'd as `<unix-user>`
 
