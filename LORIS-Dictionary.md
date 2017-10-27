@@ -104,7 +104,7 @@ LORISForm - link to wiki page
 
 **Visit Window:** table that must be populated with all visit labels. The Imaging Pipeline critically depends on this. The populate_visit_windows.php script populates this table based on the config.xml. 
 
-**Window Difference:**
+**Window Difference:** The calculated difference in days between the intended Visit Window age range and the actual (date of) administration for an instrument.  For example in an infant study, if an instrument with a defined Visit Window of 6-12 months of age is administered on a 13-month-old candidate, the Window Difference is 1 month i.e. exceeding the Visit Window by 1 month. This difference is calculated and displayed _in days_ at the head of every instrument form.  
 
 **Withdrawal:** If a candidate withdraws participation from the study, the visit phase should be marked as withdrawn by clicking the “Withdrawal” button and sent to the DCC.
 
