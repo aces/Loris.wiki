@@ -1,6 +1,7 @@
 The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
 
 The following instructions must be executed in sequence. If you get an error at any of the steps, troubleshoot them before continuing.
+> [Click here for Brief installation instructions](https://github.com/aces/Loris/wiki/Installing-Loris-in-Brief)
 
 When you're done, don't forget to continue following the rest of the [[Setup Guide|Setup]] including imaging setup.
 
