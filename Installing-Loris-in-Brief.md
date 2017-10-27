@@ -1,6 +1,7 @@
-This page details steps for **Ubuntu 16.04**, for Loris 17.*
+This page details steps for **Ubuntu 16.04**, for Loris 18.*
 
 The following instructions must be executed in sequence. If you get an error at any of the steps, troubleshoot them before continuing.
+> [Click here for Detailed installation instructions](https://github.com/aces/Loris/wiki/Installing-Loris-in-Depth)
 
 When you're done, don't forget to continue following the rest of the [[Setup Guide|Setup]] including imaging setup.
 
@@ -42,7 +43,7 @@ Make sure you're ssh'd as `lorisadmin`
 > Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
 
 1. `cd /var/www`
-1. [[Get the latest release URL|https://github.com/aces/Loris/wiki/Getting-the-Release]] and then (e.g.) `sudo wget https://github.com/aces/Loris/archive/v17.0.6.zip -O release.zip`
+1. [[Get the latest release URL|https://github.com/aces/Loris/wiki/Getting-the-Release]] and then (e.g.) `sudo wget https://github.com/aces/Loris/archive/v18.0.2.zip -O release.zip`
 1. `sudo unzip release.zip`
 1. `ls`, you should see a directory named `Loris-_XX-X-X_`
 1. `sudo mv Loris* loris`
@@ -73,6 +74,8 @@ Assuming you let the install script configure apache2 for you but it didn't work
 1. `sudo service apache2 restart`
 
 # Installing the Database - 1 of 2
+
+You must already have mysql installed, and root credential set up. 
 
 1. Figure out your `<loris-url>` (It's probably the IP address of your remote machine)
 1. Open your internet browser
