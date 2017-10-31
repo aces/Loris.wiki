@@ -183,6 +183,8 @@ Error and output messages from the imaging insertion scripts are logged in files
 
 Scans whose parameters can't be matched against the `mri_protocol` table during the imaging insertion process, will be flagged as protocol violations and will not have their minc/nifti volumes loaded in the database.  Review these in the front-end _Mri Violations_ module (Imaging menu). The type of error (scan identification, protocol violation) will be listed.
 
+   > See also notes on protocol checks and flagging of protocol violations in [**LORIS MRI Pipeline Flowchart**](https://drive.google.com/open?id=0B3CILaw6mATHU0huc192R2I4MXM)
+
 ##### Bypassing protocol violation checks
 
 For cases when a scan has triggered a protocol violation, the minc volume can be force-loaded into LORIS by running: 
