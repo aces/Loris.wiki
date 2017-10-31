@@ -17,7 +17,7 @@
 
    LORIS' Imaging insertion pipeline is composed of several Perl-based scripts and configuration files, which are housed in the [Loris-MRI git repo](https://github.com/aces/Loris-MRI).  
 
-   [View recent schematic for the **LORIS Imaging insertion pipeline flow**](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)
+   [View recent schematic for the **LORIS Imaging insertion pipeline scripts**](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)
 
 By default the pipeline is designed for **raw DICOM MRI** data, collected by a longitudinally-organized multisite study with a defined data acquisition protocol. 
 With modifications and further customization, it can handle any modality of imaging data.  
