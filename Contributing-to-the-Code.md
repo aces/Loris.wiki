@@ -18,6 +18,7 @@ _**GitHub**_ offers several systems for organising _Pull Requests_ and _Issues_.
 ### Procedure
 
 _In order for a Pull Request to be processed as quickly as possible, it is crucial for each party involved to fulfill their responsibilities as follows._
+> Note that only developers who are members of our GitHub _loristeam_ can add labels and milestones to PRs. 
 
 The tasks below lie with the _**Developer issuing the Pull Request**_:
    1. Choosing the **correct branch** to issue the Pull Request. See [_Choosing Branch and [branch] label_](https://github.com/ridz1208/Loris/wiki/Contributing-to-the-Code#choosing-branch-and-branch-label) section below
