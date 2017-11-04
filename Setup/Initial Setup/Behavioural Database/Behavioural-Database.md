@@ -220,15 +220,15 @@ Follow these steps to test an instrument:
 
 A front-end user can only create candidates and visits for the site they belong to. Superusers can change a user's site (including their own) under the User Accounts module. 
 
-   _For **Loris 16.0 and prior**: For sandbox debugging purposes, ensure the following section appears in `config.xml`, and toggle `<showDatabaseQueries>` to show (1) or hide (0) MySQL queries in the browser. This feature may interfere with JavaScript running in the page, and should not be used in production instances._
+#### showDatabaseQueries
+Toggling the following setting in `config.xml` can help in troubleshooting MySQL statements sent to the database.  Set `<showDatabaseQueries>` to show (`1`) or hide (`0`) MySQL queries at the top of the browser. 
 
 ```xml
-...
 <gui>
     <showDatabaseQueries>0</showDatabaseQueries>
 </gui>
-...
 ```
+This feature does not work in all modules and may interfere with JavaScript running in the page, and should never be used in production instances.
 
 ## 7) Double Data Entry
 
