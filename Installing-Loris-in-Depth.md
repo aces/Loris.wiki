@@ -231,10 +231,12 @@ You now have the basic LORIS features installed and are [ready to set up](https:
 #### Help! `<loris-url>` is loading a blank white page!
 #### Help! `<loris-url>` is saying it cannot read/write `templates_c`!
 
-Check the following
+Verify the following in your LORIS setup
 
-1. The `'base'` path is configured correctly (this should be the case if done automatically).
-The path has to end with a forward slash `/` and should look like, `/var/www/loris/`.
+1. The LORIS `'base'` path is configured correctly in the Configuration module / back-end Config table. 
+This should be the case if done automatically.  The path has to end with a forward slash `/` and should look like, `/var/www/loris/`.
+If your front end isn't loading, check this Config setting via the MySQL back-end : [Troubleshooting information here](https://github.com/aces/Loris/wiki/Project-Customization#troubleshooting-configuration-settings)
+
 1. That `loris/smarty/templates_c` exists; if it doesn't,
     1. `cd loris/smarty`
     1. `sudo mkdir templates_c`
@@ -242,4 +244,4 @@ The path has to end with a forward slash `/` and should look like, `/var/www/lor
 
 1. That `loris/smarty/templates_c` is owned by `www-data` (Run `ls -al` to check) or has `777` permissions (Not ideal but `install.sh` does something similar, Run `sudo chmod 777 loris/smarty/templates_c`)
 
-> Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
+> Note that the path is assumed to be `/var/www/loris/` however your own path may be var/www/`<project-name>`, depending on your setup. 
