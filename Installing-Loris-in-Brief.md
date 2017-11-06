@@ -43,7 +43,7 @@ Make sure you're ssh'd as `lorisadmin`
 > Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
 
 1. `cd /var/www`
-1. [[Get the latest release URL|https://github.com/aces/Loris/wiki/Getting-the-Release]] and then (e.g.) `sudo wget https://github.com/aces/Loris/archive/v18.0.2.zip -O release.zip`
+1. [[Get the latest release URL|https://github.com/aces/Loris/wiki/Getting-the-Release]] and then (e.g.) `sudo wget https://github.com/aces/Loris/archive/v18.0.4.zip -O release.zip`
 1. `sudo unzip release.zip`
 1. `ls`, you should see a directory named `Loris-_XX-X-X_`
 1. `sudo mv Loris* loris`
@@ -75,13 +75,13 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 # Installing the Database - 1 of 2
 
-You must already have mysql installed, and root credential set up. 
+You must already have MySQL installed, and MySQL root credential set up. 
 
 1. Figure out your `<loris-url>` (It's probably the IP address of your remote machine)
 1. Open your internet browser
 1. Navigate to `<loris-url>/installdb.php`
 1. Fill in `<mysql-host-name>`; if the MySQL server is on the same machine that is hosting Loris, it will be `localhost`
-1. Fill in `<mysql-admin-username>`; it is easiest to just use `root`
+1. Fill in `<mysql-admin-username>`; it is easiest to just use the existing MySQL `root` credential
 1. Fill in `<mysql-admin-password>`
 1. Fill in `<mysql-database>`; this database must not exist yet as the installer will try to create it
 1. Submit
@@ -90,7 +90,7 @@ You must already have mysql installed, and root credential set up.
 
 # Installing the Database - 2 of 2
 
-1. Fill in `<mysql-user-username>`, `<mysql-user-password>`; 
+1. Fill in `<mysql-user-username>`, `<mysql-user-password>`; must not be the same as root/admin MySQL credential
 1. Fill in `<loris-admin-username>`, `<loris-admin-password>`; 8 or more characters, must include a capital letter and a special character
 1. Submit
 
