@@ -119,6 +119,8 @@ You now have the basic LORIS features installed and are [ready to set up](https:
 
 Check the following:
 
+1. The `base` path Config setting is correct [Troubleshooting instructions here](https://github.com/aces/Loris/wiki/Project-Customization#troubleshooting-configuration-settings)
+
 1. That `/var/www/loris/smarty/templates_c` exists; if it doesn't,
     1. `cd /var/www/loris/smarty`
     1. `sudo mkdir templates_c`
