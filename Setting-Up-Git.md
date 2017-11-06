@@ -55,7 +55,8 @@ Make sure you're ssh'd as `<unix-user>`
 1. Run `sudo apt-get install -y git`, if you don't have `git` yet
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
 1. Run `cd <loris-directory>`
-1. Run `git clone <git-clone-url>`
+1. Run `git clone <git-clone-url> .`
+> Important: note the **period** -- the last argument in this git clone command
 1. Wait while it clones
 1. Clone complete
 
@@ -69,13 +70,13 @@ Make sure you're ssh'd as `<unix-user>`
 Make sure you're ssh'd as `<unix-user>`
 
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
-1. Run `cd <loris-directory>/Loris`
+1. Run `cd <loris-directory>`
 1. Run `git config --global user.name "<git-name>"`
 
 # Adding `aces/Loris`
 
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
-1. Run `cd <loris-directory>/Loris`
+1. Run `cd <loris-directory>`
 1. Run `git remote add aces https://github.com/aces/Loris.git`
 1. Run `git fetch aces`
 
