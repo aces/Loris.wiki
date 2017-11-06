@@ -90,8 +90,8 @@ You must already have mysql installed, and root credential set up.
 
 # Installing the Database - 2 of 2
 
-1. Fill in `<mysql-user-username>`, `<mysql-user-password>`; they can be anything you want, really
-1. Fill in `<loris-admin-username>`, `<loris-admin-passwrd>`; they can be anything you want, really
+1. Fill in `<mysql-user-username>`, `<mysql-user-password>`; 
+1. Fill in `<loris-admin-username>`, `<loris-admin-password>`; 8 or more characters, must include a capital letter and a special character
 1. Submit
 
 [[img/Installing-Loris-After-Installing-Prerequisites/install-db-user-zoomed-4.png]]
@@ -103,7 +103,6 @@ You must already have mysql installed, and root credential set up.
 1. Fill in `<loris-admin-username>`
 1. Fill in `<loris-admin-password>`
 1. Log in
-1. Maybe add your username and password to a password manager?
 
 [[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-3.png]]
 
