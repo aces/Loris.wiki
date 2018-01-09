@@ -16,8 +16,8 @@ For older versions of Ubuntu, we recommend adapting the 16.04 installation instr
 
 ## CentOS
 
-+ [CentOS Readme](https://github.com/aces/Loris/wiki/CentOS-install-guide), last tested for 18.0
-+ [CentOS Install Guide](https://github.com/aces/Loris/wiki/CentOS-install-guide) 
++ [CentOS Install Guide](https://github.com/aces/Loris/wiki/CentOS-install-guide), last tested for 18.0
++ older/overlapping: [CentOS Readme](https://github.com/aces/Loris/blob/master/README.CentOS6.md) 
 
 ## Mac OS X
 
