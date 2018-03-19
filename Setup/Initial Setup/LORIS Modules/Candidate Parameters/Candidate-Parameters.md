@@ -23,7 +23,7 @@ Candidate Parameter fields, displayed in the [[Candidate Information page|Candid
       parameter_type pt WHERE ptc.Name='Candidate Parameters' AND pt.Name='candidate_plan';
       ```
 
-   2. Display fields in front-end:
+   2. Display fields in front-end [DEPRECATED ENTIRE MODULE MUST BE COPIED]:
 
        By default, all candidate_parameter fields for the candidate are displayed on the Candidate Info page. 
 
