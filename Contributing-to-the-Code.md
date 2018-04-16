@@ -12,7 +12,7 @@ _**GitHub**_ offers several systems for organising _Pull Requests_ and _Issues_.
  - **_Assignees:_** Members selected for manual testing of the Pull Request in question.
  - **_Milestones:_** Target release version for the PR.
  - **_Labels:_** Set of descriptors facilitating processing of a PR.
- - **_Projects:_** Tool grouping Pull Requests by there stage in the code review project. See Code Review rules for more details.
+ - **_Projects:_** Concern oriented grouping of PRs, issues and notes into a single dashboard representing the current state of the specified project.
  - **_Base Branches:_** Descriptors of the nature of the pull request. _Bugfix_, _minor_ or _major_.
 
 ### Procedure
@@ -65,12 +65,6 @@ _Branch and label selection will depend on the type of changes in the code:_
    - Problem: GitHub does not allow searching or filtering by base branch selected for a PR.
    - Temporary Solution: 3 additional labels created `[branch] bugfix`, `[branch] minor` and `[branch] major` use solely to reflect which branch the Pull Request is going to. Exactly one of these labels should be added on each PR.
    - Conditions for removal: GitHub adding filtering capabilities on repository branches.
-
- - **Milestone-Project Hack:**
-   - GitHub page: _Project View_
-   - Problem: GitHub does not allow searching or filtering cards by Milestone.
-   - Temporary Solution: Create one _Code Review_ project per anticipated release.
-   - Conditions for removal: GitHub adding filtering capabilities for cards by Milestone.
 
 ## Understanding Labels (_Developer_ and _Repository manager_)
 
