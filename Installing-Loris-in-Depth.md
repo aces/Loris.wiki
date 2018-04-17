@@ -16,7 +16,7 @@ When you're done, don't forget to continue following the rest of the [[Setup Gui
 1. If you'll be hosting the database locally, `sudo apt-get install -y mysql-server`
 1. If you'll be hosting the database externally, `sudo apt-get install -y mysql-client`
 1. `sudo apt-get install -y zip curl wget python-software-properties software-properties-common`, this will install some utilities that will help the install process
-1. `sudo add-apt-repository ppa:ondrej/php`, this is a personal package archive (PPA) that will allow you to install more recent versions of PHP on Ubuntu
+1. `sudo apt-add-repository ppa:ondrej/php`, this is a personal package archive (PPA) that will allow you to install more recent versions of PHP on Ubuntu
 1. `sudo apt-get update`
 1. `sudo apt-get install -y apache2`, this installs the web server we need (apache2)
 1. `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring php7.0-gd`, this installs PHP and the necessary extensions for LORIS to work
