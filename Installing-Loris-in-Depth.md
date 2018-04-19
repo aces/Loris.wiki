@@ -19,10 +19,10 @@ When you're done, don't forget to continue following the rest of the [[Setup Gui
 1. `sudo apt-add-repository ppa:ondrej/php`, this is a personal package archive (PPA) that will allow you to install more recent versions of PHP on Ubuntu
 1. `sudo apt-get update`
 1. `sudo apt-get install -y apache2`, this installs the web server we need (apache2)
-1. `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring php7.0-gd`, this installs PHP and the necessary extensions for LORIS to work
+1. `sudo apt-get install -y php7.2 php7.2-mysql php7.2-xml php7.2-json php7.2-mbstring php7.2-gd`, this installs PHP and the necessary extensions for LORIS to work
 1. `sudo apt-get install -y composer`, this is a package manager that LORIS uses for its PHP dependencies
-1. `sudo apt-get install -y libapache2-mod-php7.0`, this installs a module for apache2 that allows it to use PHP
-1. `sudo a2enmod php7.0`, this enables the module for apache2, in case it wasn't enabled before
+1. `sudo apt-get install -y libapache2-mod-php7.2`, this installs a module for apache2 that allows it to use PHP
+1. `sudo a2enmod php7.2`, this enables the module for apache2, in case it wasn't enabled before
 1. `sudo service apache2 restart`, this restarts the web server, allowing changes (like modules being enabled) to take effect
 
 > Ensure you have set up your MySQL root credential before continuing further. 
@@ -33,9 +33,9 @@ When you're done, don't forget to continue following the rest of the [[Setup Gui
 >
 > PHP extensions list populated with:
 >
-> ```` for e in `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | sed 's/ext-//g'`; do sudo dpkg -l | grep -wo php7.0-$e; done; ````
+> ```` for e in `composer show --tree | grep -oP '\-\-\K(ext-[a-zA-Z0-9-][a-zA-Z0-9-]*)' | sort | uniq | sed 's/ext-//g'`; do sudo dpkg -l | grep -wo php7.2-$e; done; ````
 >
-> `php7.0-json`, `php7.0-mbstring`, `php7.0-gd` are just needed by the LORIS code base for `json_encode()/json_decode()`, for the user account module, and for image processing, respectively.
+> `php7.2-json`, `php7.2-mbstring`, `php7.2-gd` are just needed by the LORIS code base for `json_encode()/json_decode()`, for the user account module, and for image processing, respectively.
 
 -----
 
@@ -55,7 +55,7 @@ To figure out if you have a specific package installed,
 
 `sudo dpkg -l | grep <partial-or-whole-package-name>`
 
-So, to figure out if you have `php7.0-xml`, run `sudo dpkg -l | grep php7.0-xml`
+So, to figure out if you have `php7.2-xml`, run `sudo dpkg -l | grep php7.2-xml`
 
 So, to figure out if you have `libapache2-mod-php<version>`, run `sudo dpkg -l | grep libapache2-mod` (remember that partial package names work)
 
@@ -141,7 +141,7 @@ Make sure you're ssh'd as `<unix-user>`
 1. Wait
 1. Installation complete
 
-> If you get an error in the install step, you might be missing `ext-xml`. The prerequisites are listed at the top of this page and `ext-xml` is one of them. To resolve this, run `sudo apt-get install php<version>-xml`. If you're running PHP 7.0, it will be `sudo apt-get install php7.0-xml`. If you're running PHP 7.1, it will be `sudo apt-get install php7.1-xml`.
+> If you get an error in the install step, you might be missing `ext-xml`. The prerequisites are listed at the top of this page and `ext-xml` is one of them. To resolve this, run `sudo apt-get install php<version>-xml`. If you're running PHP 7.2, it will be `sudo apt-get install php7.2-xml`. If you're running PHP 7.0, it will be `sudo apt-get install php7.0-xml`.
 
 > Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
 
