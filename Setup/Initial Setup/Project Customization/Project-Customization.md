@@ -53,7 +53,6 @@ View all **www** settings (subset of configuration settings), using the followin
 Tips: 
 * ConfigSetting ***host*** value should not terminate in a slash.  E.g. "http://localhost" not "http://localhost/". To fix, run: (for http) `UPDATE Config SET Value='http://localhost' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='host');`
 * If you get an error after clicking "Submit" or "Save data" on a form, check that ***url*** Config setting is set for your host. (Previous iterations of LORIS recommended setting this to the empty string)  Run: `UPDATE Config SET Value='_$yourhost_' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='url');`
-* If your CSS is not loading, and inspecting your DOM element in your browser shows that your resource path looks like (e.g.) http://_$ip/$ip/resource_.png, try setting your ***url*** config setting to the empty string: `UPDATE Config SET Value='' WHERE ConfigID=(SELECT ID FROM ConfigSettings WHERE Name='url');` (Note this may not apply to Loris 16.1 and later)
 * If your dashboard loads but no other modules load, ensure that your `/var/apache2/apache2.conf` file is set to `AllowOverride All` in the section `<Directory /var/www/>` to enable re-write rules (based on `htdocs/.htaccess`)
 * ensure your `smarty/templates_c` directory is writable by apache
 * run `composer update` to ensure your dependencies (including smarty) are up-to-date
@@ -61,11 +60,7 @@ Tips:
 ### 2. Create front-end Users
 
    The installation script adds admin user/password, associated with a dummy email address which should be changed. Additional users and permissions are added in the User Accounts page. For clarity and uniqueness, it is recommended to use an email address as username. 
-* Loris 17.1+ : To set/reset a user password, use the script [tools/resetpassword.php](https://github.com/aces/Loris/blob/master/tools/resetpassword.php)
-* Loris 17.0 or earlier, it's possible to reset passwords via MySQL command line (note 'aa' in front of $password):
-   ```sql
-   UPDATE users SET Password_hash=NULL, Password_md5=concat('aa',MD5('aa$password')) WHERE UserID=$username;
-   ```
+* To set/reset a user password, use the script [tools/resetpassword.php](https://github.com/aces/Loris/blob/master/tools/resetpassword.php)
 
    #### Troubleshooting user login
 For any user to be able to log in to LORIS, their account record in the _users_ table must contain: 
