@@ -4,7 +4,7 @@
 
 1. [Install the imaging pipeline codebase](#1-install-the-imaging-pipeline-codebase)
 2. [Set up imaging insertion scripts](#2-set-up-imaging-insertion-scripts) <br>
-3. [Loading a scan into LORIS](#3-loading-a-scan-into-LORIS) <BR>
+3. [Loading a scan into LORIS](#3-loading-a-scan-into-loris) <BR>
 3a. [Imaging Uploader](#3a-imaging-uploader) <br>
 3b. [Running the insertion Pipeline](#3b-running-the-insertion-pipeline)
 4. [Verify loaded images and Troubleshooting](#verify-loaded-images-and-troubleshooting)
@@ -84,7 +84,7 @@ Note: `Scan_type` column values are defined in the `mri_scan_type` table (e.g. 4
 if($acquisitionProtocol eq 't1' or $acquisitionProtocol eq 't2' or $acquisitionProtocol eq 'dti' or $acquisitionProtocol eq 'bold' or $acquisitionProtocol =~ /fmri/) { return 1; }
 ```
 
-### Loading a scan into LORIS
+### 3) Loading a scan into LORIS
 
 Either the front-end (3a) Imaging Uploader module or the back-end (3b) insertion Pipeline scripts can be used to load a scan into LORIS.  For projects loading large collections of data, batch execution of the Pipeline is recommended.  Note that all data must be anonymized before either method can be used. 
 
