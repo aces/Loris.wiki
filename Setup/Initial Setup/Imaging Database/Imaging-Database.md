@@ -3,9 +3,11 @@
 ***
 
 1. [Install the imaging pipeline codebase](#1-install-the-imaging-pipeline-codebase)
-2. [Set up imaging insertion scripts](#2-set-up-imaging-insertion-scripts)
-3. [Executing and Troubleshooting the imaging insertion scripts](#3-executing-and-troubleshooting-the-imaging-insertion-scripts)
-4. [Imaging Uploader](#4-imaging-uploader)
+2. [Set up imaging insertion scripts](#2-set-up-imaging-insertion-scripts) <br>
+3. [Loading a scan into LORIS](#3-loading-a-scan-into-LORIS) <BR>
+3a. [Imaging Uploader](#3a-imaging-uploader) <br>
+3b. [Running the insertion Pipeline](#3b-running-the-insertion-pipeline)
+4. [Verify loaded images and Troubleshooting](#verify-loaded-images-and-troubleshooting)
 5. [Queue Manager](#5-queue-manager-optionalrecommended)
 6. [Email Notifications](#6-email-notifications)
 7. [Visualization: BrainBrowser](#7-visualization-brainbrowser)
@@ -81,6 +83,10 @@ Note: `Scan_type` column values are defined in the `mri_scan_type` table (e.g. 4
 ```perl
 if($acquisitionProtocol eq 't1' or $acquisitionProtocol eq 't2' or $acquisitionProtocol eq 'dti' or $acquisitionProtocol eq 'bold' or $acquisitionProtocol =~ /fmri/) { return 1; }
 ```
+
+### Loading a scan into LORIS
+
+Either the front-end (3a) Imaging Uploader module or the back-end (3b) insertion Pipeline scripts can be used to load a scan into LORIS.  For projects loading large collections of data, batch execution of the Pipeline is recommended.  Note that all data must be anonymized before either method can be used. 
 
 ### 3a) Imaging Uploader 
 The Imaging Uploader module provides a user-friendly interface for transferring an imaging dataset to the Loris server, before it is handled by the imaging pre-processing and insertion pipeline scripts.  
