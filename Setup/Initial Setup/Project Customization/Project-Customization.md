@@ -186,7 +186,7 @@ Example 3: <generation> _random_ to generate PSCID with random numerical for eac
 
 ### 6. Useful Apache configuration options
 
-   Session timeout, file upload maximum size, and other parameters can be configured in Apache by adding the following lines to /etc/php5/apache2/php.ini:
+   Session timeout, file upload maximum size, and other parameters can be configured in Apache by adding the following lines to your _php.ini_ file:
 
    ```
 +session.gc_maxlifetime 10800
