@@ -34,49 +34,12 @@ In order to enable this feature, go to the Configuration module under the “Stu
 
       Status options and sub-options can be modified and added in the participant_status_options table. Suboptions are linked to status options via the ParentID column.
 
-   5. **Consent Status** : Displays date of consent to study, date of withdrawal of consent, with metadata from last updates such as comments and data entry staff. To update/modify consent status, click on 'Update Consent Info' button. To enable this section, set <useConsent> tag to true in config file. Ensure there is set of tags for study_consent type (expected by default):
+   5. **Consent Status** : Displays date of consent to study, date of withdrawal of consent, consent status, and metadata from last updates such as comments and data entry staff. To update/modify a candidate's consent status, click on the 'Edit Candidate Info' button to access the Candidate Parameters module for that candidate. To enable this section, set the _useConsent_ option in the Configurations module to true.
 
-      ```xml
-      <ConsentModule>
-          <useConsent>true</useConsent>
-          <Consent>
-              <name>study_consent</name>
-              <label>Consent to Study</label>
-          </Consent>
-      </ConsentModule>
-      ```
+      To add consent to the study, populate the `consent` table with the new consent.
 
-      If more than one type of consent or form is used in the study:
-
-      1. Populate the config file with additional Consent tagsets. For example, for consent to draw blood:
-
-         ```xml
-         <ConsentModule>
-             <useConsent>true</useConsent>
-             <Consent>
-                 <name>study_consent</name>
-                 <label>Consent to Study</label>
-             </Consent>
-             <Consent>
-                 <name>draw_blood_consent</name>
-                 <label>Consent to draw blood</label>
-             </Consent>
-         </ConsentModule>
-         ```
-
-      2. Then, alter both participant_status and consent_info_history table schemas, adding 3 columns for the new consent type, to store consent status, date and withdrawal status. For example:
+      For example, for consent to draw blood:
 
          ```sql
-ALTER TABLE participant_status ADD COLUMN draw_blood_consent enum('yes','no','not_answered');
-ALTER TABLE participant_status ADD COLUMN draw_blood_consent_date date;
-ALTER TABLE participant_status ADD COLUMN draw_blood_consent_withdrawal date;
-ALTER TABLE consent_info_history ADD COLUMN draw_blood_consent enum('yes','no','not_answered');
-ALTER TABLE consent_info_history ADD COLUMN draw_blood_consent_date date;
-ALTER TABLE consent_info_history ADD COLUMN draw_blood_consent_withdrawal date;
+         INSERT INTO consent (Name, Label) VALUES ('draw_blood_consent', 'Consent to Draw Blood');
          ```
-
-``` 
-Note: column names added to participant_status and consent_info_history must match the consent type <name> values added to config.xml
-```
-
-iii. Modify project/libraries/NDB_Form_candidate_parameter.class.inc to display, retrieve and update data from these new columns.
