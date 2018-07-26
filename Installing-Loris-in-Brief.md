@@ -18,10 +18,10 @@ When you're done, don't forget to continue following the rest of the [[Setup Gui
 1. `sudo add-apt-repository ppa:ondrej/php`
 1. `sudo apt-get update`
 1. `sudo apt-get install -y apache2`
-1. `sudo apt-get install -y php7.0 php7.0-mysql php7.0-xml php7.0-json php7.0-mbstring php7.0-gd`
+1. `sudo apt-get install -y php7.2 php7.2-mysql php7.2-xml php7.2-json php7.2-mbstring php7.2-gd php7.2-ast`
 1. `sudo apt-get install -y composer`
-1. `sudo apt-get install -y libapache2-mod-php7.0`
-1. `sudo a2enmod php7.0`
+1. `sudo apt-get install -y libapache2-mod-php7.2`
+1. `sudo a2enmod php7.2`
 1. `sudo service apache2 restart`
 
 # Creating a user for LORIS
