@@ -106,7 +106,7 @@ _The following GitHub Labels are designed to be **non mutually-exclusive**. Prop
 ![](https://via.placeholder.com/15/ff99cc/000000?text=+) **Discussion Required**
   - _Description_: PR awaiting the resolution of a discussion between all involved parties. Discussion should occur on the conversation page of the PR. If discussion is done offline, a short summary is expected to appear on the conversation page.
 
-![](https://via.placeholder.com/15/F0FFFF/000000?text=+) **Document for Release**
+![](https://via.placeholder.com/15/F0FFFF/000000?text=+) **Document at Release**
   - _Description_: PR adds or changes a feature such that the wiki (or other documentation) must be updated.  e.g. new module needs a wiki page, change to install process, imaging pipeline execution changes.  
 
 ![](https://via.placeholder.com/15/ffffcc/000000?text=+) **Documentation**
