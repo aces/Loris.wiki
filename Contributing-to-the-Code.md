@@ -84,6 +84,9 @@ _The following GitHub Labels are designed to be **non mutually-exclusive**. Prop
 ![](https://via.placeholder.com/15/800080/000000?text=+) **API**
   - _Description_: PR introduces Modifications to the API code.
 
+![](https://via.placeholder.com/15/0e8a16/000000?text=+) **Beginner Friendly**
+  - _Description_: PR contains changes that can be reviewed or tested by developers new to LORIS. Issue requiring relatively low familiarity with the code to resolve.
+
 ![](https://via.placeholder.com/15/000000/000000?text=+) **Blocked**
   - _Description 1_: PR awaiting the merge, resolution or rejection of an other Pull Request.
   - _Description 2_: PR flagged for potential rejection.
