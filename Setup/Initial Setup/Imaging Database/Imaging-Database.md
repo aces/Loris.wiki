@@ -19,6 +19,8 @@
 
    LORIS' Imaging insertion pipeline is composed of several Perl-based scripts and configuration files, which are housed in the [Loris-MRI git repo](https://github.com/aces/Loris-MRI).  
 
+> **Since LORIS 20, new [Loris-MRI Markdown documentation](https://github.com/aces/Loris-MRI/tree/master/docs) is available in each release's docs/ directory**
+
    [View schematic for the **LORIS Imaging insertion pipeline scripts**](https://demo.loris.ca/LORIS_Imaging_Pipeline_flowchart_ZM_20150608.png)
 
    [View step-by-step **LORIS MRI Pipeline Flowchart**](https://drive.google.com/open?id=0B3CILaw6mATHU0huc192R2I4MXM)
