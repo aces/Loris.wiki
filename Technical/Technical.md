@@ -5,7 +5,7 @@ _Under construction_
 #### Key Information and guidelines for developers 
 * [[How to contribute|Development]]
 * Repo [Contributing.md](https://github.com/aces/Loris/blob/master/CONTRIBUTING.md)
-* [Coding Standards (docs/)](https://github.com/aces/Loris/blob/master/docs/CodingStandards)
+* [Coding Standards (docs/)](https://github.com/aces/Loris/blob/master/docs/CodingStandards.md)
 * [[Code Review Checklist]]
 * [Pull Request template](https://github.com/aces/Loris/blob/master/PULL_REQUEST_TEMPLATE.md)
 * [[Updating your Loris]]
