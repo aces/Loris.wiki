@@ -102,27 +102,31 @@ Next, download and install the DICOM toolkit package (dcmtk)
 [lorisadmin@PROJ mri]$ sh imaging_install.sh 
 ```
 
-The following question will be prompted when running the install script:
+The following questions will be prompted when running the install script:
 ```
-What is the database name? 
+What is the database name?
 What is the database host? 
- What is the MySQL user?
- What is the MySQL password?  
+What is the MySQL user?
+What is the MySQL password? 
 What is the Linux user which the installation will be based on?
- What is the project name? What is your email address?  
+What is the project name?
+What is your email address?
 What prod file name would you like to use? default: prod 
- Enter the list of Site names (space separated) 
+Enter the list of Site names (space separated)
 Would you like to configure as much as possible automatically? [yes] 
- What approach do you want?  (Choose 'local::lib', 'sudo' or ‘manual') 
-Would you like me to automatically choose some CPAN mirror sites for you? (This means connecting to the Internet) [yes]
+What approach do you want?  (Choose 'local::lib', 'sudo' or ‘manual')
+Would you like me to automatically choose some CPAN mirror sites for you? 
+(This means connecting to the Internet) [yes]
 ```
 
-If your LORIS will be using the Imaging Uploader to auto-launch the imaging insertion pipeline: 
-Next, find your DICOM Dictionary path and add it to the environment file: 
+If your LORIS will be using the Imaging Uploader to auto-launch the imaging insertion pipeline --
+
+Find your DICOM Dictionary path and add it to the environment file: 
 ```
 [lorisadmin@PROJ ~]$ sudo find / | grep "dicom.dic"
 ```
 Finally, add this path to your environment file. 
+
 Depending on the output of the previous command, you might add (e.g.) `export DCMDICTPATH=/usr/share/libdcmtk2/dicom.dic` or `export DCMDICTPATH=/usr/share/dcmtk/dicom.dic` to your environment file (just two examples).
 
 ## 8 Ensure `.bashrc` will source the LORIS-MRI environment file
@@ -138,14 +142,15 @@ Source the `.bashrc` file
 ```
 
 
+## Deprecated troubleshooting notes
 
-## Further notes / modifications
+The following installation troubleshooting notes applied to older LORIS releases. If you are experiencing issues, verify these settings. 
 
-b) Adding to the nginx conf tnl.conf (limits of 2000M), otherwise, Imaging Uploader might issue a "413 Request Entity Too Large" error when uploading a file
+a) Adding to the nginx conf tnl.conf (limits of 2000M), otherwise, Imaging Uploader might issue a "413 Request Entity Too Large" error when uploading a file
 
-c) Note modifications to _php.ini_ recommended in the Imaging Uploader Module [Readme https://github.com/aces/Loris/blob/master/modules/imaging_uploader/README.md](https://github.com/aces/Loris/blob/master/modules/imaging_uploader/README.md)
+b) Note the modifications to `php.ini` recommended in the Imaging Uploader Module [Readme https://github.com/aces/Loris/blob/master/modules/imaging_uploader/README.md](https://github.com/aces/Loris/blob/master/modules/imaging_uploader/README.md)
 
-d) installation of DBD::mysql required for the imaging pipeline scripts
+c) installation of DBD::mysql required for the imaging pipeline scripts
 ```
 [lorisadmin@PROJ ~]$ sudo cpan
 [sudo] password for lorisadmin:
@@ -183,26 +188,9 @@ perl-DBD-MySQL.x86_64 0:4.013-3.el6
 Complete!
 ```
 
-e) the following steps were required in Loris 15.10, but are now covered in the 16.* imaging install process:
+d) Minc tools path in config.xml 
 
-In /data/ directory, enable apache user to upload using the imaging uploader, but we also want lorisadmin to be able to process the data:
-```
-1) [lorisadmin@PROJ data]$ sudo chown lorisadmin:apache incoming/
-2) [lorisadmin@PROJ data]$ sudo chmod 770 incoming/
-3) [lorisadmin@PROJ data]$ sudo chmod g+s incoming/
-```
-Our install script now makes lorisadmin part of apache group (they have to be part of the same group to be able to read/write into same directories for processing and to be able to load brainbrowser in the front-end):
-```
-sudo usermod -a -G apache lorisadmin
-```
-/data/PROJ/bin/mri/environment file updated to reflect latest release (namely source the MINC toolkit and umask 0002)
-updated the Loris-MRI code base to 16.0.0 release as follows:
-```
-git fetch origin
-git pull origin master
-git submodule update (to update the dicom-archive submodule)
-```
-in /var/www/PROJ/project/config.xml - added:
+in /var/www/PROJ/project/config.xml - added in LORIS 16:
 ```
 <!-- MINC TOOLS PATH -->
 <MINCToolsPath>/opt/minc/</MINCToolsPath>
