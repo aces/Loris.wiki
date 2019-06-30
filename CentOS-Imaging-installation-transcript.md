@@ -135,7 +135,7 @@ Ensure your .bashrc file contains the following line, to source the MINC toolkit
 [lorisadmin@PROJ ~]$ source /data/PROJ/bin/mri/environment
 ```
 
-## 10 Source `.bashrc`
+## 9 Source `.bashrc`
 Source the `.bashrc` file
 ```
 [lorisadmin@PROJ mri]$ source ~/.bashrc
