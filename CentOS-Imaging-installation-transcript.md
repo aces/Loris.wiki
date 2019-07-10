@@ -87,7 +87,7 @@ Next, download and install the DICOM toolkit package (dcmtk)
 
 ### 7.2 Install CPAN
 ```
-[lorisadmin@PROJ ~]$ sudo yum install CPAN
+[lorisadmin@PROJ ~]$ sudo yum install cpan
 ```
 
 ### 7.3 Install Python virtualenv
