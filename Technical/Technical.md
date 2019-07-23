@@ -25,7 +25,7 @@ Module specs and configuration Readmes are included (or in progress) in the repo
 * [[About superuser]]
 * [[Developer's Instrument Guide]]
 * [[LORIS module testing]]
-* [[SQL Modeling Standard]](https://github.com/aces/Loris/blob/master/docs/SQLModelingStandard.md)
+* [SQL Modeling Standard](https://github.com/aces/Loris/blob/master/docs/SQLModelingStandard.md)
 * Some [Developer Workshops](https://github.com/aces/Loris/wiki/Developer-Workshops) given in 2015
 
 Please also see the [LORIS website](http://www.loris.ca) for more information.
