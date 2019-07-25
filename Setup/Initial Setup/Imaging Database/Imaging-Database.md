@@ -7,7 +7,7 @@ Please follow the [Loris-MRI documentation](https://github.com/aces/Loris-MRI/ma
 
 > Note: Ensure you are consulting the docs from your release-specific branch
 
-Imaging-related topics such as Anonymization, other modalities (such as EEG), and pipeline script options are covered in these markdown docs. 
+Imaging-related topics such as Anonymization, other modalities (such as EEG), BIDS-format compatibility, and pipeline script options are covered in these markdown docs. 
 
 #### Post-processing in CBRAIN
 
