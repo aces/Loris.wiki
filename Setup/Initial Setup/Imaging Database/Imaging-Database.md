@@ -3,7 +3,7 @@
 LORIS' Imaging insertion pipeline is composed of several perl-based scripts and configuration files, which are housed in the [Loris-MRI git repo](https://github.com/aces/Loris-MRI).
 
 To install, configure, and troubleshoot your Imaging pipeline setup -- 
-Please follow the [Loris-MRI documentation](https://github.com/aces/Loris-MRI/master/docs/01-Introduction.md) in this repo (markdown files under `docs/`). 
+Please follow the [Loris-MRI markdown documentation](https://github.com/aces/Loris-MRI/master/docs/01-Introduction.md) (under `docs/`). 
 
 > Note: Ensure you are consulting the docs from your release-specific branch
 
