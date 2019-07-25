@@ -7,7 +7,7 @@
   * [dependencies between fields](https://github.com/aces/Loris/wiki/XIN-Rules)
   * special data formats or restricted types
   * [special scoring](https://github.com/aces/Loris/wiki/Instrument-Scoring)
-  * look-up tables (t-scores etc)
+  * look-up Norm tables (t-scores etc)
   * age-dependencies in administering the instrument
 2. Has it been coded before? [[Current instruments list]]
 
