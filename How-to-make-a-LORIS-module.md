@@ -85,7 +85,7 @@ The most basic version of a module will require a single `php` file to retrieve 
 >For an example of this implementation module, see [Dashboard](https://github.com/aces/Loris/tree/master/modules/dashboard)
 
 Tips: 
-* Selection Filters: Don't forget to include code to handle the UseProjects config mode in Loris
+* Selection Filters: Don't forget to include code to handle a variable number of Projects and different project configurations
 * [[Guide to Loris React components]]
 
 ### 4) Access module in Loris
