@@ -4,12 +4,16 @@ See additional notes at bottom for [Imaging projects](#imaging-projects)
 
 > If you are a developer used to working on the development branch, note that the master branch reflects the last [stable release](https://github.com/aces/Loris/releases). We do not support the unstable pre-release development branch.
 
-## Update your LORIS in a few steps: 
-* Download the new [release codebase](https://github.com/aces/Loris/releases). Be careful of overwriting any [custom code modifications](Code-Customization) that you may have added - you'll want to merge these with the code updates. 
-* Run `make` to update dependencies and re-generate the autoload.php file
-* Apply the MySQL release-upgrade patch found in the [SQL/Release_patches](https://github.com/aces/Loris/tree/master/SQL/Release_patches) directory.  Carefully note modifications to data columns and data type definitions
-* Check your [project/ directory for code that may be overriding](Code-Customization) the main Loris codebase - these files may need updating to work with the release codebase.  Note that as of 16.0 release, custom module support has changed
-* Review _all_ [Release Notes](https://github.com/aces/Loris/releases) for every release since your last version, including minor releases -- especially those in the section specifically for Existing Projects.  Follow carefully the recommended steps for existing projects
+## Update your LORIS in a few steps:
+
+**Important** If you are upgrading from multiple versions, e.g 20.0 to 21.0, you must first upgrade to each minor release (e.g. 20.1, 20.2, 20.3) in between, before upgrading to the next major release.
+
+Consult the [Release notes](https://github.com/aces/Loris/releases) for the Upgrade process specific to each release. Back up your database and code customizations before beginning. Typically, upgrading involves: 
+* Update your dependencies
+* Apply the [Release Patch](https://github.com/aces/Loris/tree/master/SQL/Release_patches) to the database
+* Run any upgrade scripts provided
+* Update or merge [custom code](Code-Customization) to work with the new release, if necessary
+* Update data to match type/column modifications, if necessary
 
 #### Upgrade tips
 * Ensure your _admin_ user has all available permissions:
