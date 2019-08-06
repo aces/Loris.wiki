@@ -8,7 +8,7 @@ See additional notes at bottom for [Imaging projects](#imaging-projects)
 
 **Important** If you are upgrading from multiple versions, e.g 20.0 to 21.0, you must first upgrade to each minor release (e.g. 20.1, 20.2, 20.3) in between, before upgrading to the next major release.
 
-Consult the [Release notes](https://github.com/aces/Loris/releases) for the Upgrade process specific to each release. Back up your database and code customizations before beginning. Typically, upgrading involves: 
+Consult the [Release notes](https://github.com/aces/Loris/releases) for the Upgrade Process specific to each release. Back up your database and code customizations before beginning. The typical steps are:  
 * Update your dependencies
 * Apply the [Release Patch](https://github.com/aces/Loris/tree/master/SQL/Release_patches) to the database
 * Run any upgrade scripts provided
