@@ -16,11 +16,11 @@ Consult the [Release notes](https://github.com/aces/Loris/releases) for the Upgr
 * Update data to match type/column modifications, if necessary
 
 #### Upgrade tips
+* Clear both your Browser cache and cached templates `rm -f /var/www/loris/smarty/templates_c/*` - note _**_c**_ (i.e. do not clear `smarty/templates/`)
 * Ensure your _admin_ user has all available permissions:
 ```sql
 INSERT IGNORE INTO `user_perm_rel` (userID, permID) SELECT DISTINCT 1, permID FROM permissions;
 ```
-* If old template code continues to be sourced, clear your _smarty/templates_c_ directory where templates are cached (NB: clear smarty/templates_c/ but do _not_ clear smarty/templates/)
 * Good to note: Pull requests tagged with [Caveat for Existing Projects](https://github.com/aces/Loris/pulls?q=is%3Apr+label%3A"Caveat+for+Existing+Projects"+is%3Amerged) mean that there may be changes to your data after upgrading.  
 * It may help to update tables to utf8 character set:
 ```sql
