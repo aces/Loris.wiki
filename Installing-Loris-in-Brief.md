@@ -58,7 +58,7 @@ Make sure you're ssh'd as `lorisadmin`
 > Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
 
 1. `cd /var/www/loris/tools`
-1. `sudo ./install.sh`
+1. `./install.sh`
 1. Fill in your `<project-name>` (You get to choose what it is)
 1. When `install.sh` asks to configure apache2 for you, accept
 1. Key in `lorisadmin`'s password
