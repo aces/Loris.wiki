@@ -134,7 +134,7 @@ Make sure you're ssh'd as `<unix-user>`
 
 1. Run `cd /var/www` (Or where your `apache2` is serving files from)
 1. Run `cd loris/tools`
-1. Run `sudo ./install.sh`
+1. Run `./install.sh`
 1. Fill in your `<project-name>` (You get to choose what it is)
 1. Determine if you want `install.sh` to configure apache2 for you
 1. Key in `<unix-user>`'s password
