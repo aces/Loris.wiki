@@ -21,7 +21,7 @@ _In order for a Pull Request to be processed as quickly as possible, it is cruci
 > Note that only developers who are members of our GitHub _loristeam_ can add labels and milestones to PRs. 
 
 The tasks below lie with the _**Developer issuing the Pull Request**_:
-   1. Choosing the **correct branch** to issue the Pull Request. See [_Choosing Branch_](https://github.com/ridz1208/Loris/wiki/Contributing-to-the-Code#choosing-branch) section below
+   1. Choosing the **correct branch** to issue the Pull Request. See [_Choosing Branch_](https://github.com/aces/Loris/wiki/Contributing-to-the-Code#choosing-branch) section below
    1. Provide a **clear description** for the Pull Request. Following the suggested template is generally the best option.
    1. Adding any necessary **related PRs, tickets or context** documents.
    1. Selecting **appropriate labels**. [Labels](Contributing-to-the-Code#understanding-labels-developer-and-repository-manager) are explained in detail below.
