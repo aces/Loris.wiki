@@ -24,7 +24,6 @@ The tasks below lie with the _**Developer issuing the Pull Request**_:
    1. Choosing the **correct branch** to issue the Pull Request. See [_Choosing Branch and [branch] label_](https://github.com/ridz1208/Loris/wiki/Contributing-to-the-Code#choosing-branch-and-branch-label) section below
    1. Provide a **clear description** for the Pull Request. Following the suggested template is generally the best option.
    1. Adding any necessary **related PRs, tickets or context** documents.
-   1. Selecting the **[branch] label** that matches the branch and thus reflects the type of code changes.
    1. Selecting **appropriate labels**. [Labels](Contributing-to-the-Code#understanding-labels-developer-and-repository-manager) are explained in detail below.
    1. When possible **selecting a reviewer**. The best reviewers are the module experts (often suggested automatically on GitHub).
 
@@ -33,50 +32,31 @@ The tasks below lie with the _**Senior Developers and Repository Managers**_:
    1. Make **suggestions for testers** through comments. Different sections of codes can have different independent testers.
    1. Assign the Pull Request to a **Milestone** to reflect which **LORIS release** it will be in.
 
-## Choosing Branch and _[branch] label_
+## Choosing Branch
 
-_Branch and label selection will depend on the type of changes in the code:_
+_Branch selection will depend on the type of changes in the code:_
 
  - **Bug Fixes**
    - Branch: `bugfix`
-   - Label: _[branch] bugfix_
    - Content: Generally these changes do not require SQL scripts and are concise with the sole objective to correct on single problem in the code.
 
  - **Minor Changes** and **Small Features**
    - Branch: `minor`
-   - Label: _[branch] minor_
    - Content: Features affecting self-contained components such as modules. Additions to Libraries, API or modules that do not change and function signatures. 
 
  - **Major Changes**, **Non Backwards-Compatible Changes** and **Large Features**
    - Branch: `major`
-   - Label: _[branch] major_
    - Content: Any change modifying a function signature in a library class. Features require extensive LORIS-wide testing. New complex systems and features spanning across multiple modules and libraries. Deprecated functions clean-up.
 
 ### Special cases
  
- - When a Pull Request contains **multiple types** of changes, it is suggested to divid the PR into multiple smaller ones when possible and issuing them separately; smaller pull requests are easier to review and tend to contain less of a risk of damage to the remainder of the code.
+ - When a Pull Request contains **multiple types** of changes, it is suggested to divide the PR into multiple smaller ones when possible and issuing them separately; smaller pull requests are easier to review and tend to contain less of a risk of damage to the remainder of the code.
 
- - In the event that a Pull Request can not be subdivided into smaller ones, it should be categorized in respect to the **most impacting change** it contains (i.e. a PR containing both bug fixes and minor features would be considered as a minor feature request and would then be issued to the minor branch).
-
-### Considerations
-
- - **Label-branch Hack:**
-   - GitHub page: _Pull Requests_
-   - Problem: GitHub does not allow searching or filtering by base branch selected for a PR.
-   - Temporary Solution: 3 additional labels created `[branch] bugfix`, `[branch] minor` and `[branch] major` use solely to reflect which branch the Pull Request is going to. Exactly one of these labels should be added on each PR.
-   - Conditions for removal: GitHub adding filtering capabilities on repository branches.
+ - In the event that a Pull Request can not be subdivided into smaller ones, it should be categorised in respect to the **most impacting change** it contains (i.e. a PR containing both bug fixes and minor features would be considered as a minor feature request and would then be issued to the minor branch).
 
 ## Understanding Labels (_Developer_ and _Repository manager_)
 
-_The following GitHub Labels are designed to be **mutually-exclusive**. The choice of Label should directly reflect the **base branch** the Pull request has been issued to. This label should be modified if base branch is changed under any circumstance._
-
-![](https://via.placeholder.com/15/cc9966/000000?text=+) **[branch] bugfix**
-
-![](https://via.placeholder.com/15/996633/000000?text=+) **[branch] minor**
-
-![](https://via.placeholder.com/15/4d3319/000000?text=+) **[branch] major**
-
-_The following GitHub Labels are designed to be **non mutually-exclusive**. Proper usage of these options facilitates triage, categorization and processing of a PR. Every flag added should have an **associated section in the main description** of the Pull Request justifying the requirement for the aforementioned flag; failure to so can delay the processing of the PR._
+_The following GitHub Labels are designed to be **non mutually-exclusive**. Proper usage of these options facilitates triage, categorisation and processing of a PR. Every flag added should have an **associated section in the main description** of the Pull Request justifying the requirement for the aforementioned flag; failure to so can delay the processing of the PR._
 
 ![](https://via.placeholder.com/15/66ff66/000000?text=+) **Add to Release Notes**
   - _Description_: PR change should be highlighted in Release notes, such as a key security fix, a new dependency, a new practice enforced by the codebase, or other significant change.  Not always but sometimes overlaps _Feature_ or _Caveat..._ tag.  ([Examples](https://github.com/aces/Loris/pulls?utf8=%E2%9C%93&q=is%3Apr%20-label%3AFeature%20label%3A%22Add%20to%20Release%20Notes%22%20-label%3A%22Caveat%20for%20Existing%20Projects%22%20))
