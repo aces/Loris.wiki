@@ -2,7 +2,9 @@ We recommend upgrading to the **most recent [LORIS release](https://github.com/a
 
 See additional notes at bottom for [Imaging projects](#imaging-projects)
 
-> If you are a developer used to working on the development branch, note that the master branch reflects the last [stable release](https://github.com/aces/Loris/releases). We do not support the unstable pre-release development branch.
+The LORIS team provides support (on a best-effort basis via the [Loris-dev mailing list](https://github.com/aces/Loris/wiki/Get-in-Touch)) for the last 2 releases of LORIS (including minor releases), and does not support pre-release development branches.
+
+> If you are a developer working on a development branch, note that the master branch reflects the last [stable release](https://github.com/aces/Loris/releases). 
 
 ## Update your LORIS in a few steps:
 
