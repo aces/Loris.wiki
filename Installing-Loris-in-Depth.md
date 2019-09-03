@@ -140,6 +140,7 @@ Make sure you're ssh'd as `<unix-user>`
 1. Key in `<unix-user>`'s password
 1. Wait
 1. Installation complete
+1. Run `make` (for production instances) or `make dev` (for development sandboxes)
 
 > If you get an error in the install step, you might be missing `ext-xml`. The prerequisites are listed at the top of this page and `ext-xml` is one of them. To resolve this, run `sudo apt-get install php<version>-xml`. If you're running PHP 7.2, it will be `sudo apt-get install php7.2-xml`. If you're running PHP 7.0, it will be `sudo apt-get install php7.0-xml`.
 
