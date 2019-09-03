@@ -64,6 +64,7 @@ Make sure you're ssh'd as `lorisadmin`
 1. Key in `lorisadmin`'s password
 1. Wait
 1. Installation complete
+1. Run `make` (for production instances) or `make dev` (for development sandboxes)
 
 # Configuring Apache2
 
