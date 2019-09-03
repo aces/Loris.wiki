@@ -1,4 +1,4 @@
-The following details steps for **Ubuntu 16.04**. _Your mileage may vary_.
+> Tested on **Ubuntu 16.04** for LORIS 21 
 
 The following instructions must be executed in sequence. If you get an error at any of the steps, troubleshoot them before continuing.
 > [Click here for Brief installation instructions](https://github.com/aces/Loris/wiki/Installing-Loris-in-Brief)
@@ -110,7 +110,7 @@ If you want to get the files with Git, [go here](https://github.com/aces/Loris/w
 
 If you want to get the files via a `zip` file, [go here](https://github.com/aces/Loris/wiki/Getting-the-Release)
 
-2. Run `sudo chown <unix-user>.<unix-user> loris`
+2. Run `sudo chown -R <unix-user>.<unix-user> loris`
 
 > If `cd /var/www` fails, saying the directory does not exist, make sure you have apache2 installed and that the directory `/var/www` is readable (and, later, writable) by the current unix user (which should be the case).
 
