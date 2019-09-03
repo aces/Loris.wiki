@@ -4,9 +4,7 @@ This page provides OS-specific links for installation of the basic LORIS codebas
 for [[configuration|project-customization]], [[behavioural|Behavioural Database]] and [[imaging setup|Imaging Database]], and more.  
 * **Imaging:** Installation of the [Loris-MRI insertion pipeline](https://github.com/aces/Loris-MRI) is covered under [[imaging setup|Imaging Database]].
 
-# LORIS 18.*
-
-## Ubuntu 16.04
+Tested on Ubuntu 16.04, LORIS 21 : 
 
 * [Quick installation steps](https://github.com/aces/Loris/wiki/Installing-Loris-in-Brief) for Ubuntu 16.04.
 
