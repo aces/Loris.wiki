@@ -1,4 +1,4 @@
-> Tested on **Ubuntu 16.04** for LORIS 21 
+> Last tested on Ubuntu 16.04 for LORIS 21 
 
 The following instructions must be executed in sequence. If you get an error at any of the steps, troubleshoot them before continuing.
 > [Click here for Brief installation instructions](https://github.com/aces/Loris/wiki/Installing-Loris-in-Brief)
