@@ -152,8 +152,7 @@ Make sure you're ssh'd as `<unix-user>`
 
 # Configuring Apache2
 
-After running the install script: 
-If your apache configuration isn't working, try: 
+After running the install script, if your apache configuration isn't working, try: 
 
 1. Run `sudo a2enmod rewrite`
 1. Run `sudo a2ensite loris`
