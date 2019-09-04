@@ -9,6 +9,11 @@ When you're done, don't forget to continue following the rest of the [[Setup Gui
 1. You are on Ubuntu 16.04; `lsb_release -a` should say Ubuntu 16.04
 1. You'll be ssh'ing into a remote machine. If you are not, just ignore the steps that tell you to `ssh`
 
+## RaisinBread
+If you are a **LORIS team developer** installing RaisinBread: 
+* See also the Readme in the `raisinbread/` directory in this repo (choose your branch wisely)
+* Use your MCIN login to view [this beta install doc](https://docs.google.com/document/d/1QmMLTgADzw3p2lf11Ey5IpDNAmrmq0_j09q0kF_9xHI/edit?usp=sharing)
+
 # Getting Prerequisites
 1. `ssh` into your remote machine as a user in the `sudo` group (like `root`)
 1. Run the following commands in sequence. If you get an error at any of the steps, troubleshoot them before continuing.
@@ -166,12 +171,6 @@ After running the install script, if your apache configuration isn't working, tr
 
 If you are hosting the database yourself (locally or externally), [go here](https://github.com/aces/Loris/wiki/Hosting-the-Database-Myself)
 
-## RaisinBread 
-If you are installing the `RaisinBread` sample dataset (new for LORIS 21): 
-* Go to the `raisinbread/` directory in this reo - start with the Readme there (and choose your branch wisely)
-
-* for Loris Team developers **only**: use your MCIN login to view [this beta install doc](https://docs.google.com/document/d/1QmMLTgADzw3p2lf11Ey5IpDNAmrmq0_j09q0kF_9xHI/edit?usp=sharing)
-
 <!--
 Commented out until https://github.com/aces/Loris/pull/2723 gets merged
 
@@ -179,10 +178,6 @@ If someone else is hosting the database for you, [go here](https://github.com/ac
 
 <!-- Commented out until this gets merged; https://github.com/aces/Loris/pull/2723
 # Installing the Database #1
-
-> If you are installing "Raisinbread", **DO NOT PROCEED**. If you don't know what "Raisinbread" is or are not installing it, please proceed.
-
-> Instructions for Raisinbread are [here](https://github.com/aces/loris-developer-kit/wiki/Installing-the-Raisinbread-Sample-Data-Set)
 
 1. Figure out your `<loris-url>`
 1. Open your internet browser
