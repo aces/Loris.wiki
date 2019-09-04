@@ -9,6 +9,11 @@ When you're done, don't forget to continue following the rest of the [[Setup Gui
 1. You are on Ubuntu 16.04; `lsb_release -a` should say Ubuntu 16.04
 1. You'll be ssh'ing into a remote machine. If you are not, just ignore the steps that tell you to `ssh`
 
+## RaisinBread
+If you are a **LORIS team developer** installing **RaisinBread** (new for LORIS 21): 
+* See also the Readme in the `raisinbread/` directory in this repo (choose your branch wisely)
+* Use your MCIN login to view [this beta install doc](https://docs.google.com/document/d/1QmMLTgADzw3p2lf11Ey5IpDNAmrmq0_j09q0kF_9xHI/edit?usp=sharing)
+
 # Getting Prerequisites
 
 1. `ssh` into your remote machine as a user in the `sudo` group (like `root`)
@@ -68,7 +73,7 @@ Make sure you're ssh'd as `lorisadmin`
 
 # Configuring Apache2
 
-Assuming you let the install script configure apache2 for you but it didn't work out for some reason.
+After running the install script, if your apache configuration isn't working, try: 
 
 1. `sudo a2enmod rewrite`
 1. `sudo a2ensite <project-name>`
@@ -119,7 +124,8 @@ You now have the basic LORIS features installed and are [ready to set up](https:
 
 Check the following:
 
-1. That the `base` path setting in your Config table is correct.  If your front-end is not loading: [Back-end troubleshooting instructions here](https://github.com/aces/Loris/wiki/Project-Customization#troubleshooting-configuration-settings)
+1. Verify the `host` and `base` path settings in your Config table.  
+If your front-end is not loading: [Back-end troubleshooting instructions here](https://github.com/aces/Loris/wiki/Project-Customization#troubleshooting-configuration-settings)
 
 1. That `/var/www/loris/smarty/templates_c` exists; if it doesn't,
     1. `cd /var/www/loris/smarty`
