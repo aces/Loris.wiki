@@ -45,7 +45,7 @@ When you're done, don't forget to continue following the rest of the [[Setup Gui
 >
 > `sudo apt-cache pkgnames | grep php7 | sort`
 >
-> For example, `ext-xml` will have the package name `php7.0-xml`, which should be found on the output.
+> For example, `ext-xml` will have the package name `php7.2-xml`, which should be found on the output.
 
 -->
 
@@ -142,7 +142,7 @@ Make sure you're ssh'd as `<unix-user>`
 1. Installation complete
 1. Run `make` (for production instances) or `make dev` (for development sandboxes)
 
-> If you get an error in the install step, you might be missing `ext-xml`. The prerequisites are listed at the top of this page and `ext-xml` is one of them. To resolve this, run `sudo apt-get install php<version>-xml`. If you're running PHP 7.2, it will be `sudo apt-get install php7.2-xml`. If you're running PHP 7.0, it will be `sudo apt-get install php7.0-xml`.
+> If you get an error in the install step, you might be missing `ext-xml`. The prerequisites are listed at the top of this page and `ext-xml` is one of them. To resolve this, run `sudo apt-get install php7.2-xml`.
 
 > Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
 
@@ -152,7 +152,8 @@ Make sure you're ssh'd as `<unix-user>`
 
 # Configuring Apache2
 
-Assuming you let the install script configure apache2 for you but it didn't work out for some reason.
+After running the install script: 
+If your apache configuration isn't working, try: 
 
 1. Run `sudo a2enmod rewrite`
 1. Run `sudo a2ensite loris`
@@ -166,7 +167,10 @@ Assuming you let the install script configure apache2 for you but it didn't work
 
 If you are hosting the database yourself (locally or externally), [go here](https://github.com/aces/Loris/wiki/Hosting-the-Database-Myself)
 
-If you are a summer student installing "Raisin Bread", [go here](https://github.com/aces/loris-developer-kit/wiki/Installing-the-Raisinbread-Sample-Data-Set)
+If you are installing the `RaisinBread` sample dataset (new for LORIS 21): 
+* Go to the `raisinbread/` directory - start with the Readme there (and choose your branch wisely)
+
+* for Loris Team developers **only**: use your MCIN login to view [this beta install doc](https://docs.google.com/document/d/1QmMLTgADzw3p2lf11Ey5IpDNAmrmq0_j09q0kF_9xHI/edit?usp=sharing)
 
 <!--
 Commented out until https://github.com/aces/Loris/pull/2723 gets merged
