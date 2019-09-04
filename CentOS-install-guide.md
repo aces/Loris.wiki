@@ -1,3 +1,11 @@
+
+**This page is deprecated.**
+
+Please see the main CentOS Readme -- currently being updated for release 21 (see `bugfix` branch)
+
+***
+
+
 For easy understanding of LORIS conventions and documentation, we recommend using the following account names: 
 
 * lorisadmin : Linux user with sudo permission who will setup and manage Loris
