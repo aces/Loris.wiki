@@ -167,8 +167,9 @@ If your apache configuration isn't working, try:
 
 If you are hosting the database yourself (locally or externally), [go here](https://github.com/aces/Loris/wiki/Hosting-the-Database-Myself)
 
+## RaisinBread 
 If you are installing the `RaisinBread` sample dataset (new for LORIS 21): 
-* Go to the `raisinbread/` directory - start with the Readme there (and choose your branch wisely)
+* Go to the `raisinbread/` directory in this reo - start with the Readme there (and choose your branch wisely)
 
 * for Loris Team developers **only**: use your MCIN login to view [this beta install doc](https://docs.google.com/document/d/1QmMLTgADzw3p2lf11Ey5IpDNAmrmq0_j09q0kF_9xHI/edit?usp=sharing)
 
