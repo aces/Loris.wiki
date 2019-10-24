@@ -16,7 +16,7 @@
 
 **Candidate/Subject:** patient or participant in the study
 
-**Caveat Emptor Flag:** false by default. Should be set to true if a candidate should be flagged for analysis. 
+**Caveat Emptor Flag:** false by default. Should be set to true if a candidate should be flagged as a warning for analysis. 
 
 **Cohort:** subproject or subgroup of people within the study
 
