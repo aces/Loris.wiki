@@ -14,7 +14,7 @@ Last tested on LORIS 21.
 
 ## CentOS
 
-+ last tested on LORIS 21.0: [CentOS 7 Readme updates in progress](https://github.com/aces/Loris/blob/bugfix/README.CentOS7.md)
++ last tested on LORIS 21.0: [CentOS 7 Readme updates in progress](https://github.com/aces/Loris/blob/master/README.CentOS7.md)
    * deprecated(!) [CentOS Install Guide](https://github.com/aces/Loris/wiki/CentOS-install-guide)
 + older/overlapping: [CentOS 6 Readme](https://github.com/aces/Loris/blob/master/README.CentOS6.md) 
 
