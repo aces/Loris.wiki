@@ -18,7 +18,7 @@ Module specs and configuration Readmes are included (or in progress) in the repo
 
 #### Other How-to guides and further documentation
 * [[LORIS Dictionary/Glossary|LORIS-Dictionary]]
-* [Front-End Developer Guide to LORIS](https://github.com/aces/Loris/blob/master/LORIS_react.README.md)
+* [Front-End Developer Guide to LORIS](https://github.com/aces/Loris/blob/master/docs/React.README.md)
 * [[Guide to Loris React components]]
 * [[How to make a LORIS module]]
 * [[How LORIS URLs work]]
