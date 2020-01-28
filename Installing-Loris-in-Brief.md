@@ -12,7 +12,7 @@ When you're done, don't forget to continue following the rest of the [[Setup Gui
 ## RaisinBread
 If you are a **LORIS team developer** installing **RaisinBread** (new for LORIS 21): 
 * See also the Readme in the `raisinbread/` directory in this repo (choose your branch wisely)
-* Use your MCIN login to view [this beta install doc](https://docs.google.com/document/d/1QmMLTgADzw3p2lf11Ey5IpDNAmrmq0_j09q0kF_9xHI/edit?usp=sharing)
+* Use your MCIN login to view [this beta install doc](https://docs.google.com/document/d/1c5y9KHCTpBkc2H_hHbvPp4jkA0jlOyjprNBa27Kj1Kg/edit?usp=sharing)
 
 # Getting Prerequisites
 
