@@ -27,7 +27,7 @@ First, generate the **Data Dictionary** by creating a special file `ip_output.tx
 cat /var/www/loris/project/instruments/*.linst >> /var/www/loris/tools/ip_output.txt
 ```
 
-3. Then run the `tools/data_dictionary_builder.php` script -- but before you do: 
+3. Then run the `tools/exporters/data_dictionary_builder.php` script -- but before you do: 
 * Ensure the `parameter_type_category` table contains a record where `Type = 'Instrument'`
 * Back up your `parameter_type` table, since the script will delete and re-load all `Instrument` type fields
 Then run the script from the `tools` directory: 
