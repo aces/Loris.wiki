@@ -1,3 +1,9 @@
+# This document is out of date!
+
+For install instructions, please visit our new guides for [Ubuntu](https://acesloris.readthedocs.io/en/latest/wiki/00%20-%20SERVER%20INSTALL%20AND%20CONFIGURATION/01%20-%20LORIS%20Install/Ubuntu/) and [CentOS](https://acesloris.readthedocs.io/en/latest/wiki/00%20-%20SERVER%20INSTALL%20AND%20CONFIGURATION/01%20-%20LORIS%20Install/CentOS/).
+
+---
+
 > Last tested on Ubuntu 16.04, LORIS 21.0.1
 
 The following instructions must be executed in sequence. If you get an error at any of the steps, troubleshoot them before continuing.
