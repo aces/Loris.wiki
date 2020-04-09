@@ -2,7 +2,7 @@ The instrument-relevant scripts can be found in the tools/ directory. They shoul
 
 ```cd /var/www/loris/tools```
 
-##assign_missing_instruments.php
+## assign_missing_instruments.php
 This script adds any missing instruments from the expected battery for all candidates, either at a particular timepoint or all timepoints. This should be run after a change in the test_battery table. 
 ```
 // prints instruments detected missing from candidate timepoints for all instruments
@@ -11,7 +11,7 @@ php assign_missing_instruments.php
 php assign_missing_instruments.php confirm
 ```
 
-##fix_timepoint_date_problems.php
+## fix_timepoint_date_problems.php
 
 This tool can be used add a missing instrument to a candidate’s behavioural battery.
 It is also used to correct date issues in a candidate profile.
