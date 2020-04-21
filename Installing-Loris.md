@@ -20,7 +20,7 @@ Last tested on LORIS 21.
 
 ## CentOS
 
-+ last tested on LORIS 21.0: [CentOS 7 Readme](https://github.com/aces/Loris/blob/master/docs/wiki/00%20-%20SERVER%20INSTALL%20AND%20CONFIGURATION/01%20-%20LORIS%20Install/CentOS/README.CentOS7.md)
++ last tested on LORIS 21.0: [CentOS 7 Readme](https://github.com/aces/Loris/tree/master/docs/wiki/00%20-%20SERVER%20INSTALL%20AND%20CONFIGURATION/01%20-%20LORIS%20Install/CentOS)
    * deprecated(!) [CentOS Install Guide](https://github.com/aces/Loris/wiki/CentOS-install-guide)
 + older/overlapping: [CentOS 6 Readme](https://github.com/aces/Loris/blob/master/README.CentOS6.md) 
 
