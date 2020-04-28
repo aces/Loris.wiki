@@ -15,15 +15,18 @@ There are two functions for creating an element:  “createElement” and “add
         $group[] =& $this->form->createElement(
             "static",
             null,
+            null,
             "Incident"
         );
         $group[] =& $this->form->createElement(
             "static",
             null,
+            null,
             "Hospitalized?"
         );
         $group[] =& $this->form->createElement(
             "static",
+            null,
             null,
             "Age"
         );
