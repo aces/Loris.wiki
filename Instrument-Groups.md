@@ -88,7 +88,7 @@ The accepted format before v23.0 is:
 $this->form->createElement(
             "static",
             null,
-            **null**,
+            null,
             "Label"
         );
 ```
