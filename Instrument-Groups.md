@@ -79,3 +79,25 @@ There are two functions for creating an element:  “createElement” and “add
             unset($group);
         }
 ```
+
+### Static element parameter position modification
+
+The accepted format before v23.0 is:
+
+```php
+$this->form->createElement(
+            "static",
+            null,
+            **null**,
+            "Label"
+        );
+```
+The suggested format since v23.0 is:
+
+```php
+$this->form->createElement(
+            "static",
+            null,
+            "Label"
+        );
+```
