@@ -3,8 +3,9 @@ It is recommended to do a backup of the Database before upgrading the database s
 Using Git command checkout the latest version of Loris.
 git checkout <loris-repo>/<loris-branch>
 
-2.-- Manual upgrade(optional): Run upgrade.sql files in /var/www/$projectname/SQL/Release_patches/ directory in your database. 
-  -- Automatic upgrade(optional): Run the upgrade script in /var/www/$projectname/tools/ directory. Ex. php loris_db_upgrade.php 21.0
+**-- Manual upgrade(optional)**: Run upgrade.sql files in /var/www/$projectname/SQL/Release_patches/ directory in your database. 
+
+**-- Automatic upgrade(optional)**: Run the upgrade script in /var/www/$projectname/tools/ directory. Ex. php loris_db_upgrade.php 21.0
 
 cd /var/www/$projectname/tools/
 php loris_db_upgrade.php $release_version
