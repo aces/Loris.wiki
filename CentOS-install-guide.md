@@ -1,4 +1,4 @@
 
 **This page is deprecated.**
 
-Please see the CentOS install guide in the main repository: https://github.com/aces/Loris/blob/master/README.CentOS7.md
+Please see acesloris.readthedocs.io for the CentOS install guide for the most recent release. 
