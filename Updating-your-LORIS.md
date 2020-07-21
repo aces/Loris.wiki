@@ -4,7 +4,7 @@ See additional notes at bottom for [Imaging projects](#imaging-projects)
 
 The LORIS team provides support (on a best-effort basis via the [Loris-dev mailing list](https://github.com/aces/Loris/wiki/Get-in-Touch)) for the last 2 releases of LORIS (including minor releases), and does not support pre-release development branches.
 
-> If you are a developer working on a development branch, note that the master branch reflects the last [stable release](https://github.com/aces/Loris/releases). 
+> If you are a developer working on a development branch, note that the  main branch reflects the last [stable release](https://github.com/aces/Loris/releases). 
 
 ## Update your LORIS in a few steps:
 
@@ -12,7 +12,7 @@ The LORIS team provides support (on a best-effort basis via the [Loris-dev maili
 
 Consult the [Release notes](https://github.com/aces/Loris/releases) for the Upgrade Process specific to each release. Back up your database and code customizations before beginning. The typical steps are:  
 * Update your dependencies
-* Apply the [Release Patch](https://github.com/aces/Loris/tree/master/SQL/Release_patches) to the database
+* Apply the [Release Patch](https://github.com/aces/Loris/tree/main/SQL/Release_patches) to the database
 * Run any upgrade scripts provided
 * Update or merge [custom code](Code-Customization) to work with the new release, if necessary
 * Update data to match type/column modifications, if necessary
