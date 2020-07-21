@@ -1,4 +1,4 @@
 
 **This page is deprecated.**
 
-Please see acesloris.readthedocs.io for the CentOS install guide for the most recent release. 
+Please see the [CentOS install guide in our main Documentation](acesloris.readthedocs.io) for the most recent release. 
