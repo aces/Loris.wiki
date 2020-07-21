@@ -9,9 +9,9 @@
 
 ## About Modules 
 
-Each module is documented by a Readme in the codebase, under its specific `modules/` subdirectory -- for example [[https://github.com/aces/Loris/blob/master/modules/candidate_list/README.md]]
+Each module is documented by a Readme in the codebase, under its specific `modules/` subdirectory -- for example [[https://github.com/aces/Loris/blob/main/modules/candidate_list/README.md]]
 
-For a complete list of modules, see the directory: `https://github.com/aces/Loris/blob/master/modules/`
+For a complete list of modules, see the directory: `https://github.com/aces/Loris/blob/main/modules/`
 
 * [[How to make a LORIS module]]
 
