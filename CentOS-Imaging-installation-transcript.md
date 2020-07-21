@@ -1,4 +1,6 @@
-**CAVEAT**: THIS TRANSCRIPT is a record of a successful LORIS-MRI **21.0** installation on CentOS.      
+**CAVEAT**: THIS TRANSCRIPT is a record of a successful LORIS-MRI **21.0** installation on CentOS. 
+
+Note: the master branch has been changed to main since the 23 release.      
 
 This transcript is offered as a helpful guide but by no means an exhaustive roadmap to installing every dependency for the MINC and DICOM toolkit. 
 
