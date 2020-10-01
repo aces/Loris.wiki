@@ -1,6 +1,7 @@
-We recommend upgrading to the **most recent [LORIS release](https://github.com/aces/Loris/releases)**.  
+The [Release notes](https://github.com/aces/Loris/releases) for each version of LORIS contain Upgrade steps for existing projects.  
+This page contains more information about this process, including for [Imaging projects](#imaging-projects).
 
-See additional notes at bottom for [Imaging projects](#imaging-projects)
+We recommend upgrading to the **most recent [LORIS release](https://github.com/aces/Loris/releases)**.  
 
 The LORIS team provides support (on a best-effort basis via the [Loris-dev mailing list](https://github.com/aces/Loris/wiki/Get-in-Touch)) for the last 2 releases of LORIS (including minor releases), and does not support pre-release development branches.
 
@@ -8,7 +9,7 @@ The LORIS team provides support (on a best-effort basis via the [Loris-dev maili
 
 ## Update your LORIS in a few steps:
 
-**Important** If you are upgrading from multiple versions, e.g 20.0 to 21.0, you must first upgrade to each minor release (e.g. 20.1, 20.2, 20.3) in between, before upgrading to the next major release.
+**Important** If you are upgrading over multiple versions, first upgrade to each minor release increment before upgrading to the next major release.
 
 Consult the [Release notes](https://github.com/aces/Loris/releases) for the Upgrade Process specific to each release. Back up your database and code customizations before beginning. The typical steps are:  
 * Update your dependencies
@@ -30,6 +31,6 @@ INSERT IGNORE INTO `user_perm_rel` (userID, permID) SELECT DISTINCT 1, permID FR
 ```
 ### Imaging projects
 
-Update your Loris-MRI code to the latest [Loris-MRI release](https://github.com/aces/Loris-MRI/releases) and carefully review the Loris-MRI release notes for changes to the imaging pipeline scripts, config files and tables, and follow all recommended steps for Existing Projects.  
+Update your Loris-MRI code to the latest [Loris-MRI release](https://github.com/aces/Loris-MRI/releases) and carefully review the Loris-MRI release notes for changes to the imaging pipeline scripts, config files and tables, and follow all recommended steps for Existing Projects. We recommend testing your pipelines after upgrading.   
 
 
