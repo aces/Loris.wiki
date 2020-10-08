@@ -95,8 +95,13 @@ Next, download and install the DICOM toolkit package (dcmtk)
 ### 7.3 Install Python virtualenv
 ```
 [lorisadmin@PROJ ~]$ sudo yum -y install python-pip
+[lorisadmin@PROJ ~]$ sudo yum install python3-devel mysql-devel
  [lorisadmin@PROJ ~]$ sudo pip install virtualenv
 ```
+
+_Note_: on CentOS, we need to install `python3-devel` and `mysql-devel`, otherwise the
+installation of `mysqlclient` done in script `imaging_install.sh` will fail
+(see https://pypi.org/project/mysqlclient/)
 
 ### 7.4 Run the LORIS-MRI install script
 ```
