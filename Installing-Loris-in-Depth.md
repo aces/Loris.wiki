@@ -1,3 +1,6 @@
+# **DEPRECATED** Please refer to this [documentation directory](https://github.com/aces/Loris/tree/main/docs/wiki/00_SERVER_INSTALL_AND_CONFIGURATION/01_LORIS_Install)
+
+
 > Last tested on Ubuntu 16.04 for LORIS 21.0.1
 
 The following instructions must be executed in sequence. If you get an error at any of the steps, troubleshoot them before continuing.
