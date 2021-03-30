@@ -6,5 +6,6 @@
 * Provenance : [LORIS Governance Framework](https://loris.ca/LORIS_Governance_1904.pdf)
 * Release Notes : visit our [Releases page](https://github.com/aces/Loris/releases)
 * Source code on our GitHub: [[https://github.com/aces/LORIS]]
-* Support: get in touch at info.loris at mcin.ca or loris-dev at lists.bic.mni.mcgill.ca 
+* Support: [get in touch](https://github.com/aces/Loris#support-and-github-issues)
+<!-- at info.loris at mcin.ca or loris-dev at lists.bic.mni.mcgill.ca  -->
 * Try LORIS at [[https://demo.loris.ca/]]
