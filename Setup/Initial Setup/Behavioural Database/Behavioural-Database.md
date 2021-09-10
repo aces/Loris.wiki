@@ -184,7 +184,7 @@ E.g. for the Vineland
        WHERE Test_name = 'vabs2' ;
    ```
 
-For multi-page instruments requiring entries in the instrument_subtests table, or complex instruments that require manual PHP coding, please consult the Loris [[Instrument Coding Guide|Instrument Coding Guide]]. 
+For multi-page instruments requiring entries in the instrument_subtests table, or complex instruments that require manual PHP coding, please consult the Loris [[Developers Instrument Guide|Developer's-Instrument-Guide]]. 
 
 ### 4) Populate test_battery table
 
