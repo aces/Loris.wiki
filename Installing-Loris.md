@@ -1,6 +1,6 @@
 # This document is out of date!
 
-For install instructions, please visit our new guides for [Ubuntu](https://acesloris.readthedocs.io/en/latest/wiki/00%20-%20SERVER%20INSTALL%20AND%20CONFIGURATION/01%20-%20LORIS%20Install/Ubuntu/) and [CentOS](https://acesloris.readthedocs.io/en/latest/wiki/00%20-%20SERVER%20INSTALL%20AND%20CONFIGURATION/01%20-%20LORIS%20Install/CentOS/).
+For install instructions, please visit our new guides for [Ubuntu](https://acesloris.readthedocs.io/en/latest/docs/wiki/00_SERVER_INSTALL_AND_CONFIGURATION/01_LORIS_Install/Ubuntu/README.html) and [CentOS](https://acesloris.readthedocs.io/en/latest/docs/wiki/00_SERVER_INSTALL_AND_CONFIGURATION/01_LORIS_Install/CentOS/README.html).
 
 ---
 
@@ -20,7 +20,7 @@ Last tested on LORIS 21.
 
 ## CentOS
 
-+ last tested on LORIS 21.0: [CentOS 7 Readme](https://github.com/aces/Loris/tree/master/docs/wiki/00%20-%20SERVER%20INSTALL%20AND%20CONFIGURATION/01%20-%20LORIS%20Install/CentOS)
++ last tested on LORIS 21.0: [CentOS 7 Readme](https://acesloris.readthedocs.io/en/latest/docs/wiki/00_SERVER_INSTALL_AND_CONFIGURATION/01_LORIS_Install/CentOS/README.html)
    * deprecated(!) [CentOS Install Guide](https://github.com/aces/Loris/wiki/CentOS-install-guide)
 + older/overlapping: [CentOS 6 Readme](https://github.com/aces/Loris/blob/master/README.CentOS6.md) 
 
@@ -29,7 +29,7 @@ Last tested on LORIS 21.
 Mac OS X is no longer supported as of LORIS 15.10. You may do the following for Mac OS X:
 
 + View Ubuntu 16.04 instructions and adapt for Max OS X (recommended)
-+ View the [older instructions](https://github.com/aces/Loris/blob/master/README.Mac.md) for Mac OS X and adapt it for newer releases
++ View the [older instructions](https://github.com/aces/Loris/tree/main/docs/wiki/99_Developers/Alternative_Install/LORIS_on_Macintosh) for Mac OS X and adapt it for newer releases
 
 -----
 
