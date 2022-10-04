@@ -11,6 +11,6 @@ Imaging-related topics such as Anonymization, non-MRI modalities (such as EEG), 
 
 #### Post-processing in CBRAIN
 
-LORIS is agnostic to external post-processing pipelines or analysis platforms, and can be connected to the CBRAIN processing portal.  Contact us for more information about CBRAIN links, and visit [CBRAIN.ca](www.cbrain.ca).
+LORIS is agnostic to external post-processing pipelines or analysis platforms, and can be connected to the CBRAIN processing portal.  Contact us for more information about CBRAIN links, and visit [CBRAIN.ca](http://cbrain.ca).
 
 **[[NEXT: (5) LORIS Modules|LORIS-Modules]]**
