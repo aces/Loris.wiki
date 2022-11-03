@@ -15,10 +15,8 @@ d) [lorisadmin@PROJ mri]$ yum list installed 'perl*'
 
 ## 2 Create the LORIS-MRI directory
 ```
-[lorisadmin@PROJ ~]$ sudo mkdir /data/PROJ/
+[lorisadmin@PROJ ~]$ sudo mkdir -p /data/PROJ/bin/mri
 [lorisadmin@PROJ ~]$ sudo chown -R lorisadmin:lorisadmin /data/PROJ
-[lorisadmin@PROJ ~]$ mkdir /data/PROJ/bin
-[lorisadmin@PROJ ~]$ mkdir /data/PROJ/bin/mri
 ```
 
 ## 3 Clone LORIS-MRI repo
