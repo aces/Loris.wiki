@@ -16,7 +16,7 @@
 
 *In this example, `loris-install` is the `<git-username>`*
 
-[[img/Installing-Loris-After-Installing-Prerequisites/register-2.png]]
+[[https://amnesia.cbrain.mcgill.ca/loris/deprecated-wiki/register-2.png]]
 
 # Forking
 1. [Log in](https://github.com/) to Github
@@ -28,11 +28,11 @@
 
 *The location of the "Fork" button:*
 
-[[img/Installing-Loris-After-Installing-Prerequisites/fork-location-zoomed-2.png]]
+[[https://amnesia.cbrain.mcgill.ca/loris/deprecated-wiki/fork-location-zoomed-2.png]]
 
 *What it looks like while waiting:*
 
-[[img/Installing-Loris-After-Installing-Prerequisites/fork-wait-2.png]]
+[[https://amnesia.cbrain.mcgill.ca/loris/deprecated-wiki/fork-wait-2.png]]
 
 # Getting the Clone Link
 1. Remember your `<git-username>`!
@@ -46,7 +46,7 @@
 
 *In this example, I navigated to `https://github.com/loris-install/Loris`*
 
-[[img/Installing-Loris-After-Installing-Prerequisites/clone-location-zoomed-2.png]]
+[[https://amnesia.cbrain.mcgill.ca/loris/deprecated-wiki/clone-location-zoomed-2.png]]
 
 # Cloning
 
