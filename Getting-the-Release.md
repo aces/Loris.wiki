@@ -8,7 +8,7 @@
 
 *The "Latest release" and "Source code" locations:*
 
-[[img/Installing-Loris-After-Installing-Prerequisites/release-latest-zoomed-2.png]]
+[[https://amnesia.cbrain.mcgill.ca/loris/deprecated-wiki/release-latest-zoomed-2.png]]
 
 # Downloading LORIS
 
@@ -25,14 +25,5 @@ Make sure you're ssh'd as `<unix-user>`
 1. You should see a `loris` directory
 1. Run `sudo rm release.zip`, to delete the `zip` file that we no longer need
 
-<!--
-*Downloading and unzipping:*
-
-[[img/Installing-Loris-After-Installing-Prerequisites/download-unzip.png]]
-
-*Renaming and cleaning up:*
-
-[[img/Installing-Loris-After-Installing-Prerequisites/rename-clean-up.png]]
--->
 # Return to Installing LORIS
 [Click here to continue](https://github.com/aces/Loris/wiki/Installing-Loris#running-the-install-script)
