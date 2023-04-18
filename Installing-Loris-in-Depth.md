@@ -104,10 +104,6 @@ You may choose to run everything on `root` but that is not necessarily desirable
 1. Run `su - <unix-user>`, `su` is the command for "switching users".
 1. You should now be ssh'd  as `<unix-user>`
 
-<!-- *In this example, `loris-install-dude` is the `<unix-user>`* -->
-
-<!-- [[img/Installing-Loris-After-Installing-Prerequisites/creating-user-create.png]] -->
-
 # Getting the LORIS codebase
 
 Make sure you're ssh'd as `<unix-user>`
@@ -125,12 +121,6 @@ If you want to get the files via a `zip` file, [go here](https://github.com/aces
 > To check if you have apache2 installed, run `apache2 -v`. If you get an error, you do not have apache2 installed and should go install it with `sudo apt-get install apache2`.
 
 > Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
-
-
-
-<!-- *In this example, `LorisInstall` is the `<loris-directory>`* -->
-
-<!-- [[img/Installing-Loris-After-Installing-Prerequisites/create-dir-create.png]] -->
 
 # Running the Install Script
 
@@ -154,10 +144,6 @@ Make sure you're ssh'd as `<unix-user>`
 
 > Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
 
-<!-- *In this example, `LorisInstall` is also the `<project-name>` for consistency. Your project name shouldn't differ too much from your `<loris-directory>`.* -->
-
-<!-- [[img/Installing-Loris-After-Installing-Prerequisites/install.png]] -->
-
 # Configuring Apache2
 
 After running the install script, if your apache configuration isn't working, try: 
@@ -167,8 +153,6 @@ After running the install script, if your apache configuration isn't working, tr
 1. Run `sudo service apache2 restart`
 
 > Note that the path is assumed to be var/www/loris however your own path may be var/www/`<project-name>`, depending on your setup. 
-
-<!-- [[img/Installing-Loris-After-Installing-Prerequisites/install-a2.png]] -->
 
 # MySQL Information
 
@@ -223,8 +207,6 @@ If someone else is hosting the database for you, [go here](https://github.com/ac
 1. Fill in `<loris-admin-password>`
 1. Log in
 1. Maybe add your username and password to a password manager?
-
-<!-- [[img/Installing-Loris-After-Installing-Prerequisites/log-in-zoomed-3.png]] -->
 
 ***
 You now have the basic LORIS features installed and are [ready to set up](https://github.com/aces/Loris/wiki/Setup) configurations, Behavioural instruments and Imaging support.
