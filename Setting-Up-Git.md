@@ -60,11 +60,6 @@ Make sure you're ssh'd as `<unix-user>`
 1. Wait while it clones
 1. Clone complete
 
-<!-- *You should see something like this:*
-
-[[img/Installing-Loris-After-Installing-Prerequisites/clone.png]] -->
-
-
 # Configuring Git Information
 
 Make sure you're ssh'd as `<unix-user>`
@@ -79,8 +74,6 @@ Make sure you're ssh'd as `<unix-user>`
 1. Run `cd <loris-directory>`
 1. Run `git remote add aces https://github.com/aces/Loris.git`
 1. Run `git fetch aces`
-
-<!-- [[img/Installing-Loris-After-Installing-Prerequisites/add-aces.png]] -->
 
 # Return to Installing LORIS
 [Click here to continue](https://github.com/aces/Loris/wiki/Installing-Loris#running-the-install-script)
