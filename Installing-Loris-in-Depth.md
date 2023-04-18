@@ -158,47 +158,6 @@ After running the install script, if your apache configuration isn't working, tr
 
 If you are hosting the database yourself (locally or externally), [go here](https://github.com/aces/Loris/wiki/Hosting-the-Database-Myself)
 
-<!--
-Commented out until https://github.com/aces/Loris/pull/2723 gets merged
-
-If someone else is hosting the database for you, [go here](https://github.com/aces/Loris/wiki/Hosting-the-Database-by-Others)-->
-
-<!-- Commented out until this gets merged; https://github.com/aces/Loris/pull/2723
-# Installing the Database #1
-
-1. Figure out your `<loris-url>`
-1. Open your internet browser
-1. Navigate to `<loris-url>/installdb.php`
-1. Fill in `<mysql-host-name>` (maybe `localhost`?)
-1. Fill in `<mysql-admin-username>`
-1. Fill in `<mysql-admin-password>`
-1. Fill in `<mysql-database>`
-1. If you're a summer student, chances are, your database will have already been created for you. So, check the **Use Existing Database** checkbox.
-1. If you're a summer student, chances are, you installed a sample data set. So, check the **Do Not Install** checkbox.
-1. Submit
-
-[[img/Installing-Loris-After-Installing-Prerequisites/install-db-admin-zoomed-3.png]]
-
-# Installing the Database #2
-
-1. Fill in `<mysql-user-username>`
-1. Fill in `<mysql-user-password>`
-1. If you're a summer student, chances are, your MySQL user will have already been created for you. So, check the **Already Created** checkbox.
-1. Fill in `<loris-admin-username>`, you get to decide on whatever it is!
-1. Fill in `<loris-admin-password>`, you get to decide on whatever it is!
-1. **Don't forget your `<loris-admin-username>` and `<loris-admin-password>`!**
-1. Submit
-1. A `config.xml` file will have been created at `<loris-directory>/Loris/project`
-1. The `project` folder is where your *custom* files go, all files in the folder are ignored by git
-
-*Filling in information:*
-
-[[img/Installing-Loris-After-Installing-Prerequisites/install-db-user-zoomed-3.png]]
-
-*Done!*
-
-[[img/Installing-Loris-After-Installing-Prerequisites/install-db-done-zoomed-2.png]]
--->
 # Logging In to the LORIS Admin Panel
 
 1. Open your internet browser
