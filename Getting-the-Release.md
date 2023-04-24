@@ -8,7 +8,7 @@
 
 *The "Latest release" and "Source code" locations:*
 
-[[https://amnesia.cbrain.mcgill.ca/loris/deprecated-wiki/release-latest-zoomed-2.png]]
+[[https://images.loris.ca/deprecated-wiki/release-latest-zoomed-2.png]]
 
 # Downloading LORIS
 
