@@ -30,7 +30,7 @@ Follow these steps to install and set up your LORIS:
 7. [[Backups]]
 8. [[Security: Enabling SSL]]
 9. [[Enable Mail Server]]
-10. [[[Optional] Enabling EEG visualization]]
+10. [[Optional - Enabling EEG visualization]]
 
 ### Updating your LORIS
 
