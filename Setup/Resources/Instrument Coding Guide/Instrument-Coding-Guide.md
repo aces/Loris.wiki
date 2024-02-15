@@ -94,7 +94,7 @@ A clinical/psychometric/behavioural instrument should likely be coded manually i
 
    ```bash
    cd /var/www/loris/tools
-   find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php quickform_parser.php 
+   find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php lorisform_parser.php 
 
    find ../project/instruments/NDB_BVL_Instrument_$TESTNAME.class.inc | php generate_tables_sql.php
    ```
