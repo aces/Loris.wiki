@@ -21,6 +21,10 @@ Custom php scripts are provided in the LORIS codebase for loading data into the 
 First, generate the **Data Dictionary** by creating a special file `ip_output.txt` of all instrument fields, and then loading them into the `parameter_type` table: 
 
 1. For all [[PHP instruments|Instrument-Coding-Guide]]: run the [[lorisform_parser.php|Instrument-Coding-Guide#generate-the-mysql-table]] script to generate `ip_output.txt`
+   ```bash
+   cd /var/www/loris/tools
+   find ../project/instruments/NDB_BVL_Instrument_*.class.inc | php lorisform_parser.php 
+```
 
 2. Append (do not overwrite) to `ip_output.txt` all fields from all `linst` files: 
 ```bash
